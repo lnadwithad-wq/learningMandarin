@@ -1,0 +1,5414 @@
+{
+  "pack_id": "saymei_trimmed_hsk1_2_3",
+  "version": "1.0",
+  "description": "Trimmed, auto-gradable SayMei HSK 1-3 extra exercises mapped directly to the Phần 1-5 app layout.",
+  "ui_routing": {
+    "sounds_warmup": "HSK 1 L01 -> Phần 3 (语音) -> inside 听力辨音",
+    "words_ex_b": "HSK 1 only -> Phần 2 (练习) -> new sub-tab 综合练习 (above 口语卡片)",
+    "error_correction": "HSK 1-3 -> Phần 2 (练习) -> new sub-tab 语法改错 (above 口语卡片 for HSK 1; below 综合练习 for HSK 2-3)",
+    "sentence_unscramble": "HSK 1-3 -> Phần 4 (汉字) -> inside 造句 (Step 1 before free writing)",
+    "listening_reading": "HSK 1-3 -> Phần 5 (复习) -> new sub-tab 听力短文 (above 综合复习 for HSK 1; between 模拟阅读 and 综合复习 for HSK 2-3)",
+    "reviews": "HSK 1-3 -> Phần 5 (复习) -> new sub-tab 阶段测试 on checkpoint lessons"
+  },
+  "levels": {
+    "hsk1": {
+      "hsk_level": 1,
+      "audio_base": "audio/saymei/hsk1/",
+      "sounds_warmup": {
+        "target_lesson_id": "hsk1_l01",
+        "target_part": "part_3_pronunciation",
+        "tone_marks": [
+          {
+            "no": 1,
+            "zh": "你",
+            "base": "ni",
+            "tone": 3,
+            "en": "you",
+            "answer": "nǐ",
+            "vi": "bạn"
+          },
+          {
+            "no": 2,
+            "zh": "是",
+            "base": "shi",
+            "tone": 4,
+            "en": "to be",
+            "answer": "shì",
+            "vi": "là"
+          },
+          {
+            "no": 3,
+            "zh": "茶",
+            "base": "cha",
+            "tone": 2,
+            "en": "tea",
+            "answer": "chá",
+            "vi": "trà"
+          }
+        ],
+        "similar_syllables": [
+          {
+            "no": 1,
+            "zh": "十",
+            "en": "ten",
+            "options": [
+              "a. sí",
+              "b. shí"
+            ],
+            "answer": "b",
+            "vi": "mười"
+          },
+          {
+            "no": 2,
+            "zh": "七",
+            "en": "seven",
+            "options": [
+              "a. qī",
+              "b. chī"
+            ],
+            "answer": "a",
+            "vi": "bảy"
+          },
+          {
+            "no": 3,
+            "zh": "女",
+            "en": "female",
+            "options": [
+              "a. nǚ",
+              "b. nǔ"
+            ],
+            "answer": "a",
+            "vi": "nữ"
+          }
+        ],
+        "tone_sandhi": [
+          {
+            "no": 1,
+            "zh": "不是",
+            "en": "is not",
+            "options": [
+              "a. bù shì",
+              "b. bú shì"
+            ],
+            "answer": "b",
+            "vi": "không phải"
+          },
+          {
+            "no": 2,
+            "zh": "一个",
+            "en": "one (of something)",
+            "options": [
+              "a. yī ge",
+              "b. yí ge"
+            ],
+            "answer": "b",
+            "vi": "một (cái/người)"
+          }
+        ],
+        "ui_subtab": "听力辨音",
+        "ui_position": "inside 听力辨音 on hsk1_l01",
+        "ui_position_vi": "bên trong 听力辨音 ở bài hsk1_l01"
+      },
+      "lessons": [
+        {
+          "saymei_no": 1,
+          "title": "Hello! What's Your Name?",
+          "target_lesson_id": "hsk1_l03",
+          "also_fits": [
+            "hsk1_l01",
+            "hsk1_l02"
+          ],
+          "audio": "audio/saymei/hsk1/ch-01.mp3",
+          "raw_download_name": "ch-01.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "是",
+              "吗",
+              "呢",
+              "什么"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你叫___名字？",
+                "en": "What's your name?",
+                "answer": "什么",
+                "vi": "Bạn tên là gì?"
+              },
+              {
+                "no": 2,
+                "sentence": "我是学生，你___？",
+                "en": "I'm a student. And you?",
+                "answer": "呢",
+                "vi": "Tôi là học sinh. Còn bạn?"
+              },
+              {
+                "no": 3,
+                "sentence": "他___中国人。",
+                "en": "He is Chinese.",
+                "answer": "是",
+                "vi": "Anh ấy là người Trung Quốc."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "你是学生呢？",
+                "en": "Are you a student?",
+                "answer": "你是学生吗？",
+                "vi": "Bạn là học sinh phải không?"
+              },
+              {
+                "no": 2,
+                "wrong": "他是不中国人。",
+                "en": "He isn't Chinese.",
+                "answer": "他不是中国人。",
+                "vi": "Anh ấy không phải người Trung Quốc."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "是",
+                  "他",
+                  "中国人"
+                ],
+                "en": "He is Chinese.",
+                "answer": "他是中国人。",
+                "vi": "Anh ấy là người Trung Quốc."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "名字",
+                  "你",
+                  "什么",
+                  "叫"
+                ],
+                "en": "What's your name?",
+                "answer": "你叫什么名字？",
+                "vi": "Bạn tên là gì?"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "学生",
+                  "吗",
+                  "是",
+                  "你"
+                ],
+                "en": "Are you a student?",
+                "answer": "你是学生吗？",
+                "vi": "Bạn là học sinh phải không?"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "At the Classroom Door",
+            "audio": "audio/saymei/hsk1/ch-01.mp3",
+            "text": "林浩：你好！你是学生吗？\n美琳：不是。我叫美琳。你呢？\n林浩：我叫林浩，我是学生。\n美琳：你是中国人吗？\n林浩：对。",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "美琳是学生。",
+                "en": "Mei Lin is a student.",
+                "answer": false,
+                "vi": "Mỹ Lâm là học sinh."
+              },
+              {
+                "no": 2,
+                "statement": "林浩是中国人。",
+                "en": "Lin Hao is Chinese.",
+                "answer": true,
+                "vi": "Lâm Hạo là người Trung Quốc."
+              },
+              {
+                "no": 3,
+                "statement": "林浩不是学生。",
+                "en": "Lin Hao is not a student.",
+                "answer": false,
+                "vi": "Lâm Hạo không phải học sinh."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-01.mp3",
+            "title_vi": "Trước cửa lớp học",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Xin chào! Bạn tên là gì?"
+        },
+        {
+          "saymei_no": 2,
+          "title": "Nice to Meet You",
+          "target_lesson_id": "hsk1_l06",
+          "also_fits": [
+            "hsk1_l04"
+          ],
+          "audio": "audio/saymei/hsk1/ch-02.mp3",
+          "raw_download_name": "ch-02.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "岁",
+              "号",
+              "认识",
+              "很"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "他二十二___。",
+                "en": "He is 22.",
+                "answer": "岁",
+                "vi": "Anh ấy 22 tuổi."
+              },
+              {
+                "no": 2,
+                "sentence": "你手机___是多少？",
+                "en": "What's your phone number?",
+                "answer": "号",
+                "vi": "Số điện thoại của bạn là bao nhiêu?"
+              },
+              {
+                "no": 3,
+                "sentence": "___你很高兴！",
+                "en": "Nice to meet you!",
+                "answer": "认识",
+                "vi": "Rất vui được gặp bạn!"
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他不二十岁。",
+                "en": "He isn't 20.",
+                "answer": "他不是二十岁。",
+                "vi": "Anh ấy không phải 20 tuổi."
+              },
+              {
+                "no": 2,
+                "wrong": "我十二岁。(I'm 20.)",
+                "en": "I'm 20.",
+                "answer": "我二十岁。",
+                "vi": "Tôi 20 tuổi.",
+                "wrong_vi": "我十二岁。(Tôi 20 tuổi.)"
+              },
+              {
+                "no": 3,
+                "wrong": "你手机号多少是？",
+                "en": "What's your phone number?",
+                "answer": "你手机号是多少？",
+                "vi": "Số điện thoại của bạn là bao nhiêu?"
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "岁",
+                  "我",
+                  "二十八"
+                ],
+                "en": "I'm 28.",
+                "answer": "我二十八岁。",
+                "vi": "Tôi 28 tuổi."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "多少",
+                  "是",
+                  "手机号",
+                  "你"
+                ],
+                "en": "What's your phone number?",
+                "answer": "你手机号是多少？",
+                "vi": "Số điện thoại của bạn là bao nhiêu?"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "很",
+                  "你",
+                  "高兴",
+                  "认识"
+                ],
+                "en": "Nice to meet you.",
+                "answer": "认识你很高兴。",
+                "vi": "Rất vui được gặp bạn."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Swapping Numbers After Class",
+            "audio": "audio/saymei/hsk1/ch-02.mp3",
+            "text": "林浩三十岁，小雨二十六岁。小雨：你手机号是多少？林浩：一三六，零二八九，四四七五。小雨：谢谢！林浩：不客气。",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "林浩二十岁。",
+                "en": "Lin Hao is 20.",
+                "answer": false,
+                "vi": "Lâm Hạo 20 tuổi."
+              },
+              {
+                "no": 2,
+                "statement": "小雨说“谢谢”。",
+                "en": "Xiaoyu says 'thank you'.",
+                "answer": true,
+                "vi": "Tiểu Vũ nói “cảm ơn”."
+              },
+              {
+                "no": 3,
+                "statement": "林浩说“对不起”。",
+                "en": "Lin Hao says 'sorry'.",
+                "answer": false,
+                "vi": "Lâm Hạo nói “xin lỗi”."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-02.mp3",
+            "title_vi": "Trao đổi số điện thoại sau giờ học",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Rất vui được làm quen với bạn"
+        },
+        {
+          "saymei_no": 3,
+          "title": "Who Is This?",
+          "target_lesson_id": "hsk1_l04",
+          "also_fits": [],
+          "audio": "audio/saymei/hsk1/ch-03.mp3",
+          "raw_download_name": "ch-03.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "个",
+              "口",
+              "只"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我家有三___人。",
+                "en": "There are three people in my family.",
+                "answer": "口",
+                "vi": "Nhà tôi có ba người."
+              },
+              {
+                "no": 2,
+                "sentence": "我有两___猫。",
+                "en": "I have two cats.",
+                "answer": "只",
+                "vi": "Tôi có hai con mèo."
+              },
+              {
+                "no": 3,
+                "sentence": "她有一___孩子。",
+                "en": "She has one child.",
+                "answer": "个",
+                "vi": "Cô ấy có một đứa con."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我有二个弟弟。",
+                "en": "I have two younger brothers.",
+                "answer": "我有两个弟弟。",
+                "vi": "Tôi có hai em trai."
+              },
+              {
+                "no": 2,
+                "wrong": "这是我手机的。",
+                "en": "This is my phone.",
+                "answer": "这是我的手机。",
+                "vi": "Đây là điện thoại của tôi."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "只",
+                  "有",
+                  "我",
+                  "一",
+                  "猫"
+                ],
+                "en": "I have a cat.",
+                "answer": "我有一只猫。",
+                "vi": "Tôi có một con mèo."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "喜欢",
+                  "不",
+                  "她",
+                  "狗"
+                ],
+                "en": "She doesn't like dogs.",
+                "answer": "她不喜欢狗。",
+                "vi": "Cô ấy không thích chó."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "朋友",
+                  "的",
+                  "是",
+                  "他",
+                  "我"
+                ],
+                "en": "He is my friend.",
+                "answer": "他是我的朋友。",
+                "vi": "Anh ấy là bạn của tôi."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Lin Hao's Dog",
+            "audio": "audio/saymei/hsk1/ch-03.mp3",
+            "text": "这是林浩的狗，它三岁。林浩很喜欢它，他没有猫。他有一个姐姐，没有弟弟。他姐姐有两个孩子：一个儿子和一个女儿。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "狗几岁？",
+                "options": [
+                  "a. 两岁",
+                  "b. 三岁",
+                  "c. 四岁"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "林浩有弟弟吗？",
+                "options": [
+                  "a. 有",
+                  "b. 没有",
+                  "c. 有两个"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "林浩的姐姐有几个孩子？",
+                "options": [
+                  "a. 一个",
+                  "b. 两个",
+                  "c. 三个"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-03.mp3",
+            "title_vi": "Chú chó của Lâm Hạo",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Đây là ai?"
+        },
+        {
+          "saymei_no": 4,
+          "title": "What Work Do You Do?",
+          "target_lesson_id": "hsk1_l08",
+          "also_fits": [
+            "hsk1_l05"
+          ],
+          "audio": "audio/saymei/hsk1/ch-04.mp3",
+          "raw_download_name": "ch-04.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "做",
+              "说",
+              "学习",
+              "哪儿"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你___什么工作？",
+                "en": "What work do you do?",
+                "answer": "做",
+                "vi": "Bạn làm công việc gì?"
+              },
+              {
+                "no": 2,
+                "sentence": "你在___工作？",
+                "en": "Where do you work?",
+                "answer": "哪儿",
+                "vi": "Bạn làm việc ở đâu?"
+              },
+              {
+                "no": 3,
+                "sentence": "我会___中文。",
+                "en": "I can speak Chinese.",
+                "answer": "说",
+                "vi": "Tôi biết nói tiếng Trung."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我工作在公司。",
+                "en": "I work at a company.",
+                "answer": "我在公司工作。",
+                "vi": "Tôi làm việc ở công ty."
+              },
+              {
+                "no": 2,
+                "wrong": "都他们是医生。",
+                "en": "They are all doctors.",
+                "answer": "他们都是医生。",
+                "vi": "Họ đều là bác sĩ."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "会",
+                  "我",
+                  "说",
+                  "汉语",
+                  "一点儿"
+                ],
+                "en": "I can speak a little Chinese.",
+                "answer": "我会说一点儿汉语。",
+                "vi": "Tôi biết nói một chút tiếng Trung."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "在",
+                  "他们",
+                  "学习",
+                  "学校"
+                ],
+                "en": "They study at school.",
+                "answer": "他们在学校学习。",
+                "vi": "Họ học ở trường."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "都",
+                  "我们",
+                  "医生",
+                  "是"
+                ],
+                "en": "We are all doctors.",
+                "answer": "我们都是医生。",
+                "vi": "Chúng tôi đều là bác sĩ."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu at University",
+            "audio": "audio/saymei/hsk1/ch-04.mp3",
+            "text": "我是大学生。我在大学学习汉语。我的朋友林浩在公司工作，他也学汉语。我们都是美琳的学生。我爸爸不会说中文。",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "林浩在大学工作。",
+                "en": "Lin Hao works at a university.",
+                "answer": false,
+                "vi": "Lâm Hạo làm việc ở trường đại học."
+              },
+              {
+                "no": 2,
+                "statement": "林浩也学汉语。",
+                "en": "Lin Hao learns Chinese too.",
+                "answer": true,
+                "vi": "Lâm Hạo cũng học tiếng Trung."
+              },
+              {
+                "no": 3,
+                "statement": "小雨的爸爸会说中文。",
+                "en": "Xiaoyu's dad can speak Chinese.",
+                "answer": false,
+                "vi": "Bố của Tiểu Vũ biết nói tiếng Trung."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-04.mp3",
+            "title_vi": "Tiểu Vũ ở trường đại học",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Bạn làm nghề gì?"
+        },
+        {
+          "saymei_no": 5,
+          "title": "What Would You Like to Eat?",
+          "target_lesson_id": "hsk1_l13",
+          "also_fits": [
+            "hsk1_l06"
+          ],
+          "audio": "audio/saymei/hsk1/ch-05.mp3",
+          "raw_download_name": "ch-05.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "odd_one_out",
+            "items": [
+              {
+                "no": 1,
+                "items": [
+                  "饺子",
+                  "包子",
+                  "面条儿",
+                  "杯子"
+                ],
+                "answer": "杯子"
+              },
+              {
+                "no": 2,
+                "items": [
+                  "早饭",
+                  "午饭",
+                  "苹果",
+                  "晚饭"
+                ],
+                "answer": "苹果"
+              },
+              {
+                "no": 3,
+                "items": [
+                  "吃",
+                  "喝",
+                  "做饭",
+                  "水果"
+                ],
+                "answer": "水果"
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我喜欢不吃苹果。",
+                "en": "I don't like apples.",
+                "answer": "我不喜欢吃苹果。",
+                "vi": "Tôi không thích ăn táo."
+              },
+              {
+                "no": 2,
+                "wrong": "他喜欢喝米饭。",
+                "en": "He likes rice.",
+                "answer": "他喜欢吃米饭。",
+                "vi": "Anh ấy thích ăn cơm."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "喝",
+                  "喜欢",
+                  "牛奶",
+                  "我"
+                ],
+                "en": "I like milk.",
+                "answer": "我喜欢喝牛奶。",
+                "vi": "Tôi thích uống sữa."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "什么",
+                  "想",
+                  "你",
+                  "吃"
+                ],
+                "en": "What would you like to eat?",
+                "answer": "你想吃什么？",
+                "vi": "Bạn muốn ăn gì?"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "吧",
+                  "我们",
+                  "茶",
+                  "喝"
+                ],
+                "en": "Let's have tea.",
+                "answer": "我们喝茶吧。",
+                "vi": "Chúng ta uống trà đi."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Dinner at Lin Hao's",
+            "audio": "audio/saymei/hsk1/ch-05.mp3",
+            "text": "林浩做晚饭。美琳想吃饺子，小雨想吃面条儿。林浩说：我们都吃饺子吧！小雨说：真好吃！林浩喜欢喝茶，小雨要水。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "小雨想吃什么？",
+                "options": [
+                  "a. 饺子",
+                  "b. 面条儿",
+                  "c. 包子"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "林浩喜欢喝什么？",
+                "options": [
+                  "a. 水",
+                  "b. 牛奶",
+                  "c. 茶"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "美琳想吃什么？",
+                "options": [
+                  "a. 饺子",
+                  "b. 米饭",
+                  "c. 面包"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-05.mp3",
+            "title_vi": "Bữa tối ở nhà Lâm Hạo",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Bạn muốn ăn gì?"
+        },
+        {
+          "saymei_no": 6,
+          "title": "Are You Free Tomorrow?",
+          "target_lesson_id": "hsk1_l07",
+          "also_fits": [
+            "hsk1_l05"
+          ],
+          "audio": "audio/saymei/hsk1/ch-06.mp3",
+          "raw_download_name": "ch-06.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "点",
+              "半",
+              "号",
+              "星期"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "今天十月八___。",
+                "en": "Today is 8 October.",
+                "answer": "号",
+                "vi": "Hôm nay là ngày 8 tháng 10."
+              },
+              {
+                "no": 2,
+                "sentence": "现在三点___。",
+                "en": "It's half past three.",
+                "answer": "半",
+                "vi": "Bây giờ là ba giờ rưỡi."
+              },
+              {
+                "no": 3,
+                "sentence": "明天___五。",
+                "en": "Tomorrow is Friday.",
+                "answer": "星期",
+                "vi": "Ngày mai là thứ Sáu."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他两个小时学习。",
+                "en": "He studies for two hours.",
+                "answer": "他学习两个小时。",
+                "vi": "Anh ấy học hai tiếng đồng hồ."
+              },
+              {
+                "no": 2,
+                "wrong": "我吃午饭十二点。",
+                "en": "I have lunch at twelve.",
+                "answer": "我十二点吃午饭。",
+                "vi": "Tôi ăn trưa lúc mười hai giờ."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "我",
+                  "吃早饭",
+                  "七点"
+                ],
+                "en": "I have breakfast at seven.",
+                "answer": "我七点吃早饭。",
+                "vi": "Tôi ăn sáng lúc bảy giờ."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "学习",
+                  "他",
+                  "两个小时"
+                ],
+                "en": "He studies for two hours.",
+                "answer": "他学习两个小时。",
+                "vi": "Anh ấy học hai tiếng đồng hồ."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "几点",
+                  "现在"
+                ],
+                "en": "What time is it now?",
+                "answer": "现在几点？",
+                "vi": "Bây giờ là mấy giờ?"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Tea Tomorrow at Three",
+            "audio": "audio/saymei/hsk1/ch-06.mp3",
+            "text": "小雨：我们明天去喝茶吧！\n林浩：好！什么时候？\n小雨：下午三点，好吗？\n林浩：好，我有两个小时。\n小雨：下午三点见！",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "他们明天下午三点见。",
+                "en": "They'll meet at three tomorrow afternoon.",
+                "answer": true,
+                "vi": "Họ sẽ gặp nhau lúc ba giờ chiều mai."
+              },
+              {
+                "no": 2,
+                "statement": "他们去吃饺子。",
+                "en": "They are going to eat dumplings.",
+                "answer": false,
+                "vi": "Họ sẽ đi ăn sủi cảo."
+              },
+              {
+                "no": 3,
+                "statement": "林浩有三个小时。",
+                "en": "Lin Hao has three hours.",
+                "answer": false,
+                "vi": "Lâm Hạo có ba tiếng đồng hồ."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-06.mp3",
+            "title_vi": "Uống trà lúc 3 giờ chiều mai",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Ngày mai bạn có rảnh không?"
+        },
+        {
+          "saymei_no": 7,
+          "title": "Words for Shopping and Money",
+          "target_lesson_id": "hsk1_l10",
+          "also_fits": [],
+          "audio": "audio/saymei/hsk1/ch-07.mp3",
+          "raw_download_name": "ch-07.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "便宜",
+              "给",
+              "新",
+              "东西",
+              "漂亮"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "苹果三块钱，很___。",
+                "en": "Apples are three kuai, very cheap.",
+                "answer": "便宜",
+                "vi": "Táo ba tệ, rất rẻ."
+              },
+              {
+                "no": 2,
+                "sentence": "星期天我们去买___。",
+                "en": "On Sunday we're going to buy some things.",
+                "answer": "东西",
+                "vi": "Chủ nhật chúng tôi đi mua ít đồ."
+              },
+              {
+                "no": 3,
+                "sentence": "___你钱。",
+                "en": "Here's the money.",
+                "answer": "给",
+                "vi": "Gửi bạn tiền này."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "那件衣服二百块。",
+                "en": "That piece of clothing is 200 kuai.",
+                "answer": "那件衣服两百块。",
+                "vi": "Chiếc áo đó hai trăm tệ."
+              },
+              {
+                "no": 2,
+                "wrong": "我想买这苹果。",
+                "en": "I want to buy this apple.",
+                "answer": "我想买这个苹果。",
+                "vi": "Tôi muốn mua quả táo này."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "一些",
+                  "我",
+                  "买",
+                  "想",
+                  "东西"
+                ],
+                "en": "I want to buy some things.",
+                "answer": "我想买一些东西。",
+                "vi": "Tôi muốn mua một ít đồ."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "给",
+                  "钱",
+                  "你",
+                  "我"
+                ],
+                "en": "I'm giving you the money.",
+                "answer": "我给你钱。",
+                "vi": "Tôi đưa tiền cho bạn."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "那些",
+                  "漂亮",
+                  "衣服",
+                  "很"
+                ],
+                "en": "Those clothes are pretty.",
+                "answer": "那些衣服很漂亮。",
+                "vi": "Mấy bộ quần áo kia rất đẹp."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu Buys a New Phone",
+            "audio": "audio/saymei/hsk1/ch-07.mp3",
+            "text": "陈小雨想买新手机。她说：“这个多少钱？”“两千八百块。”“那个呢？”“那个便宜，一千块。”她看了一下，买了那个。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "这个手机多少钱？",
+                "options": [
+                  "a. 两千块",
+                  "b. 一千块",
+                  "c. 两千八百块"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 2,
+                "q": "哪个手机便宜？",
+                "options": [
+                  "a. 这个",
+                  "b. 那个",
+                  "c. 都便宜"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "陈小雨买了哪个？",
+                "options": [
+                  "a. 这个",
+                  "b. 那个",
+                  "c. 没买"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-07.mp3",
+            "title_vi": "Tiểu Vũ mua điện thoại mới",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Từ vựng về mua sắm và tiền bạc"
+        },
+        {
+          "saymei_no": 8,
+          "title": "Words for Places and Rooms",
+          "target_lesson_id": "hsk1_l09",
+          "also_fits": [
+            "hsk1_l08"
+          ],
+          "audio": "audio/saymei/hsk1/ch-08.mp3",
+          "raw_download_name": "ch-08.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "桌子",
+              "饭店",
+              "住",
+              "请问",
+              "外边"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "___，书店在哪儿？",
+                "en": "Excuse me, where is the bookshop?",
+                "answer": "请问",
+                "vi": "Xin hỏi, hiệu sách ở đâu?"
+              },
+              {
+                "no": 2,
+                "sentence": "你___在哪儿？",
+                "en": "Where do you live?",
+                "answer": "住",
+                "vi": "Bạn sống ở đâu?"
+              },
+              {
+                "no": 3,
+                "sentence": "猫在___上。",
+                "en": "The cat is on the table.",
+                "answer": "桌子",
+                "vi": "Con mèo ở trên bàn."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我在住超市后边。",
+                "en": "I live behind the supermarket.",
+                "answer": "我住在超市后边。",
+                "vi": "Tôi sống phía sau siêu thị."
+              },
+              {
+                "no": 2,
+                "wrong": "杯子在上桌子。",
+                "en": "The cup is on the table.",
+                "answer": "杯子在桌子上。",
+                "vi": "Cái cốc ở trên bàn."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "超市",
+                  "前边",
+                  "有",
+                  "一个饭店"
+                ],
+                "en": "There's a restaurant in front of the supermarket.",
+                "answer": "超市前边有一个饭店。",
+                "vi": "Phía trước siêu thị có một nhà hàng."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "请问",
+                  "商店",
+                  "哪儿",
+                  "在"
+                ],
+                "en": "Excuse me, where is the shop?",
+                "answer": "请问，商店在哪儿？",
+                "vi": "Xin hỏi, cửa hàng ở đâu?"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "它们",
+                  "外边",
+                  "在",
+                  "房间"
+                ],
+                "en": "They are outside the room.",
+                "answer": "它们在房间外边。",
+                "vi": "Chúng ở bên ngoài phòng."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Where Is Lin Hao's Phone?",
+            "audio": "audio/saymei/hsk1/ch-08.mp3",
+            "text": "林浩住在书店后边。他的手机在哪儿？桌子上没有，椅子下边也没有。他去外边看了一下：手机在猫下边！",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "手机在桌子上吗？",
+                "options": [
+                  "a. 在",
+                  "b. 不在",
+                  "c. 在椅子上"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "林浩去哪儿看了一下？",
+                "options": [
+                  "a. 房间里",
+                  "b. 外边",
+                  "c. 书店"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "手机在哪儿？",
+                "options": [
+                  "a. 椅子下边",
+                  "b. 桌子上",
+                  "c. 猫下边"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-08.mp3",
+            "title_vi": "Điện thoại của Lâm Hạo ở đâu?",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Từ vựng về địa điểm và phòng ốc"
+        },
+        {
+          "saymei_no": 9,
+          "title": "Words for Getting Around",
+          "target_lesson_id": "hsk1_l15",
+          "also_fits": [
+            "hsk1_l06"
+          ],
+          "audio": "audio/saymei/hsk1/ch-09.mp3",
+          "raw_download_name": "ch-09.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "打电话",
+              "知道",
+              "找",
+              "回",
+              "喂"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我不___书店在哪儿。",
+                "en": "I don't know where the bookshop is.",
+                "answer": "知道",
+                "vi": "Tôi không biết hiệu sách ở đâu."
+              },
+              {
+                "no": 2,
+                "sentence": "你___谁？",
+                "en": "Who are you looking for?",
+                "answer": "找",
+                "vi": "Bạn đang tìm ai?"
+              },
+              {
+                "no": 3,
+                "sentence": "晚上我给妈妈___。",
+                "en": "In the evening I call my mum.",
+                "answer": "打电话",
+                "vi": "Buổi tối tôi gọi điện cho mẹ."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我去吃饭饭店。",
+                "en": "I go to a restaurant to eat.",
+                "answer": "我去饭店吃饭。",
+                "vi": "Tôi đến nhà hàng ăn cơm."
+              },
+              {
+                "no": 2,
+                "wrong": "她去学校开车。",
+                "en": "She drives to school.",
+                "answer": "她开车去学校。",
+                "vi": "Cô ấy lái xe đến trường."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "来",
+                  "再",
+                  "明天",
+                  "你",
+                  "吧"
+                ],
+                "en": "Come again tomorrow.",
+                "answer": "你明天再来吧。",
+                "vi": "Ngày mai bạn lại đến nhé."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "怎么",
+                  "这个菜",
+                  "做"
+                ],
+                "en": "How do you make this dish?",
+                "answer": "这个菜怎么做？",
+                "vi": "Món này làm thế nào?"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "回家",
+                  "他",
+                  "下班",
+                  "后"
+                ],
+                "en": "He goes home after work.",
+                "answer": "他下班后回家。",
+                "vi": "Tan làm xong anh ấy về nhà."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu Calls Lin Hao",
+            "audio": "audio/saymei/hsk1/ch-09.mp3",
+            "text": "星期六，陈小雨想去那个新饭店吃面条儿。她不知道怎么去，给林浩打电话。林浩说：“坐出租车来吧！我在饭店前边。”",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "陈小雨知道怎么去吗？",
+                "options": [
+                  "a. 知道",
+                  "b. 不知道",
+                  "c. 坐火车"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "她给谁打电话？",
+                "options": [
+                  "a. 妈妈",
+                  "b. 美琳",
+                  "c. 林浩"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "林浩在哪儿？",
+                "options": [
+                  "a. 饭店前边",
+                  "b. 饭店里",
+                  "c. 家里"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-09.mp3",
+            "title_vi": "Tiểu Vũ gọi điện cho Lâm Hạo",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Từ vựng về đi lại"
+        },
+        {
+          "saymei_no": 10,
+          "title": "Words for My Day and School",
+          "target_lesson_id": "hsk1_l11",
+          "also_fits": [
+            "hsk1_l14"
+          ],
+          "audio": "audio/saymei/hsk1/ch-10.mp3",
+          "raw_download_name": "ch-10.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "本",
+              "第",
+              "写",
+              "中午",
+              "下课"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "这是___三课。",
+                "en": "This is Lesson 3.",
+                "answer": "第",
+                "vi": "Đây là bài 3."
+              },
+              {
+                "no": 2,
+                "sentence": "你会___汉字吗？",
+                "en": "Can you write Chinese characters?",
+                "answer": "写",
+                "vi": "Bạn có biết viết chữ Hán không?"
+              },
+              {
+                "no": 3,
+                "sentence": "我们十二点___，去吃饭吧。",
+                "en": "Class ends at twelve; let's go and eat.",
+                "answer": "下课",
+                "vi": "Mười hai giờ tan học, chúng ta đi ăn đi."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他们正在上课了。",
+                "en": "They are in class right now.",
+                "answer": "他们正在上课呢。",
+                "vi": "Họ đang học ở lớp."
+              },
+              {
+                "no": 2,
+                "wrong": "我八点了起床。",
+                "en": "I got up at eight.",
+                "answer": "我八点起床了。",
+                "vi": "Tôi thức dậy lúc tám giờ."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "他儿子",
+                  "是",
+                  "中学生"
+                ],
+                "en": "His son is a middle-school student.",
+                "answer": "他儿子是中学生。",
+                "vi": "Con trai anh ấy là học sinh trung học."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "了",
+                  "我",
+                  "两本书",
+                  "读"
+                ],
+                "en": "I read two books.",
+                "answer": "我读了两本书。",
+                "vi": "Tôi đã đọc hai quyển sách."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "下课",
+                  "我们",
+                  "四点"
+                ],
+                "en": "We finish class at four.",
+                "answer": "我们四点下课。",
+                "vi": "Chúng tôi tan học lúc bốn giờ."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Lin Hao's Busy Day",
+            "audio": "audio/saymei/hsk1/ch-10.mp3",
+            "text": "今天林浩很忙。他六点起床，七点上班。中午他没吃饭。晚上他上了第八课，写了三十个汉字。现在他正在睡觉呢！",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩中午吃饭了吗？",
+                "options": [
+                  "a. 吃了",
+                  "b. 没吃",
+                  "c. 吃了饺子"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "他写了多少个汉字？",
+                "options": [
+                  "a. 八个",
+                  "b. 十三个",
+                  "c. 三十个"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "林浩现在在做什么？",
+                "options": [
+                  "a. 上课",
+                  "b. 睡觉",
+                  "c. 上班"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-10.mp3",
+            "title_vi": "Một ngày bận rộn của Lâm Hạo",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Từ vựng về một ngày và trường học"
+        },
+        {
+          "saymei_no": 11,
+          "title": "Films, Songs and Weather Words",
+          "target_lesson_id": "hsk1_l12",
+          "also_fits": [
+            "hsk1_l14"
+          ],
+          "audio": "audio/saymei/hsk1/ch-11.mp3",
+          "raw_download_name": "ch-11.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "唱",
+              "天气",
+              "爱",
+              "看见",
+              "热"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "她很会___歌。",
+                "en": "She sings well.",
+                "answer": "唱",
+                "vi": "Cô ấy hát rất hay."
+              },
+              {
+                "no": 2,
+                "sentence": "我___我妈妈。",
+                "en": "I love my mum.",
+                "answer": "爱",
+                "vi": "Tôi yêu mẹ tôi."
+              },
+              {
+                "no": 3,
+                "sentence": "七月很___。",
+                "en": "July is hot.",
+                "answer": "热",
+                "vi": "Tháng Bảy trời rất nóng."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "这个歌有点儿好听。",
+                "en": "This song sounds great.",
+                "answer": "这个歌很好听。",
+                "vi": "Bài hát này nghe rất hay."
+              },
+              {
+                "no": 2,
+                "wrong": "你觉得怎么样这个饭店？",
+                "en": "What do you think of this restaurant?",
+                "answer": "你觉得这个饭店怎么样？",
+                "vi": "Bạn thấy nhà hàng này thế nào?"
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "看见",
+                  "我",
+                  "你的猫",
+                  "了"
+                ],
+                "en": "I saw your cat.",
+                "answer": "我看见你的猫了。",
+                "vi": "Tôi đã nhìn thấy con mèo của bạn."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "有些",
+                  "便宜",
+                  "东西",
+                  "很"
+                ],
+                "en": "Some things are cheap.",
+                "answer": "有些东西很便宜。",
+                "vi": "Một số đồ rất rẻ."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "玩",
+                  "想",
+                  "你",
+                  "吗",
+                  "去"
+                ],
+                "en": "Do you want to go and have fun?",
+                "answer": "你想去玩吗？",
+                "vi": "Bạn có muốn đi chơi không?"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Songs on a Snowy Night",
+            "audio": "audio/saymei/hsk1/ch-11.mp3",
+            "text": "今天晚上有点儿冷，还下雪了。林浩和陈小雨没去电影院，在美琳家唱歌。林浩觉得美琳唱的歌很好听。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "他们去电影院了吗？",
+                "options": [
+                  "a. 去了",
+                  "b. 没去",
+                  "c. 明天去"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "他们在哪儿唱歌？",
+                "options": [
+                  "a. 电影院",
+                  "b. 林浩家",
+                  "c. 美琳家"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "林浩觉得美琳的歌怎么样？",
+                "options": [
+                  "a. 很好听",
+                  "b. 有点儿冷",
+                  "c. 不好听"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-11.mp3",
+            "title_vi": "Ca hát trong đêm tuyết rơi",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Từ vựng về phim ảnh, bài hát và thời tiết"
+        },
+        {
+          "saymei_no": 12,
+          "title": "Words for Feeling Unwell",
+          "target_lesson_id": "hsk1_l13",
+          "also_fits": [
+            "hsk1_l08",
+            "hsk1_l15"
+          ],
+          "audio": "audio/saymei/hsk1/ch-12.mp3",
+          "raw_download_name": "ch-12.mp3",
+          "words_ex_b": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "综合练习",
+            "ui_position": "above 口语卡片",
+            "type": "word_cloze",
+            "cloze_box": [
+              "生病",
+              "电脑",
+              "没事",
+              "问题",
+              "一半"
+            ],
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你怎么了？我___，谢谢。",
+                "en": "What's wrong? I'm OK, thanks.",
+                "answer": "没事",
+                "vi": "Bạn sao thế? Tôi không sao, cảm ơn."
+              },
+              {
+                "no": 2,
+                "sentence": "老师，我有一个___。",
+                "en": "Teacher, I have a question.",
+                "answer": "问题",
+                "vi": "Thưa cô/thầy, em có một câu hỏi."
+              },
+              {
+                "no": 3,
+                "sentence": "这个苹果我吃了___。",
+                "en": "I ate half of this apple.",
+                "answer": "一半",
+                "vi": "Tôi đã ăn một nửa quả táo này."
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "above 口语卡片",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我生病了，今天不可以去学校。",
+                "en": "I'm sick, so I can't go to school today.",
+                "answer": "我生病了，今天不能去学校。",
+                "vi": "Tôi bị ốm nên hôm nay không thể đến trường."
+              },
+              {
+                "no": 2,
+                "wrong": "我可以吗休息？",
+                "en": "May I rest?",
+                "answer": "我可以休息吗？",
+                "vi": "Tôi có thể nghỉ ngơi không?"
+              }
+            ],
+            "ui_position_vi": "trên 口语卡片"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "能",
+                  "明天",
+                  "我",
+                  "来",
+                  "不"
+                ],
+                "en": "I can't come tomorrow.",
+                "answer": "我明天不能来。",
+                "vi": "Ngày mai tôi không thể đến."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "非常",
+                  "今天",
+                  "冷",
+                  "天气"
+                ],
+                "en": "The weather is extremely cold today.",
+                "answer": "今天天气非常冷。",
+                "vi": "Hôm nay thời tiết rất lạnh."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "家人",
+                  "我的",
+                  "都",
+                  "没事"
+                ],
+                "en": "My family are all fine.",
+                "answer": "我的家人都没事。",
+                "vi": "Người nhà tôi đều ổn cả."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu Calls Her Teacher",
+            "audio": "audio/saymei/hsk1/ch-12.mp3",
+            "text": "陈小雨生病了。她给美琳老师打电话：“我今天不能上课，可以在家休息吗？”美琳说：“可以。请早一点儿睡觉，不要穿太少！”",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "陈小雨今天能上课吗？",
+                "options": [
+                  "a. 能",
+                  "b. 不能",
+                  "c. 可以"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "她想在哪儿休息？",
+                "options": [
+                  "a. 医院",
+                  "b. 学校",
+                  "c. 家"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "美琳说什么？",
+                "options": [
+                  "a. 不要穿太少",
+                  "b. 不要睡觉",
+                  "c. 请来上课"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "above 综合复习",
+            "raw_download_name": "ch-12.mp3",
+            "title_vi": "Tiểu Vũ gọi điện cho cô giáo",
+            "ui_position_vi": "trên 综合复习"
+          },
+          "title_vi": "Từ vựng khi thấy không khỏe"
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "saymei_hsk1_review_a",
+          "title": "Review A · All About Me (SayMei L1–4)",
+          "insert_after_lesson_id": "hsk1_l06",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "你叫什么名字？",
+              "options": [
+                "a. 我是学生。",
+                "b. 我叫林浩。",
+                "c. 我很高兴。"
+              ],
+              "answer": "b"
+            },
+            {
+              "no": 2,
+              "prompt": "对不起！",
+              "options": [
+                "a. 没关系。",
+                "b. 谢谢。",
+                "c. 你好。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 3,
+              "prompt": "你在哪儿工作？",
+              "options": [
+                "a. 我是医生。",
+                "b. 我会说中文。",
+                "c. 我在公司工作。"
+              ],
+              "answer": "c"
+            }
+          ],
+          "cloze_box": [
+            "两",
+            "也",
+            "多少",
+            "的"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我有___个姐姐。",
+              "answer": "两"
+            },
+            {
+              "no": 2,
+              "sentence": "你手机号是___？",
+              "answer": "多少"
+            },
+            {
+              "no": 3,
+              "sentence": "他是医生，我___是医生。",
+              "answer": "也"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "小雨二十六岁，她是大学生。",
+              "q": "小雨是___。",
+              "options": [
+                "a. 老师",
+                "b. 医生",
+                "c. 大学生"
+              ],
+              "answer": "c"
+            },
+            {
+              "no": 2,
+              "passage": "林浩在公司工作，他有一只狗，没有猫。",
+              "q": "林浩有什么？",
+              "options": [
+                "a. 一只猫",
+                "b. 一只狗",
+                "c. 两只狗"
+              ],
+              "answer": "b"
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập A · Giới thiệu bản thân (SayMei Bài 1–4)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        },
+        {
+          "review_id": "saymei_hsk1_review_b",
+          "title": "Review B · Food, Times, Shopping & Places (SayMei L5–8)",
+          "insert_after_lesson_id": "hsk1_l10",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "这件衣服多少钱？",
+              "options": [
+                "a. 两百块。",
+                "b. 九点半。",
+                "c. 在商店里。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "你明天几点去？",
+              "options": [
+                "a. 很便宜。",
+                "b. 上午十点。",
+                "c. 我住在这儿。"
+              ],
+              "answer": "b"
+            }
+          ],
+          "cloze_box": [
+            "饺子",
+            "下午",
+            "便宜",
+            "里"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我们___三点见吧。",
+              "answer": "下午"
+            },
+            {
+              "no": 2,
+              "sentence": "牛奶在杯子___。",
+              "answer": "里"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "陈小雨星期六上午去超市。苹果很便宜，三块钱。下午她在家做饭。",
+              "q": "苹果多少钱？",
+              "options": [
+                "a. 三块",
+                "b. 十块",
+                "c. 三百块"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "passage": "（同上）",
+              "q": "下午她在哪儿？",
+              "options": [
+                "a. 超市里",
+                "b. 饭店里",
+                "c. 家里"
+              ],
+              "answer": "c"
+            }
+          ],
+          "unscramble": [
+            {
+              "no": 1,
+              "tiles": [
+                "想",
+                "那个",
+                "我",
+                "包子",
+                "吃"
+              ],
+              "en": "I want to eat that steamed bun.",
+              "answer": "我想吃那个包子。",
+              "vi": "Tôi muốn ăn cái bánh bao đó."
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập B · Ăn uống, thời gian, mua sắm & địa điểm (SayMei Bài 5–8)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        },
+        {
+          "review_id": "saymei_hsk1_review_c",
+          "title": "Review C · Travel, Daily Routine, Opinions & Health (SayMei L9–12)",
+          "insert_after_lesson_id": "hsk1_l15",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "你在做什么？",
+              "options": [
+                "a. 我正在写汉字呢。",
+                "b. 我坐飞机去。",
+                "c. 很好看。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "我可以看电视吗？",
+              "options": [
+                "a. 有点儿冷。",
+                "b. 第五课。",
+                "c. 可以，看吧。"
+              ],
+              "answer": "c"
+            }
+          ],
+          "cloze_box": [
+            "觉得",
+            "打电话",
+            "了",
+            "不要"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我昨天给妈妈___了。",
+              "answer": "打电话"
+            },
+            {
+              "no": 2,
+              "sentence": "你生病了，___上班！",
+              "answer": "不要"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "林浩坐火车去上海看朋友。上海有点儿热，还下雨了。他觉得上海很好玩儿。",
+              "q": "林浩去上海做什么？",
+              "options": [
+                "a. 看朋友",
+                "b. 上课",
+                "c. 看病"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "passage": "（同上）",
+              "q": "上海的天气怎么样？",
+              "options": [
+                "a. 很冷",
+                "b. 有点儿热",
+                "c. 下雪了"
+              ],
+              "answer": "b"
+            }
+          ],
+          "unscramble": [
+            {
+              "no": 1,
+              "tiles": [
+                "去",
+                "坐",
+                "我们",
+                "出租车",
+                "电影院"
+              ],
+              "en": "We take a taxi to the cinema.",
+              "answer": "我们坐出租车去电影院。",
+              "vi": "Chúng tôi đi taxi đến rạp chiếu phim."
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập C · Đi lại, sinh hoạt, ý kiến & sức khỏe (SayMei Bài 9–12)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        }
+      ]
+    },
+    "hsk2": {
+      "hsk_level": 2,
+      "audio_base": "audio/saymei/hsk2/",
+      "lessons": [
+        {
+          "saymei_no": 1,
+          "title": "My Family, Old and Young",
+          "target_lesson_id": "hsk2_l01",
+          "also_fits": [
+            "hsk2_l06"
+          ],
+          "audio": "audio/saymei/hsk2/ch-01.mp3",
+          "raw_download_name": "ch-01 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他们是坐火车来。",
+                "en": "They came by train.",
+                "answer": "他们是坐火车来的。",
+                "vi": "Họ đi tàu hỏa đến."
+              },
+              {
+                "no": 2,
+                "wrong": "她的手非常小小的。",
+                "en": "Her hands are small.",
+                "answer": "她的手小小的。",
+                "vi": "Bàn tay cô ấy nhỏ nhắn."
+              },
+              {
+                "no": 3,
+                "wrong": "他个子高高。",
+                "en": "He's tall.",
+                "answer": "他个子高高的。",
+                "vi": "Anh ấy dáng cao ráo."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "的",
+                  "个子",
+                  "高高的",
+                  "男孩儿",
+                  "那个"
+                ],
+                "en": "That boy is nice and tall.",
+                "answer": "那个男孩儿的个子高高的。",
+                "vi": "Cậu bé kia dáng cao ráo."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "是",
+                  "去年",
+                  "我丈夫",
+                  "来中国",
+                  "的"
+                ],
+                "en": "My husband came to China last year.",
+                "answer": "我丈夫是去年来中国的。",
+                "vi": "Chồng tôi đến Trung Quốc vào năm ngoái."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "喜欢",
+                  "我",
+                  "从小",
+                  "看书"
+                ],
+                "en": "I have loved reading since I was little.",
+                "answer": "我从小喜欢看书。",
+                "vi": "Từ nhỏ tôi đã thích đọc sách."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Meet Lin Hao's Family",
+            "audio": "audio/saymei/hsk2/ch-01.mp3",
+            "raw_download_name": "ch-01 (1).mp3",
+            "text": "今天我给小雨介绍我的家人。这位是我爷爷，他个子高高的。我奶奶是北京人，她和爷爷是在火车上认识的。我从小喜欢听他们说话。我的小妹妹今年八岁，个子小小的。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩的奶奶是哪儿人？",
+                "options": [
+                  "(a) 北京人",
+                  "(b) 上海人",
+                  "(c) 南京人"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 2,
+                "q": "爷爷和奶奶是在哪儿认识的？",
+                "options": [
+                  "(a) 在大学",
+                  "(b) 在火车上",
+                  "(c) 在公司"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "林浩的妹妹多大？",
+                "options": [
+                  "(a) 七岁",
+                  "(b) 八岁",
+                  "(c) 十八岁"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Gặp gỡ gia đình Lâm Hạo",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Gia đình tôi, già và trẻ"
+        },
+        {
+          "saymei_no": 2,
+          "title": "A Watch, a Pair of Trousers",
+          "target_lesson_id": "hsk2_l04",
+          "also_fits": [
+            "hsk2_l08",
+            "hsk2_l12"
+          ],
+          "audio": "audio/saymei/hsk2/ch-02.mp3",
+          "raw_download_name": "ch-02 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我买了两个裤子。",
+                "en": "I bought two pairs of trousers.",
+                "answer": "我买了两条裤子。",
+                "vi": "Tôi đã mua hai chiếc quần."
+              },
+              {
+                "no": 2,
+                "wrong": "我的手表比你的很贵。",
+                "en": "My watch is more expensive than yours.",
+                "answer": "我的手表比你的贵。",
+                "vi": "Đồng hồ của tôi đắt hơn của bạn."
+              },
+              {
+                "no": 3,
+                "wrong": "红色是我的，黑色的是你的。",
+                "en": "The red one is mine; the black one is yours.",
+                "answer": "红色的是我的，黑色的是你的。",
+                "vi": "Cái màu đỏ là của tôi, cái màu đen là của bạn."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "哥哥",
+                  "我",
+                  "高",
+                  "多了"
+                ],
+                "en": "My brother is much taller than me. (use 比)",
+                "answer": "哥哥比我高多了。",
+                "vi": "Anh trai cao hơn tôi nhiều. (dùng 比)"
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "这个书包",
+                  "那个",
+                  "贵",
+                  "五十块"
+                ],
+                "en": "This bag costs 50 yuan more than that one. (use 比)",
+                "answer": "这个书包比那个贵五十块。",
+                "vi": "Chiếc cặp sách này đắt hơn chiếc kia 50 tệ. (dùng 比)"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "今天",
+                  "昨天",
+                  "冷",
+                  "一点儿"
+                ],
+                "en": "Today is a little colder than yesterday. (use 比)",
+                "answer": "今天比昨天冷一点儿。",
+                "vi": "Hôm nay lạnh hơn hôm qua một chút. (dùng 比)"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Mei Lin Shops for Class",
+            "audio": "audio/saymei/hsk2/ch-02.mp3",
+            "raw_download_name": "ch-02 (1).mp3",
+            "text": "星期天，美琳老师去商场给学生买本子和笔。红色的本子十块一个，绿色的比红色的便宜两块，她买了二十个绿色的。她还买了一包黑色的笔。她花了两百多块钱。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "绿色的本子多少钱一个？",
+                "options": [
+                  "(a) 十块",
+                  "(b) 八块",
+                  "(c) 两块"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "美琳老师买了几个本子？",
+                "options": [
+                  "(a) 十个",
+                  "(b) 两个",
+                  "(c) 二十个"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "她买的笔是什么颜色的？",
+                "options": [
+                  "(a) 黑色的",
+                  "(b) 白色的",
+                  "(c) 红色的"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Cô Mỹ Lâm mua đồ cho lớp",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Chiếc đồng hồ và chiếc quần"
+        },
+        {
+          "saymei_no": 3,
+          "title": "Dinner After Class",
+          "target_lesson_id": "hsk2_l10",
+          "also_fits": [
+            "hsk2_l03",
+            "hsk2_l09"
+          ],
+          "audio": "audio/saymei/hsk2/ch-03.mp3",
+          "raw_download_name": "ch-03 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我还没吃完了。",
+                "en": "I haven't finished eating yet.",
+                "answer": "我还没吃完。",
+                "vi": "Tôi vẫn chưa ăn xong."
+              },
+              {
+                "no": 2,
+                "wrong": "我完了看这本书。",
+                "en": "I've finished reading this book.",
+                "answer": "我看完这本书了。",
+                "vi": "Tôi đã đọc xong quyển sách này rồi."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "他",
+                  "医生",
+                  "是",
+                  "还是",
+                  "老师"
+                ],
+                "en": "Is he a doctor or a teacher?",
+                "answer": "他是医生还是老师？",
+                "vi": "Anh ấy là bác sĩ hay giáo viên?"
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "你们",
+                  "还是",
+                  "星期六去",
+                  "星期天去"
+                ],
+                "en": "Are you going on Saturday or Sunday?",
+                "answer": "你们星期六去还是星期天去？",
+                "vi": "Các bạn đi thứ Bảy hay Chủ nhật?"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "你",
+                  "了",
+                  "吃完",
+                  "吗",
+                  "饭"
+                ],
+                "en": "Have you finished eating?",
+                "answer": "你吃完饭了吗？",
+                "vi": "Bạn ăn cơm xong chưa?"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Waiting for Xiaoyu",
+            "audio": "audio/saymei/hsk2/ch-03.mp3",
+            "raw_download_name": "ch-03 (1).mp3",
+            "text": "早上，林浩在一家饭馆等小雨。他问：“你喝咖啡还是奶茶？”小雨说：“奶茶。不好意思，请等一会儿，我去一下洗手间。”林浩点了两个奶茶。他们喝完奶茶，去上课了。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩在哪儿等小雨？",
+                "options": [
+                  "(a) 饭馆",
+                  "(b) 商场",
+                  "(c) 学校"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 2,
+                "q": "小雨想喝什么？",
+                "options": [
+                  "(a) 咖啡",
+                  "(b) 绿茶",
+                  "(c) 奶茶"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "他们喝完奶茶做什么了？",
+                "options": [
+                  "(a) 去上课了",
+                  "(b) 去饭馆了",
+                  "(c) 回家了"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Đợi Tiểu Vũ",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Bữa tối sau giờ học"
+        },
+        {
+          "saymei_no": 4,
+          "title": "The Way to the Bookshop",
+          "target_lesson_id": "hsk2_l09",
+          "also_fits": [
+            "hsk2_l02"
+          ],
+          "audio": "audio/saymei/hsk2/ch-04.mp3",
+          "raw_download_name": "ch-04 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "洗手间在左边饭馆。",
+                "en": "The restroom is on the left of the restaurant.",
+                "answer": "洗手间在饭馆左边。",
+                "vi": "Nhà vệ sinh ở bên trái nhà hàng."
+              },
+              {
+                "no": 2,
+                "wrong": "往右从门口走。",
+                "en": "From the door, go right.",
+                "answer": "从门口往右走。",
+                "vi": "Từ cửa đi sang bên phải."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "公司",
+                  "地铁站",
+                  "不远"
+                ],
+                "en": "The office isn't far from the subway station. (use 离)",
+                "answer": "公司离地铁站不远。",
+                "vi": "Công ty cách ga tàu điện ngầm không xa. (dùng 离)"
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "你家",
+                  "学校",
+                  "远",
+                  "吗"
+                ],
+                "en": "Is your home far from school? (use 离)",
+                "answer": "你家离学校远吗？",
+                "vi": "Nhà bạn cách trường có xa không? (dùng 离)"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "医院",
+                  "这儿",
+                  "很近"
+                ],
+                "en": "The hospital is very close to here. (use 离)",
+                "answer": "医院离这儿很近。",
+                "vi": "Bệnh viện cách đây rất gần. (dùng 离)"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Mei Lin's Directions",
+            "audio": "audio/saymei/hsk2/ch-04.mp3",
+            "raw_download_name": "ch-04 (1).mp3",
+            "text": "小雨想去书店买书。美琳老师说：“书店离学校不远，可以走路去。从学校门口往右走，到车站再往左走。书店在一家饭馆旁边。”小雨走了十五分钟，路上还买了一个奶茶。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "书店离学校远吗？",
+                "options": [
+                  "(a) 很远",
+                  "(b) 不远",
+                  "(c) 要打车"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "从学校门口往哪儿走？",
+                "options": [
+                  "(a) 往右",
+                  "(b) 往左",
+                  "(c) 往前"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "书店在哪儿？",
+                "options": [
+                  "(a) 车站后面",
+                  "(b) 学校里",
+                  "(c) 饭馆旁边"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Lời chỉ đường của cô Mỹ Lâm",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Đường đến hiệu sách"
+        },
+        {
+          "saymei_no": 5,
+          "title": "Chen Xiaoyu's New Home",
+          "target_lesson_id": "hsk2_l11",
+          "also_fits": [
+            "hsk2_l14"
+          ],
+          "audio": "audio/saymei/hsk2/ch-05.mp3",
+          "raw_download_name": "ch-05 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我的笔在上面桌子。",
+                "en": "My pen is on the desk.",
+                "answer": "我的笔在桌子上面。",
+                "vi": "Bút của tôi ở trên bàn."
+              },
+              {
+                "no": 2,
+                "wrong": "椅子上坐一个小孩儿。",
+                "en": "A child is sitting on the chair.",
+                "answer": "椅子上坐着一个小孩儿。",
+                "vi": "Trên ghế có một đứa trẻ đang ngồi."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "椅子上",
+                  "坐",
+                  "一个男孩儿"
+                ],
+                "en": "A boy is sitting on the chair. (use 着)",
+                "answer": "椅子上坐着一个男孩儿。",
+                "vi": "Trên ghế có một cậu bé đang ngồi. (dùng 着)"
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "床上",
+                  "睡",
+                  "一只小猫"
+                ],
+                "en": "A kitten is sleeping on the bed. (use 着)",
+                "answer": "床上睡着一只小猫。",
+                "vi": "Trên giường có một chú mèo con đang ngủ. (dùng 着)"
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "车站旁边",
+                  "站",
+                  "很多人"
+                ],
+                "en": "Lots of people are standing next to the bus stop. (use 着)",
+                "answer": "车站旁边站着很多人。",
+                "vi": "Bên cạnh trạm xe buýt có rất nhiều người đang đứng. (dùng 着)"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Moving Day at Xiaoyu's",
+            "audio": "audio/saymei/hsk2/ch-05.mp3",
+            "raw_download_name": "ch-05 (1).mp3",
+            "text": "星期六，林浩去小雨的新家。她家在八楼，门开着，外面站着几个小孩儿。房间里面有很多东西，床上有两个大包。小雨打开一包红茶，说：“你坐，我去洗杯子。”",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "小雨家在几楼？",
+                "options": [
+                  "(a) 六楼",
+                  "(b) 八楼",
+                  "(c) 十楼"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "外面站着谁？",
+                "options": [
+                  "(a) 几个小孩儿",
+                  "(b) 美琳老师",
+                  "(c) 小雨的爷爷"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "小雨打开了什么？",
+                "options": [
+                  "(a) 一个门",
+                  "(b) 一包红茶",
+                  "(c) 一个书包"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Ngày chuyển nhà của Tiểu Vũ",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Nhà mới của Trần Tiểu Vũ"
+        },
+        {
+          "saymei_no": 6,
+          "title": "Late for Class",
+          "target_lesson_id": "hsk2_l05",
+          "also_fits": [
+            "hsk2_l14"
+          ],
+          "audio": "audio/saymei/hsk2/ch-06.mp3",
+          "raw_download_name": "ch-06 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他进来跑了。",
+                "en": "He ran in.",
+                "answer": "他跑进来了。",
+                "vi": "Anh ấy chạy vào trong."
+              },
+              {
+                "no": 2,
+                "wrong": "他没走进来了。",
+                "en": "He didn't walk in.",
+                "answer": "他没走进来。",
+                "vi": "Anh ấy không đi bộ vào."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "林浩",
+                  "上去",
+                  "跑",
+                  "了"
+                ],
+                "en": "Lin Hao ran up.",
+                "answer": "林浩跑上去了。",
+                "vi": "Lâm Hạo chạy lên trên."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "我们",
+                  "过去",
+                  "走",
+                  "吧"
+                ],
+                "en": "Let's walk over there.",
+                "answer": "我们走过去吧。",
+                "vi": "Chúng ta đi bộ qua đó đi."
+              },
+              {
+                "no": 3,
+                "tiles": [
+                  "学生",
+                  "起来",
+                  "站",
+                  "都",
+                  "了"
+                ],
+                "en": "The students all stood up.",
+                "answer": "学生都站起来了。",
+                "vi": "Các học sinh đều đứng dậy cả rồi."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu Is Late",
+            "audio": "audio/saymei/hsk2/ch-06.mp3",
+            "raw_download_name": "ch-06 (1).mp3",
+            "text": "今天小雨八点起来，八点半出门。到学校的时候，大家都在上课。她不好意思进去，在门口站着。美琳老师看见了，说：“小雨，进来吧！”小雨走进去，坐下来了。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "小雨几点出门？",
+                "options": [
+                  "(a) 八点",
+                  "(b) 八点半",
+                  "(c) 九点"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "小雨在门口做什么？",
+                "options": [
+                  "(a) 站着",
+                  "(b) 上课",
+                  "(c) 喝茶"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "美琳老师说什么？",
+                "options": [
+                  "(a) 你出去吧",
+                  "(b) 进来吧",
+                  "(c) 回家吧"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Tiểu Vũ đến muộn",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Đi học muộn"
+        },
+        {
+          "saymei_no": 7,
+          "title": "Sport and Hobby Words",
+          "target_lesson_id": "hsk2_l07",
+          "also_fits": [
+            "hsk2_l11"
+          ],
+          "audio": "audio/saymei/hsk2/ch-07.mp3",
+          "raw_download_name": "ch-07 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他说汉语得很好。",
+                "en": "He speaks Chinese well.",
+                "answer": "他汉语说得很好。",
+                "vi": "Anh ấy nói tiếng Trung rất giỏi."
+              },
+              {
+                "no": 2,
+                "wrong": "我们踢足球一起。",
+                "en": "We play football together.",
+                "answer": "我们一起踢足球。",
+                "vi": "Chúng tôi cùng nhau đá bóng."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "我妈妈",
+                  "画",
+                  "好"
+                ],
+                "en": "My mum draws well. (use 得+很)",
+                "answer": "我妈妈画得很好。",
+                "vi": "Mẹ tôi vẽ rất đẹp. (dùng 得 + 很)"
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "林浩",
+                  "说",
+                  "慢"
+                ],
+                "en": "Lin Hao speaks slowly. (use 得+很)",
+                "answer": "林浩说得很慢。",
+                "vi": "Lâm Hạo nói rất chậm. (dùng 得 + 很)"
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Saturday at the Pool",
+            "audio": "audio/saymei/hsk2/ch-07.mp3",
+            "raw_download_name": "ch-07 (1).mp3",
+            "text": "星期六，林浩和陈小雨一起去游泳。林浩游得很快，小雨游得有点儿慢。小雨说：“我最喜欢跳舞，游泳有时没意思。”下午，他们去打篮球。小雨打得很好。林浩说：“你打得比我好！”",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "谁游得快？",
+                "options": [
+                  "A 林浩",
+                  "B 陈小雨",
+                  "C 美琳"
+                ],
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "q": "小雨最喜欢什么？",
+                "options": [
+                  "A 游泳",
+                  "B 跳舞",
+                  "C 跑步"
+                ],
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "q": "下午他们做什么？",
+                "options": [
+                  "A 踢足球",
+                  "B 打篮球",
+                  "C 去跑步"
+                ],
+                "answer": "B"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Thứ Bảy ở hồ bơi",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Từ vựng về thể thao và sở thích"
+        },
+        {
+          "saymei_no": 8,
+          "title": "Class and Exam Words",
+          "target_lesson_id": "hsk2_l10",
+          "also_fits": [
+            "hsk2_l03",
+            "hsk2_l13"
+          ],
+          "audio": "audio/saymei/hsk2/ch-08.mp3",
+          "raw_download_name": "ch-08 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "快要考试。",
+                "en": "The exam is coming soon.",
+                "answer": "快要考试了。",
+                "vi": "Sắp thi rồi."
+              },
+              {
+                "no": 2,
+                "wrong": "我不看懂这个词。",
+                "en": "I didn't understand this word.",
+                "answer": "我没看懂这个词。",
+                "vi": "Tôi không hiểu từ này."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "什么时候考试？(快要)"
+                ],
+                "en": "The exam is coming soon.",
+                "answer": "快要考试了。",
+                "vi": "Sắp thi rồi."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "你听懂了吗？(没)"
+                ],
+                "en": "I didn't understand.",
+                "answer": "我没听懂。",
+                "vi": "Tôi nghe không hiểu."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "A Note Before the Exam",
+            "audio": "audio/saymei/hsk2/ch-08.mp3",
+            "raw_download_name": "ch-08 (1).mp3",
+            "text": "小雨，快要考试了！我已经看完了第一课到第八课，但是有的词我忘了。今天老师说的那个题，我没听懂。你听懂了吗？明天早上八点，我们在教室见吧。林浩",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "考试已经开始了。",
+                "en": "The exam has already started.",
+                "answer": false,
+                "vi": "Kỳ thi đã bắt đầu rồi."
+              },
+              {
+                "no": 2,
+                "statement": "林浩看完了八课。",
+                "en": "Lin Hao has read eight lessons.",
+                "answer": true,
+                "vi": "Lâm Hạo đã xem xong tám bài."
+              },
+              {
+                "no": 3,
+                "statement": "林浩听懂了老师说的题。",
+                "en": "Lin Hao understood the question the teacher talked about.",
+                "answer": false,
+                "vi": "Lâm Hạo nghe hiểu câu thầy/cô giáo giảng."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Lời nhắn trước kỳ thi",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Từ vựng về lớp học và thi cử"
+        },
+        {
+          "saymei_no": 9,
+          "title": "Travel and Ticket Words",
+          "target_lesson_id": "hsk2_l15",
+          "also_fits": [
+            "hsk2_l03",
+            "hsk2_l04"
+          ],
+          "audio": "audio/saymei/hsk2/ch-09.mp3",
+          "raw_download_name": "ch-09 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我没去过了上海。",
+                "en": "I've never been to Shanghai.",
+                "answer": "我没去过上海。",
+                "vi": "Tôi chưa từng đến Thượng Hải."
+              },
+              {
+                "no": 2,
+                "wrong": "的时候下雨，我在家。",
+                "en": "When it rains, I stay at home.",
+                "answer": "下雨的时候，我在家。",
+                "vi": "Khi trời mưa, tôi ở nhà."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "你看过这个电影吗？(三次)"
+                ],
+                "en": "I've seen it three times.",
+                "answer": "我看过三次。",
+                "vi": "Tôi đã xem ba lần rồi."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "你出过国吗？(没)"
+                ],
+                "en": "I've never been abroad.",
+                "answer": "我没出过国。",
+                "vi": "Tôi chưa từng ra nước ngoài."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "A Card from Beijing",
+            "audio": "audio/saymei/hsk2/ch-09.mp3",
+            "raw_download_name": "ch-09 (1).mp3",
+            "text": "美琳老师：我现在在北京的酒店里。这是我第一次来北京！昨天我们去玩了一天，门票都不贵。北京菜我吃过三次了，非常好吃。下周可能会很冷。我希望明年还能来。小雨",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "小雨现在在哪儿？",
+                "options": [
+                  "A 机场",
+                  "B 酒店",
+                  "C 教室"
+                ],
+                "answer": "B"
+              },
+              {
+                "no": 2,
+                "q": "这是小雨第几次来北京？",
+                "options": [
+                  "A 第一次",
+                  "B 第二次",
+                  "C 第三次"
+                ],
+                "answer": "A"
+              },
+              {
+                "no": 3,
+                "q": "下周天气可能怎么样？",
+                "options": [
+                  "A 很热",
+                  "B 下雨",
+                  "C 很冷"
+                ],
+                "answer": "C"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Tấm thiệp từ Bắc Kinh",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Từ vựng về du lịch và vé tàu xe"
+        },
+        {
+          "saymei_no": 10,
+          "title": "Health and Help Words",
+          "target_lesson_id": "hsk2_l01",
+          "also_fits": [
+            "hsk2_l13"
+          ],
+          "audio": "audio/saymei/hsk2/ch-10.mp3",
+          "raw_download_name": "ch-10 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "你能帮忙我吗？",
+                "en": "Can you help me?",
+                "answer": "你能帮我吗？",
+                "vi": "Bạn có thể giúp tôi không?"
+              },
+              {
+                "no": 2,
+                "wrong": "老师让写我名字。",
+                "en": "The teacher asked me to write my name.",
+                "answer": "老师让我写名字。",
+                "vi": "Thầy/cô giáo bảo tôi viết tên."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "妈妈：“早一点儿睡觉。”(叫)"
+                ],
+                "en": "Mum tells me to go to bed earlier.",
+                "answer": "妈妈叫我早一点儿睡觉。",
+                "vi": "Mẹ bảo tôi đi ngủ sớm một chút."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "老师：“明天考试。”(告诉)"
+                ],
+                "en": "The teacher told us there's an exam tomorrow.",
+                "answer": "老师告诉我们明天考试。",
+                "vi": "Thầy/cô nói với chúng tôi ngày mai thi."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "After the Football Game",
+            "audio": "audio/saymei/hsk2/ch-10.mp3",
+            "raw_download_name": "ch-10 (1).mp3",
+            "text": "林浩踢了三个小时足球，现在头很疼，身体也很累。美琳老师说：“别踢了，回家休息吧！”她让小雨帮林浩拿书包，还告诉他：“明天别来上课了。”林浩笑了：“谢谢老师！”",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "林浩打了三个小时篮球。",
+                "en": "Lin Hao played basketball for three hours.",
+                "answer": false,
+                "vi": "Lâm Hạo chơi bóng rổ ba tiếng đồng hồ."
+              },
+              {
+                "no": 2,
+                "statement": "林浩身体很累。",
+                "en": "Lin Hao is very tired.",
+                "answer": true,
+                "vi": "Cơ thể Lâm Hạo rất mệt."
+              },
+              {
+                "no": 3,
+                "statement": "美琳老师让林浩明天来上课。",
+                "en": "Mei Lin asks Lin Hao to come to class tomorrow.",
+                "answer": false,
+                "vi": "Cô Mỹ Lâm bảo Lâm Hạo ngày mai đến lớp."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Sau trận bóng đá",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Từ vựng về sức khỏe và giúp đỡ"
+        },
+        {
+          "saymei_no": 11,
+          "title": "Weather and 'So' Words",
+          "target_lesson_id": "hsk2_l12",
+          "also_fits": [
+            "hsk2_l11"
+          ],
+          "audio": "audio/saymei/hsk2/ch-11.mp3",
+          "raw_download_name": "ch-11 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "这个月不比上个月那么忙。",
+                "en": "This month isn't as busy as last month.",
+                "answer": "这个月没有上个月那么忙。",
+                "vi": "Tháng này không bận bằng tháng trước."
+              },
+              {
+                "no": 2,
+                "wrong": "他们正在跳舞着。",
+                "en": "They are dancing right now.",
+                "answer": "他们正在跳舞呢。",
+                "vi": "Họ đang nhảy múa."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "小雨 / 洗衣服 (now)"
+                ],
+                "en": "Xiaoyu is washing clothes right now.",
+                "answer": "小雨正在洗衣服呢。",
+                "vi": "Tiểu Vũ đang giặt quần áo.",
+                "tiles_vi": [
+                  "小雨 / 洗衣服 (đang diễn ra)"
+                ]
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "门 / 开 (state)"
+                ],
+                "en": "The door is open.",
+                "answer": "门开着。",
+                "vi": "Cửa đang mở.",
+                "tiles_vi": [
+                  "门 / 开 (trạng thái)"
+                ]
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Rain at the Bookshop",
+            "audio": "audio/saymei/hsk2/ch-11.mp3",
+            "raw_download_name": "ch-11 (1).mp3",
+            "text": "下午四点，外面正在下雨呢。林浩在书店门口站着，等雨小一点儿。书店里有很多人正在看书。陈小雨打电话说：“我这儿是晴天！没有你那儿那么冷。”林浩说：“那我也去你那儿吧！”",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩在哪儿？",
+                "options": [
+                  "A 书店门口",
+                  "B 教室里",
+                  "C 小雨家"
+                ],
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "q": "书店里的人正在做什么？",
+                "options": [
+                  "A 喝茶",
+                  "B 看书",
+                  "C 打电话"
+                ],
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "q": "小雨那儿天气怎么样？",
+                "options": [
+                  "A 下雨",
+                  "B 阴天",
+                  "C 晴天"
+                ],
+                "answer": "C"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Cơn mưa ở hiệu sách",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Từ vựng về thời tiết và từ chỉ mức độ"
+        },
+        {
+          "saymei_no": 12,
+          "title": "Words That Link a Story",
+          "target_lesson_id": "hsk2_l08",
+          "also_fits": [
+            "hsk2_l04",
+            "hsk2_l06",
+            "hsk2_l07"
+          ],
+          "audio": "audio/saymei/hsk2/ch-12.mp3",
+          "raw_download_name": "ch-12 (1).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "她说汉语说地很好。",
+                "en": "She speaks Chinese very well.",
+                "answer": "她说汉语说得很好。",
+                "vi": "Cô ấy nói tiếng Trung rất giỏi."
+              },
+              {
+                "no": 2,
+                "wrong": "他慢慢得走进来了。",
+                "en": "He walked in slowly.",
+                "answer": "他慢慢地走进来了。",
+                "vi": "Anh ấy chậm rãi bước vào."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "你为什么学汉语？(想去中国旅游)"
+                ],
+                "en": "Because I want to travel to China, I study Chinese.",
+                "answer": "因为我想去中国旅游，所以学汉语。",
+                "vi": "Vì muốn đi du lịch Trung Quốc nên tôi học tiếng Trung."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "他为什么这么高兴？(考试考得很好)"
+                ],
+                "en": "Because he did well in the exam, he's so happy.",
+                "answer": "因为他考试考得很好，所以这么高兴。",
+                "vi": "Vì thi làm bài rất tốt nên anh ấy vui đến thế."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Why Didn't You Answer?",
+            "audio": "audio/saymei/hsk2/ch-12.mp3",
+            "raw_download_name": "ch-12 (1).mp3",
+            "text": "昨天晚上，林浩给小雨打了三次电话，但是她没听见。今天林浩问：“你为什么不回电话？”小雨笑着说：“因为我一吃完饭就睡觉了，所以没听见。虽然睡得很早，但是我今天还很累啊！”",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "林浩给小雨打了两次电话。",
+                "en": "Lin Hao phoned Xiaoyu twice.",
+                "answer": false,
+                "vi": "Lâm Hạo gọi điện cho Tiểu Vũ hai lần."
+              },
+              {
+                "no": 2,
+                "statement": "小雨吃完饭就睡觉了。",
+                "en": "Xiaoyu went to bed right after dinner.",
+                "answer": true,
+                "vi": "Tiểu Vũ vừa ăn cơm xong là đi ngủ ngay."
+              },
+              {
+                "no": 3,
+                "statement": "小雨今天不累。",
+                "en": "Xiaoyu isn't tired today.",
+                "answer": false,
+                "vi": "Hôm nay Tiểu Vũ không mệt."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Sao bạn không nghe máy?",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Các từ nối kể chuyện"
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "saymei_hsk2_review_a",
+          "title": "Review A · Family, Shopping, Dining & Directions (SayMei L1–4)",
+          "insert_after_lesson_id": "hsk2_l05",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "你喝红茶还是咖啡？",
+              "options": [
+                "(a) 我喝咖啡。",
+                "(b) 是的。",
+                "(c) 我吃完了。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "地铁站离这儿远吗？",
+              "options": [
+                "(a) 往右走。",
+                "(b) 不远，走路五分钟。",
+                "(c) 红色的。"
+              ],
+              "answer": "b"
+            },
+            {
+              "no": 3,
+              "prompt": "这位是谁？",
+              "options": [
+                "(a) 是我丈夫。",
+                "(b) 是红色的。",
+                "(c) 是在大学。"
+              ],
+              "answer": "a"
+            }
+          ],
+          "cloze_box": [
+            "比",
+            "离",
+            "完",
+            "条"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我买了一___黑色的裤子。",
+              "answer": "条"
+            },
+            {
+              "no": 2,
+              "sentence": "这个饭馆___我家很近。",
+              "answer": "离"
+            },
+            {
+              "no": 3,
+              "sentence": "小雨___林浩小两岁。",
+              "answer": "比"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "林浩今天没坐地铁，他是打车来的。他家离公司很远。",
+              "q": "林浩今天是怎么来的？",
+              "options": [
+                "(a) 坐地铁",
+                "(b) 打车",
+                "(c) 走路"
+              ],
+              "answer": "b"
+            },
+            {
+              "no": 2,
+              "passage": "我有两个书包，红色的比黑色的大一点儿。我喜欢红色的。",
+              "q": "哪个书包大？",
+              "options": [
+                "(a) 红色的",
+                "(b) 黑色的",
+                "(c) 白色的"
+              ],
+              "answer": "a"
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập A · Gia đình, mua sắm, ăn uống & chỉ đường (SayMei Bài 1–4)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        },
+        {
+          "review_id": "saymei_hsk2_review_b",
+          "title": "Review B · Home, Direction, Hobbies & Exams (SayMei L5–8)",
+          "insert_after_lesson_id": "hsk2_l10",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "老师在吗？",
+              "options": [
+                "a. 他已经出去了。",
+                "b. 他跑得很快。",
+                "c. 他有时打球。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "我的书在哪儿？",
+              "options": [
+                "a. 快要考试了。",
+                "b. 在床上面。",
+                "c. 我没听懂。"
+              ],
+              "answer": "b"
+            },
+            {
+              "no": 3,
+              "prompt": "外面很冷，你进来吧。",
+              "options": [
+                "a. 好，谢谢！",
+                "b. 我最喜欢足球。",
+                "c. 我写错了。"
+              ],
+              "answer": "a"
+            }
+          ],
+          "cloze_box": [
+            "着",
+            "起来",
+            "得",
+            "懂"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "门开___，你进来吧。",
+              "answer": "着"
+            },
+            {
+              "no": 2,
+              "sentence": "老师进来了，学生们都站___了。",
+              "answer": "起来"
+            },
+            {
+              "no": 3,
+              "sentence": "他说得太快，我没听___。",
+              "answer": "懂"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "我家在五楼。我的房间不大，床上面有很多书。我经常在床上看书。",
+              "q": "我经常在哪儿看书？",
+              "options": [
+                "A 楼下",
+                "B 床上",
+                "C 教室"
+              ],
+              "answer": "B"
+            },
+            {
+              "no": 2,
+              "passage": "林浩的爱好是踢足球，他踢得很好。星期六他经常和朋友一起踢。",
+              "q": "林浩星期几踢足球？",
+              "options": [
+                "A 星期五",
+                "B 星期六",
+                "C 星期天"
+              ],
+              "answer": "B"
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập B · Nhà cửa, phương hướng, sở thích & thi cử (SayMei Bài 5–8)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        },
+        {
+          "review_id": "saymei_hsk2_review_c",
+          "title": "Review C · Trips, Health, Weather & Stories (SayMei L9–12)",
+          "insert_after_lesson_id": "hsk2_l15",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "你去过上海吗？",
+              "options": [
+                "a. 去过，我去过两次。",
+                "b. 别去了。",
+                "c. 今天是晴天。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "你身体怎么样？",
+              "options": [
+                "a. 我希望明年去。",
+                "b. 我头疼，有点儿累。",
+                "c. 我一下课就去。"
+              ],
+              "answer": "b"
+            },
+            {
+              "no": 3,
+              "prompt": "你为什么没来上课？",
+              "options": [
+                "a. 他正在看书呢。",
+                "b. 我去过北京。",
+                "c. 因为我身体不舒服。"
+              ],
+              "answer": "c"
+            }
+          ],
+          "cloze_box": [
+            "让",
+            "那么",
+            "过",
+            "就"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我没吃___这个菜。",
+              "answer": "过"
+            },
+            {
+              "no": 2,
+              "sentence": "医生___他多喝水。",
+              "answer": "让"
+            },
+            {
+              "no": 3,
+              "sentence": "林浩一下课___去踢足球。",
+              "answer": "就"
+            }
+          ],
+          "unscramble": [
+            {
+              "no": 1,
+              "tiles": [
+                "没有",
+                "北京",
+                "上海",
+                "那么",
+                "冷"
+              ],
+              "en": "Shanghai isn't as cold as Beijing.",
+              "answer": "上海没有北京那么冷。",
+              "vi": "Thượng Hải không lạnh bằng Bắc Kinh."
+            },
+            {
+              "no": 2,
+              "tiles": [
+                "别",
+                "了",
+                "你",
+                "手机",
+                "看"
+              ],
+              "en": "Stop looking at your phone.",
+              "answer": "你别看手机了。",
+              "vi": "Bạn đừng xem điện thoại nữa."
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập C · Du lịch, sức khỏe, thời tiết & kể chuyện (SayMei Bài 9–12)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        }
+      ]
+    },
+    "hsk3": {
+      "hsk_level": 3,
+      "audio_base": "audio/saymei/hsk3/",
+      "lessons": [
+        {
+          "saymei_no": 1,
+          "title": "Back to Class",
+          "target_lesson_id": "hsk3_l09",
+          "also_fits": [
+            "hsk3_l06",
+            "hsk3_l10"
+          ],
+          "audio": "audio/saymei/hsk3/ch-01.mp3",
+          "raw_download_name": "ch-01 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "汉字越来越很难了。",
+                "en": "Characters are getting harder and harder.",
+                "answer": "汉字越来越难了。",
+                "vi": "Chữ Hán ngày càng khó."
+              },
+              {
+                "no": 2,
+                "wrong": "这段课文我看得不懂。",
+                "en": "I can't understand this part of the text.",
+                "answer": "这段课文我看不懂。",
+                "vi": "Đoạn bài khóa này tôi đọc không hiểu."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "听得懂",
+                  "我",
+                  "他的话"
+                ],
+                "en": "I can understand what he says.",
+                "answer": "我听得懂他的话。",
+                "vi": "Lời anh ấy nói tôi nghe hiểu."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "越",
+                  "越",
+                  "他",
+                  "说",
+                  "快"
+                ],
+                "en": "The more he talks, the faster he goes.",
+                "answer": "他越说越快。",
+                "vi": "Anh ấy càng nói càng nhanh."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Lin Hao's Evening Class",
+            "audio": "audio/saymei/hsk3/ch-01.mp3",
+            "raw_download_name": "ch-01 (2).mp3",
+            "text": "林浩白天上班，晚上去学校学汉语。这个学期的课文越来越长，要记的字也越来越多。他以前坐在后面，黑板上的字看不清楚，现在他坐在前面了。美琳老师讲得很慢，他都听得懂。不明白的句子，他记在笔记本上，下课问老师。他的汉语越来越好了。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩晚上做什么？",
+                "options": [
+                  "a. 上班",
+                  "b. 学汉语",
+                  "c. 看电视"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "林浩为什么坐到前面？",
+                "options": [
+                  "a. 黑板上的字看不清楚",
+                  "b. 前面人少",
+                  "c. 他来晚了"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "不明白的句子，林浩什么时候问老师？",
+                "options": [
+                  "a. 上课以前",
+                  "b. 下课以后",
+                  "c. 回家以后"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Lớp học buổi tối của Lâm Hạo",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Quay lại lớp học"
+        },
+        {
+          "saymei_no": 2,
+          "title": "A New Flat",
+          "target_lesson_id": "hsk3_l10",
+          "also_fits": [
+            "hsk3_l03",
+            "hsk3_l14"
+          ],
+          "audio": "audio/saymei/hsk3/ch-02.mp3",
+          "raw_download_name": "ch-02 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我刚搬家了。",
+                "en": "I've just moved house.",
+                "answer": "我刚搬家。",
+                "vi": "Tôi vừa mới chuyển nhà."
+              },
+              {
+                "no": 2,
+                "wrong": "我放沙发在屋子中间。",
+                "en": "I put the sofa in the middle of the room.",
+                "answer": "我把沙发放在屋子中间。",
+                "vi": "Tôi đặt ghế sofa ở giữa phòng."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "刚",
+                  "回家",
+                  "小雨"
+                ],
+                "en": "Xiaoyu has just got home.",
+                "answer": "小雨刚回家。",
+                "vi": "Tiểu Vũ vừa mới về nhà."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "然后",
+                  "先",
+                  "洗澡",
+                  "吃饭",
+                  "我"
+                ],
+                "en": "I'll eat first, then have a shower.",
+                "answer": "我先吃饭，然后洗澡。",
+                "vi": "Tôi ăn cơm trước, sau đó đi tắm."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "The Washing Machine",
+            "audio": "audio/saymei/hsk3/ch-02.mp3",
+            "raw_download_name": "ch-02 (2).mp3",
+            "text": "林浩刚搬到一个新小区。他的房子在七层，可是电梯坏了，他走楼梯上去。洗衣机很大，他自己搬不动。住在八层的王阿姨说：“咱们一块儿搬吧！”他们先把洗衣机搬到卫生间，然后把地扫干净。晚上，林浩请阿姨吃饭。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩为什么走楼梯？",
+                "options": [
+                  "a. 电梯坏了",
+                  "b. 他喜欢走楼梯",
+                  "c. 他住在二层"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 2,
+                "q": "谁帮助林浩搬洗衣机？",
+                "options": [
+                  "a. 他的同学",
+                  "b. 王阿姨",
+                  "c. 美琳老师"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "搬完洗衣机，他们做了什么？",
+                "options": [
+                  "a. 洗澡",
+                  "b. 吃饭",
+                  "c. 扫地"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Chiếc máy giặt",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Căn hộ mới"
+        },
+        {
+          "saymei_no": 3,
+          "title": "Finding Our Way",
+          "target_lesson_id": "hsk3_l04",
+          "also_fits": [
+            "hsk3_l15",
+            "hsk3_l17"
+          ],
+          "audio": "audio/saymei/hsk3/ch-03.mp3",
+          "raw_download_name": "ch-03 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "你东走，就能看到银行。",
+                "en": "Go east and you'll see the bank.",
+                "answer": "你向东走，就能看到银行。",
+                "vi": "Bạn đi về phía đông là thấy ngân hàng."
+              },
+              {
+                "no": 2,
+                "wrong": "除了咖啡以外，我都喜欢喝茶。",
+                "en": "Besides coffee, I also like tea.",
+                "answer": "除了咖啡以外，我还喜欢喝茶。",
+                "vi": "Ngoài cà phê ra, tôi còn thích uống trà."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "向",
+                  "走",
+                  "西",
+                  "一直",
+                  "你"
+                ],
+                "en": "Go straight west.",
+                "answer": "你一直向西走。",
+                "vi": "Bạn cứ đi thẳng về phía tây."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "都",
+                  "除了",
+                  "以外",
+                  "他",
+                  "我们",
+                  "来了"
+                ],
+                "en": "All of us came except him.",
+                "answer": "除了他以外，我们都来了。",
+                "vi": "Trừ anh ấy ra, tất cả chúng tôi đều đến."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu Takes a Wrong Turn",
+            "audio": "audio/saymei/hsk3/ch-03.mp3",
+            "raw_download_name": "ch-03 (2).mp3",
+            "text": "周末，小雨去城市的西边找一家书店。她看手机上的地图，向北走了半个小时，可是方向错了。路口有一位司机，他说：“书店在银行的南边，你一直向南走，经过三个红绿灯就到了。”小雨到了以后，发现除了书以外，书店里还有咖啡。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "小雨去找什么？",
+                "options": [
+                  "a. 银行",
+                  "b. 书店",
+                  "c. 公园"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "小雨开始向哪个方向走？",
+                "options": [
+                  "a. 东",
+                  "b. 南",
+                  "c. 北"
+                ],
+                "answer": "c"
+              },
+              {
+                "no": 3,
+                "q": "书店里除了书以外，还有什么？",
+                "options": [
+                  "a. 咖啡",
+                  "b. 地图",
+                  "c. 自行车"
+                ],
+                "answer": "a"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Tiểu Vũ rẽ nhầm đường",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Tìm đường"
+        },
+        {
+          "saymei_no": 4,
+          "title": "A Part-time Job",
+          "target_lesson_id": "hsk3_l03",
+          "also_fits": [
+            "hsk3_l11"
+          ],
+          "audio": "audio/saymei/hsk3/ch-04.mp3",
+          "raw_download_name": "ch-04 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "明天放假，你应该不来上班。",
+                "en": "Tomorrow is a holiday, so you don't have to come to work.",
+                "answer": "明天放假，你不用来上班。",
+                "vi": "Ngày mai được nghỉ lễ, bạn không cần đi làm."
+              },
+              {
+                "no": 2,
+                "wrong": "他七点就到。",
+                "en": "He was already there by seven.",
+                "answer": "他七点就到了。",
+                "vi": "Bảy giờ anh ấy đã tới rồi."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "才",
+                  "他",
+                  "十二点",
+                  "睡觉"
+                ],
+                "en": "He didn't go to bed until twelve.",
+                "answer": "他十二点才睡觉。",
+                "vi": "Tận mười hai giờ anh ấy mới đi ngủ."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "不用",
+                  "明天",
+                  "你",
+                  "上班"
+                ],
+                "en": "You don't have to work tomorrow.",
+                "answer": "你明天不用上班。",
+                "vi": "Ngày mai bạn không cần đi làm."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Lin Hao's Busy Monday",
+            "audio": "audio/saymei/hsk3/ch-04.mp3",
+            "raw_download_name": "ch-04 (2).mp3",
+            "text": "星期一，林浩八点就到了办公室。经理说：“十点开会，你得先把名单发给大家。”林浩马上就完成了。他的同事小王十点一刻才到，开会迟到了。会议结束以后，经理对小王说：“你应该早一点儿出门。”小王说：“对不起，明天我七点就出门。”",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩几点到办公室？",
+                "options": [
+                  "a. 八点",
+                  "b. 十点",
+                  "c. 十点一刻"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 2,
+                "q": "开会以前，林浩得做什么？",
+                "options": [
+                  "a. 打电话",
+                  "b. 发名单",
+                  "c. 请假"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "谁开会迟到了？",
+                "options": [
+                  "a. 经理",
+                  "b. 林浩",
+                  "c. 小王"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Thứ Hai bận rộn của Lâm Hạo",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Công việc làm thêm"
+        },
+        {
+          "saymei_no": 5,
+          "title": "A Coat and Shoes",
+          "target_lesson_id": "hsk3_l02",
+          "also_fits": [
+            "hsk3_l04",
+            "hsk3_l07"
+          ],
+          "audio": "audio/saymei/hsk3/ch-05.mp3",
+          "raw_download_name": "ch-05 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "这件大衣跟那件一样不贵。",
+                "en": "This coat and that one aren't the same price.",
+                "answer": "这件大衣跟那件不一样贵。",
+                "vi": "Chiếc áo khoác này không đắt bằng / giá khác chiếc kia."
+              },
+              {
+                "no": 2,
+                "wrong": "这个网站的衣服又便宜很好看。",
+                "en": "The clothes on this website are cheap and good-looking.",
+                "answer": "这个网站的衣服又便宜又好看。",
+                "vi": "Quần áo trên trang web này vừa rẻ vừa đẹp."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "跟",
+                  "一样",
+                  "我的鞋",
+                  "你的",
+                  "大"
+                ],
+                "en": "My shoes are the same size as yours.",
+                "answer": "我的鞋跟你的一样大。",
+                "vi": "Giày của tôi to bằng giày của bạn."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "又",
+                  "又",
+                  "这家的衣服",
+                  "便宜",
+                  "好看"
+                ],
+                "en": "This shop's clothes are cheap and good-looking.",
+                "answer": "这家的衣服又便宜又好看。",
+                "vi": "Quần áo của quán này vừa rẻ vừa đẹp."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Two Pairs of Shoes",
+            "audio": "audio/saymei/hsk3/ch-05.mp3",
+            "raw_download_name": "ch-05 (2).mp3",
+            "text": "周六林浩去买鞋。他试了两双，一双黑色的，一双黄色的。黄色的跟黑色的一样大，也一样贵。黑色的又便宜又舒服，黄色的很好看。他不知道选哪双，就给小雨打电话。小雨说：“上班穿黑色的，周末穿黄色的，都买吧！”林浩刷卡一共花了六百块。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "林浩试了几双鞋？",
+                "options": [
+                  "a. 一双",
+                  "b. 两双",
+                  "c. 三双"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "黑色的鞋怎么样？",
+                "options": [
+                  "a. 又便宜又舒服",
+                  "b. 又旧又难看",
+                  "c. 太大了"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "林浩最后买了什么？",
+                "options": [
+                  "a. 黑色的",
+                  "b. 黄色的",
+                  "c. 两双都买了"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Hai đôi giày",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Áo khoác và giày"
+        },
+        {
+          "saymei_no": 6,
+          "title": "Dinner at Ms Zhao's",
+          "target_lesson_id": "hsk3_l06",
+          "also_fits": [
+            "hsk3_l03",
+            "hsk3_l07",
+            "hsk3_l13"
+          ],
+          "audio": "audio/saymei/hsk3/ch-06.mp3",
+          "raw_download_name": "ch-06 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "这个蛋糕挺好吃。",
+                "en": "This cake is pretty tasty.",
+                "answer": "这个蛋糕挺好吃的。",
+                "vi": "Chiếc bánh kem này khá ngon."
+              },
+              {
+                "no": 2,
+                "wrong": "这里的水果很新鲜极了。",
+                "en": "The fruit here is extremely fresh.",
+                "answer": "这里的水果新鲜极了。",
+                "vi": "Hoa quả ở đây tươi cực kỳ."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "挺",
+                  "的",
+                  "新鲜",
+                  "这些香蕉"
+                ],
+                "en": "These bananas are quite fresh.",
+                "answer": "这些香蕉挺新鲜的。",
+                "vi": "Mấy quả chuối này khá tươi."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "如果",
+                  "下雨",
+                  "我们",
+                  "就",
+                  "在家吃饭"
+                ],
+                "en": "If it rains, we'll eat at home.",
+                "answer": "如果下雨，我们就在家吃饭。",
+                "vi": "Nếu trời mưa, chúng ta ăn cơm ở nhà."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Lin Hao Cooks for Friends",
+            "audio": "audio/saymei/hsk3/ch-06.mp3",
+            "raw_download_name": "ch-06 (2).mp3",
+            "text": "这个周末林浩请客，小雨和美琳老师来他家做客。林浩做了鸡和米饭，还买了西瓜和啤酒。美琳老师尝了一下，说：“挺好吃的！”小雨说：“鸡做得好吃极了！”林浩很高兴，说：“如果你们没吃饱，我就再做一点儿。”吃完饭，大家坐在沙发上喝茶聊天儿，聊到很晚。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "谁请客？",
+                "options": [
+                  "a. 林浩",
+                  "b. 小雨",
+                  "c. 美琳老师"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 2,
+                "q": "美琳老师觉得菜怎么样？",
+                "options": [
+                  "a. 太甜了",
+                  "b. 挺好吃的",
+                  "c. 不新鲜"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "吃完饭，大家做什么？",
+                "options": [
+                  "a. 看电视",
+                  "b. 再做饭",
+                  "c. 喝茶聊天儿"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Lâm Hạo nấu ăn đãi bạn",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Bữa tối tại nhà cô Triệu"
+        },
+        {
+          "saymei_no": 7,
+          "title": "Seasons, Hills and Parks",
+          "target_lesson_id": "hsk3_l12",
+          "also_fits": [
+            "hsk3_l07",
+            "hsk3_l08",
+            "hsk3_l16"
+          ],
+          "audio": "audio/saymei/hsk3/ch-07.mp3",
+          "raw_download_name": "ch-07 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我们三个小时爬了。",
+                "en": "We climbed for three hours.",
+                "answer": "我们爬了三个小时。",
+                "vi": "Chúng tôi đã leo núi ba tiếng đồng hồ."
+              },
+              {
+                "no": 2,
+                "wrong": "这个公园比那个公园非常大。",
+                "en": "This park is even bigger than that one.",
+                "answer": "这个公园比那个公园更大。",
+                "vi": "Công viên này còn lớn hơn công viên kia."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "北京的秋天",
+                  "比",
+                  "更",
+                  "舒服",
+                  "夏天"
+                ],
+                "en": "Autumn in Beijing is even nicer than summer.",
+                "answer": "北京的秋天比夏天更舒服。",
+                "vi": "Mùa thu Bắc Kinh dễ chịu hơn mùa hè."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "等",
+                  "她",
+                  "在动物园门口",
+                  "了",
+                  "半个小时"
+                ],
+                "en": "She waited at the zoo gate for half an hour.",
+                "answer": "她在动物园门口等了半个小时。",
+                "vi": "Cô ấy đợi ở cổng sở thú nửa tiếng đồng hồ."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "A Lazy Day at the Zoo",
+            "audio": "audio/saymei/hsk3/ch-07.mp3",
+            "raw_download_name": "ch-07 (2).mp3",
+            "text": "十月的一个星期六，小雨和林浩去了动物园。秋天的太阳不太热，风也很凉快。他们先看了大熊猫，大熊猫在草地上睡了一个上午。小雨说：“它比我还累！”后来他们去爬山，爬了两个小时。秋天的山比春天的山更好看。林浩说：“明年秋天我们还来！”",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "大熊猫在草地上睡了一个下午。",
+                "en": "The panda slept all afternoon.",
+                "answer": false,
+                "vi": "Gấu trúc đã ngủ suốt một buổi chiều."
+              },
+              {
+                "no": 2,
+                "statement": "他们爬山爬了两个小时。",
+                "en": "They climbed for two hours.",
+                "answer": true,
+                "vi": "Họ đã leo núi hai tiếng đồng hồ."
+              },
+              {
+                "no": 3,
+                "statement": "小雨觉得自己比大熊猫还累。",
+                "en": "Xiaoyu thinks she is more tired than the panda.",
+                "answer": false,
+                "vi": "Tiểu Vũ thấy mình còn mệt hơn cả gấu trúc."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Một ngày thảnh thơi ở sở thú",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Bốn mùa, núi đồi và công viên"
+        },
+        {
+          "saymei_no": 8,
+          "title": "Trains, Bags and Photos",
+          "target_lesson_id": "hsk3_l14",
+          "also_fits": [
+            "hsk3_l01",
+            "hsk3_l18"
+          ],
+          "audio": "audio/saymei/hsk3/ch-08.mp3",
+          "raw_download_name": "ch-08 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "只要你来，我才高兴。",
+                "en": "As long as you come, I'm happy.",
+                "answer": "只要你来，我就高兴。",
+                "vi": "Chỉ cần bạn đến là tôi vui rồi."
+              },
+              {
+                "no": 2,
+                "wrong": "我的手机被人拿。",
+                "en": "My phone was taken.",
+                "answer": "我的手机被人拿走了。",
+                "vi": "Điện thoại của tôi bị người ta lấy mất rồi."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "我的行李",
+                  "被",
+                  "人",
+                  "拿错了"
+                ],
+                "en": "Someone took my luggage by mistake.",
+                "answer": "我的行李被人拿错了。",
+                "vi": "Hành lý của tôi bị người khác cầm nhầm rồi."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "只要",
+                  "就",
+                  "有票",
+                  "我们",
+                  "今天",
+                  "出发"
+                ],
+                "en": "As long as there are tickets, we'll leave today.",
+                "answer": "只要有票，我们今天就出发。",
+                "vi": "Chỉ cần có vé là hôm nay chúng ta xuất phát luôn."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "An Umbrella in the Wind",
+            "audio": "audio/saymei/hsk3/ch-08.mp3",
+            "raw_download_name": "ch-08 (2).mp3",
+            "text": "放假第一天，林浩和小雨坐高铁去北京。早上七点他们就出发了。在车站，小雨的伞突然被风刮走了！林浩跑了半天，终于找到了。高铁晚点了半个小时，林浩说：“没关系，只要能拍照，我就高兴。”下午三点他们到了宾馆，放下行李就出去玩了。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "什么被风刮走了？",
+                "options": [
+                  "a. 护照",
+                  "b. 伞",
+                  "c. 照片"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "高铁晚点了多长时间？",
+                "options": [
+                  "a. 半个小时",
+                  "b. 半天",
+                  "c. 两个小时"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "他们几点到了宾馆？",
+                "options": [
+                  "a. 七点",
+                  "b. 两点",
+                  "c. 三点"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Chiếc ô trong gió",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Tàu hỏa, hành lý và những bức ảnh"
+        },
+        {
+          "saymei_no": 9,
+          "title": "Colds, Check-ups and the Body",
+          "target_lesson_id": "hsk3_l17",
+          "also_fits": [
+            "hsk3_l08",
+            "hsk3_l09"
+          ],
+          "audio": "audio/saymei/hsk3/ch-09.mp3",
+          "raw_download_name": "ch-09 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "因为身体好，他每天走路去上班。(a goal)",
+                "en": "He walks to work every day to stay fit.",
+                "answer": "为了身体好，他每天走路去上班。",
+                "vi": "Để cơ thể khỏe mạnh, ngày nào anh ấy cũng đi bộ đi làm.",
+                "wrong_vi": "因为身体好，他每天走路去上班。(diễn tả mục đích)"
+              },
+              {
+                "no": 2,
+                "wrong": "只有你注意休息，就可以早一点儿出院。",
+                "en": "You can only leave hospital soon if you rest.",
+                "answer": "只有你注意休息，才可以早一点儿出院。",
+                "vi": "Chỉ khi bạn chú ý nghỉ ngơi thì mới sớm xuất viện được."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "才",
+                  "只有",
+                  "会考好",
+                  "认真复习"
+                ],
+                "en": "Only by revising hard will you do well in the exam.",
+                "answer": "只有认真复习，才会考好。",
+                "vi": "Chỉ khi chăm chỉ ôn tập thì mới thi tốt được."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "为了",
+                  "不感冒",
+                  "多喝水",
+                  "我"
+                ],
+                "en": "I drink lots of water so I don't catch a cold.",
+                "answer": "为了不感冒，我多喝水。",
+                "vi": "Để không bị cảm, tôi uống nhiều nước."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu Gets a Cold",
+            "audio": "audio/saymei/hsk3/ch-09.mp3",
+            "raw_download_name": "ch-09 (2).mp3",
+            "text": "上个星期小雨感冒了，还发烧了。林浩很担心，带她去医院检查。医生说：“只有多喝水、多休息，才会好得快。”为了照顾小雨，林浩每天给她做饭。小雨平时总是很忙，这次她终于休息了三天。她笑着说：“病好了以后，我要每天锻炼！”",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "小雨感冒了，可是没发烧。",
+                "en": "Xiaoyu had a cold but no fever.",
+                "answer": false,
+                "vi": "Tiểu Vũ bị cảm nhưng không bị sốt."
+              },
+              {
+                "no": 2,
+                "statement": "医生让小雨多喝水、多休息。",
+                "en": "The doctor told Xiaoyu to drink more water and rest.",
+                "answer": true,
+                "vi": "Bác sĩ bảo Tiểu Vũ uống nhiều nước và nghỉ ngơi nhiều."
+              },
+              {
+                "no": 3,
+                "statement": "小雨这次休息了一个星期。",
+                "en": "Xiaoyu rested for a week this time.",
+                "answer": false,
+                "vi": "Lần này Tiểu Vũ đã nghỉ ngơi một tuần."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Tiểu Vũ bị cảm",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Cảm cúm, khám sức khỏe và cơ thể"
+        },
+        {
+          "saymei_no": 10,
+          "title": "Gifts, Couples and Feelings",
+          "target_lesson_id": "hsk3_l07",
+          "also_fits": [
+            "hsk3_l08",
+            "hsk3_l12"
+          ],
+          "audio": "audio/saymei/hsk3/ch-10.mp3",
+          "raw_download_name": "ch-10 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我们一起聊起来天了。",
+                "en": "We started chatting together.",
+                "answer": "我们一起聊起天来了。",
+                "vi": "Chúng tôi bắt đầu trò chuyện cùng nhau."
+              },
+              {
+                "no": 2,
+                "wrong": "不但他很高，而且很瘦。",
+                "en": "He's not only tall but also slim.",
+                "answer": "他不但很高，而且很瘦。",
+                "vi": "Anh ấy không những cao mà còn gầy."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "而且很关心老人",
+                  "不但很热情",
+                  "叔叔"
+                ],
+                "en": "My uncle is warm and also cares about old people.",
+                "answer": "叔叔不但很热情，而且很关心老人。",
+                "vi": "Chú tôi không những nhiệt tình mà còn rất quan tâm người lớn tuổi."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "了",
+                  "起来",
+                  "她",
+                  "笑",
+                  "突然"
+                ],
+                "en": "She suddenly started laughing.",
+                "answer": "她突然笑起来了。",
+                "vi": "Cô ấy đột nhiên bật cười."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "The Wedding Party",
+            "audio": "audio/saymei/hsk3/ch-10.mp3",
+            "raw_download_name": "ch-10 (2).mp3",
+            "text": "昨天王明结婚了。晚会上，客人很多，有老人，也有孩子。王明的爱人不但年轻漂亮，而且很热情。王明的妈妈看着他们，突然哭起来了。小雨问她怎么了，她说：“我是太开心了！”后来林浩开始唱歌，大家也都唱起来了。他们送的礼物是一张大照片，王明和爱人都很喜欢。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "王明的妈妈为什么哭？",
+                "options": [
+                  "a. 她很难过",
+                  "b. 她太开心了",
+                  "c. 她生气了"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 2,
+                "q": "晚会上谁唱了歌？",
+                "options": [
+                  "a. 林浩",
+                  "b. 小雨",
+                  "c. 王明"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 3,
+                "q": "他们送了什么礼物？",
+                "options": [
+                  "a. 一本书",
+                  "b. 一张照片",
+                  "c. 一个蛋糕"
+                ],
+                "answer": "b"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Tiệc cưới",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Quà tặng, cặp đôi và cảm xúc"
+        },
+        {
+          "saymei_no": 11,
+          "title": "Matches, Shows and History",
+          "target_lesson_id": "hsk3_l13",
+          "also_fits": [
+            "hsk3_l15",
+            "hsk3_l16"
+          ],
+          "audio": "audio/saymei/hsk3/ch-11.mp3",
+          "raw_download_name": "ch-11 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "他一边看电视，一边作业。",
+                "en": "He does his homework while he watches TV.",
+                "answer": "他一边看电视，一边做作业。",
+                "vi": "Anh ấy vừa xem tivi vừa làm bài tập."
+              },
+              {
+                "no": 2,
+                "wrong": "我看了一本根据画家的书。",
+                "en": "I read a book about a painter.",
+                "answer": "我看了一本关于画家的书。",
+                "vi": "Tôi đã đọc một quyển sách về một họa sĩ."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "对",
+                  "很",
+                  "感兴趣",
+                  "音乐",
+                  "我妹妹"
+                ],
+                "en": "My little sister is very interested in music.",
+                "answer": "我妹妹对音乐很感兴趣。",
+                "vi": "Em gái tôi rất có hứng thú với âm nhạc."
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "关于",
+                  "一个",
+                  "节目",
+                  "这是",
+                  "文化的"
+                ],
+                "en": "This is a show about culture.",
+                "answer": "这是一个关于文化的节目。",
+                "vi": "Đây là một chương trình về văn hóa."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Sports Day at Work",
+            "audio": "audio/saymei/hsk3/ch-11.mp3",
+            "raw_download_name": "ch-11 (2).mp3",
+            "text": "上个月，林浩的公司开了一个运动会。林浩参加了羽毛球比赛，他一边打球，一边大声笑。同事们说他打得像运动员一样好！小雨对体育不太感兴趣，可是那天她也去了，一边看一边拍照。林浩最后拿了第二名。小雨发现，其实看比赛也很有意思。",
+            "questions_tf": [
+              {
+                "no": 1,
+                "statement": "林浩参加了网球比赛。",
+                "en": "Lin Hao played in the tennis match.",
+                "answer": false,
+                "vi": "Lâm Hạo tham gia thi đấu quần vợt."
+              },
+              {
+                "no": 2,
+                "statement": "小雨那天一边看比赛，一边拍照。",
+                "en": "Xiaoyu watched and took photos at the same time.",
+                "answer": true,
+                "vi": "Hôm đó Tiểu Vũ vừa xem thi đấu vừa chụp ảnh."
+              },
+              {
+                "no": 3,
+                "statement": "林浩最后拿了第一名。",
+                "en": "Lin Hao came first in the end.",
+                "answer": false,
+                "vi": "Cuối cùng Lâm Hạo giành giải nhất."
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Ngày hội thể thao ở công ty",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Trận đấu, chương trình và lịch sử"
+        },
+        {
+          "saymei_no": 12,
+          "title": "Plans, Habits and Changes",
+          "target_lesson_id": "hsk3_l11",
+          "also_fits": [
+            "hsk3_l12",
+            "hsk3_l18"
+          ],
+          "audio": "audio/saymei/hsk3/ch-12.mp3",
+          "raw_download_name": "ch-12 (2).mp3",
+          "error_correction": {
+            "target_part": "part_2_tb_practice",
+            "ui_subtab": "语法改错",
+            "ui_position": "below 综合练习",
+            "items": [
+              {
+                "no": 1,
+                "wrong": "我太累了，跑下不去了。",
+                "en": "I'm too tired. I can't run any further.",
+                "answer": "我太累了，跑不下去了。",
+                "vi": "Tôi mệt quá, chạy không nổi nữa rồi."
+              },
+              {
+                "no": 2,
+                "wrong": "我打算明天还是后天去看奶奶。",
+                "en": "I plan to visit Grandma tomorrow or the day after.",
+                "answer": "我打算明天或者后天去看奶奶。",
+                "vi": "Tôi định ngày mai hoặc ngày kia đi thăm bà nội."
+              }
+            ],
+            "ui_position_vi": "dưới 综合练习"
+          },
+          "sentence_unscramble": {
+            "target_part": "part_4_writing",
+            "ui_subtab": "造句",
+            "ui_position": "Step 1 (before free writing)",
+            "items": [
+              {
+                "no": 1,
+                "tiles": [
+                  "还是",
+                  "去北京",
+                  "你",
+                  "去上海",
+                  "想"
+                ],
+                "en": "Do you want to go to Beijing or Shanghai?",
+                "answer": "你想去北京还是去上海？",
+                "vi": "Bạn muốn đi Bắc Kinh hay đi Thượng Hải?"
+              },
+              {
+                "no": 2,
+                "tiles": [
+                  "下去",
+                  "我们",
+                  "学",
+                  "一起",
+                  "吧"
+                ],
+                "en": "Let's keep learning together.",
+                "answer": "我们一起学下去吧。",
+                "vi": "Chúng ta cùng nhau học tiếp nhé."
+              }
+            ],
+            "ui_position_vi": "Bước 1 (trước phần tự đặt câu)"
+          },
+          "listening_reading": {
+            "target_part": "part_5_review",
+            "title": "Xiaoyu's New Year List",
+            "audio": "audio/saymei/hsk3/ch-12.mp3",
+            "raw_download_name": "ch-12 (2).mp3",
+            "text": "新年到了，小雨写下了明年的打算。过去一年，她的生活变化很大：以前她不习惯早起，现在几乎每天六点就起床。明年她想提高汉语水平，或者去中国留学半年。美琳老师说：“这是个好机会，你要坚持下去！”小雨认为，只要每天学一点儿，就会越来越好。",
+            "questions_mcq": [
+              {
+                "no": 1,
+                "q": "小雨现在一般几点起床？",
+                "options": [
+                  "a. 六点",
+                  "b. 七点",
+                  "c. 八点"
+                ],
+                "answer": "a"
+              },
+              {
+                "no": 2,
+                "q": "明年小雨想做什么？",
+                "options": [
+                  "a. 去中国工作",
+                  "b. 提高汉语水平",
+                  "c. 去上海过节"
+                ],
+                "answer": "b"
+              },
+              {
+                "no": 3,
+                "q": "谁说“你要坚持下去”？",
+                "options": [
+                  "a. 林浩",
+                  "b. 小雨的妈妈",
+                  "c. 美琳老师"
+                ],
+                "answer": "c"
+              }
+            ],
+            "ui_subtab": "听力短文",
+            "ui_position": "between 模拟阅读 and 综合复习",
+            "title_vi": "Danh sách năm mới của Tiểu Vũ",
+            "ui_position_vi": "giữa 模拟阅读 và 综合复习"
+          },
+          "title_vi": "Kế hoạch, thói quen và thay đổi"
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "saymei_hsk3_review_a",
+          "title": "Review A · Settling In (SayMei L1–4)",
+          "insert_after_lesson_id": "hsk3_l06",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "你家附近有银行吗？",
+              "options": [
+                "a. 有，在超市的北边。",
+                "b. 我刚搬家了。",
+                "c. 我不用上班。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "明天的会你得来吗？",
+              "options": [
+                "a. 不用，经理同意我请假了。",
+                "b. 我越来越忙。",
+                "c. 我把书放在桌子上。"
+              ],
+              "answer": "a"
+            }
+          ],
+          "cloze_box": [
+            "除了",
+            "刚",
+            "才"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我___到家，还没吃饭。",
+              "answer": "刚"
+            },
+            {
+              "no": 2,
+              "sentence": "___林浩以外，大家都来开会了。",
+              "answer": "除了"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "小雨的新家在七层。电梯坏了，她先把箱子放在一层，然后走楼梯上去。",
+              "q": "小雨把箱子放在哪儿？",
+              "options": [
+                "a. 七层",
+                "b. 一层",
+                "c. 电梯里"
+              ],
+              "answer": "b"
+            }
+          ],
+          "unscramble": [
+            {
+              "no": 1,
+              "tiles": [
+                "就",
+                "他",
+                "到了",
+                "七点"
+              ],
+              "en": "He was there by seven.",
+              "answer": "他七点就到了。",
+              "vi": "Bảy giờ anh ấy đã đến rồi."
+            },
+            {
+              "no": 2,
+              "tiles": [
+                "银行",
+                "在",
+                "的南边",
+                "图书馆"
+              ],
+              "en": "The bank is south of the library.",
+              "answer": "银行在图书馆的南边。",
+              "vi": "Ngân hàng ở phía nam thư viện."
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập A · Ổn định cuộc sống (SayMei Bài 1–4)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        },
+        {
+          "review_id": "saymei_hsk3_review_b",
+          "title": "Review B · Shopping, Dinners & Trips (SayMei L5–8)",
+          "insert_after_lesson_id": "hsk3_l12",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "这件衬衫我能试一下吗？",
+              "options": [
+                "a. 当然，那边可以试。",
+                "b. 我的伞被风刮走了。",
+                "c. 秋天比夏天凉快。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "如果明天下雨，我们还去动物园吗？",
+              "options": [
+                "a. 我们爬了三个小时。",
+                "b. 如果下雨的话，就不去了。",
+                "c. 这个菜好吃极了。"
+              ],
+              "answer": "b"
+            }
+          ],
+          "cloze_box": [
+            "一样",
+            "又",
+            "只要",
+            "挺"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "这双鞋跟那双___大。",
+              "answer": "一样"
+            },
+            {
+              "no": 2,
+              "sentence": "宾馆的房间___干净的。",
+              "answer": "挺"
+            },
+            {
+              "no": 3,
+              "sentence": "___有护照，你就能上船。",
+              "answer": "只要"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "小雨买了一条裙子，又好看又便宜。可是她穿了以后发现有点儿小，就去商店换了一条大的。",
+              "q": "小雨为什么去商店？",
+              "options": [
+                "a. 裙子太贵了",
+                "b. 裙子不合适",
+                "c. 她想买鞋"
+              ],
+              "answer": "b"
+            }
+          ],
+          "unscramble": [
+            {
+              "no": 1,
+              "tiles": [
+                "林浩的箱子",
+                "被",
+                "拿走了",
+                "人"
+              ],
+              "en": "Lin Hao's suitcase was taken.",
+              "answer": "林浩的箱子被人拿走了。",
+              "vi": "Vali của Lâm Hạo bị người ta lấy mất rồi."
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập B · Mua sắm, ăn tối & du lịch (SayMei Bài 5–8)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        },
+        {
+          "review_id": "saymei_hsk3_review_c",
+          "title": "Review C · Health, Feelings, Shows & Plans (SayMei L9–12)",
+          "insert_after_lesson_id": "hsk3_l18",
+          "target_part": "part_5_review",
+          "best_reply": [
+            {
+              "no": 1,
+              "prompt": "你最近身体怎么样？",
+              "options": [
+                "a. 挺好的，我每天都锻炼。",
+                "b. 我对体育不感兴趣。",
+                "c. 明年或者后年。"
+              ],
+              "answer": "a"
+            },
+            {
+              "no": 2,
+              "prompt": "你想看电影还是看表演？",
+              "options": [
+                "a. 他们结婚了。",
+                "b. 都行，看表演吧。",
+                "c. 我感冒了。"
+              ],
+              "answer": "b"
+            }
+          ],
+          "cloze_box": [
+            "为了",
+            "不但",
+            "起来",
+            "一边"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "___提高汉语水平，他每天看电子书。",
+              "answer": "为了"
+            },
+            {
+              "no": 2,
+              "sentence": "她___会唱歌，而且会跳舞。",
+              "answer": "不但"
+            },
+            {
+              "no": 3,
+              "sentence": "听了这个故事，孩子们都笑___了。",
+              "answer": "起来"
+            }
+          ],
+          "reading_mcq": [
+            {
+              "no": 1,
+              "passage": "林浩以前不喜欢运动，总是一边吃东西一边看电视。今年他胖了五公斤，医生让他多锻炼。现在他几乎每天都去体育馆。",
+              "q": "林浩为什么去体育馆？",
+              "options": [
+                "a. 他要看比赛",
+                "b. 他要锻炼身体",
+                "c. 他要找同事"
+              ],
+              "answer": "b"
+            }
+          ],
+          "unscramble": [
+            {
+              "no": 1,
+              "tiles": [
+                "只有",
+                "才",
+                "坚持下去",
+                "会",
+                "学好汉语"
+              ],
+              "en": "Only by keeping going will you learn Chinese well.",
+              "answer": "只有坚持下去，才会学好汉语。",
+              "vi": "Chỉ có kiên trì học tiếp mới học giỏi tiếng Trung được."
+            }
+          ],
+          "ui_subtab": "阶段测试",
+          "ui_position": "bottom of Phần 5 (复习)",
+          "title_vi": "Ôn tập C · Sức khỏe, cảm xúc, biểu diễn & kế hoạch (SayMei Bài 9–12)",
+          "ui_position_vi": "cuối Phần 5 (复习)"
+        }
+      ]
+    }
+  },
+  "description_vi": "Bộ bài tập bổ sung SayMei HSK 1–3 đã rút gọn, tự động chấm điểm, ánh xạ trực tiếp vào bố cục Phần 1–5 của ứng dụng.",
+  "ui_routing_vi": {
+    "sounds_warmup": "HSK 1 Bài 01 -> Phần 3 (语音) -> bên trong 听力辨音",
+    "words_ex_b": "Chỉ HSK 1 -> Phần 2 (练习) -> tab phụ mới 综合练习 (trên 口语卡片)",
+    "error_correction": "HSK 1–3 -> Phần 2 (练习) -> tab phụ mới 语法改错 (trên 口语卡片 với HSK 1; dưới 综合练习 với HSK 2–3)",
+    "sentence_unscramble": "HSK 1–3 -> Phần 4 (汉字) -> bên trong 造句 (Bước 1 trước phần tự đặt câu)",
+    "listening_reading": "HSK 1–3 -> Phần 5 (复习) -> tab phụ mới 听力短文 (trên 综合复习 với HSK 1; giữa 模拟阅读 và 综合复习 với HSK 2–3)",
+    "reviews": "HSK 1–3 -> Phần 5 (复习) -> tab phụ mới 阶段测试 tại các bài kiểm tra chốt chặng"
+  }
+}

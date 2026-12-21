@@ -1,0 +1,912 @@
+{
+  "lesson_id": "hsk2_l06",
+  "hsk_level": 2,
+  "lesson_no": 6,
+  "title": {
+    "zh": "小雪，生日快乐！",
+    "pinyin": "Xiǎoxuě, shēngrì kuàilè!",
+    "vi": "Tiểu Tuyết, chúc mừng sinh nhật!",
+    "en": "Happy birthday, Xiaoxue!"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l06_v01",
+      "zh": "生日",
+      "pinyin": "shēngrì",
+      "pos": "danh từ",
+      "en": "birthday",
+      "vi": "sinh nhật"
+    },
+    {
+      "id": "hsk2_l06_v02",
+      "zh": "忘",
+      "pinyin": "wàng",
+      "pos": "động từ",
+      "en": "forget",
+      "vi": "quên"
+    },
+    {
+      "id": "hsk2_l06_v03",
+      "zh": "画",
+      "pinyin": "huà",
+      "pos": "động từ / danh từ",
+      "en": "draw; painting",
+      "vi": "vẽ; bức tranh"
+    },
+    {
+      "id": "hsk2_l06_v04",
+      "zh": "画笔",
+      "pinyin": "huàbǐ",
+      "pos": "danh từ",
+      "en": "color pen; paintbrush",
+      "vi": "bút vẽ; bút màu"
+    },
+    {
+      "id": "hsk2_l06_v05",
+      "zh": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": "danh từ",
+      "en": "cake",
+      "vi": "bánh kem"
+    },
+    {
+      "id": "hsk2_l06_v06",
+      "zh": "快乐",
+      "pinyin": "kuàilè",
+      "pos": "tính từ",
+      "en": "happy",
+      "vi": "vui vẻ"
+    },
+    {
+      "id": "hsk2_l06_v07",
+      "zh": "打开",
+      "pinyin": "dǎkāi",
+      "pos": "động từ",
+      "en": "open",
+      "vi": "mở ra"
+    },
+    {
+      "id": "hsk2_l06_v08",
+      "zh": "长",
+      "pinyin": "cháng",
+      "pos": "tính từ",
+      "en": "long",
+      "vi": "dài"
+    },
+    {
+      "id": "hsk2_l06_v09",
+      "zh": "鱼",
+      "pinyin": "yú",
+      "pos": "danh từ",
+      "en": "fish",
+      "vi": "cá"
+    },
+    {
+      "id": "hsk2_l06_v10",
+      "zh": "肉",
+      "pinyin": "ròu",
+      "pos": "danh từ",
+      "en": "meat",
+      "vi": "thịt"
+    },
+    {
+      "id": "hsk2_l06_v11",
+      "zh": "过",
+      "pinyin": "guò",
+      "pos": "động từ",
+      "en": "spend time; celebrate",
+      "vi": "đón (sinh nhật, lễ); trải qua"
+    },
+    {
+      "id": "hsk2_l06_v12",
+      "zh": "地",
+      "pinyin": "de",
+      "pos": "trợ từ",
+      "en": "structural particle (adverbial)",
+      "vi": "một cách (trợ từ kết cấu)"
+    },
+    {
+      "id": "hsk2_l06_v13",
+      "zh": "床",
+      "pinyin": "chuáng",
+      "pos": "danh từ",
+      "en": "bed",
+      "vi": "giường"
+    },
+    {
+      "id": "hsk2_l06_v14",
+      "zh": "舒服",
+      "pinyin": "shūfu",
+      "pos": "tính từ",
+      "en": "comfortable",
+      "vi": "thoải mái; dễ chịu"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l06_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并使用形容词重叠形式描述性质或状态。",
+              "en": "Be able to understand and use reduplicated adjectives (AA/AABB).",
+              "vi": "Hiểu và sử dụng được hình thức lặp lại của tính từ (AA / AABB)."
+            },
+            {
+              "zh": "掌握固定短语“什么的”的用法，能表达列举未尽的意思。",
+              "en": "Master the set phrase 什么的 ('and so on').",
+              "vi": "Nắm vững cụm từ cố định “什么的” (vân vân, đại loại thế)."
+            },
+            {
+              "zh": "掌握结构助词“地”的用法，能描述动作进行的方式或状态。",
+              "en": "Master the structural particle 地 for adverbial manner.",
+              "vi": "Nắm vững trợ từ kết cấu “地” để diễn tả trạng thái, cách thức của hành động."
+            },
+            {
+              "zh": "了解中国人庆祝生日的习俗。",
+              "en": "Understand Chinese birthday customs.",
+              "vi": "Tìm hiểu các phong tục đón sinh nhật của người Trung Quốc."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "鱼",
+                "pinyin": "yú"
+              },
+              {
+                "label": "B",
+                "zh": "画笔",
+                "pinyin": "huàbǐ"
+              },
+              {
+                "label": "C",
+                "zh": "床",
+                "pinyin": "chuáng"
+              },
+              {
+                "label": "D",
+                "zh": "快乐",
+                "pinyin": "kuàilè"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l06_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Chuẩn bị quà sinh nhật",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在聊天儿。",
+            "en": "At home, Liu Ming and Wang Yixue were chatting.",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/6-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/6-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l06_v01",
+            "hsk2_l06_v02",
+            "hsk2_l06_v03",
+            "hsk2_l06_v04",
+            "hsk2_l06_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘明要准备什么礼物？",
+              "options": [
+                "A 画",
+                "B 衣服",
+                "C 画笔"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪什么时候去买礼物？",
+              "options": [
+                "A 明天早上",
+                "B 明天上午",
+                "C 明天晚上"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "明天就是女儿的生日了。",
+              "pinyin": "Míngtiān jiù shì nǚ'ér de shēngrì le.",
+              "en": "Tomorrow is our daughter's birthday.",
+              "vi": "Ngày mai là sinh nhật con gái rồi đấy."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你不说，我还真忘了。我们给她准备个什么礼物呢？",
+              "pinyin": "Nǐ bù shuō, wǒ hái zhēn wàng le. Wǒmen gěi tā zhǔnbèi gè shénme lǐwù ne?",
+              "en": "I would have totally forgotten if you hadn't reminded me. What should we get her as a gift?",
+              "vi": "Em không nói thì anh quên mất tiêu thật. Chúng ta chuẩn bị quà gì cho con đây?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "她喜欢画画，你觉得画笔怎么样？",
+              "pinyin": "Tā xǐhuan huà huà, nǐ juéde huàbǐ zěnmeyàng?",
+              "en": "She likes drawing. How about some color pens?",
+              "vi": "Con bé thích vẽ tranh, anh thấy bút màu thì sao?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "就送画笔吧！",
+              "pinyin": "Jiù sòng huàbǐ ba!",
+              "en": "Let's get her color pens!",
+              "vi": "Vậy tặng bút màu đi!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那我明天上午就去买。",
+              "pinyin": "Nà wǒ míngtiān shàngwǔ jiù qù mǎi.",
+              "en": "I'll go buy them tomorrow morning.",
+              "vi": "Thế sáng mai anh đi mua luôn."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好的！我再给她买个大大的生日蛋糕。",
+              "pinyin": "Hǎo de! Wǒ zài gěi tā mǎi gè dàdà de shēngrì dàngāo.",
+              "en": "Sure! I'll also get her a big birthday cake.",
+              "vi": "Được đấy! Em sẽ mua thêm cho con một chiếc bánh sinh nhật thật to."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "形容词重叠 · Adjective Reduplication",
+              "explanation": "Monosyllabic A → AA (大大的); Disyllabic AB → AABB (漂漂亮亮的). Intensifies degree or expresses fondness.",
+              "examples": [
+                "我再给她买个大大的生日蛋糕。",
+                "这只猫小小的，真让人喜欢。",
+                "一雪的女儿每天都漂漂亮亮的。"
+              ],
+              "practice": [
+                {
+                  "a": "今天买的苹果___。",
+                  "b": "我吃了一个，也很好吃。",
+                  "sample": "大大的 / 红红的"
+                },
+                {
+                  "a": "这家饭店的饺子___，我一次能吃二十个。",
+                  "b": "吃吧，我知道你爱吃饺子。",
+                  "sample": "小小的"
+                },
+                {
+                  "a": "这几天你在家___休息，别出去了。",
+                  "b": "好的，我也觉得太累了。",
+                  "sample": "好好地"
+                }
+              ],
+              "explanation_vi": "Tính từ đơn âm tiết A → AA (大大的); song âm tiết AB → AABB (漂漂亮亮的). Dùng để tăng mức độ miêu tả hoặc thể hiện sự yêu thích.",
+              "title_vi": "Lặp lại tính từ",
+              "title_zh": "形容词重叠"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l06_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Tặng quà sinh nhật",
+          "scene": {
+            "zh": "在客厅，刘明一家人在聊天儿。",
+            "en": "In the living room, Liu Ming and his family were chatting.",
+            "vi": "Trong phòng khách, gia đình Lưu Minh đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/6-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/6-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l06_v06",
+            "hsk2_l06_v07"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘小雪想画什么？",
+              "options": [
+                "A 黑色的狗",
+                "B 黑色的猫",
+                "C 白色的衣服"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "刘小明想画什么？",
+              "options": [
+                "A 爸爸",
+                "B 妈妈",
+                "C 姐姐"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "小雪，生日快乐！",
+              "pinyin": "Xiǎoxuě, shēngrì kuàilè!",
+              "en": "Happy birthday, Xiaoxue!",
+              "vi": "Tiểu Tuyết, chúc mừng sinh nhật con!"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "姐姐，生日快乐！",
+              "pinyin": "Jiějie, shēngrì kuàilè!",
+              "en": "Happy birthday, sister!",
+              "vi": "Chị ơi, chúc mừng sinh nhật chị!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "小雪，这是爸爸、妈妈送你的礼物。",
+              "pinyin": "Xiǎoxuě, zhè shì bàba, māma sòng nǐ de lǐwù.",
+              "en": "Xiaoxue, here's a gift from dad and mom.",
+              "vi": "Tiểu Tuyết, đây là quà bố mẹ tặng con."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你打开看看喜欢不喜欢。",
+              "pinyin": "Nǐ dǎkāi kànkan xǐhuan bu xǐhuan.",
+              "en": "Go ahead and open it—see if you like it.",
+              "vi": "Con mở ra xem có thích không nào."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "画笔！我很喜欢！",
+              "pinyin": "Huàbǐ! Wǒ hěn xǐhuan!",
+              "en": "Color pens! I love them!",
+              "vi": "Bút màu! Con thích lắm ạ!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那你想画点儿什么？",
+              "pinyin": "Nà nǐ xiǎng huà diǎnr shénme?",
+              "en": "What would you like to draw?",
+              "vi": "Thế con muốn vẽ gì nào?"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫什么的。",
+              "pinyin": "Huà wǒmen de jiā! Yǒu bàba, māma, dìdi, hái yǒu hēisè de gǒu, báisè de māo shénmede.",
+              "en": "Our home! With dad, mom, my little brother, and our black dog, white cat, and all the others.",
+              "vi": "Vẽ gia đình mình ạ! Có bố, mẹ, em trai, còn có chú chó đen, mèo trắng vân vân nữa."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "那我要画一个穿白色衣服的姐姐。",
+              "pinyin": "Nà wǒ yào huà yí gè chuān báisè yīfu de jiějie.",
+              "en": "Then I'll draw a sister in white clothes.",
+              "vi": "Thế em sẽ vẽ một người chị mặc áo màu trắng."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定短语“什么的” · Set Phrase 什么的",
+              "explanation": "Placed after one or more listed items to mean 'and so on / and the like'.",
+              "examples": [
+                "还有黑色的狗、白色的猫什么的。",
+                "桌子上有电脑、杯子、书和画笔什么的。",
+                "她拿来了一些水、面包和苹果什么的。"
+              ],
+              "explanation_vi": "Đặt sau một hoặc nhiều sự vật được liệt kê, mang nghĩa “vân vân, đại loại thế”.",
+              "title_vi": "Cụm từ cố định “什么的”",
+              "title_zh": "固定短语“什么的”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l06_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Tiệc sinh nhật",
+          "scene": {
+            "zh": "在客厅，刘明一家人在给刘小雪过生日。",
+            "en": "In the living room, Liu Ming and his family were celebrating Liu Xiaoxue's birthday.",
+            "vi": "Trong phòng khách, cả nhà Lưu Minh đang tổ chức sinh nhật cho Lưu Tiểu Tuyết."
+          },
+          "audio_dialogue": "audio/hsk2/tb/6-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/6-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l06_v08",
+            "hsk2_l06_v09",
+            "hsk2_l06_v10",
+            "hsk2_l06_v11",
+            "hsk2_l06_v12"
+          ],
+          "pre_listening": [
+            {
+              "q": "今天的东西都是谁爱吃的？",
+              "options": [
+                "A 爸爸",
+                "B 妈妈",
+                "C 小雪"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "他们吃完饭要做什么？",
+              "options": [
+                "A 休息",
+                "B 买蛋糕",
+                "C 出去玩"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "小雪，看看今天有什么好吃的。",
+              "pinyin": "Xiǎoxuě, kànkan jīntiān yǒu shénme hǎochī de.",
+              "en": "Xiaoxue, take a look at all the delicious food we have today.",
+              "vi": "Tiểu Tuyết, xem hôm nay có những món gì ngon nào."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "长长的面条儿，大大的蛋糕。",
+              "pinyin": "Chángcháng de miàntiáor, dàdà de dàngāo.",
+              "en": "Long noodles and a big cake.",
+              "vi": "Mì sợi dài thật dài và bánh kem to thật to."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你看，还有鱼啊肉啊什么的，都是你喜欢吃的。",
+              "pinyin": "Nǐ kàn, hái yǒu yú a ròu a shénmede, dōu shì nǐ xǐhuan chī de.",
+              "en": "Look, there's fish, meat, and other dishes too. They're all your favorites.",
+              "vi": "Nhìn kìa, còn có cá, thịt vân vân nữa, toàn là những món con thích ăn đấy."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "谢谢爸爸、妈妈！",
+              "pinyin": "Xièxie bàba, māma!",
+              "en": "Thank you, Dad and Mom!",
+              "vi": "Con cảm ơn bố mẹ ạ!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "快去叫弟弟过来吃饭吧，吃完饭我们还要出去玩呢。",
+              "pinyin": "Kuài qù jiào dìdi guòlái chī fàn ba, chīwán fàn wǒmen hái yào chūqù wán ne.",
+              "en": "Go call your little brother to come and eat. After dinner, we'll go out and have some fun!",
+              "vi": "Mau đi gọi em trai ra ăn cơm đi, ăn xong chúng ta còn đi chơi nữa đấy."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "过生日真好啊！",
+              "pinyin": "Guò shēngrì zhēn hǎo a!",
+              "en": "Birthdays are so wonderful!",
+              "vi": "Đón sinh nhật thích thật đấy!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "是的，过生日就要吃好吃的，还要高高兴兴地玩。",
+              "pinyin": "Shì de, guò shēngrì jiù yào chī hǎochī de, hái yào gāogāoxìngxìng de wán.",
+              "en": "That's right! On your birthday, you should enjoy good food and have lots of fun.",
+              "vi": "Đúng vậy, đón sinh nhật thì phải ăn đồ ngon, lại còn phải vui chơi thật thoải mái nữa."
+            }
+          ],
+          "tips": [
+            "中国人过生日的时候一般要吃面条儿，因为面条儿长长的，寓意“长寿”。(Long noodles symbolize longevity on birthdays.)"
+          ],
+          "grammar_points": [
+            {
+              "title": "结构助词“地” · Structural Particle 地",
+              "explanation": "Placed between an adjective/adverbial phrase and a verb to indicate manner or state.",
+              "examples": [
+                "还要高高兴兴地玩。",
+                "老师早早地到了教室。",
+                "爸爸很快地吃完早饭，就去上班了。"
+              ],
+              "explanation_vi": "Đặt giữa tính từ/trạng ngữ và động từ để diễn tả cách thức hoặc trạng thái thực hiện hành động.",
+              "title_vi": "Trợ từ kết cấu “地”",
+              "title_zh": "结构助词“地”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l06_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Vương Nhất Tuyết",
+          "scene": {
+            "zh": "在房间，王一雪在写日记。",
+            "en": "In the room, Wang Yixue was writing in her diary.",
+            "vi": "Trong phòng, Vương Nhất Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/6-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/6-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l06_v13",
+            "hsk2_l06_v14"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "女儿学会做面条儿了。",
+              "answer": false
+            },
+            {
+              "statement": "王一雪今天高高兴兴地过了个生日。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "今天是女儿的生日。我们买了蛋糕，做了面条儿，还做了鱼啊肉啊什么的。吃完晚饭，一家人去看了个电影。回家后，孩子们早早地就上床了。明天不上学，他们说要舒舒服服地睡一觉，让我们晚点儿叫他们起床。这是很忙、很累，但很快乐的一天。",
+            "pinyin": "Jīntiān shì nǚ'ér de shēngrì. Wǒmen mǎile dàngāo, zuòle miàntiáor, hái zuòle yú a ròu a shénmede. Chīwán wǎnfàn, yì jiā rén qù kànle gè diànyǐng. Huí jiā hòu, háizimen zǎozǎo de jiù shàng chuáng le. Míngtiān bú shàngxué, tāmen shuō yào shūshūfúfú de shuì yí jiào, ràng wǒmen wǎn diǎnr jiào tāmen qǐchuáng. Zhè shì hěn máng, hěn lèi, dàn hěn kuàilè de yì tiān.",
+            "en": "Today was our daughter's birthday. We bought a cake, made noodles, and prepared dishes such as fish, meat, and others. After dinner, our whole family went to watch a movie. When we got home, the children went to bed early. Since there's no school tomorrow, they said they wanted to sleep soundly and comfortably, and asked us to wake them up later. It was a busy and tiring day, but full of joy.",
+            "vi": "Hôm nay là sinh nhật con gái. Chúng tôi đã mua bánh kem, nấu mì và chuẩn bị các món như cá, thịt vân vân. Ăn tối xong, cả nhà cùng đi xem phim. Về đến nhà, bọn trẻ lên giường đi ngủ sớm. Vì ngày mai không phải đi học nên chúng bảo muốn ngủ một giấc thật thoải mái, còn dặn chúng tôi gọi dậy muộn một chút. Một ngày bận rộn và mệt nhưng tràn đầy niềm vui."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "今天他们一起做什么了？",
+              "options": [
+                "A 看电影",
+                "B 做蛋糕",
+                "C 出去吃饭"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "孩子们明天为什么要晚点儿起床？",
+              "options": [
+                "A 太累了",
+                "B 不上学",
+                "C 过生日"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l06_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "忘",
+              "B": "快乐",
+              "C": "打开",
+              "D": "画",
+              "E": "床"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "明天10点去小雪家，你别___了。",
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "sentence": "衣服在___上，你看看想穿哪一件？",
+                "answer": "E"
+              },
+              {
+                "no": 3,
+                "sentence": "看，这是我妹妹___的，漂亮不漂亮？",
+                "answer": "D"
+              },
+              {
+                "no": 4,
+                "sentence": "A：这是什么？ B：送你的礼物，快___看看。",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "A：今天我过了一个非常___的生日，谢谢爸爸、妈妈！ B：不客气！我们都很爱你！",
+                "answer": "B"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l06_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "生日特色食物",
+            "title_en": "Special Foods for Birthdays",
+            "video_id": "6-1",
+            "title_vi": "Những món ăn đặc biệt trong ngày sinh nhật",
+            "note_en": "Long longevity noodles (长寿面) and red eggs symbolize a long, healthy, and joyful life."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l06_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "开机",
+              "pinyin": "kāijī",
+              "from": [
+                "打开",
+                "手机"
+              ],
+              "en": "turn on a phone/machine",
+              "vi": "bật máy, mở nguồn"
+            },
+            {
+              "zh": "鸡肉",
+              "pinyin": "jīròu",
+              "from": [
+                "鸡蛋",
+                "肉"
+              ],
+              "en": "chicken meat",
+              "vi": "thịt gà"
+            },
+            {
+              "zh": "红笔",
+              "pinyin": "hóng bǐ",
+              "from": [
+                "红色",
+                "画笔"
+              ],
+              "en": "red pen",
+              "vi": "bút đỏ"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我很喜欢吃（ ），你呢？",
+              "answer": "鸡肉"
+            },
+            {
+              "no": 2,
+              "sentence": "你有（ ）吗？我想写几个字。",
+              "answer": "红笔"
+            },
+            {
+              "no": 3,
+              "sentence": "我的手机不能（ ）了，你能帮忙看看吗？",
+              "answer": "开机"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l06_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "竹字头",
+              "name_py": "zhúzìtóu",
+              "radical": "⺮",
+              "examples": [
+                "笔",
+                "第"
+              ]
+            },
+            {
+              "name_zh": "竖心旁",
+              "name_py": "shùxīnpáng",
+              "radical": "忄",
+              "examples": [
+                "快",
+                "忙"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "笔",
+              "word": "画笔",
+              "sentence": "桌子上有书、画笔什么的。"
+            },
+            {
+              "char": "第",
+              "word": "第二",
+              "sentence": "你再好好地写一下第二个字。"
+            },
+            {
+              "char": "快",
+              "word": "快乐",
+              "sentence": "我们每天都要快快乐乐的。"
+            },
+            {
+              "char": "忙",
+              "word": "很忙",
+              "sentence": "他很忙，早早地去工作了。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l06_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "辶",
+              "B": "忄",
+              "C": "月",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "kuài lè",
+                "given": "夬 乐",
+                "target_char": "快",
+                "answer": "B"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "guò shēngrì",
+                "given": "寸 生日",
+                "target_char": "过",
+                "answer": "A"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "shū fu",
+                "given": "舒 𠬝",
+                "target_char": "服",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "他舒舒服服（de）睡了一觉。",
+              "target_pinyin": "de",
+              "answer": "地"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我妈妈做的鸡（ròu）饭很好吃。",
+              "target_pinyin": "ròu",
+              "answer": "肉"
+            },
+            {
+              "q_no": 30,
+              "sentence": "这条裤子有点儿（cháng）。",
+              "target_pinyin": "cháng",
+              "answer": "长"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 6",
+      "pages": [
+        {
+          "page_id": "hsk2_l06_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/6-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "长",
+              "B": "忘",
+              "C": "过",
+              "D": "画笔",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "书啊、（ ）啊什么的都在书包里。",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "sentence": "爷爷，今年生日您想怎么（ ）？",
+                "answer": "C"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：很（ ）时间没吃鱼了。 男：那今天晚上我做条鱼。",
+                "answer": "A"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：生日快乐！这是送你的蛋糕。 女：啊！我都（ ）了今天是我的生日。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "这么长时间？我们去北京旅游吧？",
+              "B": "我们能吃完吗？",
+              "C": "喜欢，我和弟弟都很喜欢。",
+              "D": "他累了，早早地去睡觉了。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "爸爸为什么不来看电视？",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "prompt": "你喜欢学画画吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "prompt": "你看，我给你买了一个大大的生日蛋糕。",
+                "answer": "B"
+              },
+              {
+                "q_no": 21,
+                "prompt": "公司让我休息一下，下个星期再上班。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "今年过生日，爷爷给我买了新的画笔，有36个颜色。有了新画笔后，我每次都高高兴兴地去上画画课。",
+              "question": "爷爷为什么给他买画笔？",
+              "options": [
+                "A 他过生日",
+                "B 老师让买的",
+                "C 他的画笔颜色少"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "我的小猫每天都要到我的床上来跟我玩。今天我不太舒服，没让它上来。它有点儿不高兴，自己到床下面睡觉去了。",
+              "question": "他今天为什么不跟小猫玩？",
+              "options": [
+                "A 他不高兴",
+                "B 他不舒服",
+                "C 他想睡觉"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "小李生病了，今天没去上班，在家好好地睡了一觉。起床后，他去超市买了点儿水果、面包和奶茶什么的。",
+              "question": "小李为什么没去上班？",
+              "options": [
+                "A 生病了",
+                "B 去超市了",
+                "C 要买东西"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

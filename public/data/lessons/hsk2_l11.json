@@ -1,0 +1,891 @@
+{
+  "lesson_id": "hsk2_l11",
+  "hsk_level": 2,
+  "lesson_no": 11,
+  "title": {
+    "zh": "我最喜欢吃中国菜",
+    "pinyin": "Wǒ zuì xǐhuan chī Zhōngguó cài",
+    "vi": "Tôi thích ăn món Trung Quốc nhất",
+    "en": "I like Chinese food the most"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l11_v01",
+      "zh": "头",
+      "pinyin": "tóu",
+      "pos": "danh từ",
+      "en": "head",
+      "vi": "đầu"
+    },
+    {
+      "id": "hsk2_l11_v02",
+      "zh": "疼",
+      "pinyin": "téng",
+      "pos": "tính từ",
+      "en": "hurt; ache",
+      "vi": "đau"
+    },
+    {
+      "id": "hsk2_l11_v03",
+      "zh": "经常",
+      "pinyin": "jīngcháng",
+      "pos": "phó từ",
+      "en": "frequently; often",
+      "vi": "thường xuyên"
+    },
+    {
+      "id": "hsk2_l11_v04",
+      "zh": "动",
+      "pinyin": "dòng",
+      "pos": "động từ",
+      "en": "move",
+      "vi": "cử động; di chuyển"
+    },
+    {
+      "id": "hsk2_l11_v05",
+      "zh": "着",
+      "pinyin": "zhe",
+      "pos": "trợ từ",
+      "en": "aspect particle (continuation of action/state)",
+      "vi": "đang (trợ từ động thái duy trì trạng thái)"
+    },
+    {
+      "id": "hsk2_l11_v06",
+      "zh": "路上",
+      "pinyin": "lùshang",
+      "pos": "danh từ",
+      "en": "on the road; trip",
+      "vi": "trên đường"
+    },
+    {
+      "id": "hsk2_l11_v07",
+      "zh": "慢",
+      "pinyin": "màn",
+      "pos": "tính từ",
+      "en": "slow",
+      "vi": "chậm"
+    },
+    {
+      "id": "hsk2_l11_v08",
+      "zh": "进",
+      "pinyin": "jìn",
+      "pos": "động từ",
+      "en": "come into; enter",
+      "vi": "vào"
+    },
+    {
+      "id": "hsk2_l11_v09",
+      "zh": "药",
+      "pinyin": "yào",
+      "pos": "danh từ",
+      "en": "medicine",
+      "vi": "thuốc"
+    },
+    {
+      "id": "hsk2_l11_v10",
+      "zh": "身体",
+      "pinyin": "shēntǐ",
+      "pos": "danh từ",
+      "en": "body; health",
+      "vi": "cơ thể; sức khỏe"
+    },
+    {
+      "id": "hsk2_l11_v11",
+      "zh": "时",
+      "pinyin": "shí",
+      "pos": "danh từ",
+      "en": "a period of time; when",
+      "vi": "khi; lúc"
+    },
+    {
+      "id": "hsk2_l11_v12",
+      "zh": "最",
+      "pinyin": "zuì",
+      "pos": "phó từ",
+      "en": "most",
+      "vi": "nhất"
+    },
+    {
+      "id": "hsk2_l11_v13",
+      "zh": "药店",
+      "pinyin": "yàodiàn",
+      "pos": "danh từ",
+      "en": "pharmacy",
+      "vi": "hiệu thuốc"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l11_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述身体状况和病情。",
+              "en": "Be able to understand and describe physical conditions and illnesses.",
+              "vi": "Nghe hiểu và miêu tả được tình trạng sức khỏe, ốm đau."
+            },
+            {
+              "zh": "能听懂并使用动态助词“着”表达动作或状态的持续。",
+              "en": "Be able to use the aspect particle 着 for ongoing actions/states.",
+              "vi": "Biết dùng trợ từ động thái “着” để diễn tả trạng thái hoặc hành động đang duy trì."
+            },
+            {
+              "zh": "掌握程度副词“最”的用法。",
+              "en": "Master the superlative adverb of degree 最.",
+              "vi": "Nắm vững phó từ chỉ mức độ cao nhất “最” (nhất)."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "疼",
+                "pinyin": "téng"
+              },
+              {
+                "label": "B",
+                "zh": "药",
+                "pinyin": "yào"
+              },
+              {
+                "label": "C",
+                "zh": "药店",
+                "pinyin": "yàodiàn"
+              },
+              {
+                "label": "D",
+                "zh": "路上",
+                "pinyin": "lùshang"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l11_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Đau đầu ở lớp học",
+          "scene": {
+            "zh": "在教室，王一飞和白家月在聊天儿。",
+            "en": "In the classroom, Wang Yifei and Bai Jiayue were chatting.",
+            "vi": "Trong phòng học, Vương Nhất Phi và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/11-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/11-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l11_v01",
+            "hsk2_l11_v02",
+            "hsk2_l11_v03",
+            "hsk2_l11_v04",
+            "hsk2_l11_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月现在在哪儿？",
+              "options": [
+                "A 医院",
+                "B 家里",
+                "C 教室"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一飞现在去做什么？",
+              "options": [
+                "A 开车",
+                "B 回家",
+                "C 找医生"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一飞",
+              "zh": "家月，都下课了，你怎么还不回家？",
+              "pinyin": "Jiāyuè, dōu xiàkè le, nǐ zěnme hái bù huí jiā?",
+              "en": "Jiayue, class is over. Why aren't you going home?",
+              "vi": "Gia Nguyệt, tan học rồi sao em vẫn chưa về nhà?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我头疼，不太舒服。",
+              "pinyin": "Wǒ tóu téng, bú tài shūfu.",
+              "en": "I have a headache. I'm not feeling well.",
+              "vi": "Em bị đau đầu, thấy trong người hơi khó chịu ạ."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "你这几天经常头疼，去医院看看吧。",
+              "pinyin": "Nǐ zhè jǐ tiān jīngcháng tóu téng, qù yīyuàn kànkan ba.",
+              "en": "You've been having headaches frequently these days. You should go to the hospital.",
+              "vi": "Mấy hôm nay em hay bị đau đầu lắm, đến bệnh viện khám xem sao đi."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我想休息一下，现在不能动，一动就疼。",
+              "pinyin": "Wǒ xiǎng xiūxi yíxià, xiànzài bù néng dòng, yí dòng jiù téng.",
+              "en": "I want to rest for a while. I can't move right now—it hurts whenever I move.",
+              "vi": "Em muốn nghỉ một chút, giờ em không cử động được, cứ cử động là lại đau."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "那你在这儿坐着，我去开车，一会儿送你去医院。",
+              "pinyin": "Nà nǐ zài zhèr zuòzhe, wǒ qù kāichē, yíhuìr sòng nǐ qù yīyuàn.",
+              "en": "Then stay here and sit. I'll go get the car and take you to the hospital in a bit.",
+              "vi": "Thế em cứ ngồi đây nhé, cô đi lấy xe rồi lát đưa em đến bệnh viện."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "谢谢王老师。",
+              "pinyin": "Xièxie Wáng lǎoshī.",
+              "en": "Thank you, Ms. Wang.",
+              "vi": "Em cảm ơn cô Vương ạ."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动态助词“着”(1) · Aspect Particle 着 (1)",
+              "explanation": "Verb + 着 indicates continuation of an action or state. Negative: 没(有) + Verb + 着.",
+              "examples": [
+                "那你在这儿坐着。",
+                "教室的门开着。",
+                "教室的门没开着。"
+              ],
+              "explanation_vi": "Động từ + 着 diễn tả sự duy trì của một hành động hoặc trạng thái. Phủ định: 没(有) + Động từ + 着.",
+              "title_vi": "Trợ từ động thái “着” (1)",
+              "title_zh": "动态助词“着”(1)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l11_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Trên xe đi bệnh viện",
+          "scene": {
+            "zh": "在王一飞车里，王一飞和白家月在聊天儿，李文打来一个电话。",
+            "en": "In Wang Yifei's car, Wang Yifei and Bai Jiayue were chatting, and Li Wen made a phone call.",
+            "vi": "Trên xe của Vương Nhất Phi, Vương Nhất Phi và Bạch Gia Nguyệt đang trò chuyện thì Lý Văn gọi điện tới."
+          },
+          "audio_dialogue": "audio/hsk2/tb/11-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/11-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l11_v06",
+            "hsk2_l11_v07"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞在做什么？",
+              "options": [
+                "A 开车",
+                "B 看病",
+                "C 接电话"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "今天天气怎么样？",
+              "options": [
+                "A 很好",
+                "B 下雨",
+                "C 下雪"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一飞",
+              "zh": "现在路上车多，还下着雪，我开慢一点儿。",
+              "pinyin": "Xiànzài lùshang chē duō, hái xiàzhe xuě, wǒ kāi màn yìdiǎnr.",
+              "en": "There are a lot of cars on the road right now, and it's snowing. I'll drive a bit slower.",
+              "vi": "Bây giờ trên đường nhiều xe lắm, trời lại đang có tuyết rơi, cô lái chậm một chút nhé."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "没问题，现在头没那么疼了。",
+              "pinyin": "Méi wèntí, xiànzài tóu méi nàme téng le.",
+              "en": "No problem. My head doesn't hurt as much now.",
+              "vi": "Không sao đâu ạ, giờ đầu em đỡ đau hơn rồi."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "好。李文来电话了，你帮我接一下。",
+              "pinyin": "Hǎo. Lǐ Wén lái diànhuà le, nǐ bāng wǒ jiē yíxià.",
+              "en": "Okay. Li Wen is calling; please answer it for me.",
+              "vi": "Ừ. Lý Văn gọi điện tới kìa, em nghe hộ cô nhé."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "喂，李文，王老师开着车呢，你找她有事吗？",
+              "pinyin": "Wèi, Lǐ Wén, Wáng lǎoshī kāizhe chē ne, nǐ zhǎo tā yǒu shì ma?",
+              "en": "Hello, Li Wen. Ms. Wang is driving right now. Do you need to talk to her?",
+              "vi": "Alo Lý Văn à, cô Vương đang lái xe, cậu tìm cô có việc gì thế?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "没什么事。今天雪这么大，你们开车去哪儿啊？",
+              "pinyin": "Méi shénme shì. Jīntiān xuě zhème dà, nǐmen kāichē qù nǎr a?",
+              "en": "It's nothing important. The snow is so heavy today. Where are you driving to?",
+              "vi": "Không có việc gì quan trọng đâu. Hôm nay tuyết rơi to thế, hai người lái xe đi đâu vậy?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "去医院，我头有点儿疼。",
+              "pinyin": "Qù yīyuàn, wǒ tóu yǒudiǎnr téng.",
+              "en": "To the hospital. I have a bit of a headache.",
+              "vi": "Đi bệnh viện, mình hơi bị đau đầu."
+            },
+            {
+              "speaker": "李文",
+              "zh": "那我一会儿去看看你。",
+              "pinyin": "Nà wǒ yíhuìr qù kànkan nǐ.",
+              "en": "Then I'll come visit you later.",
+              "vi": "Vậy lát nữa mình sang thăm cậu nhé."
+            }
+          ],
+          "tips": [
+            "“没什么事”的意思是“没有重要的事”。('Nothing important.')"
+          ],
+          "grammar_points": [
+            {
+              "title": "动态助词“着”(2) · Aspect Particle 着 (2)",
+              "explanation": "Object goes AFTER 着 (穿着白色的裤子). Questions: 吗 / 没有 / Verb+没+Verb+着.",
+              "examples": [
+                "她穿着白色的裤子。",
+                "陈天中没拿着咖啡。",
+                "她拿没拿着手机？"
+              ],
+              "explanation_vi": "Tân ngữ đặt SAU “着” (VD: 穿着白色的裤子). Nghi vấn: 吗 / 没有 / Động từ + 没 + Động từ + 着.",
+              "title_vi": "Trợ từ động thái “着” (2)",
+              "title_zh": "动态助词“着”(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l11_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Lý Văn đến thăm Bạch Gia Nguyệt",
+          "scene": {
+            "zh": "在房间，李文来看望白家月。",
+            "en": "In the room, Li Wen came to visit Bai Jiayue.",
+            "vi": "Trong phòng, Lý Văn đến thăm Bạch Gia Nguyệt."
+          },
+          "audio_dialogue": "audio/hsk2/tb/11-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/11-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l11_v08",
+            "hsk2_l11_v09",
+            "hsk2_l11_v10",
+            "hsk2_l11_v11",
+            "hsk2_l11_v12"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月现在怎么样了？",
+              "options": [
+                "A 不想吃饭",
+                "B 身体不舒服",
+                "C 头不那么疼了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一飞现在要做什么？",
+              "options": [
+                "A 去买药",
+                "B 找医生",
+                "C 去做菜"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "李文，快请进！",
+              "pinyin": "Lǐ Wén, kuài qǐng jìn!",
+              "en": "Li Wen, please come in!",
+              "vi": "Lý Văn, mau vào đi!"
+            },
+            {
+              "speaker": "李文",
+              "zh": "家月，你怎么样了？头还疼吗？",
+              "pinyin": "Jiāyuè, nǐ zěnmeyàng le? Tóu hái téng ma?",
+              "en": "Jiayue, how are you feeling? Does your head still hurt?",
+              "vi": "Gia Nguyệt, cậu thấy thế nào rồi? Đầu còn đau không?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "不那么疼了。医生开了一些药，吃完就好多了。",
+              "pinyin": "Bú nàme téng le. Yīshēng kāile yìxiē yào, chīwán jiù hǎoduō le.",
+              "en": "It doesn't hurt much. The doctor prescribed some medicine, and I feel much better after taking it.",
+              "vi": "Không đau lắm nữa. Bác sĩ kê ít thuốc, uống xong mình thấy đỡ nhiều rồi."
+            },
+            {
+              "speaker": "李文",
+              "zh": "那就好！",
+              "pinyin": "Nà jiù hǎo!",
+              "en": "That's good to hear!",
+              "vi": "Thế thì tốt quá!"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "家月，你想不想吃点儿东西？",
+              "pinyin": "Jiāyuè, nǐ xiǎng bu xiǎng chī diǎnr dōngxi?",
+              "en": "Jiayue, do you want something to eat?",
+              "vi": "Gia Nguyệt, em có muốn ăn chút gì không?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "吃点儿吧，身体不舒服时更要好好吃饭。",
+              "pinyin": "Chī diǎnr ba, shēntǐ bù shūfu shí gèng yào hǎohǎo chī fàn.",
+              "en": "Eat some. You should eat well when you feel uncomfortable.",
+              "vi": "Ăn chút đi, lúc trong người không khỏe lại càng phải ăn uống đầy đủ."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "吃点儿什么呢？",
+              "pinyin": "Chī diǎnr shénme ne?",
+              "en": "What should I eat?",
+              "vi": "Ăn gì bây giờ ạ?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "你最喜欢吃中国菜，我做几个中国菜吧。",
+              "pinyin": "Nǐ zuì xǐhuan chī Zhōngguó cài, wǒ zuò jǐ gè Zhōngguó cài ba.",
+              "en": "You like Chinese food the most, so I'll cook some Chinese dishes.",
+              "vi": "Em thích ăn món Trung Quốc nhất mà, để cô nấu mấy món Trung Quốc nhé."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好的，谢谢王老师。",
+              "pinyin": "Hǎo de, xièxie Wáng lǎoshī.",
+              "en": "Okay, thank you, Ms. Wang.",
+              "vi": "Vâng ạ, em cảm ơn cô Vương."
+            }
+          ],
+          "tips": [
+            "这里的“开”表示写出（药方）。(Here, 开 means to prescribe medicine.)"
+          ],
+          "grammar_points": [
+            {
+              "title": "程度副词“最” · Adverb of Degree 最",
+              "explanation": "Used before adjectives or psychological verbs to indicate the superlative ('most').",
+              "examples": [
+                "你最喜欢吃中国菜。",
+                "在我们家，爸爸最高。",
+                "你们班谁说中文说得最好？"
+              ],
+              "explanation_vi": "Đặt trước tính từ hoặc động từ chỉ tâm lý để biểu đạt mức độ cao nhất (“nhất”).",
+              "title_vi": "Phó từ chỉ mức độ “最” (nhất)",
+              "title_zh": "程度副词“最”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l11_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Bạch Gia Nguyệt",
+          "scene": {
+            "zh": "在房间，白家月在写日记。",
+            "en": "In the room, Bai Jiayue was writing in her diary.",
+            "vi": "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/11-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/11-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l11_v13"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "这几天天气不好，所以白家月生病了。",
+              "answer": false
+            },
+            {
+              "statement": "因为头疼，所以白家月自己去了医院。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "我这几天经常头疼，从药店买了点儿药，没去医院。今天下课后，王老师看我不舒服，就送我去医院了。从医院回来，李文也来看我了。现在他们都回去了，我也要睡觉了。",
+            "pinyin": "Wǒ zhè jǐ tiān jīngcháng tóu téng, cóng yàodiàn mǎile diǎnr yào, méi qù yīyuàn. Jīntiān xiàkè hòu, Wáng lǎoshī kàn wǒ bù shūfu, jiù sòng wǒ qù yīyuàn le. Cóng yīyuàn huílái, Lǐ Wén yě lái kàn wǒ le. Xiànzài tāmen dōu huíqù le, wǒ yě yào shuìjiào le.",
+            "en": "I've been having frequent headaches these days, so I bought some medicine at the pharmacy and didn't go to the hospital. After class today, Ms. Wang noticed I wasn't feeling well and took me to the hospital. When I got back from the hospital, Li Wen came to visit me. Now they've gone back home, and I am going to bed.",
+            "vi": "Mấy hôm nay mình hay bị đau đầu nên ra hiệu thuốc mua ít thuốc chứ không đi bệnh viện. Hôm nay tan học, cô Vương thấy mình không khỏe liền đưa mình đến bệnh viện khám. Từ bệnh viện về thì Lý Văn sang thăm mình. Giờ mọi người về cả rồi, mình cũng chuẩn bị đi ngủ đây."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "白家月是在哪儿买的药？",
+              "options": [
+                "A 医院",
+                "B 药店",
+                "C 商店"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "现在白家月要做什么？",
+              "options": [
+                "A 睡觉",
+                "B 去看李文",
+                "C 送王老师"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l11_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "经常",
+              "B": "慢",
+              "C": "时",
+              "D": "身体",
+              "E": "路上"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "___车多人多，你慢点儿开。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "他今天___不舒服，所以没来上课。",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "我游泳游得很___，但我跑步跑得很快。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "A：星期天我___跟朋友去踢球。 B：我也喜欢踢球，下次叫我一起去吧。",
+                "answer": "A"
+              },
+              {
+                "no": 5,
+                "sentence": "A：昨天雪太大，公交车开得很慢。 B：是啊，我到家___都快9点了。",
+                "answer": "C"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l11_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国人喝热水的习惯",
+            "title_en": "The Habit of Drinking Warm Water Among Chinese People",
+            "video_id": "11-1",
+            "title_vi": "Thói quen uống nước ấm của người Trung Quốc",
+            "note_en": "Drinking warm or hot water is seen as comforting and good for digestion and daily wellness in Chinese culture."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l11_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "身旁",
+              "pinyin": "shēn páng",
+              "from": [
+                "身体",
+                "旁边"
+              ],
+              "en": "by one's side",
+              "vi": "bên cạnh"
+            },
+            {
+              "zh": "水果店",
+              "pinyin": "shuǐguǒdiàn",
+              "from": [
+                "水果",
+                "药店"
+              ],
+              "en": "fruit shop",
+              "vi": "cửa hàng hoa quả"
+            },
+            {
+              "zh": "泳裤",
+              "pinyin": "yǒngkù",
+              "from": [
+                "游泳",
+                "裤子"
+              ],
+              "en": "swim trunks",
+              "vi": "quần bơi"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "妈妈给小明买了一条黑色的（ ），他很喜欢。",
+              "answer": "泳裤"
+            },
+            {
+              "no": 2,
+              "sentence": "我（ ）的那个男孩儿就是你男朋友吧？",
+              "answer": "身旁"
+            },
+            {
+              "no": 3,
+              "sentence": "我们问问前边那个人吧，看看去（ ）要往哪边走。",
+              "answer": "水果店"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l11_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "单人旁",
+              "name_py": "dānrénpáng",
+              "radical": "亻",
+              "examples": [
+                "他",
+                "体"
+              ]
+            },
+            {
+              "name_zh": "病字头",
+              "name_py": "bìngzìtóu",
+              "radical": "疒",
+              "examples": [
+                "病",
+                "疼"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "他",
+              "word": "他们",
+              "sentence": "他们穿着黑色的衣服。"
+            },
+            {
+              "char": "体",
+              "word": "身体",
+              "sentence": "爷爷身体很好。"
+            },
+            {
+              "char": "病",
+              "word": "生病",
+              "sentence": "你生病了，坐着吧。"
+            },
+            {
+              "char": "疼",
+              "word": "头疼",
+              "sentence": "我头疼，不能动，一动就疼。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l11_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "纟",
+              "B": "艹",
+              "C": "疒",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "tóu téng",
+                "given": "头 冬",
+                "target_char": "疼",
+                "answer": "C"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "jīng cháng",
+                "given": "巠 常",
+                "target_char": "经",
+                "answer": "A"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "yào diàn",
+                "given": "约 店",
+                "target_char": "药",
+                "answer": "B"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "李爷爷，您请（jìn）。",
+              "target_pinyin": "jìn",
+              "answer": "进"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我到家（shí），妈妈已经做好了饭菜。",
+              "target_pinyin": "shí",
+              "answer": "时"
+            },
+            {
+              "q_no": 30,
+              "sentence": "我每天都去跑步，但是跑得很（màn）。",
+              "target_pinyin": "màn",
+              "answer": "慢"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 11",
+      "pages": [
+        {
+          "page_id": "hsk2_l11_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/11-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "药店",
+              "B": "疼",
+              "C": "最",
+              "D": "进",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "我一（ ）门就看见爷爷在那儿坐着。",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "sentence": "我儿子是学校里个子（ ）高的男孩儿。",
+                "answer": "C"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：你怎么了？ 男：这几天我晚上没睡好，现在头很（ ）。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：请问，这儿有（ ）吗？ 女：有一个，从这儿往右走，十分钟就到了。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "你打电话时，我正在上课呢。",
+              "B": "没事，我慢点儿开。",
+              "C": "好的，我会跟他说的。",
+              "D": "现在没有昨天那么疼了。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你怎么没接电话？",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "prompt": "外边下着雪，你别开车了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 20,
+                "prompt": "你现在动一动手，看看还疼不疼。",
+                "answer": "D"
+              },
+              {
+                "q_no": 21,
+                "prompt": "爷爷身体不好，你记得让他吃药。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "女儿生病了，医生开了很多药。白色的药一天三次，绿色的药一天两次，红色的药一天一次。",
+              "question": "白色的药怎么吃？",
+              "options": [
+                "A 一天一次",
+                "B 一天两次",
+                "C 一天三次"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "上小学时，爷爷经常走路送我上学。上中学后，爷爷就没送过我了，学校离家远，我都是自己坐车去。",
+              "question": "上小学时，爷爷是怎么送他的？",
+              "options": [
+                "A 开车",
+                "B 坐车",
+                "C 走路"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "我经常早早地到公司。但是今天早上我头疼，路上我开得很慢，是最晚到公司的。",
+              "question": "他今天：",
+              "options": [
+                "A 头疼",
+                "B 起床晚了",
+                "C 没休息好"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1866 @@
+{
+  "lesson_id": "hsk1_l09",
+  "hsk_level": 1,
+  "lesson_no": 9,
+  "title": {
+    "zh": "我明天上午在学校学习",
+    "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí",
+    "vi": "Sáng mai tôi học ở trường",
+    "en": "I'll be studying at school tomorrow morning"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0289",
+    "HSK2_0024",
+    "HSK1_0167",
+    "SUP_0029",
+    "HSK1_0365",
+    "HSK2_0658",
+    "HSK1_0312",
+    "HSK1_0022",
+    "HSK1_0338",
+    "HSK1_0252",
+    "HSK1_0075",
+    "HSK1_0417",
+    "HSK1_0497",
+    "HSK1_0007",
+    "HSK1_0090",
+    "HSK1_0144",
+    "HSK1_0281",
+    "HSK1_0040",
+    "HSK1_0118",
+    "HSK1_0140",
+    "HSK1_0080",
+    "HSK2_0195",
+    "SUP_0030"
+  ],
+  "char_ids": [
+    "C_0139",
+    "C_0804",
+    "C_0304",
+    "C_0826",
+    "C_0014",
+    "C_0263",
+    "C_0504",
+    "C_0289",
+    "C_0005",
+    "C_0478",
+    "C_0029",
+    "C_0644",
+    "C_0292",
+    "C_0027",
+    "C_0090",
+    "C_0599",
+    "C_0268",
+    "C_0773",
+    "C_0214",
+    "C_0471",
+    "C_0177",
+    "C_0223",
+    "C_0510",
+    "C_0205",
+    "C_0591",
+    "C_0742",
+    "C_0577",
+    "C_0580"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l09_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Dùng câu tồn hiện (存现句) với “有/是” để nói ở đâu có gì.",
+              "en": "Be able to understand and use “有/是” to indicate existence."
+            },
+            {
+              "vi": "Nắm vững thứ tự khi Thời gian và Địa điểm cùng làm trạng ngữ (Thời gian TRƯỚC Địa điểm).",
+              "en": "Master the sequence of time and location expressions when they co-occur."
+            },
+            {
+              "vi": "Nắm vững tiền tố số thứ tự “第”.",
+              "en": "Master the use of “第”."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "小狗",
+                "pinyin": "xiǎo gǒu",
+                "vi": "Cún con",
+                "emoji": "🐶",
+                "image_url": null,
+                "en": "Puppy"
+              },
+              {
+                "key": "B",
+                "zh": "电视",
+                "pinyin": "diànshì",
+                "vi": "Tivi",
+                "emoji": "📺",
+                "image_url": null,
+                "en": "television; TV"
+              },
+              {
+                "key": "C",
+                "zh": "学习",
+                "pinyin": "xuéxí",
+                "vi": "Học tập",
+                "emoji": "📚✏️",
+                "image_url": null,
+                "en": "to study; to learn"
+              },
+              {
+                "key": "D",
+                "zh": "玩",
+                "pinyin": "wán",
+                "vi": "Chơi",
+                "emoji": "🎮🧸",
+                "image_url": null,
+                "en": "to play; to have fun"
+              },
+              {
+                "key": "E",
+                "zh": "椅子",
+                "pinyin": "yǐzi",
+                "vi": "Cái ghế",
+                "emoji": "🪑",
+                "image_url": null,
+                "en": "chair"
+              },
+              {
+                "key": "F",
+                "zh": "书",
+                "pinyin": "shū",
+                "vi": "Sách",
+                "emoji": "📖",
+                "image_url": null,
+                "en": "book"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l09_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在校园里，李文和白家月在聊天儿。",
+            "vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt đang trò chuyện.",
+            "en": "On campus, Li Wen and Bai Jiayue were chatting."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/9-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/9-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0289",
+            "HSK2_0024",
+            "HSK1_0167",
+            "SUP_0029",
+            "HSK1_0365"
+          ],
+          "lines": [
+            {
+              "line_id": "l09_t1_1",
+              "speaker_id": "LI_WEN",
+              "zh": "学校前边有一家电影院。",
+              "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+              "vi": "Phía trước trường có một rạp chiếu phim.",
+              "en": "There is a cinema in front of the school.",
+              "tokens": [
+                {
+                  "text": "学校",
+                  "ref_id": "HSK1_0418"
+                },
+                {
+                  "text": "前边",
+                  "ref_id": "HSK1_0289"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "家",
+                  "ref_id": "HSK1_0167"
+                },
+                {
+                  "text": "电影院",
+                  "ref_id": "HSK1_0082"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t1_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "对。我们晚上去那个电影院看电影吧。",
+              "pinyin": "Duì. Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
+              "vi": "Đúng rồi. Tối nay chúng mình đến rạp đó xem phim đi.",
+              "en": "Yes. Let's go to the cinema to watch a movie tonight.",
+              "tokens": [
+                {
+                  "text": "对",
+                  "ref_id": "HSK1_0091"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "晚上",
+                  "ref_id": "HSK1_0371"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "那个",
+                  "ref_id": "SUP_0029"
+                },
+                {
+                  "text": "电影院",
+                  "ref_id": "HSK1_0082"
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "电影",
+                  "ref_id": "HSK1_0081"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t1_3",
+              "speaker_id": "LI_WEN",
+              "zh": "好！我们七点在电影院外边见，好吗？",
+              "pinyin": "Hǎo! Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn, hǎo ma?",
+              "vi": "Được! 7 giờ gặp ở ngoài rạp nhé, được không?",
+              "en": "Great! Let's meet outside the cinema at 7:00, okay?",
+              "tokens": [
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "七",
+                  "ref_id": "HSK1_0283"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "电影院",
+                  "ref_id": "HSK1_0082"
+                },
+                {
+                  "text": "外边",
+                  "ref_id": "HSK1_0365"
+                },
+                {
+                  "text": "见",
+                  "ref_id": "HSK1_0171"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t1_4",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "好的，晚上七点见！",
+              "pinyin": "Hǎo de, wǎnshang qī diǎn jiàn!",
+              "vi": "Được rồi, hẹn 7 giờ tối nhé!",
+              "en": "Okay, see you at 7:00 in the evening!",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "晚上",
+                  "ref_id": "HSK1_0371"
+                },
+                {
+                  "text": "七",
+                  "ref_id": "HSK1_0283"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "见",
+                  "ref_id": "HSK1_0171"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 那个 → nèige",
+              "zh": "“那个”在口语中也说成“nèige”。",
+              "vi": "Trong khẩu ngữ, 那个 hay đọc là nèige; 前边 có thể cuốn lưỡi thành 前边儿.",
+              "title_en": "Xiaoyu Tip: 那个 → nèige",
+              "en": "In everyday speech, 那个 is often pronounced nèige; 前边 can take erhua as 前边儿."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "学校前边有一家电影院。",
+                "vi": "Phía trước trường có một rạp chiếu phim.",
+                "en": "There is a cinema in front of the school."
+              },
+              {
+                "zh": "我们七点在电影院外边见，好吗？",
+                "vi": "7 giờ gặp ở ngoài rạp nhé, được không?",
+                "en": "Let's meet outside the cinema at 7:00, okay?"
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g22",
+              "title_zh": "存现句（1）",
+              "title_vi": "Câu tồn hiện (1)",
+              "title_en": "Existential Sentences (1)",
+              "explanation_vi": "Địa điểm + 有/是 + Người/Vật. Khi phủ định (没有) không dùng số lượng từ trước tân ngữ: 桌子上没有小猫.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "学校前边有一家电影院。",
+                  "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+                  "vi": "Trước trường có một rạp chiếu phim.",
+                  "audio": null,
+                  "en": "There is a cinema in front of the school."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Place + 有/是 + Person/Thing. In negative sentences (没有), omit numeral-measure words: 桌子上没有小猫."
+            },
+            {
+              "grammar_id": "hsk1_g23",
+              "title_zh": "时间词语和处所词语同时作状语的顺序",
+              "title_vi": "Thứ tự Thời gian + Địa điểm",
+              "title_en": "Sequence of Time and Location Expressions",
+              "explanation_vi": "Khi cả Thời gian và Địa điểm cùng đứng trước động từ: Thời gian đặt TRƯỚC Địa điểm (我们七点在电影院外边见).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "陈天中明天中午在学校吃午饭。",
+                  "pinyin": "Chén Tiānzhōng míngtiān zhōngwǔ zài xuéxiào chī wǔfàn.",
+                  "vi": "Trưa mai Trần Thiên Trung ăn trưa ở trường.",
+                  "audio": null,
+                  "en": "Chen Tianzhong will eat lunch at school tomorrow noon."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "When both time and location precede a verb, Time comes BEFORE Location: 我们七点在电影院外边见."
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在教室里，下课后，白家月和陈天中在对话。",
+            "vi": "Trong lớp học sau giờ tan lớp, Bạch Gia Nguyệt và Trần Thiên Trung nói chuyện.",
+            "en": "After class, Bai Jiayue and Chen Tianzhong were talking in the classroom."
+          },
+          "pre_listening": [
+            {
+              "id": "l09_pl2_1",
+              "question_zh": "椅子上有（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "一本书"
+                },
+                {
+                  "key": "B",
+                  "zh": "一只猫"
+                },
+                {
+                  "key": "C",
+                  "zh": "一个手机"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": "l09_pl2_2",
+              "question_zh": "这是陈天中的（ ）中文书。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "第一本"
+                },
+                {
+                  "key": "B",
+                  "zh": "第二本"
+                },
+                {
+                  "key": "C",
+                  "zh": "第三本"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/9-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/9-4.mp3",
+          "new_vocab_ids": [
+            "HSK2_0658",
+            "HSK1_0312",
+            "HSK1_0022",
+            "HSK1_0338",
+            "HSK1_0252",
+            "HSK1_0075",
+            "HSK1_0417"
+          ],
+          "lines": [
+            {
+              "line_id": "l09_t2_1",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "椅子上有一本中文书，那是谁的书？",
+              "pinyin": "Yǐzi shang yǒu yì běn Zhōngwén shū, nà shì shéi de shū?",
+              "vi": "Trên ghế có một quyển sách tiếng Trung, sách của ai thế?",
+              "en": "There is a Chinese book on the chair. Whose book is that?",
+              "tokens": [
+                {
+                  "text": "椅子",
+                  "ref_id": "HSK2_0658"
+                },
+                {
+                  "text": "上",
+                  "ref_id": "HSK1_0312"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "本",
+                  "ref_id": "HSK1_0022"
+                },
+                {
+                  "text": "中文",
+                  "ref_id": "HSK1_0476"
+                },
+                {
+                  "text": "书",
+                  "ref_id": "HSK1_0338"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "那",
+                  "ref_id": "HSK1_0252"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "谁",
+                  "ref_id": "HSK1_0322"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "书",
+                  "ref_id": "HSK1_0338"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t2_2",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "是我的书，谢谢。这是我的第二本中文书。",
+              "pinyin": "Shì wǒ de shū, xièxie. Zhè shì wǒ de dì-èr běn Zhōngwén shū.",
+              "vi": "Sách của tớ đấy, cảm ơn. Đây là quyển sách tiếng Trung thứ hai của tớ.",
+              "en": "It's my book. Thank you. This is my second Chinese book.",
+              "tokens": [
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "书",
+                  "ref_id": "HSK1_0338"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "谢谢",
+                  "ref_id": "HSK1_0407"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "第",
+                  "ref_id": "HSK1_0075"
+                },
+                {
+                  "text": "二",
+                  "ref_id": "HSK1_0097"
+                },
+                {
+                  "text": "本",
+                  "ref_id": "HSK1_0022"
+                },
+                {
+                  "text": "中文",
+                  "ref_id": "HSK1_0476"
+                },
+                {
+                  "text": "书",
+                  "ref_id": "HSK1_0338"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t2_3",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "不客气。你明天上午在哪儿？",
+              "pinyin": "Bú kèqi. Nǐ míngtiān shàngwǔ zài nǎr?",
+              "vi": "Không có gì. Sáng mai cậu ở đâu?",
+              "en": "You're welcome. Where will you be tomorrow morning?",
+              "tokens": [
+                {
+                  "text": "不客气",
+                  "ref_id": "HSK1_0032"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "明天",
+                  "ref_id": "HSK1_0246"
+                },
+                {
+                  "text": "上午",
+                  "ref_id": "HSK1_0319"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "哪儿",
+                  "ref_id": "HSK1_0250"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t2_4",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "我明天上午在学校学习。",
+              "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.",
+              "vi": "Sáng mai tớ học ở trường.",
+              "en": "I'll be studying at school tomorrow morning.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "明天",
+                  "ref_id": "HSK1_0246"
+                },
+                {
+                  "text": "上午",
+                  "ref_id": "HSK1_0319"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "学校",
+                  "ref_id": "HSK1_0418"
+                },
+                {
+                  "text": "学习",
+                  "ref_id": "HSK1_0417"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "这是我的第二本中文书。",
+                "vi": "Đây là quyển sách tiếng Trung thứ hai của tớ.",
+                "en": "This is my second Chinese book."
+              },
+              {
+                "zh": "我明天上午在学校学习。",
+                "vi": "Sáng mai tớ học ở trường.",
+                "en": "I'll study at school tomorrow morning."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g24",
+              "title_zh": "表示序数的“第”",
+              "title_vi": "Số thứ tự với “第”",
+              "title_en": "“第” Indicating Ordinal Numbers",
+              "explanation_vi": "第 + Số từ (+ Lượng từ + Danh từ): 第一, 第二, 第一个学生, 第一本书.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "第一个学生 / 第一本书",
+                  "pinyin": "dì-yī gè xuéshēng / dì-yī běn shū",
+                  "vi": "học sinh thứ nhất / quyển sách thứ nhất",
+                  "audio": null,
+                  "en": "the first student / the first book"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "第 + Number (+ Measure Word + Noun) forms ordinals: 第一, 第二, 第一个学生."
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在办公室里，休息时，王一雪和杨同乐谈论周末生活。",
+            "vi": "Ở văn phòng lúc nghỉ giải lao, Vương Nhất Tuyết và Dương Đồng Lạc nói về cuối tuần.",
+            "en": "In the office, Wang Yixue and Yang Tongle were talking about their weekend lives during a break."
+          },
+          "pre_listening": [
+            {
+              "id": "l09_pl3_1",
+              "question_zh": "杨同乐唱歌（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "不太好"
+                },
+                {
+                  "key": "B",
+                  "zh": "不好听"
+                },
+                {
+                  "key": "C",
+                  "zh": "很好听"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l09_pl3_2",
+              "question_zh": "王一雪家有一只（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "小猫"
+                },
+                {
+                  "key": "B",
+                  "zh": "小狗"
+                },
+                {
+                  "key": "C",
+                  "zh": "大狗"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/9-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/9-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0497",
+            "HSK1_0007",
+            "HSK1_0090",
+            "HSK1_0144",
+            "HSK1_0281",
+            "HSK1_0040",
+            "HSK1_0118",
+            "HSK1_0140",
+            "HSK1_0080",
+            "HSK2_0195",
+            "SUP_0030"
+          ],
+          "lines": [
+            {
+              "line_id": "l09_t3_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "明天星期六，你做什么？",
+              "pinyin": "Míngtiān Xīngqīliù, nǐ zuò shénme?",
+              "vi": "Ngày mai thứ Bảy, anh làm gì?",
+              "en": "Tomorrow is Saturday. What are you going to do?",
+              "tokens": [
+                {
+                  "text": "明天",
+                  "ref_id": "HSK1_0246"
+                },
+                {
+                  "text": "星期六",
+                  "ref_id": "SUP_0033"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "做",
+                  "ref_id": "HSK1_0497"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t3_2",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我白天在家里读书，晚上和朋友们去外边唱歌。",
+              "pinyin": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+              "vi": "Ban ngày tôi đọc sách ở nhà, buổi tối ra ngoài đi hát với bạn bè.",
+              "en": "I will read at home during the day and go out to sing with my friends in the evening.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "白天",
+                  "ref_id": "HSK1_0007"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "家里",
+                  "ref_id": "HSK1_0168"
+                },
+                {
+                  "text": "读书",
+                  "ref_id": "HSK1_0090"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "晚上",
+                  "ref_id": "HSK1_0371"
+                },
+                {
+                  "text": "和",
+                  "ref_id": "HSK1_0144"
+                },
+                {
+                  "text": "朋友们",
+                  "ref_id": "SUP_0031"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "外边",
+                  "ref_id": "HSK1_0365"
+                },
+                {
+                  "text": "唱歌",
+                  "ref_id": "HSK1_0041"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t3_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "你唱歌很好听。",
+              "pinyin": "Nǐ chàng gē hěn hǎotīng.",
+              "vi": "Anh hát hay lắm đấy.",
+              "en": "You sing very well.",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "唱歌",
+                  "ref_id": "HSK1_0041"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "好听",
+                  "ref_id": "HSK1_0140"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t3_4",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "谢谢！您星期六做什么？",
+              "pinyin": "Xièxie! Nín Xīngqīliù zuò shénme?",
+              "vi": "Cảm ơn! Thứ Bảy chị làm gì?",
+              "en": "Thank you! What will you do on Saturday?",
+              "tokens": [
+                {
+                  "text": "谢谢",
+                  "ref_id": "HSK1_0407"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "星期六",
+                  "ref_id": "SUP_0033"
+                },
+                {
+                  "text": "做",
+                  "ref_id": "HSK1_0497"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t3_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我在家里做饭、看电视，和孩子们、小狗玩。",
+              "pinyin": "Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
+              "vi": "Chị nấu cơm, xem tivi ở nhà, rồi chơi với các con và cún con.",
+              "en": "I will cook, watch TV, and play with my children and my little dog at home.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "家里",
+                  "ref_id": "HSK1_0168"
+                },
+                {
+                  "text": "做饭",
+                  "ref_id": "HSK2_0771"
+                },
+                {
+                  "text": "、",
+                  "ref_id": null
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "电视",
+                  "ref_id": "HSK1_0080"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "和",
+                  "ref_id": "HSK1_0144"
+                },
+                {
+                  "text": "孩子们",
+                  "ref_id": "SUP_0032"
+                },
+                {
+                  "text": "、",
+                  "ref_id": null
+                },
+                {
+                  "text": "小",
+                  "ref_id": "HSK1_0398"
+                },
+                {
+                  "text": "狗",
+                  "ref_id": "HSK2_0195"
+                },
+                {
+                  "text": "玩",
+                  "ref_id": "SUP_0030"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l09_t3_6",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我也有一只小狗。",
+              "pinyin": "Wǒ yě yǒu yì zhī xiǎo gǒu.",
+              "vi": "Tôi cũng có một chú cún con.",
+              "en": "I also have a little dog.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "只",
+                  "ref_id": "SUP_0026"
+                },
+                {
+                  "text": "小",
+                  "ref_id": "HSK1_0398"
+                },
+                {
+                  "text": "狗",
+                  "ref_id": "HSK2_0195"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 玩 → 玩儿",
+              "zh": "在口语中常儿化，说“玩儿”。",
+              "vi": "Trong khẩu ngữ miền Bắc thường cuốn lưỡi thành 玩儿 (wánr).",
+              "title_en": "Xiaoyu Tip: 玩 → 玩儿",
+              "en": "Northern spoken Chinese commonly adds erhua: 玩儿 (wánr)."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我白天在家里读书，晚上和朋友们去外边唱歌。",
+                "vi": "Ban ngày tôi đọc sách ở nhà, buổi tối ra ngoài đi hát với bạn bè.",
+                "en": "I will read at home during the day and go out to sing with my friends in the evening."
+              },
+              {
+                "zh": "你唱歌很好听。",
+                "vi": "Anh hát hay lắm đấy.",
+                "en": "You sing very well."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l09_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "是"
+              },
+              {
+                "key": "B",
+                "zh": "好听"
+              },
+              {
+                "key": "C",
+                "zh": "在学校"
+              },
+              {
+                "key": "D",
+                "zh": "今天上午"
+              },
+              {
+                "key": "E",
+                "zh": "椅子"
+              }
+            ],
+            "items": [
+              {
+                "id": "l09_c1",
+                "prompt_zh": "____上有一只小猫，房间外____一只小狗。",
+                "answer": [
+                  "E",
+                  "A"
+                ]
+              },
+              {
+                "id": "l09_c2",
+                "prompt_zh": "她____在家里学习。",
+                "answer": "D"
+              },
+              {
+                "id": "l09_c3",
+                "prompt_zh": "王一雪：你唱歌很____。 杨同乐：谢谢！",
+                "answer": "B"
+              },
+              {
+                "id": "l09_c4",
+                "prompt_zh": "陈天中：你下午去哪儿？ 安妮：我下午还____上课。",
+                "answer": "C"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l09_dp1",
+              "image_url": null,
+              "fallback_en": "Books on a desk: There are books on the desk.",
+              "template_zh": "桌子上____。",
+              "sample_answer_zh": "桌子上有一本书。"
+            },
+            {
+              "id": "l09_dp2",
+              "image_url": null,
+              "fallback_en": "Two puppies: The first puppy is mine, the second puppy is hers.",
+              "template_zh": "____一只小狗是我的，____二只小狗是她的。",
+              "sample_answer_zh": "第一只小狗是我的，第二只小狗是她的。"
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "学校前边有一家电影院。",
+              "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+              "vi": "Trước trường có một rạp chiếu phim.",
+              "en": "There is a cinema in front of the school."
+            },
+            {
+              "zh": "我明天上午在学校学习。",
+              "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.",
+              "vi": "Sáng mai tôi học ở trường.",
+              "en": "I'll study at school tomorrow morning."
+            },
+            {
+              "zh": "这是我的第二本中文书。",
+              "pinyin": "Zhè shì wǒ de dì-èr běn Zhōngwén shū.",
+              "vi": "Đây là quyển sách tiếng Trung thứ hai của tôi.",
+              "en": "This is my second Chinese book."
+            },
+            {
+              "zh": "我白天在家里读书，晚上去唱歌。",
+              "pinyin": "Wǒ báitiān zài jiā li dúshū, wǎnshang qù chàng gē.",
+              "vi": "Ban ngày tôi đọc sách ở nhà, buổi tối đi hát.",
+              "en": "I study at home during the day and go singing in the evening."
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p2_summary",
+          "type": "guide_bonus",
+          "label_vi": "Tổng kết Bài 7–9",
+          "learning_summary": {
+            "range": "Lessons 7–9",
+            "checklist_vi": [
+              "Giờ phút & buổi: 上午十点, 晚上六点半",
+              "Phương vị từ & Giới từ 在: 在桌子上, 我在学校学习。",
+              "Trợ từ 吧 (1), 呢 (2) & Động từ năng nguyện 能",
+              "Câu tồn hiện (1): 桌子上有/是一本书。",
+              "Thứ tự Thời gian + Địa điểm: 我们上午十点在书店见吧。",
+              "Số thứ tự 第: 第一, 第一个学生"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l09_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Đánh dấu & Phân biệt thanh điệu",
+          "audio": "audio/hsk1/wb/9-1.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0478",
+                "C_0029",
+                "C_0223",
+                "C_0577"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l09_p4_workbook_strokes",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bút họa & Quy tắc bút thuận (II)",
+          "strokes": [
+            {
+              "name_zh": "撇",
+              "pinyin": "piě",
+              "vi": "Nét phẩy (丿)",
+              "en": "Left-falling (丿)"
+            },
+            {
+              "name_zh": "捺",
+              "pinyin": "nà",
+              "vi": "Nét mác (㇏)",
+              "en": "Right-falling (㇏)"
+            },
+            {
+              "name_zh": "点",
+              "pinyin": "diǎn",
+              "vi": "Nét chấm (丶)",
+              "en": "Dot (丶)"
+            },
+            {
+              "name_zh": "提",
+              "pinyin": "tí",
+              "vi": "Nét hất (㇀)",
+              "en": "Rising (㇀)"
+            }
+          ],
+          "stroke_order_rules": [
+            {
+              "rule_zh": "先撇后捺",
+              "rule_vi": "Phẩy trước mác sau",
+              "example_char": "人",
+              "rule_en": "Left-falling before right-falling"
+            },
+            {
+              "rule_zh": "从上到下",
+              "rule_vi": "Từ trên xuống dưới",
+              "example_char": "文",
+              "rule_en": "Top to bottom"
+            }
+          ],
+          "copy_words": [
+            "那个",
+            "今天",
+            "认识",
+            "打电话"
+          ]
+        },
+        {
+          "page_id": "l09_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0002",
+            "R_0009",
+            "R_0003",
+            "R_0219",
+            "R_0149",
+            "R_0064",
+            "R_0217",
+            "R_0075",
+            "R_0001",
+            "R_0005"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0002",
+              "char_ids": [
+                "C_0014"
+              ]
+            },
+            {
+              "component_id": "R_0009",
+              "char_ids": [
+                "C_0014",
+                "C_0050",
+                "C_0750"
+              ]
+            },
+            {
+              "component_id": "R_0003",
+              "char_ids": [
+                "C_0050"
+              ]
+            },
+            {
+              "component_id": "R_0219",
+              "char_ids": [
+                "C_0050"
+              ]
+            },
+            {
+              "component_id": "R_0149",
+              "char_ids": [
+                "C_0750"
+              ]
+            },
+            {
+              "component_id": "R_0064",
+              "char_ids": [
+                "C_0403"
+              ]
+            },
+            {
+              "component_id": "R_0217",
+              "char_ids": [
+                "C_0403"
+              ]
+            },
+            {
+              "component_id": "R_0075",
+              "char_ids": [
+                "C_0478"
+              ]
+            },
+            {
+              "component_id": "R_0001",
+              "char_ids": [
+                "C_0478"
+              ]
+            },
+            {
+              "component_id": "R_0005",
+              "char_ids": [
+                "C_0029"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0014",
+            "C_0050",
+            "C_0750",
+            "C_0403",
+            "C_0478",
+            "C_0029"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0014",
+              "vocab_ids": [
+                "SUP_0029"
+              ]
+            },
+            {
+              "char_id": "C_0050",
+              "vocab_ids": [
+                "HSK1_0178",
+                "HSK1_0179",
+                "HSK2_0293"
+              ]
+            },
+            {
+              "char_id": "C_0750",
+              "vocab_ids": [
+                "HSK1_0303",
+                "HSK1_0304",
+                "HSK2_0464"
+              ]
+            },
+            {
+              "char_id": "C_0403",
+              "vocab_ids": [
+                "HSK1_0056",
+                "HSK1_0057",
+                "HSK1_0059"
+              ]
+            },
+            {
+              "char_id": "C_0478",
+              "vocab_ids": [
+                "HSK1_0022"
+              ]
+            },
+            {
+              "char_id": "C_0029",
+              "vocab_ids": [
+                "HSK1_0338",
+                "HSK1_0090"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0289",
+            "HSK1_0365",
+            "HSK1_0417",
+            "HSK1_0090",
+            "HSK1_0080"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Sáng mai tôi học ở trường.",
+              "en": "I'll study at school tomorrow morning.",
+              "answer_zh": "我明天上午在学校学习。"
+            },
+            {
+              "vi": "Trên ghế có một quyển sách tiếng Trung.",
+              "en": "There is a Chinese book on the chair.",
+              "answer_zh": "椅子上有一本中文书。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l09_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/9-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "⚽"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "📺"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🎬"
+                    }
+                  ]
+                },
+                {
+                  "q": 2,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "📚"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "☎️"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "📖"
+                    }
+                  ]
+                },
+                {
+                  "q": 3,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "📖"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "📞"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🎤"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "书"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "我的"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "他的电脑"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "星期天"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "孩子们"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "去外边唱歌"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "上午8:00"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "上午10:00"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "晚上8:00"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "菜店"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "书店"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "超市"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "妹妹和小狗今天在家里玩。"
+                },
+                {
+                  "q": 12,
+                  "zh": "房间外有一只小猫。"
+                },
+                {
+                  "q": 13,
+                  "zh": "这是我的第三个电脑。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "在家里。"
+                },
+                {
+                  "key": "B",
+                  "zh": "我女朋友。"
+                },
+                {
+                  "key": "C",
+                  "zh": "一只小猫。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "桌子上有什么？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "你今天下午在哪儿？",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "你和谁在超市呢？",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "2:00"
+                },
+                {
+                  "key": "B",
+                  "zh": "上课"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "我上午在学校（ ），我们下午去看电影吧。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：我们下午几点在学校见？ 女：下午（ ）吧。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc hiểu.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我有一只小狗，很漂亮，它是我的好朋友。",
+                  "question_zh": "说话人有几只小狗？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "一"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "四"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "十一"
+                    }
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "星期天中午妈妈在做饭，我和妹妹在房间里玩。",
+                  "question_zh": "说话人和妹妹在哪儿？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "外边"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "房间里"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "超市里"
+                    }
+                  ],
+                  "answer": "B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l09_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "我明天上午在学校学习。",
+              "tokens": [
+                "我",
+                "明天",
+                "上午",
+                "在",
+                "学校",
+                "学习",
+                "。"
+              ]
+            },
+            {
+              "zh": "学校前边有一家电影院。",
+              "tokens": [
+                "学校",
+                "前边",
+                "有",
+                "一",
+                "家",
+                "电影院",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

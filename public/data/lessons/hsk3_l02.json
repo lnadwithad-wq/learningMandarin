@@ -1,0 +1,1023 @@
+{
+  "lesson_id": "hsk3_l02",
+  "hsk_level": 3,
+  "lesson_no": 2,
+  "title": {
+    "zh": "你们想吃什么就点什么",
+    "pinyin": "Nǐmen xiǎng chī shénme jiù diǎn shénme",
+    "vi": "Các bạn muốn ăn gì thì cứ gọi món đó",
+    "en": "You can order whatever you feel like"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l02_v01",
+      "zh": "菜单",
+      "pinyin": "càidān",
+      "pos": "n.",
+      "en": "menu",
+      "vi": "thực đơn"
+    },
+    {
+      "id": "hsk3_l02_v02",
+      "zh": "又",
+      "pinyin": "yòu",
+      "pos": "adv.",
+      "en": "and; both...and...",
+      "vi": "vừa... vừa..."
+    },
+    {
+      "id": "hsk3_l02_v03",
+      "zh": "饿",
+      "pinyin": "è",
+      "pos": "adj.",
+      "en": "hungry",
+      "vi": "đói"
+    },
+    {
+      "id": "hsk3_l02_v04",
+      "zh": "渴",
+      "pinyin": "kě",
+      "pos": "adj.",
+      "en": "thirsty",
+      "vi": "khát"
+    },
+    {
+      "id": "hsk3_l02_v05",
+      "zh": "客气",
+      "pinyin": "kèqi",
+      "pos": "v./adj.",
+      "en": "be polite; polite",
+      "vi": "khách sáo"
+    },
+    {
+      "id": "hsk3_l02_v06",
+      "zh": "饮料",
+      "pinyin": "yǐnliào",
+      "pos": "n.",
+      "en": "drink; beverage",
+      "vi": "đồ uống"
+    },
+    {
+      "id": "hsk3_l02_v07",
+      "zh": "好久",
+      "pinyin": "hǎojiǔ",
+      "pos": "adj.",
+      "en": "for a long time",
+      "vi": "rất lâu"
+    },
+    {
+      "id": "hsk3_l02_v08",
+      "zh": "服务",
+      "pinyin": "fúwù",
+      "pos": "v.",
+      "en": "serve",
+      "vi": "phục vụ"
+    },
+    {
+      "id": "hsk3_l02_v09",
+      "zh": "员",
+      "pinyin": "yuán",
+      "pos": "suf.",
+      "en": "person engaged in a field",
+      "vi": "viên (nhân viên)"
+    },
+    {
+      "id": "hsk3_l02_v10",
+      "zh": "双",
+      "pinyin": "shuāng",
+      "pos": "m.",
+      "en": "pair",
+      "vi": "đôi"
+    },
+    {
+      "id": "hsk3_l02_v11",
+      "zh": "筷子",
+      "pinyin": "kuàizi",
+      "pos": "n.",
+      "en": "chopsticks",
+      "vi": "đũa"
+    },
+    {
+      "id": "hsk3_l02_v12",
+      "zh": "勺子",
+      "pinyin": "sháozi",
+      "pos": "n.",
+      "en": "spoon",
+      "vi": "thìa; muỗng"
+    },
+    {
+      "id": "hsk3_l02_v13",
+      "zh": "碗",
+      "pinyin": "wǎn",
+      "pos": "n.",
+      "en": "bowl",
+      "vi": "bát; chén"
+    },
+    {
+      "id": "hsk3_l02_v14",
+      "zh": "马上",
+      "pinyin": "mǎshàng",
+      "pos": "adv.",
+      "en": "immediately; right away",
+      "vi": "lập tức; ngay"
+    },
+    {
+      "id": "hsk3_l02_v15",
+      "zh": "热情",
+      "pinyin": "rèqíng",
+      "pos": "adj.",
+      "en": "warm; enthusiastic",
+      "vi": "nhiệt tình"
+    },
+    {
+      "id": "hsk3_l02_v16",
+      "zh": "尝",
+      "pinyin": "cháng",
+      "pos": "v.",
+      "en": "taste",
+      "vi": "nếm thử"
+    },
+    {
+      "id": "hsk3_l02_v17",
+      "zh": "记",
+      "pinyin": "jì",
+      "pos": "v.",
+      "en": "remember; record",
+      "vi": "ghi nhớ"
+    },
+    {
+      "id": "hsk3_l02_v18",
+      "zh": "用",
+      "pinyin": "yòng",
+      "pos": "v.",
+      "en": "eat; drink; use",
+      "vi": "dùng"
+    },
+    {
+      "id": "hsk3_l02_v19",
+      "zh": "鸡",
+      "pinyin": "jī",
+      "pos": "n.",
+      "en": "chicken",
+      "vi": "gà"
+    },
+    {
+      "id": "hsk3_l02_v20",
+      "zh": "张",
+      "pinyin": "zhāng",
+      "pos": "m.",
+      "en": "measure word for flat objects",
+      "vi": "tờ; tấm"
+    },
+    {
+      "id": "hsk3_l02_v21",
+      "zh": "不用",
+      "pinyin": "búyòng",
+      "pos": "adv.",
+      "en": "need not",
+      "vi": "không cần"
+    },
+    {
+      "id": "hsk3_l02_v22",
+      "zh": "选",
+      "pinyin": "xuǎn",
+      "pos": "v.",
+      "en": "choose",
+      "vi": "chọn"
+    },
+    {
+      "id": "hsk3_l02_v23",
+      "zh": "外卖",
+      "pinyin": "wàimài",
+      "pos": "n./v.",
+      "en": "takeout; delivery",
+      "vi": "đồ ăn giao tận nơi"
+    },
+    {
+      "id": "hsk3_l02_v24",
+      "zh": "方便",
+      "pinyin": "fāngbiàn",
+      "pos": "adj.",
+      "en": "convenient",
+      "vi": "tiện lợi"
+    },
+    {
+      "id": "hsk3_l02_v25",
+      "zh": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": "n.",
+      "en": "cake",
+      "vi": "bánh kem"
+    },
+    {
+      "id": "hsk3_l02_v26",
+      "zh": "只",
+      "pinyin": "zhǐ",
+      "pos": "adv.",
+      "en": "only",
+      "vi": "chỉ"
+    },
+    {
+      "id": "hsk3_l02_v27",
+      "zh": "方便面",
+      "pinyin": "fāngbiànmiàn",
+      "pos": "n.",
+      "en": "instant noodles",
+      "vi": "mì ăn liền"
+    },
+    {
+      "id": "hsk3_l02_v28",
+      "zh": "简单",
+      "pinyin": "jiǎndān",
+      "pos": "adj.",
+      "en": "simple",
+      "vi": "đơn giản"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l02_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论餐厅的菜品、服务和个人的饮食习惯。",
+              "en": "Be able to understand and talk about restaurant dishes, services, and eating habits.",
+              "vi": "Nghe hiểu và trò chuyện được về món ăn nhà hàng, dịch vụ và thói quen ăn uống."
+            },
+            {
+              "zh": "能听懂并使用疑问代词指代任何一个对象。",
+              "en": "Be able to use interrogative pronouns for general reference.",
+              "vi": "Sử dụng được đại từ nghi vấn mang nghĩa phiếm chỉ toàn bộ."
+            },
+            {
+              "zh": "了解中国人就餐时使用的餐具。",
+              "en": "Understand the tableware used by Chinese people when dining.",
+              "vi": "Tìm hiểu bộ đồ ăn người Trung Quốc thường dùng trong bữa cơm."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "菜单",
+                "pinyin": "càidān"
+              },
+              {
+                "label": "B",
+                "zh": "饮料",
+                "pinyin": "yǐnliào"
+              },
+              {
+                "label": "C",
+                "zh": "绿茶",
+                "pinyin": "lǜchá"
+              },
+              {
+                "label": "D",
+                "zh": "蛋糕",
+                "pinyin": "dàngāo"
+              },
+              {
+                "label": "E",
+                "zh": "鸡肉",
+                "pinyin": "jīròu"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l02_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Gọi món ở nhà hàng",
+          "scene": {
+            "zh": "在饭馆，王一雪、刘明、白家月和李文在点菜。",
+            "en": "At the restaurant, Wang Yixue, Liu Ming, Bai Jiayue, and Li Wen were deciding what to order.",
+            "vi": "Tại nhà hàng, Vương Nhất Tuyết, Lưu Minh, Bạch Gia Nguyệt và Lý Văn đang chọn món."
+          },
+          "audio_dialogue": "audio/hsk3/tb/2-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/2-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l02_v01",
+            "hsk3_l02_v02",
+            "hsk3_l02_v03",
+            "hsk3_l02_v04",
+            "hsk3_l02_v05",
+            "hsk3_l02_v06",
+            "hsk3_l02_v07"
+          ],
+          "pre_listening": [
+            {
+              "q": "他们在做什么？",
+              "options": [
+                "A 买东西",
+                "B 在家吃饭",
+                "C 在饭馆吃饭"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月想吃什么中国菜？",
+              "options": [
+                "A 饺子",
+                "B 包子",
+                "C 面条儿"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "家月、李文，你们看看菜单，想吃点儿什么？",
+              "en": "Jiayue, Li Wen, take a look at the menu. What do you feel like eating?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "谢谢一雪姐，我都可以，你们点吧。",
+              "en": "Thank you, Yixue. I'm good with anything—why don't you go ahead and order?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "飞了这么远，现在还真是又饿又渴。",
+              "en": "After such a long flight, I'm really hungry and thirsty."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那多点点儿，别客气。你们喝什么饮料？",
+              "en": "Then let's order plenty—don't be shy. What would you like to drink?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好久没喝中国茶，也好久没吃饺子了。我想喝绿茶、吃饺子，可以吗？",
+              "en": "It's been ages since I've had Chinese tea or jiaozi. I'd like some green tea and jiaozi, if that's okay."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "没问题。你们看看还想吃什么。",
+              "en": "No problem. Have another look and see if there's anything else you'd like."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "并列复句“又……又……” · Coordinate Complex Sentence 又……又……",
+              "explanation": "又 + Adj1 + 又 + Adj2 indicates two simultaneous characteristics.",
+              "examples": [
+                "我现在还真是又饿又渴。",
+                "那个女孩儿又高又漂亮。",
+                "这个饭馆的菜又便宜又好吃。"
+              ],
+              "title_zh": "并列复句“又……又……”",
+              "title_vi": "Câu phức song song “又……又……”",
+              "explanation_vi": "Cấu trúc 又 + Tính từ 1 + 又 + Tính từ 2 biểu thị hai đặc điểm hoặc trạng thái cùng tồn tại song song (“vừa… vừa…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l02_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Dùng bữa ở nhà hàng",
+          "scene": {
+            "zh": "在饭馆，王一雪、刘明、白家月和李文一起吃饭。",
+            "en": "At the restaurant, Wang Yixue, Liu Ming, Bai Jiayue, and Li Wen were having a meal together.",
+            "vi": "Tại nhà hàng, Vương Nhất Tuyết, Lưu Minh, Bạch Gia Nguyệt và Lý Văn đang dùng bữa cùng nhau."
+          },
+          "audio_dialogue": "audio/hsk3/tb/2-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/2-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l02_v08",
+            "hsk3_l02_v09",
+            "hsk3_l02_v10",
+            "hsk3_l02_v11",
+            "hsk3_l02_v12",
+            "hsk3_l02_v13",
+            "hsk3_l02_v14",
+            "hsk3_l02_v15",
+            "hsk3_l02_v16",
+            "hsk3_l02_v17",
+            "hsk3_l02_v18"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪让服务员拿什么？",
+              "options": [
+                "A 筷子和碗",
+                "B 勺子和筷子",
+                "C 勺子、筷子和碗"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "这家饭馆的服务怎么样？",
+              "options": [
+                "A 很慢",
+                "B 很热情",
+                "C 不太好"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "服务员，再给我们拿一双筷子、一个勺子和一个碗。",
+              "en": "Waitress, could you please bring another pair of chopsticks, a spoon, and a bowl?"
+            },
+            {
+              "speaker": "服务员",
+              "zh": "好的，请等一下，我马上去拿。",
+              "en": "Certainly. Please wait a moment—I'll bring them right away."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "这家饭馆的服务很热情，菜也都做得很好吃。你们尝尝，看喜不喜欢这些菜。",
+              "en": "The service here is always warm and welcoming, and all the dishes are delicious. Give it a try and let me know what you think!"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "哪个菜都好吃。您点的这些菜真不错。",
+              "en": "Every dish is delicious. The dishes you ordered are really great."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "这里的饭菜又便宜又好吃，我们经常来，服务员都记住我们爱吃的菜了。",
+              "en": "The food here is both affordable and tasty. We come here so often that the staff already know our favorite dishes."
+            },
+            {
+              "speaker": "服务员",
+              "zh": "王姐，您经常来吃饭，今天送您一些水果，请慢用。",
+              "en": "Ms. Wang, since you're such a regular customer, we'd like to offer you some complimentary fruit today. Please enjoy!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "疑问代词的非疑问用法(2) · Non-Interrogative Use of Interrogative Pronouns (2)",
+              "explanation": "哪/哪儿/什么/谁/怎么 + 都 expresses general reference ('every / any').",
+              "examples": [
+                "哪个菜都好吃。",
+                "这次旅游，我去哪儿都可以。",
+                "我下午有时间，你想什么时候来都没问题。"
+              ],
+              "title_zh": "疑问代词的非疑问用法(2)",
+              "title_vi": "Cách dùng phi nghi vấn của đại từ nghi vấn (2)",
+              "explanation_vi": "Dùng 哪/哪儿/什么/谁/怎么 + 都 để diễn đạt ý bao quát toàn bộ (“bất kỳ đâu / cái gì cũng / ai cũng”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l02_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Đặt đồ ăn mang về",
+          "scene": {
+            "zh": "在饭馆，王一雪、刘明、白家月和李文继续边吃边聊。",
+            "en": "At the restaurant, Wang Yixue, Liu Ming, Bai Jiayue, and Li Wen carried on chatting over their meal.",
+            "vi": "Tại nhà hàng, cả bốn người vừa ăn vừa tiếp tục trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/2-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/2-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l02_v19",
+            "hsk3_l02_v20",
+            "hsk3_l02_v21",
+            "hsk3_l02_v22",
+            "hsk3_l02_v23",
+            "hsk3_l02_v24"
+          ],
+          "pre_listening": [
+            {
+              "q": "在这家饭馆，白家月喜欢吃什么？",
+              "options": [
+                "A 包子",
+                "B 鸡肉饭",
+                "C 面条儿"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪为什么说“不用拿菜单”？",
+              "options": [
+                "A 她有菜单",
+                "B 她不想再来",
+                "C 手机上可以看菜单"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "这个鸡肉饭太好吃了，我要再来吃一次。",
+              "en": "This chicken rice is so delicious! I'll definitely come back for it again."
+            },
+            {
+              "speaker": "李文",
+              "zh": "你可以拿走这张菜单，看看下次还吃点儿什么。",
+              "en": "You can take this menu with you and check what else you might want to order next time."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "不用拿菜单，在手机上就能看到，也可以选好了让他们给你送。",
+              "en": "No need to take the menu. You can check it on your phone and even place an order for delivery."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "他们家还能送外卖？",
+              "en": "They do delivery here?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "对，现在很多饭馆都能送外卖，想吃什么就点什么。",
+              "en": "Yes! Many restaurants offer delivery these days. You can order whatever you feel like."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "那真是太方便了！",
+              "en": "That's really convenient!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "疑问代词的非疑问用法(3) · Non-Interrogative Use of Interrogative Pronouns (3)",
+              "explanation": "Two identical interrogative pronouns echo each other with 就 ('whatever..., whichever...').",
+              "examples": [
+                "你们想吃什么就点什么。",
+                "你觉得哪个好看就买哪个。",
+                "你想去哪儿，我们就去哪儿。"
+              ],
+              "title_zh": "疑问代词的非疑问用法(3)",
+              "title_vi": "Cách dùng phi nghi vấn của đại từ nghi vấn (3)",
+              "explanation_vi": "Hai đại từ nghi vấn giống nhau hô ứng trước và sau 就 (“cái gì… thì cái đó… / ai… thì người đó…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l02_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Lý Văn",
+          "scene": {
+            "zh": "在李文家，李文在写日记。",
+            "en": "At home, Li Wen was writing in his diary.",
+            "vi": "Ở nhà, Lý Văn đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/2-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/2-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l02_v25",
+            "hsk3_l02_v26",
+            "hsk3_l02_v27",
+            "hsk3_l02_v28"
+          ],
+          "pre_listening": [
+            {
+              "q": "快要考试的时候，李文怎么吃饭？",
+              "options": [
+                "A 吃方便面",
+                "B 出去吃饭",
+                "C 回妈妈家吃"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "回到中国了，李文为什么很高兴？",
+              "options": [
+                "A 妈妈每天做很多菜",
+                "B 可以经常去外面吃饭",
+                "C 每天能吃到妈妈做的饭"
+              ],
+              "answer": "C"
+            }
+          ],
+          "paragraph": {
+            "zh": "这些年在国外，我很少自己做饭。早饭我吃一个面包，有时候吃一块蛋糕，再喝一杯咖啡。午饭和晚饭也都在外面吃。快要考试的时候又忙又累，没时间出去吃饭，家里又什么吃的都没有，我可能好几天只吃方便面。现在回到中国了，每天能吃到妈妈做的饭，我真是太高兴了！有时候妈妈只做几个简单的菜，我也非常爱吃，因为什么都没有妈妈做的饭好吃。",
+            "en": "Over the years I spent abroad, I rarely cooked for myself. For breakfast, I would usually have a piece of bread, sometimes a slice of cake, and a cup of coffee. I ate both lunch and dinner out. During exam periods, when I was busy and exhausted, with no time to eat out and nothing at home, I could go for days surviving only on instant noodles. Now that I'm back in China, being able to enjoy my mom's cooking every day makes me incredibly happy! Even when she prepares just a few simple dishes, I love them all the same, because nothing in the world tastes better than a meal made by Mom."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l02_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "尝",
+              "B": "只",
+              "C": "菜单",
+              "D": "记",
+              "E": "用"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我觉得___筷子吃饭更方便。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "你___住那个饭馆的名字了吗？",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "她现在很饿，早上___吃了一块蛋糕。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "___上有好几个新菜，你看看我们吃哪个？",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "我妈妈会做中国菜，下次你们来我家___一下她做的菜。",
+                "answer": "A"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "饿",
+              "B": "不用",
+              "C": "简单",
+              "D": "马上",
+              "E": "好久"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：我还不太会用筷子，你们有勺子吗？ B：有，你等一下，我___给你拿。",
+                "answer": "D"
+              },
+              {
+                "no": 7,
+                "sentence": "A：我找服务员要一下菜单，咱们点菜。 B：在手机上就可以点菜，___要菜单。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：我太___了，不想做饭了，我们叫个外卖，怎么样？ B：没问题，你想吃什么，我们就点什么。",
+                "answer": "A"
+              },
+              {
+                "no": 9,
+                "sentence": "A：你想去哪个饭馆吃饭？ B：我___没吃饺子了，去楼下的饺子馆吧。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：你下班回家自己做饭吗？ B：不做饭，我就吃碗方便面。方便面是最___的晚饭。",
+                "answer": "C"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l02_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "筷子",
+            "title_en": "Chopsticks",
+            "video_id": "2-1",
+            "title_vi": "Đôi đũa Trung Hoa",
+            "note_en": "Used for over 3,000 years, chopsticks carry rich etiquette — for instance, never stick them upright into a bowl of rice."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l02_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "食物和饮品 (Food and Drink)",
+              "words": [
+                "鸡肉",
+                "包子",
+                "饺子",
+                "面条儿",
+                "糖",
+                "方便面",
+                "冰激凌",
+                "蛋糕",
+                "饮料",
+                "咖啡",
+                "奶茶",
+                "绿茶",
+                "红茶",
+                "酒",
+                "红酒"
+              ]
+            },
+            {
+              "theme": "餐厅和用餐 (Restaurants and Dining)",
+              "words": [
+                "菜单",
+                "点",
+                "服务员",
+                "尝",
+                "渴",
+                "饿",
+                "外卖",
+                "碗",
+                "瓶",
+                "筷子",
+                "勺子",
+                "杯子",
+                "瓶子"
+              ]
+            }
+          ],
+          "collocations": [
+            "包饺子",
+            "喝饮料",
+            "又渴又饿",
+            "点外卖",
+            "看菜单",
+            "点菜",
+            "一碗方便面",
+            "一块蛋糕",
+            "一个碗",
+            "一双筷子",
+            "两个勺子",
+            "一瓶酒"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "中午我吃了一（ ）面条儿。",
+              "answer": "碗"
+            },
+            {
+              "no": 2,
+              "sentence": "这个蛋糕太好吃了，你要不要（ ）一下？",
+              "answer": "尝"
+            },
+            {
+              "no": 3,
+              "sentence": "她不太会用（ ），吃饭时喜欢用勺子。",
+              "answer": "筷子"
+            },
+            {
+              "no": 4,
+              "sentence": "我点了两杯茶，你看看孩子们喝什么（ ）。",
+              "answer": "饮料"
+            },
+            {
+              "no": 5,
+              "sentence": "服务员说在手机上可以看（ ），也可以点菜。",
+              "answer": "菜单"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l02_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "喝",
+              "渴"
+            ],
+            "examples": [
+              {
+                "char": "喝",
+                "words": [
+                  "喝茶",
+                  "喝水"
+                ],
+                "sentence": "你喝茶还是喝咖啡？"
+              },
+              {
+                "char": "渴",
+                "words": [
+                  "很渴",
+                  "口渴"
+                ],
+                "sentence": "我很渴，想喝水。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "便",
+            "readings": [
+              {
+                "word": "便宜",
+                "pinyin": "piányi",
+                "sentence": "这里的饭菜又好吃又便宜。"
+              },
+              {
+                "word": "方便",
+                "pinyin": "fāngbiàn",
+                "sentence": "怎么去方便，咱们就怎么去。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l02_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "我太（kě）了，请给我一杯水。",
+              "target_pinyin": "kě",
+              "answer": "渴"
+            },
+            {
+              "q_no": 26,
+              "sentence": "你想喝什么（yǐn）料？",
+              "target_pinyin": "yǐn",
+              "answer": "饮"
+            },
+            {
+              "q_no": 27,
+              "sentence": "这是我们的菜（dān），请您看看。",
+              "target_pinyin": "dān",
+              "answer": "单"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "马上",
+              "sample": "菜马上就做好了。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "热情",
+              "sample": "这家饭馆的服务员很热情。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "选",
+              "sample": "我不知道选哪个菜好。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 2",
+      "pages": [
+        {
+          "page_id": "hsk3_l02_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/2-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "别着急，现在是午饭时间，所以有点儿慢。",
+              "B": "没有，但是每个菜都有一张照片，您可以看照片点菜。",
+              "C": "没问题，我什么都会做。",
+              "D": "我妈妈做的鸡肉面，谁吃了都说好吃。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "我家只有筷子，用筷子吃吧。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "我们用什么吃蛋糕？",
+                "answer": "F"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你吃过的最好吃的菜是什么？",
+                "answer": "D"
+              },
+              {
+                "q_no": 13,
+                "prompt": "外卖怎么还没送到？",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "你可以教我做中国菜吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "prompt": "服务员，请问有英文菜单吗？",
+                "answer": "B"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "好久",
+              "B": "尝",
+              "C": "记",
+              "D": "马上",
+              "E": "鞋",
+              "F": "简单"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "蛋糕已经卖完了，您可以（ ）一下我们的面包。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "今天的服务员很热情，但是我没（ ）住她的名字。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "用筷子吃面条儿很（ ），我来教你吧。",
+                "answer": "F"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：我们（ ）没一起吃饭了，明天你有时间吗？ B：好啊，明天中午怎么样？",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：你饿不饿？我（ ）去给你做晚饭。 B：不用做，我吃完晚饭了。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "学校门口新开了一家饭馆，同学们说那里的菜又好吃又便宜，我明天中午想去尝一尝。",
+              "question": "他想什么时候去那家饭馆？",
+              "options": [
+                "A 马上",
+                "B 今天",
+                "C 明天中午"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "我爱吃中国菜，但是我不会用筷子。李老师让我下课后去他家吃饭，他要教我用筷子，我太高兴了。",
+              "question": "他高兴是因为：",
+              "options": [
+                "A 学做中国菜",
+                "B 去饭馆吃饭",
+                "C 老师教他用筷子"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "今天天气非常热，我和小王又渴又累，看到一家冰激凌店就走进去了。服务员介绍了几个卖得很好的冰激凌，我买了水果冰激凌，但是小王不知道选什么。服务员对他说：“您尝一尝绿茶冰激凌，谁吃了都说好吃。”",
+              "question": "小王：",
+              "options": [
+                "A 想吃水果",
+                "B 不知道选什么",
+                "C 想吃绿茶冰激凌"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "服务员为什么让小王尝尝绿茶冰激凌？",
+              "options": [
+                "A 只有这个",
+                "B 很多人都说好吃",
+                "C 小王不爱吃水果"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

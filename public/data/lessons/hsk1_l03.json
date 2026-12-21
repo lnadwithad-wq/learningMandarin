@@ -1,0 +1,1314 @@
+{
+  "lesson_id": "hsk1_l03",
+  "hsk_level": 1,
+  "lesson_no": 3,
+  "title": {
+    "zh": "我是中国人",
+    "pinyin": "Wǒ shì Zhōngguó rén",
+    "vi": "Tôi là người Trung Quốc",
+    "en": "I'm Chinese"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0302",
+    "HSK1_0067",
+    "HSK1_0474",
+    "SUP_0011",
+    "HSK1_0476",
+    "HSK1_0461",
+    "HSK1_0322",
+    "HSK1_0276",
+    "HSK1_0248",
+    "HSK1_0127",
+    "HSK1_0353",
+    "SUP_0012",
+    "HSK2_0573",
+    "HSK1_0176",
+    "HSK1_0123",
+    "HSK1_0131",
+    "HSK1_0228",
+    "HSK1_0225",
+    "HSK1_0091",
+    "HSK1_0355",
+    "HSK1_0378",
+    "HSK1_0397"
+  ],
+  "char_ids": [
+    "C_0046",
+    "C_0601",
+    "C_0015",
+    "C_0242",
+    "C_0535",
+    "C_0441",
+    "C_0811",
+    "C_0775",
+    "C_0275",
+    "C_0471",
+    "C_0177",
+    "C_0221",
+    "C_0277",
+    "C_0228",
+    "C_0283",
+    "C_0323",
+    "C_0077",
+    "C_0810",
+    "C_0372",
+    "C_0202",
+    "C_0308",
+    "C_0269",
+    "C_0058",
+    "C_0389"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l03_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và dùng câu chữ “是” để biểu thị sự tương đương hoặc phân loại.",
+              "en": "Be able to understand and use the “是” sentence to express equivalence or categorization."
+            },
+            {
+              "vi": "Nắm vững cách dùng trợ từ kết cấu “的”.",
+              "en": "Master the use of the structural particle “的”."
+            },
+            {
+              "vi": "Nắm vững cách đặt câu hỏi có/không với trợ từ “吗”.",
+              "en": "Master the use of the yes-no question with “吗”."
+            }
+          ],
+          "warm_up": null
+        },
+        {
+          "page_id": "l03_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在校园里，李文和白家月第一次相遇，两人继续聊天儿。",
+            "vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt lần đầu gặp nhau và tiếp tục trò chuyện.",
+            "en": "On campus, Li Wen and Bai Jiayue met for the first time and continued chatting."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/3-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/3-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0302",
+            "HSK1_0067",
+            "HSK1_0474",
+            "SUP_0011",
+            "HSK1_0476"
+          ],
+          "lines": [
+            {
+              "line_id": "l03_t1_1",
+              "speaker_id": "LI_WEN",
+              "zh": "我是中国人。",
+              "pinyin": "Wǒ shì Zhōngguó rén.",
+              "vi": "Tôi là người Trung Quốc.",
+              "en": "I'm Chinese.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "中国",
+                  "ref_id": "HSK1_0474"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t1_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我是法国人。我的中文老师也是中国人。",
+              "pinyin": "Wǒ shì Fǎguó rén. Wǒ de Zhōngwén lǎoshī yě shì Zhōngguó rén.",
+              "vi": "Tôi là người Pháp. Giáo viên tiếng Trung của tôi cũng là người Trung Quốc.",
+              "en": "I'm French. My Chinese language teacher is also Chinese.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "法国",
+                  "ref_id": "SUP_0011"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "中文",
+                  "ref_id": "HSK1_0476"
+                },
+                {
+                  "text": "老师",
+                  "ref_id": "HSK1_0207"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "中国",
+                  "ref_id": "HSK1_0474"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我是中国人。",
+                "vi": "Tôi là người Trung Quốc.",
+                "en": "I am Chinese."
+              },
+              {
+                "zh": "我是法国人。",
+                "vi": "Tôi là người Pháp.",
+                "en": "I'm French."
+              },
+              {
+                "zh": "我的中文老师也是中国人。",
+                "vi": "Giáo viên tiếng Trung của tôi cũng là người Trung Quốc.",
+                "en": "My Chinese teacher is also Chinese."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g02",
+              "title_zh": "“是”字句",
+              "title_vi": "Câu chữ “是”",
+              "title_en": "“是” Sentence",
+              "explanation_vi": "Dùng để biểu thị người hoặc sự vật là gì / thuộc loại nào. Dạng phủ định là “不是”.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我是法国人。",
+                  "pinyin": "Wǒ shì Fǎguó rén.",
+                  "vi": "Tôi là người Pháp.",
+                  "audio": null,
+                  "en": "I'm French."
+                },
+                {
+                  "zh": "她是中文老师。",
+                  "pinyin": "Tā shì Zhōngwén lǎoshī.",
+                  "vi": "Cô ấy là giáo viên tiếng Trung.",
+                  "audio": null,
+                  "en": "She is a Chinese teacher."
+                },
+                {
+                  "zh": "我老师不是法国人。",
+                  "pinyin": "Wǒ lǎoshī bú shì Fǎguó rén.",
+                  "vi": "Giáo viên của tôi không phải người Pháp.",
+                  "audio": null,
+                  "en": "My teacher is not French."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Used to state what someone or something is. The negative form is “不是”."
+            },
+            {
+              "grammar_id": "hsk1_g03",
+              "title_zh": "结构助词“的”",
+              "title_vi": "Trợ từ kết cấu “的”",
+              "title_en": "Structural Particle “的”",
+              "explanation_vi": "Đặt giữa định ngữ và trung tâm ngữ để biểu thị quan hệ sở hữu (của). Khi trước “的” là đại từ nhân xưng và sau là danh từ chỉ người thân hoặc quan hệ gần gũi (như 老师, 同学, 妈妈), có thể lược bỏ “的”.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "白家月的中文老师",
+                  "pinyin": "Bái Jiāyuè de Zhōngwén lǎoshī",
+                  "vi": "Giáo viên tiếng Trung của Bạch Gia Nguyệt",
+                  "audio": null,
+                  "en": "Bai Jiayue's Chinese teacher"
+                },
+                {
+                  "zh": "你的名字",
+                  "pinyin": "nǐ de míngzi",
+                  "vi": "tên của bạn",
+                  "audio": null,
+                  "en": "your name"
+                },
+                {
+                  "zh": "我老师 / 你同学 / 我妈妈",
+                  "pinyin": "wǒ lǎoshī / nǐ tóngxué / wǒ māma",
+                  "vi": "thầy/cô tôi / bạn học của bạn / mẹ tôi",
+                  "audio": null,
+                  "en": "my teacher / your classmate / my mom"
+                }
+              ],
+              "mini_practice": [
+                {
+                  "prompt_zh": "A: 这是我（ ）。 B: 老师，您好！",
+                  "answer": "老师"
+                },
+                {
+                  "prompt_zh": "李文：请问，你（ ）叫什么名字？ 白家月：我（ ）叫王一飞。",
+                  "answer": "老师"
+                }
+              ],
+              "explanation_en": "Placed between a modifier and head noun to show possession (“of”). Often omitted after personal pronouns before close relationships (老师, 同学, 妈妈)."
+            }
+          ]
+        },
+        {
+          "page_id": "l03_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在教室里，下课后，安妮在看陈天中手机里的照片。",
+            "vi": "Trong lớp học sau giờ tan lớp, Annie đang xem ảnh trong điện thoại của Trần Thiên Trung.",
+            "en": "After class, Annie was looking at the photos on Chen Tianzhong's cell phone in the classroom."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/3-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/3-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0461",
+            "HSK1_0322",
+            "HSK1_0276",
+            "HSK1_0248",
+            "HSK1_0127",
+            "HSK1_0353",
+            "SUP_0012"
+          ],
+          "lines": [
+            {
+              "line_id": "l03_t2_1",
+              "speaker_id": "ANNI",
+              "zh": "这是谁？",
+              "pinyin": "Zhè shì shéi?",
+              "vi": "Đây là ai vậy?",
+              "en": "Who is this?",
+              "tokens": [
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "谁",
+                  "ref_id": "HSK1_0322"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t2_2",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "这是我女朋友。",
+              "pinyin": "Zhè shì wǒ nǚpéngyou.",
+              "vi": "Đây là bạn gái tôi.",
+              "en": "This is my girlfriend.",
+              "tokens": [
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "女朋友",
+                  "ref_id": "HSK1_0276"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t2_3",
+              "speaker_id": "ANNI",
+              "zh": "你女朋友是哪国人？",
+              "pinyin": "Nǐ nǚpéngyou shì nǎ guó rén?",
+              "vi": "Bạn gái bạn là người nước nào?",
+              "en": "What nationality is your girlfriend?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "女朋友",
+                  "ref_id": "HSK1_0276"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "哪",
+                  "ref_id": "HSK1_0248"
+                },
+                {
+                  "text": "国",
+                  "ref_id": "HSK1_0127"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t2_4",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "她也是泰国人。",
+              "pinyin": "Tā yě shì Tàiguó rén.",
+              "vi": "Cô ấy cũng là người Thái Lan.",
+              "en": "She is also Thai.",
+              "tokens": [
+                {
+                  "text": "她",
+                  "ref_id": "HSK1_0353"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "泰国",
+                  "ref_id": "SUP_0012"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · Cách đọc 谁",
+              "zh": "“谁”也可以读成“shuí”。",
+              "vi": "Chữ “谁” có hai cách đọc là shéi (phổ biến trong khẩu ngữ) và shuí.",
+              "title_en": "Xiaoyu Tip: Pronouncing 谁",
+              "en": "“谁” has two readings: shéi (most common in speech) and shuí."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "这是谁？",
+                "vi": "Đây là ai vậy?",
+                "en": "Who is this?"
+              },
+              {
+                "zh": "这是我女朋友。",
+                "vi": "Đây là bạn gái tôi.",
+                "en": "This is my girlfriend."
+              },
+              {
+                "zh": "你女朋友是哪国人？",
+                "vi": "Bạn gái bạn là người nước nào?",
+                "en": "What nationality is your girlfriend?"
+              },
+              {
+                "zh": "她也是泰国人。",
+                "vi": "Cô ấy cũng là người Thái Lan.",
+                "en": "She is also Thai."
+              }
+            ]
+          },
+          "grammar_points": []
+        },
+        {
+          "page_id": "l03_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在家里，王一雪给王一飞打视频电话。",
+            "vi": "Ở nhà, Vương Nhất Tuyết gọi video cho Vương Nhất Phi.",
+            "en": "At home, Wang Yixue was making a video call to Wang Yifei."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/3-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/3-6.mp3",
+          "new_vocab_ids": [
+            "HSK2_0573",
+            "HSK1_0176",
+            "HSK1_0123",
+            "HSK1_0131",
+            "HSK1_0228",
+            "HSK1_0225",
+            "HSK1_0091",
+            "HSK1_0355",
+            "HSK1_0378",
+            "HSK1_0397"
+          ],
+          "lines": [
+            {
+              "line_id": "l03_t3_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "喂，一飞！",
+              "pinyin": "Wèi, Yīfēi!",
+              "vi": "Alo, Nhất Phi à!",
+              "en": "Hi, Yifei!",
+              "tokens": [
+                {
+                  "text": "喂",
+                  "ref_id": "HSK2_0573"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "一飞",
+                  "ref_id": "SUP_0013"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t3_2",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "姐姐！",
+              "pinyin": "Jiějie!",
+              "vi": "Chị ơi!",
+              "en": "Sister!",
+              "tokens": [
+                {
+                  "text": "姐姐",
+                  "ref_id": "HSK1_0176"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t3_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "你工作还忙吗？",
+              "pinyin": "Nǐ gōngzuò hái máng ma?",
+              "vi": "Công việc của em vẫn bận chứ?",
+              "en": "Are you still busy with work?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "工作",
+                  "ref_id": "HSK1_0123"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t3_4",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "对，还很忙。你也很忙吗？",
+              "pinyin": "Duì, hái hěn máng. Nǐ yě hěn máng ma?",
+              "vi": "Vâng, vẫn rất bận. Chị cũng rất bận à?",
+              "en": "Yes, I'm still very busy. Are you busy too?",
+              "tokens": [
+                {
+                  "text": "对",
+                  "ref_id": "HSK1_0091"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t3_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我不太忙。我们很想你。",
+              "pinyin": "Wǒ bú tài máng. Wǒmen hěn xiǎng nǐ.",
+              "vi": "Chị không bận lắm. Cả nhà rất nhớ em.",
+              "en": "I'm not too busy. We miss you a lot.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "太",
+                  "ref_id": "HSK1_0355"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l03_t3_6",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "我也想你们。",
+              "pinyin": "Wǒ yě xiǎng nǐmen.",
+              "vi": "Em cũng nhớ mọi người.",
+              "en": "I miss you all too.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "你们",
+                  "ref_id": "HSK1_0269"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "你工作还忙吗？",
+                "vi": "Công việc của em vẫn bận chứ?",
+                "en": "Are you still busy with work?"
+              },
+              {
+                "zh": "我不太忙。我们很想你。",
+                "vi": "Chị không bận lắm. Cả nhà rất nhớ em.",
+                "en": "I'm not too busy. We miss you a lot."
+              },
+              {
+                "zh": "我也想你们。",
+                "vi": "Em cũng nhớ mọi người.",
+                "en": "I miss you all too."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g04",
+              "title_zh": "用“吗”的是非问句",
+              "title_vi": "Câu hỏi Có/Không với “吗”",
+              "title_en": "Yes-No Question with “吗”",
+              "explanation_vi": "“吗” là trợ từ ngữ khí đặt ở cuối câu trần thuật để biến thành câu hỏi Có/Không. Cấu trúc: ……吗？",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "你也很忙吗？",
+                  "pinyin": "Nǐ yě hěn máng ma?",
+                  "vi": "Bạn cũng rất bận à?",
+                  "audio": null,
+                  "en": "Are you also very busy?"
+                },
+                {
+                  "zh": "你是他的中文老师吗？",
+                  "pinyin": "Nǐ shì tā de Zhōngwén lǎoshī ma?",
+                  "vi": "Bạn là giáo viên tiếng Trung của anh ấy phải không?",
+                  "audio": null,
+                  "en": "Are you his Chinese teacher?"
+                },
+                {
+                  "zh": "你有姐姐吗？",
+                  "pinyin": "Nǐ yǒu jiějie ma?",
+                  "vi": "Bạn có chị gái không?",
+                  "audio": null,
+                  "en": "Do you have an older sister?"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Added at the end of a declarative statement to form a Yes/No question: ……吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l03_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "哪"
+              },
+              {
+                "key": "B",
+                "zh": "吗"
+              },
+              {
+                "key": "C",
+                "zh": "谁"
+              },
+              {
+                "key": "D",
+                "zh": "中国人"
+              },
+              {
+                "key": "E",
+                "zh": "想"
+              }
+            ],
+            "items": [
+              {
+                "id": "l03_c1",
+                "prompt_zh": "你工作忙____？",
+                "answer": "B"
+              },
+              {
+                "id": "l03_c2",
+                "prompt_zh": "我很____你们。",
+                "answer": "E"
+              },
+              {
+                "id": "l03_c3",
+                "prompt_zh": "白家月：你是____国人？ 李文：我是____。",
+                "answer": [
+                  "A",
+                  "D"
+                ]
+              },
+              {
+                "id": "l03_c4",
+                "prompt_zh": "白家月：她是____？ 安妮：她是陈天中的女朋友。",
+                "answer": "C"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l03_dp1",
+              "image_url": null,
+              "fallback_en": "Describe Chen Tianzhong: His name is Chen Tianzhong, he is Thai, and his girlfriend is also Thai.",
+              "template_zh": "他____陈天中，是泰国人，他____也____泰国人。",
+              "sample_answer_zh": "他叫陈天中，是泰国人，他女朋友也是泰国人。"
+            },
+            {
+              "id": "l03_dp2",
+              "image_url": null,
+              "fallback_en": "Describe Wang Yifei working at her desk: Wang Yifei is our Chinese teacher, her work is very busy.",
+              "template_zh": "王一飞是____中文老师，她____很____。",
+              "sample_answer_zh": "王一飞是我们的中文老师，她工作很忙。"
+            }
+          ]
+        },
+        {
+          "page_id": "l03_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "我是中国人。",
+              "pinyin": "Wǒ shì Zhōngguó rén.",
+              "vi": "Tôi là người Trung Quốc.",
+              "en": "I am Chinese."
+            },
+            {
+              "zh": "我的中文老师也是中国人。",
+              "pinyin": "Wǒ de Zhōngwén lǎoshī yě shì Zhōngguó rén.",
+              "vi": "Giáo viên tiếng Trung của tôi cũng là người Trung Quốc.",
+              "en": "My Chinese teacher is also Chinese."
+            },
+            {
+              "zh": "你女朋友是哪国人？",
+              "pinyin": "Nǐ nǚpéngyou shì nǎ guó rén?",
+              "vi": "Bạn gái bạn là người nước nào?",
+              "en": "What nationality is your girlfriend?"
+            },
+            {
+              "zh": "你工作还忙吗？",
+              "pinyin": "Nǐ gōngzuò hái máng ma?",
+              "vi": "Công việc của bạn vẫn bận chứ?",
+              "en": "Are you still busy with work?"
+            },
+            {
+              "zh": "我不太忙，我们很想你。",
+              "pinyin": "Wǒ bú tài máng, wǒmen hěn xiǎng nǐ.",
+              "vi": "Chị không bận lắm, cả nhà rất nhớ em.",
+              "en": "I'm not very busy, and we all miss you."
+            }
+          ]
+        },
+        {
+          "page_id": "l03_p2_tongue_summary",
+          "type": "guide_bonus",
+          "label_vi": "Vè luyện âm & Tổng kết Bài 1–3",
+          "tongue_twister": {
+            "audio": "audio/hsk1/tb/3-7.mp3",
+            "lines": [
+              {
+                "zh": "四是四，十是十。",
+                "pinyin": "Sì shì sì, shí shì shí.",
+                "vi": "Bốn là bốn, mười là mười.",
+                "en": "Four is four. Ten is ten."
+              },
+              {
+                "zh": "十四是十四，四十是四十。",
+                "pinyin": "Shísì shì shísì, sìshí shì sìshí.",
+                "vi": "Mười bốn là mười bốn, bốn mươi là bốn mươi.",
+                "en": "Fourteen is fourteen. Forty is forty."
+              }
+            ]
+          },
+          "classroom_activity_guide": {
+            "vi": "Tự giới thiệu bản thân và 2 người bạn (tên, quốc tịch, mối quan hệ): 我叫……，我是越南人。……是我同学，他是……",
+            "ai_roleplay_prompt": "Role-play as a classmate asking about the user's nationality, teacher, and whether they are busy with work/study, using HSK 1 Lessons 1–3.",
+            "en": "Introduce yourself and two friends (name, nationality, relationship): 我叫……，我是……人。……是我同学，他是……"
+          },
+          "learning_summary": {
+            "range": "Lessons 1–3",
+            "checklist_vi": [
+              "Trật tự từ cơ bản: 我叫白家月。",
+              "Chào hỏi, cảm ơn, tạm biệt, xin lỗi: 你好 / 谢谢 / 再见 / 对不起",
+              "Câu chữ “是”: 我是学生。",
+              "Trợ từ kết cấu “的”: 我的中文老师",
+              "Câu hỏi Có/Không với “吗”: 你是学生吗？"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l03_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Thanh mẫu đầu lưỡi & Quy tắc u/ui/un",
+          "audio": "audio/hsk1/wb/3-1.mp3",
+          "sections": [
+            {
+              "title": "1. Thanh mẫu zh, ch, sh, r & z, c, s",
+              "explanation_vi": "Nhóm uốn lưỡi (zh, ch, sh, r) và nhóm đầu lưỡi thẳng (z, c, s) không ghép với i [i] hay ü, mà ghép với a, e, u và các vận mẫu bắt đầu bằng u.",
+              "initials": [
+                "zh",
+                "ch",
+                "sh",
+                "r",
+                "z",
+                "c",
+                "s"
+              ],
+              "finals": [
+                "a",
+                "e",
+                "i",
+                "u",
+                "ai",
+                "ao",
+                "ou",
+                "an",
+                "en",
+                "ang",
+                "eng",
+                "ong",
+                "ua",
+                "uo",
+                "uai",
+                "uei(ui)",
+                "uan",
+                "uen(un)",
+                "uang",
+                "ueng"
+              ],
+              "title_en": "1. Initials zh, ch, sh, r & z, c, s",
+              "explanation_en": "Retroflex initials (zh, ch, sh, r) and flat-tongue initials (z, c, s) do not combine with [i] or ü; they combine with a, e, u and finals beginning with u."
+            },
+            {
+              "title": "2. Quy tắc chính tả u -> w và ui, un",
+              "explanation_vi": "(1) Vận mẫu bắt đầu bằng u khi đứng một mình đổi u thành w (wa, wo, wai, wei, wan, wen, wang, weng). (2) uei, uen khi ghép với thanh mẫu viết gọn thành ui, un (shuí, chūn, suì, cūn).",
+              "title_en": "2. Spelling Rules: u -> w and ui, un",
+              "explanation_en": "(1) Finals beginning with u change u to w when standing alone (wa, wo, wai, wei, wan, wen, wang, weng). (2) uei and uen shorten to ui and un after initials (shuí, chūn, suì, cūn)."
+            }
+          ]
+        },
+        {
+          "page_id": "l03_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Nghe & Chọn hội thoại",
+          "audio": "audio/hsk1/wb/3-2.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0046",
+                "C_0015",
+                "C_0242",
+                "C_0775"
+              ]
+            },
+            {
+              "exType": "WB_DIALOGUE_MATCH",
+              "label_vi": "Chọn hội thoại phù hợp với tình huống",
+              "items": [
+                {
+                  "prompt_vi": "Hai người cùng nói mình là người Pháp",
+                  "image_url": null,
+                  "emoji": "🇫🇷💬",
+                  "answer": "A: 我是法国人。 B: 我也是法国人。",
+                  "prompt_en": "Both people say they are French"
+                },
+                {
+                  "prompt_vi": "Giới thiệu bạn gái và chào làm quen",
+                  "image_url": null,
+                  "emoji": "👫🤝",
+                  "answer": "A: 这是我女朋友。 B: 你好，很高兴认识你。",
+                  "prompt_en": "Introduce a girlfriend and say nice to meet you"
+                },
+                {
+                  "prompt_vi": "Hỏi cô Vương có phải giáo viên tiếng Trung không",
+                  "image_url": null,
+                  "emoji": "👩‍🏫❓",
+                  "answer": "A: 王老师是你的中文老师吗？ B: 是的。",
+                  "prompt_en": "Ask whether Teacher Wang is the Chinese teacher"
+                },
+                {
+                  "prompt_vi": "Gọi điện hỏi thăm công việc có bận không",
+                  "image_url": null,
+                  "emoji": "📞💼",
+                  "answer": "A: 喂，你工作忙吗？ B: 我工作不忙。",
+                  "prompt_en": "Call to ask if work is busy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l03_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0009",
+            "R_0002",
+            "R_0030",
+            "R_0031",
+            "R_0096",
+            "R_0162",
+            "R_0067",
+            "R_0038",
+            "R_0249",
+            "R_0061"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0009",
+              "char_ids": [
+                "C_0046"
+              ]
+            },
+            {
+              "component_id": "R_0002",
+              "char_ids": [
+                "C_0015"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0015"
+              ]
+            },
+            {
+              "component_id": "R_0031",
+              "char_ids": [
+                "C_0242"
+              ]
+            },
+            {
+              "component_id": "R_0096",
+              "char_ids": [
+                "C_0242"
+              ]
+            },
+            {
+              "component_id": "R_0162",
+              "char_ids": [
+                "C_0811"
+              ]
+            },
+            {
+              "component_id": "R_0067",
+              "char_ids": [
+                "C_0811"
+              ]
+            },
+            {
+              "component_id": "R_0038",
+              "char_ids": [
+                "C_0277"
+              ]
+            },
+            {
+              "component_id": "R_0249",
+              "char_ids": [
+                "C_0277"
+              ]
+            },
+            {
+              "component_id": "R_0061",
+              "char_ids": [
+                "C_0389"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l03_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0046",
+            "C_0015",
+            "C_0242",
+            "C_0811",
+            "C_0277",
+            "C_0389"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0046",
+              "vocab_ids": [
+                "HSK1_0302"
+              ]
+            },
+            {
+              "char_id": "C_0015",
+              "vocab_ids": [
+                "HSK1_0474",
+                "HSK1_0476"
+              ]
+            },
+            {
+              "char_id": "C_0242",
+              "vocab_ids": [
+                "HSK1_0474",
+                "SUP_0011",
+                "HSK1_0127",
+                "SUP_0012"
+              ]
+            },
+            {
+              "char_id": "C_0811",
+              "vocab_ids": [
+                "HSK1_0461"
+              ]
+            },
+            {
+              "char_id": "C_0277",
+              "vocab_ids": [
+                "HSK1_0353"
+              ]
+            },
+            {
+              "char_id": "C_0389",
+              "vocab_ids": [
+                "HSK1_0397"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l03_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0474",
+            "HSK1_0476",
+            "HSK1_0276",
+            "HSK1_0123",
+            "HSK1_0378"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Tôi là người Trung Quốc.",
+              "en": "I am Chinese.",
+              "answer_zh": "我是中国人。"
+            },
+            {
+              "vi": "Đây là bạn gái tôi.",
+              "en": "This is my girlfriend.",
+              "answer_zh": "这是我女朋友。"
+            },
+            {
+              "vi": "Công việc của bạn có bận không?",
+              "en": "Are you busy with work?",
+              "answer_zh": "你工作忙吗？"
+            },
+            {
+              "vi": "Chúng tôi rất nhớ bạn.",
+              "en": "We miss you very much.",
+              "answer_zh": "我们很想你。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l03_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "simulated_practice": null,
+          "listen_to_build_hanzi": [
+            {
+              "zh": "我的中文老师也是中国人。",
+              "tokens": [
+                "我",
+                "的",
+                "中文",
+                "老师",
+                "也",
+                "是",
+                "中国",
+                "人",
+                "。"
+              ]
+            },
+            {
+              "zh": "你女朋友是哪国人？",
+              "tokens": [
+                "你",
+                "女朋友",
+                "是",
+                "哪",
+                "国",
+                "人",
+                "？"
+              ]
+            },
+            {
+              "zh": "我不太忙，我们很想你。",
+              "tokens": [
+                "我",
+                "不",
+                "太",
+                "忙",
+                "，",
+                "我们",
+                "很",
+                "想",
+                "你",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

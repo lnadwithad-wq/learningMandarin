@@ -1,0 +1,1672 @@
+{
+  "lesson_id": "hsk1_l05",
+  "hsk_level": 1,
+  "lesson_no": 5,
+  "title": {
+    "zh": "今天我休息",
+    "pinyin": "Jīntiān wǒ xiūxi",
+    "vi": "Hôm nay tôi nghỉ",
+    "en": "I'm off today"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0179",
+    "HSK1_0142",
+    "HSK1_0449",
+    "HSK1_0305",
+    "HSK1_0410",
+    "HSK1_0411",
+    "HSK1_0412",
+    "HSK1_0414",
+    "HSK1_0158",
+    "HSK2_0771",
+    "HSK1_0497",
+    "HSK1_0242",
+    "HSK2_0274",
+    "HSK1_0436",
+    "HSK1_0035",
+    "HSK1_0387",
+    "HSK1_0408",
+    "HSK1_0079",
+    "HSK1_0467",
+    "HSK1_0139",
+    "HSK1_0385",
+    "HSK2_0514"
+  ],
+  "char_ids": [
+    "C_0050",
+    "C_0268",
+    "C_0193",
+    "C_0469",
+    "C_0449",
+    "C_0455",
+    "C_0475",
+    "C_0063",
+    "C_0385",
+    "C_0066",
+    "C_0090",
+    "C_0881",
+    "C_0865",
+    "C_0486",
+    "C_0883",
+    "C_0289",
+    "C_0040",
+    "C_0718",
+    "C_0006",
+    "C_0583",
+    "C_0444",
+    "C_0591",
+    "C_0697",
+    "C_0608",
+    "C_0607",
+    "C_0231",
+    "C_0509",
+    "C_0294"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l05_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu, đọc và nói ngày tháng, thứ trong tuần theo trật tự tiếng Trung (Năm → Tháng → Ngày → Thứ).",
+              "en": "Be able to understand, read and describe the dates of events or actions according to Chinese conventions."
+            },
+            {
+              "vi": "Nghe hiểu và dùng động từ năng nguyện “会” để diễn tả kỹ năng học được.",
+              "en": "Be able to understand and use the modal verb “会” to express the knowledge or ability to perform an action."
+            },
+            {
+              "vi": "Nắm vững câu vị ngữ danh từ (名词谓语句).",
+              "en": "Master the use of nominal-predicate sentences."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "2025年5月",
+                "pinyin": "èr líng èr wǔ nián wǔ yuè",
+                "vi": "Tháng 5 năm 2025",
+                "emoji": "🗓️",
+                "image_url": null,
+                "en": "May 2025"
+              },
+              {
+                "key": "B",
+                "zh": "星期一",
+                "pinyin": "Xīngqīyī",
+                "vi": "Thứ Hai",
+                "emoji": "📆",
+                "image_url": null,
+                "en": "Monday"
+              },
+              {
+                "key": "C",
+                "zh": "电脑",
+                "pinyin": "diànnǎo",
+                "vi": "Máy tính",
+                "emoji": "💻",
+                "image_url": null,
+                "en": "computer"
+              },
+              {
+                "key": "D",
+                "zh": "做饭",
+                "pinyin": "zuò fàn",
+                "vi": "Nấu cơm",
+                "emoji": "🍳👩‍🍳",
+                "image_url": null,
+                "en": "to cook; to prepare a meal"
+              },
+              {
+                "key": "E",
+                "zh": "休息",
+                "pinyin": "xiūxi",
+                "vi": "Nghỉ ngơi",
+                "emoji": "☕🛋️",
+                "image_url": null,
+                "en": "to rest; to have a break"
+              },
+              {
+                "key": "F",
+                "zh": "饺子",
+                "pinyin": "jiǎozi",
+                "vi": "Sủi cảo",
+                "emoji": "🥟",
+                "image_url": null,
+                "en": "dumplings (jiaozi)"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l05_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在聊天儿。",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện.",
+            "en": "At home, Liu Ming and Wang Yixue were chatting."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/5-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/5-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0179",
+            "HSK1_0142",
+            "HSK1_0449",
+            "HSK1_0305",
+            "HSK1_0410",
+            "HSK1_0411",
+            "HSK1_0412",
+            "HSK1_0414"
+          ],
+          "lines": [
+            {
+              "line_id": "l05_t1_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "今天几号？",
+              "pinyin": "Jīntiān jǐ hào?",
+              "vi": "Hôm nay mùng mấy?",
+              "en": "What's the date today?",
+              "tokens": [
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "几",
+                  "ref_id": "HSK1_0163"
+                },
+                {
+                  "text": "号",
+                  "ref_id": "HSK1_0142"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t1_2",
+              "speaker_id": "LIU_MING",
+              "zh": "今天9月8号。",
+              "pinyin": "Jīntiān jiǔ yuè bā hào.",
+              "vi": "Hôm nay mùng 8 tháng 9.",
+              "en": "It's September 8.",
+              "tokens": [
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "9",
+                  "ref_id": null
+                },
+                {
+                  "text": "月",
+                  "ref_id": "HSK1_0449"
+                },
+                {
+                  "text": "8",
+                  "ref_id": null
+                },
+                {
+                  "text": "号",
+                  "ref_id": "HSK1_0142"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t1_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "星期几？",
+              "pinyin": "Xīngqī jǐ?",
+              "vi": "Thứ mấy?",
+              "en": "What day is it today?",
+              "tokens": [
+                {
+                  "text": "星期",
+                  "ref_id": "HSK1_0410"
+                },
+                {
+                  "text": "几",
+                  "ref_id": "HSK1_0163"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t1_4",
+              "speaker_id": "LIU_MING",
+              "zh": "星期日。今天我休息。",
+              "pinyin": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+              "vi": "Chủ nhật. Hôm nay anh nghỉ.",
+              "en": "It's Sunday. I'm off today.",
+              "tokens": [
+                {
+                  "text": "星期日",
+                  "ref_id": "HSK1_0411"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "休息",
+                  "ref_id": "HSK1_0414"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 号/日 & 星期日/星期天",
+              "zh": "9月8号也说“9月8日”；星期日也说“星期天”。",
+              "vi": "Văn nói hay dùng 号 và 星期天; văn viết hay dùng 日 và 星期日.",
+              "title_en": "Xiaoyu Tip: 号/日 & 星期日/星期天",
+              "en": "Spoken Chinese favors 号 and 星期天; written Chinese favors 日 and 星期日."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "今天几号？",
+                "vi": "Hôm nay mùng mấy?",
+                "en": "What's the date today?"
+              },
+              {
+                "zh": "今天9月8号。",
+                "vi": "Hôm nay mùng 8 tháng 9.",
+                "en": "Today is September 8."
+              },
+              {
+                "zh": "星期日。今天我休息。",
+                "vi": "Chủ nhật. Hôm nay anh nghỉ.",
+                "en": "It's Sunday. I'm off today."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g09",
+              "title_zh": "时间的表达（1）",
+              "title_vi": "Cách nói ngày tháng & thứ (1)",
+              "title_en": "Expression of Time (1)",
+              "explanation_vi": "Thứ tự từ lớn đến nhỏ: Năm (年) → Tháng (月) → Ngày (日/号) → Thứ (星期).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "今天是2025年5月22号。",
+                  "pinyin": "Jīntiān shì èr líng èr wǔ nián wǔ yuè èrshí'èr hào.",
+                  "vi": "Hôm nay là ngày 22 tháng 5 năm 2025.",
+                  "audio": null,
+                  "en": "Today is May 22, 2025."
+                },
+                {
+                  "zh": "明天是2024年8月18号，星期天。",
+                  "pinyin": "Míngtiān shì èr líng èr sì nián bā yuè shíbā hào, Xīngqītiān.",
+                  "vi": "Ngày mai là Chủ nhật ngày 18 tháng 8 năm 2024.",
+                  "audio": null,
+                  "en": "Tomorrow is Sunday, August 18, 2024."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Dates run from largest to smallest unit: Year (年) → Month (月) → Day (日/号) → Weekday (星期)."
+            },
+            {
+              "grammar_id": "hsk1_g10",
+              "title_zh": "名词谓语句",
+              "title_vi": "Câu vị ngữ danh từ",
+              "title_en": "Nominal-Predicate Sentences",
+              "explanation_vi": "Danh từ chỉ thời gian, ngày tháng, tuổi tác có thể làm trực tiếp vị ngữ mà không cần chữ “是”.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "今天5月1号。",
+                  "pinyin": "Jīntiān wǔ yuè yī hào.",
+                  "vi": "Hôm nay mùng 1 tháng 5.",
+                  "audio": null,
+                  "en": "Today is May 1."
+                },
+                {
+                  "zh": "我妹妹12岁。",
+                  "pinyin": "Wǒ mèimei shí'èr suì.",
+                  "vi": "Em gái tôi 12 tuổi.",
+                  "audio": null,
+                  "en": "My younger sister is 12 years old."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Nouns for dates, time, and age can act directly as the predicate without “是”."
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在公司里，王一雪和杨同乐休息时聊天儿。",
+            "vi": "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện lúc nghỉ giải lao.",
+            "en": "At the company, Wang Yixue and Yang Tongle were chatting during a break."
+          },
+          "pre_listening": [
+            {
+              "id": "l05_pl2_1",
+              "question_zh": "杨同乐（ ）做饭。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "会"
+                },
+                {
+                  "key": "B",
+                  "zh": "不"
+                },
+                {
+                  "key": "C",
+                  "zh": "不会"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": "l05_pl2_2",
+              "question_zh": "杨同乐（ ）也做饭。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "星期三"
+                },
+                {
+                  "key": "B",
+                  "zh": "星期六"
+                },
+                {
+                  "key": "C",
+                  "zh": "星期日"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/5-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/5-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0158",
+            "HSK2_0771",
+            "HSK1_0497",
+            "HSK1_0242",
+            "HSK2_0274",
+            "HSK1_0436",
+            "HSK1_0035"
+          ],
+          "lines": [
+            {
+              "line_id": "l05_t2_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "你会做饭吗？",
+              "pinyin": "Nǐ huì zuò fàn ma?",
+              "vi": "Anh có biết nấu ăn không?",
+              "en": "Do you know how to cook?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "做饭",
+                  "ref_id": "HSK2_0771"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t2_2",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我会做。",
+              "pinyin": "Wǒ huì zuò.",
+              "vi": "Tôi biết nấu.",
+              "en": "Yes, I do.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "做",
+                  "ref_id": "HSK1_0497"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t2_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "你会做什么？",
+              "pinyin": "Nǐ huì zuò shénme?",
+              "vi": "Anh biết nấu món gì?",
+              "en": "What dishes can you make?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "做",
+                  "ref_id": "HSK1_0497"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t2_4",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我会做面条儿、饺子，也会做一些菜。星期天我也做饭。",
+              "pinyin": "Wǒ huì zuò miàntiáor, jiǎozi, yě huì zuò yìxiē cài. Xīngqītiān wǒ yě zuò fàn.",
+              "vi": "Tôi biết làm mì, sủi cảo, cũng biết nấu một vài món. Chủ nhật tôi cũng nấu cơm.",
+              "en": "I can make noodles, jiaozi, and some other dishes. I also cook on Sundays.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "做",
+                  "ref_id": "HSK1_0497"
+                },
+                {
+                  "text": "面条儿",
+                  "ref_id": "HSK1_0242"
+                },
+                {
+                  "text": "、",
+                  "ref_id": null
+                },
+                {
+                  "text": "饺子",
+                  "ref_id": "HSK2_0274"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "做",
+                  "ref_id": "HSK1_0497"
+                },
+                {
+                  "text": "一些",
+                  "ref_id": "HSK1_0436"
+                },
+                {
+                  "text": "菜",
+                  "ref_id": "HSK1_0035"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "星期天",
+                  "ref_id": "HSK1_0412"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "做饭",
+                  "ref_id": "HSK2_0771"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "你会做饭吗？",
+                "vi": "Anh có biết nấu ăn không?",
+                "en": "Do you know how to cook?"
+              },
+              {
+                "zh": "你会做什么？",
+                "vi": "Anh biết nấu món gì?",
+                "en": "What dishes can you make?"
+              },
+              {
+                "zh": "星期天我也做饭。",
+                "vi": "Chủ nhật tôi cũng nấu cơm.",
+                "en": "I also cook on Sundays."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g11",
+              "title_zh": "能愿动词“会”",
+              "title_vi": "Động từ năng nguyện “会”",
+              "title_en": "Modal Verb “会”",
+              "explanation_vi": "“会” đứng trước động từ để biểu thị kỹ năng có được nhờ học tập (biết làm gì). Phủ định là “不会”.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "你会做饭吗？",
+                  "pinyin": "Nǐ huì zuò fàn ma?",
+                  "vi": "Bạn biết nấu cơm không?",
+                  "audio": null,
+                  "en": "Do you know how to cook?"
+                },
+                {
+                  "zh": "我会做面条儿。",
+                  "pinyin": "Wǒ huì zuò miàntiáor.",
+                  "vi": "Tôi biết làm mì.",
+                  "audio": null,
+                  "en": "I know how to make noodles."
+                },
+                {
+                  "zh": "我不会做菜。",
+                  "pinyin": "Wǒ bú huì zuò cài.",
+                  "vi": "Tôi không biết nấu món ăn.",
+                  "audio": null,
+                  "en": "I don't know how to cook."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed before a verb to express a learned skill (“can / know how to”). Negative: “不会”."
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在公司里，王一雪和杨同乐下班时聊天儿。",
+            "vi": "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện lúc tan làm.",
+            "en": "At the company, Wang Yixue and Yang Tongle were chatting after work."
+          },
+          "pre_listening": [
+            {
+              "id": "l05_pl3_1",
+              "question_zh": "杨同乐也（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "上班"
+                },
+                {
+                  "key": "B",
+                  "zh": "下班"
+                },
+                {
+                  "key": "C",
+                  "zh": "休息"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l05_pl3_2",
+              "question_zh": "杨同乐有一个新（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "名字"
+                },
+                {
+                  "key": "B",
+                  "zh": "工作"
+                },
+                {
+                  "key": "C",
+                  "zh": "电脑"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/5-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/5-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0387",
+            "HSK1_0408",
+            "HSK1_0079",
+            "HSK1_0467",
+            "HSK1_0139",
+            "HSK1_0385",
+            "HSK2_0514"
+          ],
+          "lines": [
+            {
+              "line_id": "l05_t3_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "同乐，下班吗？",
+              "pinyin": "Tónglè, xiàbān ma?",
+              "vi": "Đồng Lạc, tan làm rồi à?",
+              "en": "Tongle, are you off work?",
+              "tokens": [
+                {
+                  "text": "同乐",
+                  "ref_id": "SUP_0018"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "下班",
+                  "ref_id": "HSK1_0387"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t3_2",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "下班。",
+              "pinyin": "Xiàbān.",
+              "vi": "Vâng, tan làm rồi.",
+              "en": "Yes, I am.",
+              "tokens": [
+                {
+                  "text": "下班",
+                  "ref_id": "HSK1_0387"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t3_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "这是你的新电脑吗？",
+              "pinyin": "Zhè shì nǐ de xīn diànnǎo ma?",
+              "vi": "Đây là máy tính mới của anh à?",
+              "en": "Is this your new computer?",
+              "tokens": [
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "新",
+                  "ref_id": "HSK1_0408"
+                },
+                {
+                  "text": "电脑",
+                  "ref_id": "HSK1_0079"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t3_4",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "是的，是我的新电脑。",
+              "pinyin": "Shì de, shì wǒ de xīn diànnǎo.",
+              "vi": "Đúng rồi, máy tính mới của tôi đấy.",
+              "en": "Yes, it's my new computer.",
+              "tokens": [
+                {
+                  "text": "是的",
+                  "ref_id": "SUP_0017"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "新",
+                  "ref_id": "HSK1_0408"
+                },
+                {
+                  "text": "电脑",
+                  "ref_id": "HSK1_0079"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t3_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "真好看！",
+              "pinyin": "Zhēn hǎokàn!",
+              "vi": "Đẹp thật đấy!",
+              "en": "It looks really nice!",
+              "tokens": [
+                {
+                  "text": "真",
+                  "ref_id": "HSK1_0467"
+                },
+                {
+                  "text": "好看",
+                  "ref_id": "HSK1_0139"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l05_t3_6",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我也很喜欢它。",
+              "pinyin": "Wǒ yě hěn xǐhuan tā.",
+              "vi": "Tôi cũng rất thích nó.",
+              "en": "I really like it too.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "喜欢",
+                  "ref_id": "HSK1_0385"
+                },
+                {
+                  "text": "它",
+                  "ref_id": "HSK2_0514"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "这是你的新电脑吗？",
+                "vi": "Đây là máy tính mới của anh à?",
+                "en": "Is this your new computer?"
+              },
+              {
+                "zh": "真好看！",
+                "vi": "Đẹp thật đấy!",
+                "en": "It looks really nice!"
+              },
+              {
+                "zh": "我也很喜欢它。",
+                "vi": "Tôi cũng rất thích nó.",
+                "en": "I really like it too."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l05_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "菜"
+              },
+              {
+                "key": "B",
+                "zh": "喜欢"
+              },
+              {
+                "key": "C",
+                "zh": "6月22号"
+              },
+              {
+                "key": "D",
+                "zh": "新"
+              },
+              {
+                "key": "E",
+                "zh": "真"
+              }
+            ],
+            "items": [
+              {
+                "id": "l05_c1",
+                "prompt_zh": "今天____。",
+                "answer": "C"
+              },
+              {
+                "id": "l05_c2",
+                "prompt_zh": "杨同乐有一个____电脑。",
+                "answer": "D"
+              },
+              {
+                "id": "l05_c3",
+                "prompt_zh": "王一雪：你会做这两个____吗？ 杨同乐：我会做。",
+                "answer": "A"
+              },
+              {
+                "id": "l05_c4",
+                "prompt_zh": "王一雪：你的电脑____好看！ 杨同乐：我也很____。",
+                "answer": [
+                  "E",
+                  "B"
+                ]
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l05_dp1",
+              "image_url": null,
+              "fallback_en": "Describe a calendar showing September 2025: Today is September 8, Monday.",
+              "template_zh": "今天____。",
+              "sample_answer_zh": "今天9月8号。"
+            },
+            {
+              "id": "l05_dp2",
+              "image_url": null,
+              "fallback_en": "Describe Yang Tongle cooking in the kitchen: Yang Tongle knows how to cook.",
+              "template_zh": "杨同乐会____。",
+              "sample_answer_zh": "杨同乐会做饭。"
+            },
+            {
+              "id": "l05_dp3",
+              "image_url": null,
+              "fallback_en": "Describe two dishes of food: I can cook two dishes.",
+              "template_zh": "我____两个菜。",
+              "sample_answer_zh": "我会做两个菜。"
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "今天几号？星期几？",
+              "pinyin": "Jīntiān jǐ hào? Xīngqī jǐ?",
+              "vi": "Hôm nay mùng mấy? Thứ mấy?",
+              "en": "What is the date today? What day of the week is it?"
+            },
+            {
+              "zh": "今天我休息。",
+              "pinyin": "Jīntiān wǒ xiūxi.",
+              "vi": "Hôm nay tôi nghỉ.",
+              "en": "I have the day off today."
+            },
+            {
+              "zh": "我会做面条儿和饺子。",
+              "pinyin": "Wǒ huì zuò miàntiáor hé jiǎozi.",
+              "vi": "Tôi biết làm mì và sủi cảo.",
+              "en": "I know how to make noodles and dumplings."
+            },
+            {
+              "zh": "这是你的新电脑吗？真好看！",
+              "pinyin": "Zhè shì nǐ de xīn diànnǎo ma? Zhēn hǎokàn!",
+              "vi": "Đây là máy tính mới của bạn à? Đẹp thật đấy!",
+              "en": "Is this your new computer? It looks really nice!"
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Góc văn hóa",
+          "bonus_content": {
+            "id": "5-1",
+            "title_zh": "中国美食——饺子",
+            "title_vi": "Ẩm thực Trung Quốc — Sủi cảo (饺子)",
+            "note_vi": "Sủi cảo là món ăn truyền thống không thể thiếu vào dịp Tết Nguyên Đán ở miền Bắc Trung Quốc, tượng trưng cho sự đoàn tụ và tài lộc.",
+            "title_en": "Chinese Cuisine — Dumplings (饺子)",
+            "note_en": "Dumplings are an essential traditional dish during Chinese New Year in northern China, symbolizing family reunion and good fortune."
+          },
+          "classroom_activity_guide": {
+            "vi": "Tự hỏi đáp về những việc bạn biết làm (你会做饭吗？你会说中文吗？) và ngày nghỉ của bạn.",
+            "ai_roleplay_prompt": "Role-play as a coworker chatting about today's date, days off, and cooking skills using HSK 1 Lessons 1–5.",
+            "en": "Ask and answer about skills you have (你会做饭吗？你会说中文吗？) and your days off."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l05_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Biến điệu của “不” và “一”",
+          "audio": "audio/hsk1/wb/5-1.mp3",
+          "sections": [
+            {
+              "title": "1. Biến điệu của “不” (bù)",
+              "explanation_vi": "Trước âm tiết thanh 4, 不 đổi thành thanh 2 (bú): 不是 (bú shì), 不会 (bú huì), 不大 (bú dà), 不对 (bú duì).",
+              "title_en": "1. Tone Sandhi of “不” (bù)",
+              "explanation_en": "Before a 4th-tone syllable, 不 changes to 2nd tone (bú): 不是 (bú shì), 不会 (bú huì), 不大 (bú dà), 不对 (bú duì)."
+            },
+            {
+              "title": "2. Biến điệu của “一” (yī)",
+              "explanation_vi": "Đứng một mình hoặc số thứ tự giữ thanh 1 (yī). Trước thanh 1/2/3 đổi thành thanh 4 (yì): 一些 (yìxiē), 一年 (yìnián), 一口 (yìkǒu). Trước thanh 4 đổi thành thanh 2 (yí): 一个 (yígè), 一日 (yírì), 一岁 (yísuì).",
+              "title_en": "2. Tone Sandhi of “一” (yī)",
+              "explanation_en": "Standalone or ordinal stays 1st tone (yī). Before tones 1/2/3 it changes to 4th tone (yì): 一些 (yìxiē), 一年 (yìnián). Before 4th tone it changes to 2nd tone (yí): 一个 (yígè), 一岁 (yísuì)."
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Luyện nghe biến điệu 不 & 一",
+          "audio": "audio/hsk1/wb/5-2.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0066",
+                "C_0090",
+                "C_0444",
+                "C_0608"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l05_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0009",
+            "R_0003",
+            "R_0219",
+            "R_0037",
+            "R_0001",
+            "R_0074",
+            "R_0072",
+            "R_0220",
+            "R_0069",
+            "R_0374"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0009",
+              "char_ids": [
+                "C_0050",
+                "C_0066"
+              ]
+            },
+            {
+              "component_id": "R_0003",
+              "char_ids": [
+                "C_0050"
+              ]
+            },
+            {
+              "component_id": "R_0219",
+              "char_ids": [
+                "C_0050"
+              ]
+            },
+            {
+              "component_id": "R_0037",
+              "char_ids": [
+                "C_0268"
+              ]
+            },
+            {
+              "component_id": "R_0001",
+              "char_ids": [
+                "C_0268"
+              ]
+            },
+            {
+              "component_id": "R_0074",
+              "char_ids": [
+                "C_0469"
+              ]
+            },
+            {
+              "component_id": "R_0072",
+              "char_ids": [
+                "C_0449"
+              ]
+            },
+            {
+              "component_id": "R_0220",
+              "char_ids": [
+                "C_0066"
+              ]
+            },
+            {
+              "component_id": "R_0069",
+              "char_ids": [
+                "C_0444"
+              ]
+            },
+            {
+              "component_id": "R_0374",
+              "char_ids": [
+                "C_0444"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0050",
+            "C_0268",
+            "C_0469",
+            "C_0449",
+            "C_0066",
+            "C_0444"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0050",
+              "vocab_ids": [
+                "HSK1_0179"
+              ]
+            },
+            {
+              "char_id": "C_0268",
+              "vocab_ids": [
+                "HSK1_0179",
+                "HSK1_0412"
+              ]
+            },
+            {
+              "char_id": "C_0469",
+              "vocab_ids": [
+                "HSK1_0449"
+              ]
+            },
+            {
+              "char_id": "C_0449",
+              "vocab_ids": [
+                "HSK1_0305",
+                "HSK1_0411"
+              ]
+            },
+            {
+              "char_id": "C_0066",
+              "vocab_ids": [
+                "HSK1_0158"
+              ]
+            },
+            {
+              "char_id": "C_0444",
+              "vocab_ids": [
+                "HSK1_0408"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0179",
+            "HSK1_0414",
+            "HSK1_0079",
+            "HSK1_0139",
+            "HSK1_0385"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Hôm nay là mùng 8 tháng 9.",
+              "en": "Today is September 8.",
+              "answer_zh": "今天9月8号。"
+            },
+            {
+              "vi": "Tôi biết nấu cơm.",
+              "en": "I know how to cook.",
+              "answer_zh": "我会做饭。"
+            },
+            {
+              "vi": "Máy tính mới của bạn đẹp thật!",
+              "en": "Your new computer looks really nice!",
+              "answer_zh": "你的新电脑真好看！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l05_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/5-3.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🏃",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "📖☕",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🍳",
+                      "image_url": null
+                    }
+                  ]
+                },
+                {
+                  "q": 2,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "👨‍⚕️",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "👩‍🏫",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "👥💼",
+                      "image_url": null
+                    }
+                  ]
+                },
+                {
+                  "q": 3,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "6月3日",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "zh": "6月12日",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "zh": "6月21日",
+                      "image_url": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn câu trả lời đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "我不会"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "我吃饺子"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "做面条儿"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "休息"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "星期四"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "五口人"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "菜"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "饺子"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "面条儿"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "4号"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "10号"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "14号"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "王老师，再见。"
+                },
+                {
+                  "q": 12,
+                  "zh": "今天我休息。"
+                },
+                {
+                  "q": 13,
+                  "zh": "我有一个儿子，他今年7岁。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu hỏi với câu trả lời.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "好的，谢谢！"
+                },
+                {
+                  "key": "B",
+                  "zh": "我不会。"
+                },
+                {
+                  "key": "C",
+                  "zh": "面条儿。"
+                },
+                {
+                  "key": "D",
+                  "zh": "5月6号。"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "你去超市买什么？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "你会做饭吗？",
+                  "answer": "B"
+                },
+                {
+                  "q": 16,
+                  "zh": "今天几号？",
+                  "answer": "D"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Chọn từ điền vào chỗ trống.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "几"
+                },
+                {
+                  "key": "B",
+                  "zh": "好看"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "今天（ ）号？",
+                  "answer": "A"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：你的新电脑真（ ）！ 女：谢谢，我也很喜欢。",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc câu và chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我非常喜欢我的中文名字。",
+                  "question_zh": "说话人喜欢什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "新电脑"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "中国菜"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "中文名字"
+                    }
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "今天8号，你几号休息？",
+                  "question_zh": "说话人想知道什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "今天几号"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "哪天休息"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "星期几上班"
+                    }
+                  ],
+                  "answer": "B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l05_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "星期日。今天我休息。",
+              "tokens": [
+                "星期日",
+                "。",
+                "今天",
+                "我",
+                "休息",
+                "。"
+              ]
+            },
+            {
+              "zh": "这是你的新电脑吗？",
+              "tokens": [
+                "这",
+                "是",
+                "你",
+                "的",
+                "新",
+                "电脑",
+                "吗",
+                "？"
+              ]
+            },
+            {
+              "zh": "我也很喜欢它。",
+              "tokens": [
+                "我",
+                "也",
+                "很",
+                "喜欢",
+                "它",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

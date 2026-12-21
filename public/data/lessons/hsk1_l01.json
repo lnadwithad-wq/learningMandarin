@@ -1,0 +1,920 @@
+{
+  "lesson_id": "hsk1_l01",
+  "hsk_level": 1,
+  "lesson_no": 1,
+  "title": {
+    "zh": "AI小语，你好！",
+    "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+    "vi": "Chào AI Tiểu Ngữ!",
+    "en": "Hello, AI Xiaoyu!"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "SUP_0001",
+    "SUP_0002",
+    "HSK2_0093",
+    "HSK1_0137",
+    "HSK1_0416",
+    "HSK1_0239",
+    "HSK1_0207",
+    "HSK1_0271",
+    "HSK1_0269",
+    "HSK1_0407",
+    "HSK1_0032",
+    "HSK1_0362",
+    "HSK1_0451"
+  ],
+  "char_ids": [
+    "C_0078",
+    "C_0278",
+    "C_0267",
+    "C_0304",
+    "C_0292",
+    "C_0588",
+    "C_0058",
+    "C_0684",
+    "C_0332",
+    "C_0386",
+    "C_0778",
+    "C_0007",
+    "C_0300",
+    "C_0523",
+    "C_0198",
+    "C_0113",
+    "C_0739"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l01_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và sử dụng các câu chào hỏi, cảm ơn, tạm biệt lịch sự.",
+              "en": "Be able to understand and use polite expressions for greetings, thanks, and farewells."
+            },
+            {
+              "vi": "Hiểu phép lịch sự giao tiếp tiếng Trung, nghe hiểu và dùng đại từ kính ngữ “您”.",
+              "en": "Understand Chinese communication etiquette, and be able to understand and use the honorific second-person pronoun “您”."
+            }
+          ],
+          "warm_up": null
+        },
+        {
+          "page_id": "l01_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "开学第一天，在办公室里，王一飞和AI助教小语打招呼。",
+            "vi": "Ngày đầu tiên khai giảng, trong văn phòng, Vương Nhất Phi chào hỏi trợ giảng AI Tiểu Ngữ.",
+            "en": "On the first day of school, in the office, Wang Yifei was greeting the AI assistant Xiaoyu."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/1-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/1-2.mp3",
+          "new_vocab_ids": [
+            "SUP_0001",
+            "SUP_0002"
+          ],
+          "lines": [
+            {
+              "line_id": "l01_t1_1",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "AI小语，你好！",
+              "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+              "vi": "Chào AI Tiểu Ngữ!",
+              "en": "Hello, AI Xiaoyu!",
+              "tokens": [
+                {
+                  "text": "AI小语",
+                  "ref_id": "SUP_0004"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t1_2",
+              "speaker_id": "AI_XIAOYU",
+              "zh": "王老师，你好！",
+              "pinyin": "Wáng lǎoshī, nǐ hǎo!",
+              "vi": "Chào cô Vương!",
+              "en": "Hello, Ms. Wang!",
+              "tokens": [
+                {
+                  "text": "王老师",
+                  "ref_id": "SUP_0002"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "AI小语，你好！",
+                "vi": "Chào AI Tiểu Ngữ!",
+                "en": "Hello, AI Xiaoyu!"
+              },
+              {
+                "zh": "王老师，你好！",
+                "vi": "Chào cô Vương!",
+                "en": "Hello, Ms. Wang!"
+              }
+            ]
+          },
+          "grammar_points": []
+        },
+        {
+          "page_id": "l01_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "开学第一天，课堂上，学生们学习打招呼用语。",
+            "vi": "Ngày đầu tiên khai giảng, trên lớp, các sinh viên học các câu chào hỏi.",
+            "en": "On the first day of school, in class, the students were learning greeting expressions."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/1-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/1-4.mp3",
+          "new_vocab_ids": [
+            "HSK2_0093",
+            "HSK1_0137",
+            "HSK1_0416",
+            "HSK1_0239",
+            "HSK1_0207",
+            "HSK1_0271",
+            "HSK1_0269"
+          ],
+          "lines": [
+            {
+              "line_id": "l01_t2_1",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "大家好！",
+              "pinyin": "Dàjiā hǎo!",
+              "vi": "Chào mọi người!",
+              "en": "Hello, everyone!",
+              "tokens": [
+                {
+                  "text": "大家",
+                  "ref_id": "HSK2_0093"
+                },
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t2_2",
+              "speaker_id": "STUDENTS",
+              "zh": "老师，您好！",
+              "pinyin": "Lǎoshī, nín hǎo!",
+              "vi": "Chào cô ạ!",
+              "en": "Hello, teacher!",
+              "tokens": [
+                {
+                  "text": "老师",
+                  "ref_id": "HSK1_0207"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t2_3",
+              "speaker_id": "AI_XIAOYU",
+              "zh": "你们好！",
+              "pinyin": "Nǐmen hǎo!",
+              "vi": "Chào các bạn!",
+              "en": "Hello, all!",
+              "tokens": [
+                {
+                  "text": "你们",
+                  "ref_id": "HSK1_0269"
+                },
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t2_4",
+              "speaker_id": "STUDENTS",
+              "zh": "你好，小语！",
+              "pinyin": "Nǐ hǎo, Xiǎoyǔ!",
+              "vi": "Chào Tiểu Ngữ!",
+              "en": "Hello, Xiaoyu!",
+              "tokens": [
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "小语",
+                  "ref_id": "SUP_0003"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · Kính ngữ 您",
+              "zh": "“您”，敬称，对年长者或尊敬的人使用。",
+              "vi": "“您” (nín) là đại từ kính ngữ, dùng để xưng hô với người lớn tuổi hoặc người mình tôn trọng.",
+              "title_en": "Xiaoyu Tip: Polite “您”",
+              "en": "“您” (nín) is the polite form of “you”, used for elders or people you respect."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "大家好！",
+                "vi": "Chào mọi người!",
+                "en": "Hello, everyone!"
+              },
+              {
+                "zh": "老师，您好！",
+                "vi": "Chào cô ạ!",
+                "en": "Hello, teacher!"
+              },
+              {
+                "zh": "你们好！",
+                "vi": "Chào các bạn!",
+                "en": "Hello, all!"
+              },
+              {
+                "zh": "你好，小语！",
+                "vi": "Chào Tiểu Ngữ!",
+                "en": "Hello, Xiaoyu!"
+              }
+            ]
+          },
+          "grammar_points": []
+        },
+        {
+          "page_id": "l01_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "开学第一天，课堂上，学生们学习致谢语、告别语。",
+            "vi": "Ngày đầu tiên khai giảng, trên lớp, các sinh viên học cách nói cảm ơn và tạm biệt.",
+            "en": "On the first day of school, in class, the students were learning expressions of gratitude and farewell."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/1-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/1-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0407",
+            "HSK1_0032",
+            "HSK1_0362",
+            "HSK1_0451"
+          ],
+          "lines": [
+            {
+              "line_id": "l01_t3_1",
+              "speaker_id": "STUDENTS",
+              "zh": "谢谢！",
+              "pinyin": "Xièxie!",
+              "vi": "Cảm ơn!",
+              "en": "Thank you!",
+              "tokens": [
+                {
+                  "text": "谢谢",
+                  "ref_id": "HSK1_0407"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t3_2",
+              "speaker_id": "AI_XIAOYU",
+              "zh": "不客气！",
+              "pinyin": "Bú kèqi!",
+              "vi": "Không có gì!",
+              "en": "You're welcome!",
+              "tokens": [
+                {
+                  "text": "不客气",
+                  "ref_id": "HSK1_0032"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t3_3",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "同学们，再见！",
+              "pinyin": "Tóngxuémen, zàijiàn!",
+              "vi": "Tạm biệt các em!",
+              "en": "Goodbye, class!",
+              "tokens": [
+                {
+                  "text": "同学们",
+                  "ref_id": "SUP_0005"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "再见",
+                  "ref_id": "HSK1_0451"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l01_t3_4",
+              "speaker_id": "STUDENTS",
+              "zh": "老师，再见！",
+              "pinyin": "Lǎoshī, zàijiàn!",
+              "vi": "Tạm biệt cô ạ!",
+              "en": "Goodbye, teacher!",
+              "tokens": [
+                {
+                  "text": "老师",
+                  "ref_id": "HSK1_0207"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "再见",
+                  "ref_id": "HSK1_0451"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "谢谢！",
+                "vi": "Cảm ơn!",
+                "en": "Thank you!"
+              },
+              {
+                "zh": "不客气！",
+                "vi": "Không có gì!",
+                "en": "You're welcome!"
+              },
+              {
+                "zh": "同学们，再见！",
+                "vi": "Tạm biệt các em!",
+                "en": "Goodbye, class!"
+              },
+              {
+                "zh": "老师，再见！",
+                "vi": "Tạm biệt cô ạ!",
+                "en": "Goodbye, teacher!"
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l01_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "大家好！",
+              "pinyin": "Dàjiā hǎo!",
+              "vi": "Chào mọi người!",
+              "en": "Hello, everyone!"
+            },
+            {
+              "zh": "老师，您好！",
+              "pinyin": "Lǎoshī, nín hǎo!",
+              "vi": "Chào cô ạ!",
+              "en": "Hello, teacher!"
+            },
+            {
+              "zh": "你们好！",
+              "pinyin": "Nǐmen hǎo!",
+              "vi": "Chào các bạn!",
+              "en": "Hello, all!"
+            },
+            {
+              "zh": "谢谢！",
+              "pinyin": "Xièxie!",
+              "vi": "Cảm ơn!",
+              "en": "Thank you!"
+            },
+            {
+              "zh": "不客气！",
+              "pinyin": "Bú kèqi!",
+              "vi": "Không có gì!",
+              "en": "You're welcome!"
+            },
+            {
+              "zh": "同学们，再见！",
+              "pinyin": "Tóngxuémen, zàijiàn!",
+              "vi": "Tạm biệt các em!",
+              "en": "Goodbye, class!"
+            }
+          ]
+        },
+        {
+          "page_id": "l01_p2_tongue_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Vè luyện âm & Mở rộng",
+          "tongue_twister": {
+            "audio": "audio/hsk1/tb/1-7.mp3",
+            "lines": [
+              {
+                "zh": "妈种麻，我放马。",
+                "pinyin": "Mā zhòng má, wǒ fàng mǎ.",
+                "vi": "Mẹ trồng gai, tôi chăn ngựa.",
+                "en": "Mom plants flax. I tend the horse."
+              },
+              {
+                "zh": "马吃麻，妈骂马。",
+                "pinyin": "Mǎ chī má, mā mà mǎ.",
+                "vi": "Ngựa ăn gai, mẹ mắng ngựa.",
+                "en": "The horse eats the flax. Mom scolds the horse."
+              }
+            ]
+          },
+          "bonus_content": {
+            "id": "1-1",
+            "title_zh": "汉语拼音",
+            "title_vi": "Bính âm tiếng Hán (Pinyin)",
+            "note_vi": "Hệ thống phiên âm Latinh giúp đọc chính xác thanh mẫu, vận mẫu và 4 thanh điệu tiếng Trung.",
+            "title_en": "Hanyu Pinyin",
+            "note_en": "The Romanized phonetic system for accurately reading Chinese initials, finals, and the four tones."
+          },
+          "classroom_activity_guide": {
+            "vi": "Tự đóng vai chào hỏi bằng tên thật của bạn: chào thầy/cô (老师，您好！), chào lớp (大家好！), cảm ơn và tạm biệt.",
+            "ai_roleplay_prompt": "Role-play as Teacher Wang Yifei on the first day of class. Greet the student in HSK 1 Chinese using only Lesson 1 vocabulary.",
+            "en": "Role-play greeting others using your real name: greet a teacher (老师，您好！), greet the class (大家好！), say thank you and goodbye."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l01_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Thanh mẫu, Vận mẫu & Thanh điệu",
+          "audio": "audio/hsk1/wb/1-1.mp3",
+          "sections": [
+            {
+              "title": "1. Âm tiết tiếng Hán (汉语音节)",
+              "explanation_vi": "Mỗi chữ Hán thường ứng với 1 âm tiết, gồm Thanh mẫu (phụ âm đầu) + Vận mẫu (vần) + Thanh điệu.",
+              "examples": [
+                {
+                  "syllable": "bā",
+                  "char": "八"
+                },
+                {
+                  "syllable": "bá",
+                  "char": "拔"
+                },
+                {
+                  "syllable": "bǎ",
+                  "char": "把"
+                },
+                {
+                  "syllable": "bà",
+                  "char": "爸"
+                }
+              ],
+              "title_en": "1. Chinese Syllables (汉语音节)",
+              "explanation_en": "Each Chinese character usually corresponds to one syllable made of an Initial + Final + Tone."
+            },
+            {
+              "title": "2. Thanh mẫu & Vận mẫu (1)",
+              "explanation_vi": "Thanh mẫu: b, p, m, f | d, t, n, l | g, k, h. Vận mẫu: a, o, e, i, u, ü, er, ai, ei, ao, ou, an, en, ang, eng, ong. Lưu ý: b, p, f không ghép với e; f, g, k, h không ghép với i; er đứng độc lập.",
+              "initials": [
+                "b",
+                "p",
+                "m",
+                "f",
+                "d",
+                "t",
+                "n",
+                "l",
+                "g",
+                "k",
+                "h"
+              ],
+              "finals": [
+                "a",
+                "o",
+                "e",
+                "i",
+                "u",
+                "ü",
+                "er",
+                "ai",
+                "ei",
+                "ao",
+                "ou",
+                "an",
+                "en",
+                "ang",
+                "eng",
+                "ong"
+              ],
+              "title_en": "2. Initials & Finals (1)",
+              "explanation_en": "Initials: b, p, m, f | d, t, n, l | g, k, h. Finals: a, o, e, i, u, ü, er, ai, ei, ao, ou, an, en, ang, eng, ong. Note: b, p, f do not combine with e; f, g, k, h do not combine with i; er stands alone."
+            },
+            {
+              "title": "3. Bốn thanh điệu (声调)",
+              "explanation_vi": "Thanh 1 (55 - ngang cao), Thanh 2 (35 - đi lên), Thanh 3 (214 - xuống rồi lên), Thanh 4 (51 - giáng mạnh).",
+              "tone_drill_syllables": [
+                "ā",
+                "á",
+                "ǎ",
+                "à",
+                "dā",
+                "dá",
+                "dǎ",
+                "dà",
+                "kē",
+                "ké",
+                "kě",
+                "kè"
+              ],
+              "title_en": "3. The Four Tones (声调)",
+              "explanation_en": "1st tone (55 — high level), 2nd tone (35 — rising), 3rd tone (214 — dipping), 4th tone (51 — sharp falling)."
+            }
+          ]
+        },
+        {
+          "page_id": "l01_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Nghe & Phân biệt thanh điệu",
+          "audio": "audio/hsk1/wb/1-2.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0278",
+                "C_0267",
+                "C_0386",
+                "C_0684"
+              ]
+            },
+            {
+              "exType": "WB_DIALOGUE_MATCH",
+              "label_vi": "Chọn hội thoại phù hợp với tình huống",
+              "items": [
+                {
+                  "prompt_vi": "Hai người gặp nhau chào hỏi",
+                  "image_url": null,
+                  "emoji": "👋😊",
+                  "answer": "A: 你好！ B: 你好！",
+                  "prompt_en": "Two people meet and greet each other"
+                },
+                {
+                  "prompt_vi": "Chào một nhóm bạn",
+                  "image_url": null,
+                  "emoji": "👥👋",
+                  "answer": "A: 你好！ B: 你们好！",
+                  "prompt_en": "Greet a group of friends"
+                },
+                {
+                  "prompt_vi": "Cảm ơn và đáp lại",
+                  "image_url": null,
+                  "emoji": "🙏😊",
+                  "answer": "A: 谢谢！ B: 不客气！",
+                  "prompt_en": "Say thank you and respond"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l01_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0009",
+            "R_0263",
+            "R_0038",
+            "R_0039",
+            "R_0037",
+            "R_0040",
+            "R_0152",
+            "R_0528",
+            "R_0100"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0009",
+              "char_ids": [
+                "C_0078"
+              ]
+            },
+            {
+              "component_id": "R_0263",
+              "char_ids": [
+                "C_0078"
+              ]
+            },
+            {
+              "component_id": "R_0038",
+              "char_ids": [
+                "C_0278"
+              ]
+            },
+            {
+              "component_id": "R_0039",
+              "char_ids": [
+                "C_0278",
+                "C_0292"
+              ]
+            },
+            {
+              "component_id": "R_0037",
+              "char_ids": [
+                "C_0267"
+              ]
+            },
+            {
+              "component_id": "R_0040",
+              "char_ids": [
+                "C_0304"
+              ]
+            },
+            {
+              "component_id": "R_0152",
+              "char_ids": [
+                "C_0304"
+              ]
+            },
+            {
+              "component_id": "R_0528",
+              "char_ids": [
+                "C_0292"
+              ]
+            },
+            {
+              "component_id": "R_0100",
+              "char_ids": [
+                "C_0588"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l01_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0078",
+            "C_0278",
+            "C_0267",
+            "C_0304",
+            "C_0292",
+            "C_0588"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0078",
+              "vocab_ids": [
+                "SUP_0001",
+                "HSK1_0269"
+              ]
+            },
+            {
+              "char_id": "C_0278",
+              "vocab_ids": [
+                "SUP_0001",
+                "HSK1_0137"
+              ]
+            },
+            {
+              "char_id": "C_0267",
+              "vocab_ids": [
+                "HSK2_0093"
+              ]
+            },
+            {
+              "char_id": "C_0304",
+              "vocab_ids": [
+                "HSK2_0093"
+              ]
+            },
+            {
+              "char_id": "C_0292",
+              "vocab_ids": [
+                "HSK1_0416",
+                "HSK1_0362"
+              ]
+            },
+            {
+              "char_id": "C_0588",
+              "vocab_ids": [
+                "HSK1_0416"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l01_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "SUP_0001",
+            "HSK1_0207",
+            "HSK1_0416",
+            "HSK1_0407",
+            "HSK1_0451"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Chào cô ạ!",
+              "en": "Hello, teacher!",
+              "answer_zh": "老师，您好！"
+            },
+            {
+              "vi": "Chào mọi người!",
+              "en": "Hello, everyone!",
+              "answer_zh": "大家好！"
+            },
+            {
+              "vi": "Cảm ơn! — Không có gì!",
+              "en": "Thank you! — You're welcome!",
+              "answer_zh": "谢谢！不客气！"
+            },
+            {
+              "vi": "Tạm biệt các em!",
+              "en": "Goodbye, class!",
+              "answer_zh": "同学们，再见！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l01_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "simulated_practice": null,
+          "listen_to_build_hanzi": [
+            {
+              "zh": "老师，您好！",
+              "tokens": [
+                "老师",
+                "，",
+                "您",
+                "好",
+                "！"
+              ]
+            },
+            {
+              "zh": "同学们，再见！",
+              "tokens": [
+                "同学们",
+                "，",
+                "再见",
+                "！"
+              ]
+            },
+            {
+              "zh": "你好，小语！",
+              "tokens": [
+                "你好",
+                "，",
+                "小语",
+                "！"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

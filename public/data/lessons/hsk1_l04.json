@@ -1,0 +1,1782 @@
+{
+  "lesson_id": "hsk1_l04",
+  "hsk_level": 1,
+  "lesson_no": 4,
+  "title": {
+    "zh": "我有两个孩子",
+    "pinyin": "Wǒ yǒu liǎng gè háizi",
+    "vi": "Tôi có hai đứa con",
+    "en": "I have two children"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0438",
+    "HSK1_0094",
+    "HSK1_0119",
+    "HSK1_0117",
+    "HSK1_0266",
+    "HSK1_0234",
+    "HSK1_0167",
+    "HSK1_0163",
+    "HSK1_0200",
+    "HSK1_0004",
+    "HSK1_0222",
+    "HSK1_0235",
+    "HSK1_0144",
+    "HSK1_0096",
+    "HSK1_0134",
+    "HSK1_0274",
+    "HSK1_0350",
+    "HSK1_0351",
+    "HSK1_0178",
+    "HSK1_0093",
+    "HSK1_0061"
+  ],
+  "char_ids": [
+    "C_0470",
+    "C_0264",
+    "C_0313",
+    "C_0014",
+    "C_0220",
+    "C_0210",
+    "C_0532",
+    "C_0304",
+    "C_0124",
+    "C_0184",
+    "C_0570",
+    "C_0280",
+    "C_0281",
+    "C_0214",
+    "C_0094",
+    "C_0289",
+    "C_0293",
+    "C_0275",
+    "C_0322",
+    "C_0054",
+    "C_0050",
+    "C_0339",
+    "C_0267",
+    "C_0013",
+    "C_0235",
+    "C_0039"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l04_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và dùng câu chữ “有” (1) để biểu thị sự sở hữu người hoặc vật.",
+              "en": "Be able to understand and use the “有” sentence (1) to express possession of people or objects."
+            },
+            {
+              "vi": "Nắm vững cách dùng mẫu câu “A……，B呢？”.",
+              "en": "Master the use of “A……, B呢?”."
+            },
+            {
+              "vi": "Nắm vững số từ và lượng từ (个, 口) trong bài.",
+              "en": "Master the use of the numerals and measure words introduced in this lesson."
+            },
+            {
+              "vi": "Hiểu cách người Trung Quốc hỏi và trả lời tuổi tác (几岁 vs. 多大).",
+              "en": "Understand how Chinese people ask and answer about age, and be able to use appropriate words for age-related questions and answers."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "五",
+                "pinyin": "wǔ",
+                "vi": "Số năm (5)",
+                "emoji": "5️⃣",
+                "image_url": null,
+                "en": "five"
+              },
+              {
+                "key": "B",
+                "zh": "哥哥",
+                "pinyin": "gēge",
+                "vi": "Anh trai",
+                "emoji": "👦⬆️",
+                "image_url": null,
+                "en": "older brother"
+              },
+              {
+                "key": "C",
+                "zh": "学生",
+                "pinyin": "xuéshēng",
+                "vi": "Học sinh",
+                "emoji": "🧑‍🎓📚",
+                "image_url": null,
+                "en": "student"
+              },
+              {
+                "key": "D",
+                "zh": "六十岁",
+                "pinyin": "liùshí suì",
+                "vi": "60 tuổi",
+                "emoji": "👴",
+                "image_url": null,
+                "en": "60 years old"
+              },
+              {
+                "key": "E",
+                "zh": "妈妈",
+                "pinyin": "māma",
+                "vi": "Mẹ",
+                "emoji": "👩❤️",
+                "image_url": null,
+                "en": "mom; mother"
+              },
+              {
+                "key": "F",
+                "zh": "老师",
+                "pinyin": "lǎoshī",
+                "vi": "Giáo viên",
+                "emoji": "👩‍🏫📖",
+                "image_url": null,
+                "en": "teacher"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l04_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在聊天儿。",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện.",
+            "en": "At home, Liu Ming and Wang Yixue were chatting."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/4-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/4-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0438",
+            "HSK1_0094",
+            "HSK1_0119"
+          ],
+          "lines": [
+            {
+              "line_id": "l04_t1_1",
+              "speaker_id": "LIU_MING",
+              "zh": "一飞忙吗？",
+              "pinyin": "Yīfēi máng ma?",
+              "vi": "Nhất Phi có bận không?",
+              "en": "Is Yifei busy?",
+              "tokens": [
+                {
+                  "text": "一飞",
+                  "ref_id": "SUP_0013"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t1_2",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "她很忙。",
+              "pinyin": "Tā hěn máng.",
+              "vi": "Em ấy rất bận.",
+              "en": "She is very busy.",
+              "tokens": [
+                {
+                  "text": "她",
+                  "ref_id": "HSK1_0353"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t1_3",
+              "speaker_id": "LIU_MING",
+              "zh": "她有多少个学生？",
+              "pinyin": "Tā yǒu duōshao gè xuéshēng?",
+              "vi": "Em ấy có bao nhiêu học sinh?",
+              "en": "How many students does she have?",
+              "tokens": [
+                {
+                  "text": "她",
+                  "ref_id": "HSK1_0353"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "多少",
+                  "ref_id": "HSK1_0094"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "学生",
+                  "ref_id": "HSK1_0416"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t1_4",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "她有二十个学生。",
+              "pinyin": "Tā yǒu èrshí gè xuéshēng.",
+              "vi": "Em ấy có hai mươi học sinh.",
+              "en": "She has twenty students.",
+              "tokens": [
+                {
+                  "text": "她",
+                  "ref_id": "HSK1_0353"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "二十",
+                  "ref_id": "SUP_0015"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "学生",
+                  "ref_id": "HSK1_0416"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "一飞忙吗？",
+                "vi": "Nhất Phi có bận không?",
+                "en": "Is Yifei busy?"
+              },
+              {
+                "zh": "她有多少个学生？",
+                "vi": "Em ấy có bao nhiêu học sinh?",
+                "en": "How many students does she have?"
+              },
+              {
+                "zh": "她有二十个学生。",
+                "vi": "Em ấy có hai mươi học sinh.",
+                "en": "She has twenty students."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g05",
+              "title_zh": "“有”字句（1）",
+              "title_vi": "Câu chữ “有” (1)",
+              "title_en": "“有” Sentence (1)",
+              "explanation_vi": "“有” biểu thị sự sở hữu (có). Dạng phủ định là “没” hoặc “没有” (không dùng 不有).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "她有二十个学生。",
+                  "pinyin": "Tā yǒu èrshí gè xuéshēng.",
+                  "vi": "Cô ấy có hai mươi học sinh.",
+                  "audio": null,
+                  "en": "She has twenty students."
+                },
+                {
+                  "zh": "她有一个姐姐。",
+                  "pinyin": "Tā yǒu yí gè jiějie.",
+                  "vi": "Cô ấy có một chị gái.",
+                  "audio": null,
+                  "en": "She has an older sister."
+                },
+                {
+                  "zh": "我没/没有姐姐。",
+                  "pinyin": "Wǒ méi/méiyǒu jiějie.",
+                  "vi": "Tôi không có chị gái.",
+                  "audio": null,
+                  "en": "I don't have an older sister."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "“有” indicates possession (“to have”). The negative form is “没” or “没有” (never 不有)."
+            },
+            {
+              "grammar_id": "hsk1_g06",
+              "title_zh": "数字的表达",
+              "title_vi": "Cách đọc và viết số đếm",
+              "title_en": "Expression of Numbers",
+              "explanation_vi": "Số đếm tiếng Trung có thể viết bằng chữ số Ả Rập hoặc chữ Hán.",
+              "sub_points": [
+                {
+                  "subtitle_vi": "(1) Số từ 0 đến 99",
+                  "detail_vi": "零 (0), 一 (1) ... 十 (10), 十一 (11), 二十 (20), 九十九 (99)."
+                },
+                {
+                  "subtitle_vi": "(2) Số từ 100 đến 9.999",
+                  "detail_vi": "一百 (100), 二百零八 (208), 一千五百二十八 (1528), 九千九百九十九 (9999)."
+                },
+                {
+                  "subtitle_vi": "(3) Phân biệt 二 (èr) và 两 (liǎng)",
+                  "detail_vi": "Số thứ tự và số đếm thông thường dùng 二 (第二, 十二, 二十二); đứng trước lượng từ dùng 两 (两个人, 两口人, 两本书)."
+                }
+              ],
+              "read_aloud": [
+                {
+                  "zh": "二百零八 / 一千五百二十八",
+                  "pinyin": "èrbǎi líng bā / yìqiān wǔbǎi èrshíbā",
+                  "vi": "208 / 1.528",
+                  "audio": null,
+                  "en": "208 / 1,528"
+                },
+                {
+                  "zh": "两个人 / 两口人 / 两本书",
+                  "pinyin": "liǎng gè rén / liǎng kǒu rén / liǎng běn shū",
+                  "vi": "hai người / hai nhân khẩu / hai quyển sách",
+                  "audio": null,
+                  "en": "two people / two family members / two books"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Chinese numbers can be written with Arabic numerals or Chinese characters."
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在公司里，王一雪和杨同乐休息时聊天儿。",
+            "vi": "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện lúc nghỉ giải lao.",
+            "en": "At the company, Wang Yixue and Yang Tongle were chatting during a break."
+          },
+          "pre_listening": [
+            {
+              "id": "l04_pl2_1",
+              "question_zh": "杨同乐有一个（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "妹妹"
+                },
+                {
+                  "key": "B",
+                  "zh": "姐姐"
+                },
+                {
+                  "key": "C",
+                  "zh": "哥哥"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": "l04_pl2_2",
+              "question_zh": "杨同乐家有（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "两口人"
+                },
+                {
+                  "key": "B",
+                  "zh": "四口人"
+                },
+                {
+                  "key": "C",
+                  "zh": "五口人"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/4-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/4-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0117",
+            "HSK1_0266",
+            "HSK1_0234",
+            "HSK1_0167",
+            "HSK1_0163",
+            "HSK1_0200",
+            "HSK1_0004",
+            "HSK1_0222",
+            "HSK1_0235",
+            "HSK1_0144"
+          ],
+          "lines": [
+            {
+              "line_id": "l04_t2_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我有两个哥哥，你呢？",
+              "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+              "vi": "Tôi có hai anh trai, còn anh?",
+              "en": "I have two elder brothers. How about you?",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "两",
+                  "ref_id": "HSK1_0213"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "哥哥",
+                  "ref_id": "HSK1_0117"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t2_2",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我没有哥哥。",
+              "pinyin": "Wǒ méiyǒu gēge.",
+              "vi": "Tôi không có anh trai.",
+              "en": "I don't have any elder brothers.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "没有",
+                  "ref_id": "HSK1_0234"
+                },
+                {
+                  "text": "哥哥",
+                  "ref_id": "HSK1_0117"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t2_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "你家有几口人？",
+              "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+              "vi": "Nhà anh có mấy người?",
+              "en": "How many people are there in your family?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "家",
+                  "ref_id": "HSK1_0167"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "几",
+                  "ref_id": "HSK1_0163"
+                },
+                {
+                  "text": "口",
+                  "ref_id": "HSK1_0200"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t2_4",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我家有四口人，爸爸、妈妈、妹妹和我。",
+              "pinyin": "Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ.",
+              "vi": "Nhà tôi có bốn người: bố, mẹ, em gái và tôi.",
+              "en": "There are four people in my family: my dad, my mom, my younger sister, and me.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "家",
+                  "ref_id": "HSK1_0167"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "四",
+                  "ref_id": "HSK1_0348"
+                },
+                {
+                  "text": "口",
+                  "ref_id": "HSK1_0200"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "爸爸",
+                  "ref_id": "HSK1_0004"
+                },
+                {
+                  "text": "、",
+                  "ref_id": null
+                },
+                {
+                  "text": "妈妈",
+                  "ref_id": "HSK1_0222"
+                },
+                {
+                  "text": "、",
+                  "ref_id": null
+                },
+                {
+                  "text": "妹妹",
+                  "ref_id": "HSK1_0235"
+                },
+                {
+                  "text": "和",
+                  "ref_id": "HSK1_0144"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我有两个哥哥，你呢？",
+                "vi": "Tôi có hai anh trai, còn anh?",
+                "en": "I have two elder brothers. How about you?"
+              },
+              {
+                "zh": "你家有几口人？",
+                "vi": "Nhà anh có mấy người?",
+                "en": "How many people are there in your family?"
+              },
+              {
+                "zh": "我家有四口人，爸爸、妈妈、妹妹和我。",
+                "vi": "Nhà tôi có bốn người: bố, mẹ, em gái và tôi.",
+                "en": "There are four people in my family: my dad, my mom, my younger sister, and me."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g07",
+              "title_zh": "语气助词“呢”（1）",
+              "title_vi": "Trợ từ ngữ khí “呢” (1)",
+              "title_en": "Modal Particle “呢” (1)",
+              "explanation_vi": "Đặt ở cuối câu để hỏi ngược lại tình huống đã nêu ở vế trước. Cấu trúc: A……，B呢？ (Còn B thì sao?)",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我有两个哥哥，你呢？",
+                  "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+                  "vi": "Tôi có hai anh trai, còn bạn?",
+                  "audio": null,
+                  "en": "I have two elder brothers. How about you?"
+                },
+                {
+                  "zh": "我叫白家月，你呢？",
+                  "pinyin": "Wǒ jiào Bái Jiāyuè, nǐ ne?",
+                  "vi": "Tôi tên là Bạch Gia Nguyệt, còn bạn?",
+                  "audio": null,
+                  "en": "My name is Bai Jiayue, and you?"
+                },
+                {
+                  "zh": "我是中国人，你呢？",
+                  "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne?",
+                  "vi": "Tôi là người Trung Quốc, còn bạn?",
+                  "audio": null,
+                  "en": "I am Chinese, and you?"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed at the end of a clause to bounce a question back: A……，B呢？ (“What about B?”)"
+            },
+            {
+              "grammar_id": "hsk1_g08",
+              "title_zh": "名量词和名量结构",
+              "title_vi": "Danh lượng từ & Cấu trúc [Số + Lượng + Danh]",
+              "title_en": "Nominal Measure Words and [Num+M+(N)] Structure",
+              "explanation_vi": "Khi nói số lượng trong tiếng Trung, sau số từ phải có lượng từ (như 口 cho thành viên gia đình, 个 là lượng từ phổ biến nhất): 四口人, 两个哥哥.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "四口人 / 两个学生",
+                  "pinyin": "sì kǒu rén / liǎng gè xuéshēng",
+                  "vi": "4 người (trong nhà) / 2 học sinh",
+                  "audio": null,
+                  "en": "four family members / two students"
+                }
+              ],
+              "mini_practice": [
+                {
+                  "prompt_zh": "A: 你家有（几口人）？ B: 我家有三口人，你家呢？",
+                  "answer": "几口人"
+                }
+              ],
+              "explanation_en": "Measure words are required between a number and a noun (e.g. 口 for family members, 个 as the general measure word): 四口人, 两个哥哥."
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在街上，王一雪带着儿子偶遇杨同乐。",
+            "vi": "Trên phố, Vương Nhất Tuyết dắt con trai tình cờ gặp Dương Đồng Lạc.",
+            "en": "On the street, Wang Yixue ran into Yang Tongle while she was out with her son."
+          },
+          "pre_listening": [
+            {
+              "id": "l04_pl3_1",
+              "question_zh": "王一雪有（ ）孩子。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "一个"
+                },
+                {
+                  "key": "B",
+                  "zh": "两个"
+                },
+                {
+                  "key": "C",
+                  "zh": "三个"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l04_pl3_2",
+              "question_zh": "王一雪女儿今年（ ）岁。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "五"
+                },
+                {
+                  "key": "B",
+                  "zh": "十二"
+                },
+                {
+                  "key": "C",
+                  "zh": "二十"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/4-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/4-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0096",
+            "HSK1_0134",
+            "HSK1_0274",
+            "HSK1_0350",
+            "HSK1_0351",
+            "HSK1_0178",
+            "HSK1_0093",
+            "HSK1_0061"
+          ],
+          "lines": [
+            {
+              "line_id": "l04_t3_1",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "这是您儿子吗？",
+              "pinyin": "Zhè shì nín érzi ma?",
+              "vi": "Đây là con trai chị à?",
+              "en": "Is this your son?",
+              "tokens": [
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "儿子",
+                  "ref_id": "HSK1_0096"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t3_2",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "是的。我有两个孩子，一个儿子，一个女儿。",
+              "pinyin": "Shì de. Wǒ yǒu liǎng gè háizi, yí gè érzi, yí gè nǚ'ér.",
+              "vi": "Đúng rồi. Chị có hai đứa con, một trai, một gái.",
+              "en": "Yes. I have two children, a son and a daughter.",
+              "tokens": [
+                {
+                  "text": "是的",
+                  "ref_id": "SUP_0017"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "两",
+                  "ref_id": "HSK1_0213"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "孩子",
+                  "ref_id": "HSK1_0134"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "儿子",
+                  "ref_id": "HSK1_0096"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "女儿",
+                  "ref_id": "HSK1_0274"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t3_3",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "您儿子几岁？",
+              "pinyin": "Nín érzi jǐ suì?",
+              "vi": "Con trai chị mấy tuổi rồi?",
+              "en": "How old is your son?",
+              "tokens": [
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "儿子",
+                  "ref_id": "HSK1_0096"
+                },
+                {
+                  "text": "几",
+                  "ref_id": "HSK1_0163"
+                },
+                {
+                  "text": "岁",
+                  "ref_id": "HSK1_0350"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t3_4",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "他今年五岁。",
+              "pinyin": "Tā jīnnián wǔ suì.",
+              "vi": "Năm nay cháu năm tuổi.",
+              "en": "He is five years old.",
+              "tokens": [
+                {
+                  "text": "他",
+                  "ref_id": "HSK1_0351"
+                },
+                {
+                  "text": "今年",
+                  "ref_id": "HSK1_0178"
+                },
+                {
+                  "text": "五",
+                  "ref_id": "HSK1_0379"
+                },
+                {
+                  "text": "岁",
+                  "ref_id": "HSK1_0350"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t3_5",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "您女儿多大？",
+              "pinyin": "Nín nǚ'ér duō dà?",
+              "vi": "Con gái chị bao nhiêu tuổi rồi?",
+              "en": "How old is your daughter?",
+              "tokens": [
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "女儿",
+                  "ref_id": "HSK1_0274"
+                },
+                {
+                  "text": "多",
+                  "ref_id": "HSK1_0093"
+                },
+                {
+                  "text": "大",
+                  "ref_id": "HSK1_0061"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l04_t3_6",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "她今年十二。",
+              "pinyin": "Tā jīnnián shí'èr.",
+              "vi": "Năm nay cháu mười hai.",
+              "en": "She is twelve.",
+              "tokens": [
+                {
+                  "text": "她",
+                  "ref_id": "HSK1_0353"
+                },
+                {
+                  "text": "今年",
+                  "ref_id": "HSK1_0178"
+                },
+                {
+                  "text": "十二",
+                  "ref_id": "SUP_0016"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · Hỏi tuổi 几岁 vs. 多大",
+              "zh": "十岁以下问“几岁”，十岁以上一般问“多大”。",
+              "vi": "Trẻ dưới 10 tuổi hỏi “几岁”; từ 10 tuổi trở lên thường hỏi “多大”.",
+              "title_en": "Xiaoyu Tip: Asking Age (几岁 vs. 多大)",
+              "en": "Use “几岁” for children under 10, and “多大” for ages 10 and above."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我有两个孩子，一个儿子，一个女儿。",
+                "vi": "Tôi có hai đứa con, một trai, một gái.",
+                "en": "I have two children, a son and a daughter."
+              },
+              {
+                "zh": "您儿子几岁？",
+                "vi": "Con trai chị mấy tuổi?",
+                "en": "How old is your son?"
+              },
+              {
+                "zh": "您女儿多大？",
+                "vi": "Con gái chị bao nhiêu tuổi?",
+                "en": "How old is your daughter?"
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l04_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "呢"
+              },
+              {
+                "key": "B",
+                "zh": "二十"
+              },
+              {
+                "key": "C",
+                "zh": "没"
+              },
+              {
+                "key": "D",
+                "zh": "口"
+              },
+              {
+                "key": "E",
+                "zh": "大"
+              }
+            ],
+            "items": [
+              {
+                "id": "l04_c1",
+                "prompt_zh": "王一飞老师有____个学生。",
+                "answer": "B"
+              },
+              {
+                "id": "l04_c2",
+                "prompt_zh": "杨同乐家有四____人。",
+                "answer": "D"
+              },
+              {
+                "id": "l04_c3",
+                "prompt_zh": "王一雪：我有两个孩子，你____？ 杨同乐：我____孩子。",
+                "answer": [
+                  "A",
+                  "C"
+                ]
+              },
+              {
+                "id": "l04_c4",
+                "prompt_zh": "杨同乐：您女儿今年多____？ 王一雪：我女儿今年十二。",
+                "answer": "E"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l04_dp1",
+              "image_url": null,
+              "fallback_en": "Describe a family of 6 people: His family has six people.",
+              "template_zh": "他家有____。",
+              "sample_answer_zh": "他家有六口人。"
+            },
+            {
+              "id": "l04_dp2",
+              "image_url": null,
+              "fallback_en": "Describe Li Wen's parents: These are Li Wen's father and mother.",
+              "template_zh": "这是李文的____和____。",
+              "sample_answer_zh": "这是李文的爸爸和妈妈。"
+            },
+            {
+              "id": "l04_dp3",
+              "image_url": null,
+              "fallback_en": "Describe a 5-year-old boy: My son is five years old this year.",
+              "template_zh": "我儿子今年____岁。",
+              "sample_answer_zh": "我儿子今年五岁。"
+            },
+            {
+              "id": "l04_dp4",
+              "image_url": null,
+              "fallback_en": "Describe a boy with his younger sister: I have a younger sister / elder brother.",
+              "template_zh": "我有一个____。",
+              "sample_answer_zh": "我有一个妹妹。"
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "她有多少个学生？",
+              "pinyin": "Tā yǒu duōshao gè xuéshēng?",
+              "vi": "Cô ấy có bao nhiêu học sinh?",
+              "en": "How many students does she have?"
+            },
+            {
+              "zh": "我有两个哥哥，你呢？",
+              "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+              "vi": "Tôi có hai anh trai, còn bạn?",
+              "en": "I have two elder brothers. How about you?"
+            },
+            {
+              "zh": "你家有几口人？",
+              "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+              "vi": "Nhà bạn có mấy người?",
+              "en": "How many people are there in your family?"
+            },
+            {
+              "zh": "我有两个孩子，一个儿子，一个女儿。",
+              "pinyin": "Wǒ yǒu liǎng gè háizi, yí gè érzi, yí gè nǚ'ér.",
+              "vi": "Tôi có hai đứa con, một trai, một gái.",
+              "en": "I have two children, a son and a daughter."
+            },
+            {
+              "zh": "您女儿多大？她今年十二。",
+              "pinyin": "Nín nǚ'ér duō dà? Tā jīnnián shí'èr.",
+              "vi": "Con gái chị bao nhiêu tuổi? Năm nay cháu 12.",
+              "en": "How old is your daughter? She is twelve this year."
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Góc văn hóa",
+          "bonus_content": {
+            "id": "4-1",
+            "title_zh": "年龄的问法",
+            "title_vi": "Cách hỏi tuổi theo từng độ tuổi",
+            "note_vi": "Dưới 10 tuổi: 几岁？ | Thanh thiếu niên & người lớn: 多大？ | Người cao tuổi (kính trọng): 您多大年纪了？ / 您高寿？",
+            "title_en": "How to Ask Someone’s Age",
+            "note_en": "Under 10: 几岁？ | Teens & adults: 多大？ | Older adults (polite): 您多大年纪了？ / 您高寿？"
+          },
+          "classroom_activity_guide": {
+            "vi": "Tự hỏi và trả lời về gia đình bạn (số thành viên, anh chị em, tuổi tác).",
+            "ai_roleplay_prompt": "Role-play as a colleague asking about the user's family size, siblings, and ages using HSK 1 Lessons 1–4.",
+            "en": "Ask and answer questions about your family (number of members, siblings, ages)."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l04_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Biến điệu thanh 3 & Thanh nhẹ",
+          "audio": "audio/hsk1/wb/4-1.mp3",
+          "sections": [
+            {
+              "title": "1. Biến điệu hai thanh 3 liền nhau (三声变调)",
+              "explanation_vi": "Khi hai âm tiết thanh 3 đứng cạnh nhau, âm tiết đầu đọc thành thanh 2 (214 + 214 → 35 + 214). Ví dụ: 你好 (ní hǎo), 哪里 (ná lǐ), 可以 (ké yǐ), 水果 (shuí guǒ).",
+              "title_en": "1. Third-Tone Sandhi (三声变调)",
+              "explanation_en": "When two 3rd tones appear in a row, the first becomes a 2nd tone (214 + 214 → 35 + 214). Examples: 你好 (ní hǎo), 哪里 (ná lǐ), 可以 (ké yǐ), 水果 (shuí guǒ)."
+            },
+            {
+              "title": "2. Thanh nhẹ (轻声)",
+              "explanation_vi": "Âm tiết đọc nhẹ và ngắn, không đánh dấu thanh (māma, bàba, jiǎozi, yǐzi). Đôi khi thanh nhẹ làm đổi nghĩa: 东西 dōngxī (đông-tây) vs. dōngxi (đồ đạc).",
+              "title_en": "2. Neutral Tone (轻声)",
+              "explanation_en": "Pronounced lightly and shortly with no tone mark (māma, bàba, jiǎozi, yǐzi). Sometimes it changes meaning: 东西 dōngxī (east–west) vs. dōngxi (thing)."
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Luyện nghe cặp tối thiểu & Biến điệu",
+          "audio": "audio/hsk1/wb/4-2.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0470",
+                "C_0124",
+                "C_0184",
+                "C_0322"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l04_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0074",
+            "R_0540",
+            "R_0130",
+            "R_0016",
+            "R_0030",
+            "R_0046",
+            "R_0036",
+            "R_0037"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0074",
+              "char_ids": [
+                "C_0470"
+              ]
+            },
+            {
+              "component_id": "R_0540",
+              "char_ids": [
+                "C_0470"
+              ]
+            },
+            {
+              "component_id": "R_0130",
+              "char_ids": [
+                "C_0470"
+              ]
+            },
+            {
+              "component_id": "R_0016",
+              "char_ids": [
+                "C_0124"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0184"
+              ]
+            },
+            {
+              "component_id": "R_0046",
+              "char_ids": [
+                "C_0322"
+              ]
+            },
+            {
+              "component_id": "R_0036",
+              "char_ids": [
+                "C_0322",
+                "C_0264"
+              ]
+            },
+            {
+              "component_id": "R_0037",
+              "char_ids": [
+                "C_0267"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0470",
+            "C_0124",
+            "C_0184",
+            "C_0322",
+            "C_0264",
+            "C_0267"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0470",
+              "vocab_ids": [
+                "HSK1_0438",
+                "HSK1_0234"
+              ]
+            },
+            {
+              "char_id": "C_0124",
+              "vocab_ids": [
+                "HSK1_0163"
+              ]
+            },
+            {
+              "char_id": "C_0184",
+              "vocab_ids": [
+                "HSK1_0200"
+              ]
+            },
+            {
+              "char_id": "C_0322",
+              "vocab_ids": [
+                "HSK1_0350"
+              ]
+            },
+            {
+              "char_id": "C_0264",
+              "vocab_ids": [
+                "HSK1_0094",
+                "HSK1_0093"
+              ]
+            },
+            {
+              "char_id": "C_0267",
+              "vocab_ids": [
+                "HSK1_0061"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0094",
+            "HSK1_0234",
+            "HSK1_0134",
+            "HSK1_0096",
+            "HSK1_0274"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Nhà tôi có bốn người.",
+              "en": "There are four people in my family.",
+              "answer_zh": "我家有四口人。"
+            },
+            {
+              "vi": "Tôi có hai đứa con.",
+              "en": "I have two children.",
+              "answer_zh": "我有两个孩子。"
+            },
+            {
+              "vi": "Con trai chị mấy tuổi rồi?",
+              "en": "How old is your son?",
+              "answer_zh": "您儿子几岁？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l04_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/4-3.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng (nghe 2 lần).",
+              "questions": [
+                {
+                  "q": 1,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "👷",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "👩‍🏫",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "👶",
+                      "image_url": null
+                    }
+                  ]
+                },
+                {
+                  "q": 2,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "😔",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "😠",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "😄👭",
+                      "image_url": null
+                    }
+                  ]
+                },
+                {
+                  "q": 3,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🧒🧒🧒",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "👦👧",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "☕☕",
+                      "image_url": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn câu trả lời đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "十人"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "20个"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "三口人"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "大"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "12岁"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "两千"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "中国人"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "泰国人"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "法国人"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "安妮"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "王一飞"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "白家月"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "老师，您好！"
+                },
+                {
+                  "q": 12,
+                  "zh": "我家有四口人。"
+                },
+                {
+                  "q": 13,
+                  "zh": "我哥哥今年20岁。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu hỏi với câu trả lời.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "好的，谢谢！"
+                },
+                {
+                  "key": "B",
+                  "zh": "他今年5岁。"
+                },
+                {
+                  "key": "C",
+                  "zh": "我女朋友。"
+                },
+                {
+                  "key": "D",
+                  "zh": "是的。"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "她是谁？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "你是法国人吗？",
+                  "answer": "D"
+                },
+                {
+                  "q": 16,
+                  "zh": "您儿子多大？",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Chọn từ điền vào chỗ trống.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "想"
+                },
+                {
+                  "key": "B",
+                  "zh": "忙"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "她工作很（ ）。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：你们好吗？ 女：很好，我们很（ ）你。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc câu và chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我家有三口人，爸爸、妈妈和我。",
+                  "question_zh": "说话人家里有：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "姐姐"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "三口人"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "四口人"
+                    }
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "她是法国人，我不是。",
+                  "question_zh": "“她”是：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "法国人"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "中国人"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "泰国人"
+                    }
+                  ],
+                  "answer": "A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l04_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "她有二十个学生。",
+              "tokens": [
+                "她",
+                "有",
+                "二十",
+                "个",
+                "学生",
+                "。"
+              ]
+            },
+            {
+              "zh": "我家有四口人，爸爸、妈妈、妹妹和我。",
+              "tokens": [
+                "我",
+                "家",
+                "有",
+                "四",
+                "口",
+                "人",
+                "，",
+                "爸爸",
+                "、",
+                "妈妈",
+                "、",
+                "妹妹",
+                "和",
+                "我",
+                "。"
+              ]
+            },
+            {
+              "zh": "我有两个孩子，一个儿子，一个女儿。",
+              "tokens": [
+                "我",
+                "有",
+                "两",
+                "个",
+                "孩子",
+                "，",
+                "一",
+                "个",
+                "儿子",
+                "，",
+                "一",
+                "个",
+                "女儿",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

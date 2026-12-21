@@ -1,0 +1,870 @@
+{
+  "lesson_id": "hsk2_l13",
+  "hsk_level": 2,
+  "lesson_no": 13,
+  "title": {
+    "zh": "我们爱上中文课",
+    "pinyin": "Wǒmen ài shàng Zhōngwén kè",
+    "vi": "Chúng tôi thích học giờ tiếng Trung",
+    "en": "We love attending Chinese class"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l13_v01",
+      "zh": "新年",
+      "pinyin": "xīnnián",
+      "pos": "danh từ",
+      "en": "New Year",
+      "vi": "năm mới"
+    },
+    {
+      "id": "hsk2_l13_v02",
+      "zh": "教",
+      "pinyin": "jiāo",
+      "pos": "động từ",
+      "en": "teach",
+      "vi": "dạy"
+    },
+    {
+      "id": "hsk2_l13_v03",
+      "zh": "花",
+      "pinyin": "huā",
+      "pos": "danh từ",
+      "en": "flower",
+      "vi": "hoa"
+    },
+    {
+      "id": "hsk2_l13_v04",
+      "zh": "希望",
+      "pinyin": "xīwàng",
+      "pos": "động từ",
+      "en": "hope; wish",
+      "vi": "hy vọng"
+    },
+    {
+      "id": "hsk2_l13_v05",
+      "zh": "上面",
+      "pinyin": "shàngmiàn",
+      "pos": "danh từ",
+      "en": "surface; on top of",
+      "vi": "phía trên; bên trên"
+    },
+    {
+      "id": "hsk2_l13_v06",
+      "zh": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "pos": "danh từ",
+      "en": "washroom; restroom",
+      "vi": "nhà vệ sinh"
+    },
+    {
+      "id": "hsk2_l13_v07",
+      "zh": "里面",
+      "pinyin": "lǐmiàn",
+      "pos": "danh từ",
+      "en": "inside",
+      "vi": "bên trong"
+    },
+    {
+      "id": "hsk2_l13_v08",
+      "zh": "笔",
+      "pinyin": "bǐ",
+      "pos": "lượng từ",
+      "en": "stroke (of a Chinese character)",
+      "vi": "nét (chữ Hán)"
+    },
+    {
+      "id": "hsk2_l13_v09",
+      "zh": "可能",
+      "pinyin": "kěnéng",
+      "pos": "động từ",
+      "en": "probably; can; may",
+      "vi": "có thể; có lẽ"
+    },
+    {
+      "id": "hsk2_l13_v10",
+      "zh": "上网",
+      "pinyin": "shàngwǎng",
+      "pos": "động từ",
+      "en": "go online",
+      "vi": "lên mạng"
+    },
+    {
+      "id": "hsk2_l13_v11",
+      "zh": "那样",
+      "pinyin": "nàyàng",
+      "pos": "đại từ",
+      "en": "so that; like that",
+      "vi": "như vậy"
+    },
+    {
+      "id": "hsk2_l13_v12",
+      "zh": "告诉",
+      "pinyin": "gàosu",
+      "pos": "động từ",
+      "en": "tell",
+      "vi": "nói cho biết; bảo"
+    },
+    {
+      "id": "hsk2_l13_v13",
+      "zh": "班",
+      "pinyin": "bān",
+      "pos": "danh từ",
+      "en": "class",
+      "vi": "lớp"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l13_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并使用比较句说明事物之间的具体差别。",
+              "en": "Be able to use comparative sentences with specific quantities.",
+              "vi": "Biết sử dụng câu so sánh có nêu rõ số lượng chênh lệch cụ thể."
+            },
+            {
+              "zh": "能听懂并使用比较句说明事物之间的差别很小。",
+              "en": "Be able to use comparative sentences with 一点儿/一些.",
+              "vi": "Biết sử dụng câu so sánh với “一点儿 / 一些”."
+            },
+            {
+              "zh": "掌握双宾语句的用法，能表达给予的意思。",
+              "en": "Master double-object sentences with 拿/送/卖 + 给.",
+              "vi": "Nắm vững câu hai tân ngữ với “拿 / 送 / 卖 + 给”."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "教",
+                "pinyin": "jiāo"
+              },
+              {
+                "label": "B",
+                "zh": "花",
+                "pinyin": "huā"
+              },
+              {
+                "label": "C",
+                "zh": "新年",
+                "pinyin": "xīnnián"
+              },
+              {
+                "label": "D",
+                "zh": "希望",
+                "pinyin": "xīwàng"
+              },
+              {
+                "label": "E",
+                "zh": "告诉",
+                "pinyin": "gàosu"
+              },
+              {
+                "label": "F",
+                "zh": "洗手间",
+                "pinyin": "xǐshǒujiān"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l13_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Chuẩn bị quà năm mới tặng cô",
+          "scene": {
+            "zh": "在教室，白家月和陈天中在聊天儿。",
+            "en": "In the classroom, Bai Jiayue and Chen Tianzhong were chatting.",
+            "vi": "Trong phòng học, Bạch Gia Nguyệt và Trần Thiên Trung đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/13-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/13-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l13_v01",
+            "hsk2_l13_v02",
+            "hsk2_l13_v03",
+            "hsk2_l13_v04"
+          ],
+          "pre_listening": [
+            {
+              "q": "同学们想送给王老师什么？",
+              "options": [
+                "A 花",
+                "B 衣服",
+                "C 中文书"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "同学们今天要去哪儿看看？",
+              "options": [
+                "A 教室",
+                "B 花店",
+                "C 商店"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "时间过得真快啊！新年就要到了。",
+              "pinyin": "Shíjiān guò de zhēn kuài a! Xīnnián jiù yào dào le.",
+              "en": "Time flies! The New Year is almost here.",
+              "vi": "Thời gian trôi nhanh thật đấy! Sắp đến năm mới rồi."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "这一年王老师教我们中文，每天工作都很累。",
+              "pinyin": "Zhè yì nián Wáng lǎoshī jiāo wǒmen Zhōngwén, měi tiān gōngzuò dōu hěn lèi.",
+              "en": "This year, Ms. Wang has been teaching us Chinese, and she works so hard every day.",
+              "vi": "Năm nay cô Vương dạy tiếng Trung cho chúng ta, ngày nào cô làm việc cũng rất vất vả."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "是啊，她教得很好。因为她，我们都非常爱上中文课。",
+              "pinyin": "Shì a, tā jiāo de hěn hǎo. Yīnwèi tā, wǒmen dōu fēicháng ài shàng Zhōngwén kè.",
+              "en": "Yes, she teaches very well. Because of her, we all love attending Chinese class.",
+              "vi": "Đúng vậy, cô dạy rất hay. Vì cô mà tất cả chúng ta đều rất thích học tiết tiếng Trung."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我们给她准备个新年礼物吧。你觉得送给她什么好呢？",
+              "pinyin": "Wǒmen gěi tā zhǔnbèi gè xīnnián lǐwù ba. Nǐ juéde sòng gěi tā shénme hǎo ne?",
+              "en": "Let's prepare a New Year's gift for her. What do you think we can present to her?",
+              "vi": "Chúng ta chuẩn bị một món quà năm mới tặng cô đi. Cậu thấy tặng cô cái gì thì hay?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "王老师喜欢花，就送给她花吧。",
+              "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+              "en": "Ms. Wang likes flowers. I think we can give her flowers.",
+              "vi": "Cô Vương thích hoa, vậy tặng hoa cho cô đi."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "那我们去花店看看，现在买花的人多，希望花店还有漂亮的花。",
+              "pinyin": "Nà wǒmen qù huādiàn kànkan, xiànzài mǎi huā de rén duō, xīwàng huādiàn hái yǒu piàoliang de huā.",
+              "en": "Then let's go to the flower shop; there are many people buying flowers now. I hope there are still some beautiful flowers in the shop.",
+              "vi": "Vậy chúng ta ra tiệm hoa xem đi, giờ nhiều người mua hoa lắm, hy vọng tiệm hoa vẫn còn hoa đẹp."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "双宾语句(2) · Double-Object Sentences (2)",
+              "explanation": "拿/送/卖 + 给 + Person + Thing.",
+              "examples": [
+                "王老师喜欢花，就送给她花吧。",
+                "她拿给我一杯水。",
+                "他卖给我一本中文书。"
+              ],
+              "explanation_vi": "拿 / 送 / 卖 + 给 + Người + Vật.",
+              "title_vi": "Câu hai tân ngữ (2)",
+              "title_zh": "双宾语句(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l13_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Trong giờ học tiếng Trung",
+          "scene": {
+            "zh": "在教室，王一飞在上课。",
+            "en": "In the classroom, Wang Yifei was teaching.",
+            "vi": "Trong phòng học, cô Vương Nhất Phi đang giảng bài."
+          },
+          "audio_dialogue": "audio/hsk2/tb/13-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/13-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l13_v05",
+            "hsk2_l13_v06",
+            "hsk2_l13_v07",
+            "hsk2_l13_v08"
+          ],
+          "pre_listening": [
+            {
+              "q": "今天的词比昨天多多少？",
+              "options": [
+                "A 四个",
+                "B 七个",
+                "C 十个"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "同学们写错了哪个字？",
+              "options": [
+                "A 口",
+                "B 日",
+                "C 间"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "王老师，今天的词比昨天多了十个。",
+              "pinyin": "Wáng lǎoshī, jīntiān de cí bǐ zuótiān duōle shí gè.",
+              "en": "Ms. Wang, today's vocabulary has ten more words than yesterday's.",
+              "vi": "Thưa cô Vương, từ mới hôm nay nhiều hơn hôm qua 10 từ ạ."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "是啊！你们都学会了吗？",
+              "pinyin": "Shì a! Nǐmen dōu xuéhuìle ma?",
+              "en": "Yes! Have you all learned them?",
+              "vi": "Đúng rồi! Các em đã học thuộc hết chưa?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "学会了，没有问题。",
+              "pinyin": "Xuéhuì le, méiyǒu wèntí.",
+              "en": "We've learned them. No problem.",
+              "vi": "Học thuộc hết rồi ạ, không vấn đề gì."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "好。现在我来说，你们在本子上面写。",
+              "pinyin": "Hǎo. Xiànzài wǒ lái shuō, nǐmen zài běnzi shàngmiàn xiě.",
+              "en": "Good. Now I'll say them, and you write them down in your notebooks.",
+              "vi": "Tốt lắm. Bây giờ cô đọc, các em viết vào vở nhé."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "同学们，“洗手间”的“间”字写错了，它的里面是“日”，不是“口”。",
+              "pinyin": "Tóngxuémen, 'xǐshǒujiān' de 'jiān' zì xiěcuò le, tā de lǐmiàn shì 'rì', bú shì 'kǒu'.",
+              "en": "Class, the character 间 in 洗手间 is wrong. The part inside is 日, not 口.",
+              "vi": "Các em ơi, chữ “间” trong “洗手间” viết sai rồi, bên trong là chữ “日”, không phải chữ “口”."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "“日”比“口”多一笔，写“口”就是“问题”的“问”了。",
+              "pinyin": "'Rì' bǐ 'kǒu' duō yì bǐ, xiě 'kǒu' jiù shì 'wèntí' de 'wèn' le.",
+              "en": "日 has one more stroke than 口. Writing 口 turns it into the 问 in 问题.",
+              "vi": "Chữ “日” nhiều hơn chữ “口” một nét, viết chữ “口” thì thành chữ “问” trong “问题” rồi."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "没错，你说得很对。",
+              "pinyin": "Méi cuò, nǐ shuō de hěn duì.",
+              "en": "Yes, you are right.",
+              "vi": "Đúng rồi, em nói chuẩn lắm."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(7) · Comparative Sentences (7)",
+              "explanation": "A 比 B + Adjective + Numeral-Measure Word Phrase (specific difference).",
+              "examples": [
+                "今天的词比昨天多了十个。",
+                "姐姐比我大三岁。",
+                "坐飞机比坐火车快五个多小时。"
+              ],
+              "explanation_vi": "A 比 B + Tính từ + Cụm số lượng từ (chỉ rõ mức độ chênh lệch cụ thể).",
+              "title_vi": "Câu so sánh (7)",
+              "title_zh": "比较句(7)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l13_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Tặng quà năm mới cho nhau",
+          "scene": {
+            "zh": "在教室，安妮和白家月在聊天儿。",
+            "en": "In the classroom, Annie and Bai Jiayue were chatting.",
+            "vi": "Trong phòng học, An Ni và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/13-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/13-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l13_v09",
+            "hsk2_l13_v10",
+            "hsk2_l13_v11"
+          ],
+          "pre_listening": [
+            {
+              "q": "这个本子是在哪儿买的？",
+              "options": [
+                "A 商店",
+                "B 超市",
+                "C 网上"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "安妮让白家月送给她什么礼物？",
+              "options": [
+                "A 本子",
+                "B 咖啡",
+                "C 咖啡杯"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "安妮",
+              "zh": "家月，你觉得这个本子怎么样？",
+              "pinyin": "Jiāyuè, nǐ juéde zhège běnzi zěnmeyàng?",
+              "en": "Jiayue, what do you think of this notebook?",
+              "vi": "Gia Nguyệt, cậu thấy quyển vở này thế nào?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "很漂亮，多少钱一个？",
+              "pinyin": "Hěn piàoliang, duōshao qián yí gè?",
+              "en": "It's very pretty. How much is it?",
+              "vi": "Đẹp lắm, bao nhiêu tiền một quyển thế?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "比我们一起买的那个本子贵一点儿。",
+              "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+              "en": "It's a bit more expensive than the notebook we bought together.",
+              "vi": "Đắt hơn quyển vở chúng mình mua cùng nhau một chút."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "这么漂亮的本子，不可能贵一点儿吧？",
+              "pinyin": "Zhème piàoliang de běnzi, bù kěnéng guì yìdiǎnr ba?",
+              "en": "For such a beautiful notebook, it couldn't be just a little more expensive, right?",
+              "vi": "Quyển vở đẹp thế này, chắc không chỉ đắt hơn một chút đâu nhỉ?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "我是上网买的，真没那么贵。我买了两个，送你一个。",
+              "pinyin": "Wǒ shì shàngwǎng mǎi de, zhēn méi nàme guì. Wǒ mǎile liǎng gè, sòng nǐ yí gè.",
+              "en": "I bought it online, and it's really not that expensive. I bought two and will give you one.",
+              "vi": "Mình mua trên mạng đấy, thật sự không đắt đến thế đâu. Mình mua hai quyển, tặng cậu một quyển nhé."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "谢谢！那我送给你什么呢？",
+              "pinyin": "Xièxie! Nà wǒ sòng gěi nǐ shénme ne?",
+              "en": "Thank you! Then what should I give you in return?",
+              "vi": "Cảm ơn cậu! Vậy mình tặng lại cậu cái gì bây giờ?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "咖啡杯吧，我最喜欢喝咖啡了。",
+              "pinyin": "Kāfēibēi ba, wǒ zuì xǐhuan hē kāfēi le.",
+              "en": "A coffee cup would be great. I like drinking coffee the most.",
+              "vi": "Cốc cà phê đi, mình thích uống cà phê nhất mà."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好，那样我们就都有新年礼物了！",
+              "pinyin": "Hǎo, nàyàng wǒmen jiù dōu yǒu xīnnián lǐwù le!",
+              "en": "Alright! Then we'll both have New Year's gifts!",
+              "vi": "Được thôi, như vậy cả hai chúng mình đều có quà năm mới rồi!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(8) · Comparative Sentences (8)",
+              "explanation": "A 比 B + Adjective + 一点儿 / 一些 (slight difference).",
+              "examples": [
+                "比我们一起买的那个本子贵一点儿。",
+                "姐姐比我高一点儿。",
+                "那间教室比这间大一些。"
+              ],
+              "explanation_vi": "A 比 B + Tính từ + 一点儿 / 一些 (diễn tả sự chênh lệch ít, không đáng kể).",
+              "title_vi": "Câu so sánh (8)",
+              "title_zh": "比较句(8)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l13_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Bạch Gia Nguyệt",
+          "scene": {
+            "zh": "在房间，白家月在写日记。",
+            "en": "In the room, Bai Jiayue was writing in her diary.",
+            "vi": "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/13-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/13-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l13_v12",
+            "hsk2_l13_v13"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "安妮送了白家月一个新年礼物。",
+              "answer": true
+            },
+            {
+              "statement": "白家月送了王老师漂亮的花。",
+              "answer": true
+            }
+          ],
+          "paragraph": {
+            "zh": "新年就要到了，安妮送给我一个新本子。她告诉我是在网上买的，比我的本子贵一点儿。我们班同学也送了王老师漂亮的花，希望她高高兴兴地过个新年。",
+            "pinyin": "Xīnnián jiù yào dào le, Ānnī sòng gěi wǒ yí gè xīn běnzi. Tā gàosu wǒ shì zài wǎngshang mǎi de, bǐ wǒ de běnzi guì yìdiǎnr. Wǒmen bān tóngxué yě sòngle Wáng lǎoshī piàoliang de huā, xīwàng tā gāogāoxìngxìng de guò gè xīnnián.",
+            "en": "The New Year is almost here. Annie gave me a new notebook. She told me she bought it online, and it's a bit more expensive than mine. Our classmates also gave Ms. Wang beautiful flowers, hoping she will have a happy New Year.",
+            "vi": "Sắp đến năm mới rồi. An Ni tặng mình một quyển vở mới. Cậu ấy bảo mua trên mạng, đắt hơn quyển của mình một chút. Các bạn trong lớp cũng tặng cô Vương một bó hoa thật đẹp, chúc cô năm mới vui vẻ."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "这个新本子贵不贵？",
+              "options": [
+                "A 没有白家月的本子贵",
+                "B 比白家月的本子贵多了",
+                "C 比白家月的本子贵一点儿"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "同学们为什么送王老师花？",
+              "options": [
+                "A 她很漂亮",
+                "B 她要回国了",
+                "C 新年就要到了"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l13_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "上网",
+              "B": "可能",
+              "C": "班",
+              "D": "告诉",
+              "E": "里面"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你们___有多少学生？",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "我经常___听歌、看电影。",
+                "answer": "A"
+              },
+              {
+                "no": 3,
+                "sentence": "教室的门开着，但是___没有人。",
+                "answer": "E"
+              },
+              {
+                "no": 4,
+                "sentence": "A：小李呢？我找她有点儿事。 B：___去洗手间了。她回来后，我让她去找你。",
+                "answer": "B"
+              },
+              {
+                "no": 5,
+                "sentence": "A：姐姐，家月___我你已经接到她们了。谢谢你！ B：不客气，你的朋友就是我的朋友。",
+                "answer": "D"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l13_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "网名",
+              "pinyin": "wǎngmíng",
+              "from": [
+                "上网",
+                "名字"
+              ],
+              "en": "online screen name",
+              "vi": "tên tài khoản mạng, biệt danh online"
+            },
+            {
+              "zh": "红花",
+              "pinyin": "hóng huā",
+              "from": [
+                "红色",
+                "花"
+              ],
+              "en": "red flower",
+              "vi": "hoa đỏ"
+            },
+            {
+              "zh": "大楼",
+              "pinyin": "dàlóu",
+              "from": [
+                "大",
+                "楼"
+              ],
+              "en": "large building",
+              "vi": "tòa nhà lớn"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "这些（ ）真漂亮，你想不想买一些？",
+              "answer": "红花"
+            },
+            {
+              "no": 2,
+              "sentence": "你的（ ）叫什么？是“小月”吗？",
+              "answer": "网名"
+            },
+            {
+              "no": 3,
+              "sentence": "旁边那个（ ）里可能有洗手间，你去那里找找吧。",
+              "answer": "大楼"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l13_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "右耳旁",
+              "name_py": "yòu'ěrpáng",
+              "radical": "阝",
+              "examples": [
+                "都",
+                "那"
+              ]
+            },
+            {
+              "name_zh": "反文旁",
+              "name_py": "fǎnwénpáng",
+              "radical": "攵",
+              "examples": [
+                "教"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "都",
+              "word": "都来了",
+              "sentence": "我们班同学都来了。"
+            },
+            {
+              "char": "那",
+              "word": "那件",
+              "sentence": "这件衣服比那件好看一些。"
+            },
+            {
+              "char": "教",
+              "word": "教中文 / 教室",
+              "sentence": "王老师教我们中文。/ 这间教室比那间大一点儿。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l13_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "讠",
+              "B": "阝",
+              "C": "⺮",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "xiě yì bǐ",
+                "given": "写 一 毛",
+                "target_char": "笔",
+                "answer": "C"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "nàyàng",
+                "given": "𠕁 样",
+                "target_char": "那",
+                "answer": "B"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "gào su",
+                "given": "告 斥",
+                "target_char": "诉",
+                "answer": "A"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "（Xī）望能再见到你。",
+              "target_pinyin": "Xī",
+              "answer": "希"
+            },
+            {
+              "q_no": 29,
+              "sentence": "朋友送给我一个新（nián）礼物。",
+              "target_pinyin": "nián",
+              "answer": "年"
+            },
+            {
+              "q_no": 30,
+              "sentence": "我还不舒服，（kě）能下周再去上班。",
+              "target_pinyin": "kě",
+              "answer": "可"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 13",
+      "pages": [
+        {
+          "page_id": "hsk2_l13_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/13-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "教",
+              "B": "那样",
+              "C": "上面",
+              "D": "新年",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "我送你一个本子，（ ）你就可以写字了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 15,
+                "sentence": "桌子（ ）的咖啡和奶茶都是我点的。",
+                "answer": "C"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：你们喜欢上谁的课？ 男：我们都喜欢上王老师的课，因为她（ ）得很好。",
+                "answer": "A"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：你下午要去商场吗？ 女：对，（ ）快要到了，我想给奶奶准备一个礼物。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "但是我没有女朋友，找谁一起去看电影呢？",
+              "B": "可能会下雨。",
+              "C": "没有，我还比他高一点儿呢。",
+              "D": "我就是想告诉你，我要去上海旅游了。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你找我有什么事情吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "prompt": "明天天气怎么样？",
+                "answer": "B"
+              },
+              {
+                "q_no": 20,
+                "prompt": "你儿子现在比你高了吧？",
+                "answer": "C"
+              },
+              {
+                "q_no": 21,
+                "prompt": "家月送了我两张电影票。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "我教会奶奶上网买东西了，她很高兴。她说：“在家就能买东西，还比去商场买便宜一些，真不错！”",
+              "question": "奶奶为什么很高兴？",
+              "options": [
+                "A 买的东西好",
+                "B 能去商场了",
+                "C 会上网买东西了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "过完新年，我们就要开学了。陈天中告诉我，李老师要回国了，我们班会有一个新老师。他说新老师比李老师小两岁，个子高高的，还很爱笑。",
+              "question": "新老师：",
+              "options": [
+                "A 回国了",
+                "B 个子高",
+                "C 比我们大两岁"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "今天下班回到家，我一开门，丈夫就送给我一个礼物。没想到，他记得我的生日，早早地回来做了生日面，还给我准备了生日礼物。",
+              "question": "丈夫：",
+              "options": [
+                "A 没有去上班",
+                "B 没有准备礼物",
+                "C 记得妻子生日"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

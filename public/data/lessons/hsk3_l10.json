@@ -1,0 +1,1054 @@
+{
+  "lesson_id": "hsk3_l10",
+  "hsk_level": 3,
+  "lesson_no": 10,
+  "title": {
+    "zh": "你明天再把书还给我",
+    "pinyin": "Nǐ míngtiān zài bǎ shū huán gěi wǒ",
+    "vi": "Ngày mai em trả sách cho cô cũng được",
+    "en": "You can return the book to me tomorrow"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l10_v01",
+      "zh": "数学",
+      "pinyin": "shùxué",
+      "pos": "n.",
+      "en": "mathematics; maths",
+      "vi": "toán học"
+    },
+    {
+      "id": "hsk3_l10_v02",
+      "zh": "认真",
+      "pinyin": "rènzhēn",
+      "pos": "adj.",
+      "en": "conscientious; serious",
+      "vi": "nghiêm túc; chăm chỉ"
+    },
+    {
+      "id": "hsk3_l10_v03",
+      "zh": "笔记",
+      "pinyin": "bǐjì",
+      "pos": "n.",
+      "en": "notes",
+      "vi": "ghi chép"
+    },
+    {
+      "id": "hsk3_l10_v04",
+      "zh": "清楚",
+      "pinyin": "qīngchu",
+      "pos": "adj./v.",
+      "en": "clear; know clearly",
+      "vi": "rõ ràng"
+    },
+    {
+      "id": "hsk3_l10_v05",
+      "zh": "黑板",
+      "pinyin": "hēibǎn",
+      "pos": "n.",
+      "en": "blackboard",
+      "vi": "bảng đen"
+    },
+    {
+      "id": "hsk3_l10_v06",
+      "zh": "把",
+      "pinyin": "bǎ",
+      "pos": "prep.",
+      "en": "preposition advancing the object",
+      "vi": "đem; lấy (câu chữ 把)"
+    },
+    {
+      "id": "hsk3_l10_v07",
+      "zh": "作业",
+      "pinyin": "zuòyè",
+      "pos": "n.",
+      "en": "homework",
+      "vi": "bài tập về nhà"
+    },
+    {
+      "id": "hsk3_l10_v08",
+      "zh": "遍",
+      "pinyin": "biàn",
+      "pos": "m.",
+      "en": "once through; one time",
+      "vi": "lần; lượt (từ đầu đến cuối)"
+    },
+    {
+      "id": "hsk3_l10_v09",
+      "zh": "提高",
+      "pinyin": "tígāo",
+      "pos": "v.",
+      "en": "improve; enhance",
+      "vi": "nâng cao"
+    },
+    {
+      "id": "hsk3_l10_v10",
+      "zh": "历史",
+      "pinyin": "lìshǐ",
+      "pos": "n.",
+      "en": "history",
+      "vi": "lịch sử"
+    },
+    {
+      "id": "hsk3_l10_v11",
+      "zh": "难",
+      "pinyin": "nán",
+      "pos": "adj.",
+      "en": "hard; difficult",
+      "vi": "khó"
+    },
+    {
+      "id": "hsk3_l10_v12",
+      "zh": "要求",
+      "pinyin": "yāoqiú",
+      "pos": "n./v.",
+      "en": "requirement; require",
+      "vi": "yêu cầu"
+    },
+    {
+      "id": "hsk3_l10_v13",
+      "zh": "差",
+      "pinyin": "chà",
+      "pos": "adj./v.",
+      "en": "poor; be short of",
+      "vi": "kém; thiếu"
+    },
+    {
+      "id": "hsk3_l10_v14",
+      "zh": "复习",
+      "pinyin": "fùxí",
+      "pos": "v.",
+      "en": "review",
+      "vi": "ôn tập"
+    },
+    {
+      "id": "hsk3_l10_v15",
+      "zh": "外语",
+      "pinyin": "wàiyǔ",
+      "pos": "n.",
+      "en": "foreign language",
+      "vi": "ngoại ngữ"
+    },
+    {
+      "id": "hsk3_l10_v16",
+      "zh": "当然",
+      "pinyin": "dāngrán",
+      "pos": "adv.",
+      "en": "certainly; of course",
+      "vi": "đương nhiên"
+    },
+    {
+      "id": "hsk3_l10_v17",
+      "zh": "遇到",
+      "pinyin": "yùdào",
+      "pos": "v.",
+      "en": "encounter; meet",
+      "vi": "gặp phải"
+    },
+    {
+      "id": "hsk3_l10_v18",
+      "zh": "办公室",
+      "pinyin": "bàngōngshì",
+      "pos": "n.",
+      "en": "office",
+      "vi": "văn phòng"
+    },
+    {
+      "id": "hsk3_l10_v19",
+      "zh": "页",
+      "pinyin": "yè",
+      "pos": "m.",
+      "en": "page",
+      "vi": "trang"
+    },
+    {
+      "id": "hsk3_l10_v20",
+      "zh": "对话",
+      "pinyin": "duìhuà",
+      "pos": "v./n.",
+      "en": "converse; dialogue",
+      "vi": "đối thoại"
+    },
+    {
+      "id": "hsk3_l10_v21",
+      "zh": "明白",
+      "pinyin": "míngbai",
+      "pos": "v./adj.",
+      "en": "understand; clear",
+      "vi": "hiểu rõ"
+    },
+    {
+      "id": "hsk3_l10_v22",
+      "zh": "讲",
+      "pinyin": "jiǎng",
+      "pos": "v.",
+      "en": "explain; speak",
+      "vi": "giảng; kể"
+    },
+    {
+      "id": "hsk3_l10_v23",
+      "zh": "句",
+      "pinyin": "jù",
+      "pos": "m.",
+      "en": "measure word for sentences",
+      "vi": "câu (lượng từ)"
+    },
+    {
+      "id": "hsk3_l10_v24",
+      "zh": "句子",
+      "pinyin": "jùzi",
+      "pos": "n.",
+      "en": "sentence",
+      "vi": "câu"
+    },
+    {
+      "id": "hsk3_l10_v25",
+      "zh": "年级",
+      "pinyin": "niánjí",
+      "pos": "n.",
+      "en": "grade",
+      "vi": "khối lớp; năm học"
+    },
+    {
+      "id": "hsk3_l10_v26",
+      "zh": "后年",
+      "pinyin": "hòunián",
+      "pos": "n.",
+      "en": "the year after next",
+      "vi": "năm kia"
+    },
+    {
+      "id": "hsk3_l10_v27",
+      "zh": "一般",
+      "pinyin": "yìbān",
+      "pos": "adj.",
+      "en": "general; usually",
+      "vi": "nói chung; thông thường"
+    },
+    {
+      "id": "hsk3_l10_v28",
+      "zh": "努力",
+      "pinyin": "nǔlì",
+      "pos": "adj./v.",
+      "en": "hard-working; make an effort",
+      "vi": "nỗ lực"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l10_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍学习和考试情况。",
+              "en": "Be able to understand and talk about learning progress and exam results.",
+              "vi": "Nghe hiểu và trao đổi được về tiến độ học tập và kết quả thi cử."
+            },
+            {
+              "zh": "能听懂并谈论学习中遇到的问题，交流学习方法。",
+              "en": "Be able to discuss study problems and share study methods.",
+              "vi": "Thảo luận được khó khăn trong học tập và chia sẻ phương pháp học hiệu quả."
+            },
+            {
+              "zh": "掌握“把”字句(1)的用法，能描述事物位置的变化。",
+              "en": "Master 把 sentences (1) & (2).",
+              "vi": "Nắm vững câu chữ 把 (1) và (2)."
+            },
+            {
+              "zh": "了解中国的教育体系和升学制度。",
+              "en": "Understand China's education system.",
+              "vi": "Tìm hiểu về hệ thống giáo dục Trung Quốc."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "办公室",
+                "pinyin": "bàngōngshì"
+              },
+              {
+                "label": "B",
+                "zh": "黑板",
+                "pinyin": "hēibǎn"
+              },
+              {
+                "label": "C",
+                "zh": "数学",
+                "pinyin": "shùxué"
+              },
+              {
+                "label": "D",
+                "zh": "考试",
+                "pinyin": "kǎoshì"
+              },
+              {
+                "label": "E",
+                "zh": "历史",
+                "pinyin": "lìshǐ"
+              },
+              {
+                "label": "F",
+                "zh": "成绩",
+                "pinyin": "chéngjì"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l10_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Chia sẻ cách học toán",
+          "scene": {
+            "zh": "在教室里，刘小雪跟同学聊学习方法。",
+            "en": "In the classroom, Liu Xiaoxue was talking with her classmate about study methods.",
+            "vi": "Trong lớp học, Lưu Tiểu Tuyết đang trao đổi với bạn cùng lớp về phương pháp học tập."
+          },
+          "audio_dialogue": "audio/hsk3/tb/10-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/10-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l10_v01",
+            "hsk3_l10_v02",
+            "hsk3_l10_v03",
+            "hsk3_l10_v04",
+            "hsk3_l10_v05",
+            "hsk3_l10_v06",
+            "hsk3_l10_v07",
+            "hsk3_l10_v08",
+            "hsk3_l10_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "同学让刘小雪做什么？",
+              "options": [
+                "A 看笔记",
+                "B 认真记笔记",
+                "C 介绍学习方法"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "同学听了刘小雪的学习方法后，有什么打算？",
+              "options": [
+                "A 认真听课",
+                "B 认真记笔记",
+                "C 每天写作业"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "同学",
+              "zh": "你的数学越来越好，能不能介绍一下学习方法？",
+              "en": "Your math is getting better and better. Could you share your study methods?"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "没有什么特别的方法，认真听课，认真记笔记。",
+              "en": "Nothing special—I just pay close attention in class and take detailed notes."
+            },
+            {
+              "speaker": "同学",
+              "zh": "我看过你的笔记，记得非常清楚。",
+              "en": "I've seen your notes—they're really clear and well-organized."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "老师写在黑板上的题都很重要，所以我会把这些题都记在本子上。",
+              "en": "The questions the teacher writes on the blackboard are all important, so I make sure to write them all down in my notebook."
+            },
+            {
+              "speaker": "同学",
+              "zh": "你说得对。我没有记笔记的习惯。",
+              "en": "You're absolutely right. I don't really have the habit of taking notes."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "笔记挺重要的，我每天写作业以前，都要看一遍。",
+              "en": "Notes are really important. I review them once before doing my homework every day."
+            },
+            {
+              "speaker": "同学",
+              "zh": "这个方法真好！我以后也试试，希望能提高成绩。",
+              "en": "That's such a great method! I'll try it too—hopefully it'll help improve my grades."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“把”字句(1) · 把 Sentence (1)",
+              "explanation": "Subject + (不/没/Modal) + 把 + Object + Verb + 在/到 + Location.",
+              "examples": [
+                "我会把这些题都记在本子上。",
+                "老师把作业本放到桌子上了。",
+                "你不能把名字写在这里。"
+              ],
+              "title_zh": "“把”字句(1)",
+              "title_vi": "Câu chữ “把” (1)",
+              "explanation_vi": "Chủ ngữ + (不/没/Động từ năng nguyện) + 把 + Tân ngữ + Động từ + 在/到 + Vị trí (đưa vật đến một nơi chốn cụ thể)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l10_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Nói về bài thi hôm qua",
+          "scene": {
+            "zh": "在教室里，刘小雪跟同学聊昨天的考试。",
+            "en": "In the classroom, Liu Xiaoxue was talking with her classmate about yesterday's exam.",
+            "vi": "Trong lớp học, Lưu Tiểu Tuyết đang trò chuyện với bạn về bài thi hôm qua."
+          },
+          "audio_dialogue": "audio/hsk3/tb/10-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/10-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l10_v10",
+            "hsk3_l10_v11",
+            "hsk3_l10_v12",
+            "hsk3_l10_v13",
+            "hsk3_l10_v14",
+            "hsk3_l10_v15",
+            "hsk3_l10_v16",
+            "hsk3_l10_v17",
+            "hsk3_l10_v18"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘小雪觉得昨天的考试怎么样？",
+              "options": [
+                "A 外语没考好",
+                "B 历史有点儿难",
+                "C 数学考得还可以"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "关于那几个外语题，可以知道什么？",
+              "options": [
+                "A 小雪会做",
+                "B 要去问老师",
+                "C 小雪的同学会做"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "同学",
+              "zh": "小雪，昨天的考试，你考得怎么样？",
+              "en": "Xiaoxue, how did you do on yesterday's exam?"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "我觉得历史有点儿难，你呢？",
+              "en": "I thought the history exam was a bit difficult. What about you?"
+            },
+            {
+              "speaker": "同学",
+              "zh": "数学考试我没看清楚要求，做错了好几个题，考得挺差的。",
+              "en": "On the math test, I didn't read the instructions carefully and got several questions wrong. I didn't do very well."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "明天还有考试呢，别想那么多了，先复习外语吧。",
+              "en": "There's another exam tomorrow—don't dwell on it too much. Let's focus on reviewing the foreign language for now."
+            },
+            {
+              "speaker": "同学",
+              "zh": "外语作业里有几个问题，我可以问问你吗？",
+              "en": "I have a few questions about the foreign language homework. Can I ask you for help?"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "当然可以。在学习上，遇到什么问题都可以问我。",
+              "en": "Of course! Feel free to ask me anything related to studying."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "不好意思，这几个题我也不会。咱们还是一起去办公室问问李老师吧。",
+              "en": "Sorry, I don't know how to solve these questions either. Let's go to Ms. Li's office together and ask her for help."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“在……上/中/下” · Fixed Pattern 在……上/中/下",
+              "explanation": "在……上 (scope/aspect), 在……中 (environment/time), 在……下 (condition).",
+              "examples": [
+                "在学习上，遇到什么问题都可以问我。",
+                "在比赛中，他得分最高。",
+                "在老师的帮助下，我的成绩提高很快。"
+              ],
+              "title_zh": "固定格式“在……上/中/下”",
+              "title_vi": "Mẫu câu cố định “在……上/中/下”",
+              "explanation_vi": "在……上 (phạm vi, khía cạnh), 在……中 (môi trường, quá trình), 在……下 (điều kiện, hoàn cảnh)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l10_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Hỏi bài cô Lý ở văn phòng",
+          "scene": {
+            "zh": "在李老师办公室，刘小雪跟同学问问题。",
+            "en": "In Ms. Li's office, Liu Xiaoxue and her classmate were asking questions.",
+            "vi": "Trong văn phòng cô Lý, Lưu Tiểu Tuyết và bạn cùng lớp đang hỏi bài."
+          },
+          "audio_dialogue": "audio/hsk3/tb/10-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/10-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l10_v19",
+            "hsk3_l10_v20",
+            "hsk3_l10_v21",
+            "hsk3_l10_v22",
+            "hsk3_l10_v23",
+            "hsk3_l10_v24"
+          ],
+          "pre_listening": [
+            {
+              "q": "他们的问题在书上第几页？",
+              "options": [
+                "A 第五页",
+                "B 第七页",
+                "C 第十五页"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "李老师讲完，刘小雪和同学听懂了吗？",
+              "options": [
+                "A 没听懂",
+                "B 都明白了",
+                "C 还有几个不明白"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "同学",
+              "zh": "李老师，书上有几个问题，我们想问问您。",
+              "en": "Ms. Li, we have a few questions from the textbook that we'd like to ask you."
+            },
+            {
+              "speaker": "李老师",
+              "zh": "好，坐下说吧，哪个题不会？",
+              "en": "Sure, have a seat. Which questions are you struggling with?"
+            },
+            {
+              "speaker": "同学",
+              "zh": "书上第五页的这个对话我看不懂，小雪也不明白。",
+              "en": "I don't understand this dialogue on page 5, and Xiaoxue doesn't get it either."
+            },
+            {
+              "speaker": "李老师",
+              "zh": "我课上讲过这几句话，再给你们讲一遍。",
+              "en": "I went over these sentences in class—let me explain them again."
+            },
+            {
+              "speaker": "同学",
+              "zh": "我终于懂了。这些句子一点儿也不难。",
+              "en": "I finally get it now. These questions aren't difficult at all!"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "我也明白了，谢谢您，李老师。",
+              "en": "I understand too. Thank you, Ms. Li."
+            },
+            {
+              "speaker": "李老师",
+              "zh": "我这本书上还有几个练习，你们回家也做一做，明天再把书还给我。",
+              "en": "There are a few more exercises in this book of mine. Try working on them at home, and return the book to me tomorrow."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“把”字句(2) · 把 Sentence (2)",
+              "explanation": "Subject + 把 + Object1 + Verb + 给 + Object2 (transfer of possession).",
+              "examples": [
+                "你明天再把书还给我。",
+                "我把礼物送给她了。",
+                "请你把这本书带给老师。"
+              ],
+              "title_zh": "“把”字句(2)",
+              "title_vi": "Câu chữ “把” (2)",
+              "explanation_vi": "Chủ ngữ + 把 + Tân ngữ 1 + Động từ + 给 + Tân ngữ 2 (biểu thị sự chuyển giao vật cho ai đó)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l10_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Email của Lưu Tiểu Tuyết",
+          "scene": {
+            "zh": "在家里，刘小雪在写邮件。",
+            "en": "At home, Liu Xiaoxue was writing an email.",
+            "vi": "Ở nhà, Lưu Tiểu Tuyết đang viết email."
+          },
+          "audio_dialogue": "audio/hsk3/tb/10-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/10-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l10_v25",
+            "hsk3_l10_v26",
+            "hsk3_l10_v27",
+            "hsk3_l10_v28"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘小雪现在读几年级？",
+              "options": [
+                "A 小学六年级",
+                "B 初中二年级",
+                "C 高中一年级"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "在白家月的影响下，刘小雪喜欢做什么了？",
+              "options": [
+                "A 拍照",
+                "B 努力学习",
+                "C 给朋友看照片"
+              ],
+              "answer": "A"
+            }
+          ],
+          "paragraph": {
+            "zh": "家月姐姐：你最近怎么样？忙不忙？我现在上初中二年级，学习越来越忙，后年就要考高中了。中国的学校一般是小学六年，初中三年，高中三年。妈妈说想考上好大学，就得上一个好高中；为了考上好高中，初中就得有一个不错的成绩，所以我现在非常努力。家月姐姐，你知道吗？在你的影响下，我也开始喜欢拍照了。下次你再来北京，我给你看看我照的照片。",
+            "en": "Dear Sister Jiayue, How have you been lately? Are you busy these days? I'm now in my second year of middle school, and my studies are becoming more and more demanding. The year after next, I'll be taking the high school entrance exams. In China, schools generally consist of six years of elementary school, three years of middle school, and three years of high school. My mom says that to get into a good university, you first need to attend a good high school—and to enter a good high school, you need to have strong grades in middle school. That's why I'm working very hard now. Did you know that, Sister Jiayue? Thanks to your influence, I've started to enjoy photography. Next time you visit Beijing, I'll show you some of the photos I've taken."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l10_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "遍",
+              "B": "难",
+              "C": "差",
+              "D": "讲",
+              "E": "清楚"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我再说一___，请大家认真听。",
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "sentence": "你的汉字写得太___了，要多练习才能写得好。",
+                "answer": "C"
+              },
+              {
+                "no": 3,
+                "sentence": "老师上课说什么我没听___，你再告诉我一下吧。",
+                "answer": "E"
+              },
+              {
+                "no": 4,
+                "sentence": "李老师，可以给我___一下我做错的这几个题吗？",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "今天这几个题有点儿___，好多同学都没听明白。",
+                "answer": "B"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "认真",
+              "B": "复习",
+              "C": "提高",
+              "D": "要求",
+              "E": "当然"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：今天的作业你写完了吗？ B：没有，老师___写500个字，我只写了一半。",
+                "answer": "D"
+              },
+              {
+                "no": 7,
+                "sentence": "A：你有什么___外语水平的好方法吗？ B：没什么特别的，多听多说就行了。",
+                "answer": "C"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你还在想考试的事吗？一次考试没考好没关系。 B：好，我不想了。我以后会好好___的。",
+                "answer": "B"
+              },
+              {
+                "no": 9,
+                "sentence": "A：我高中的时候没遇到好老师，所以成绩越来越差。 B：老师___重要，但是自己的努力也很重要。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：这次你数学考试考了100分，你是怎么做到的？ B：做完以后，我又___地检查了一遍。",
+                "answer": "A"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l10_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国的义务教育",
+            "title_en": "Compulsory Education in China",
+            "video_id": "10-1",
+            "title_vi": "Giáo dục bắt buộc tại Trung Quốc",
+            "note_en": "China provides nine years of free compulsory education: six years of primary school followed by three years of junior high school."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l10_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "学习场景 (Learning Scenarios)",
+              "words": [
+                "课本",
+                "课文",
+                "笔记",
+                "铅笔",
+                "纸",
+                "页",
+                "作业",
+                "句子",
+                "黑板",
+                "办公室",
+                "年级"
+              ]
+            },
+            {
+              "theme": "课程学科 (Courses and Subjects)",
+              "words": [
+                "历史",
+                "数学",
+                "外语",
+                "中文",
+                "体育",
+                "音乐"
+              ]
+            },
+            {
+              "theme": "学习行为 (Learning Behaviors)",
+              "words": [
+                "认真",
+                "努力",
+                "差",
+                "清楚",
+                "难",
+                "明白",
+                "考试",
+                "成绩",
+                "提高",
+                "要求",
+                "复习",
+                "讲",
+                "读",
+                "遍"
+              ]
+            }
+          ],
+          "collocations": [
+            "记笔记",
+            "写作业",
+            "看黑板",
+            "讲课",
+            "一页纸/第十页",
+            "一年级",
+            "一个句子",
+            "读两遍",
+            "努力学习",
+            "认真复习",
+            "提高成绩",
+            "考得很差"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我女儿七岁，今年上小学二（ ）。",
+              "answer": "年级"
+            },
+            {
+              "no": 2,
+              "sentence": "你把名字写在历史（ ）上吧。",
+              "answer": "课本"
+            },
+            {
+              "no": 3,
+              "sentence": "明天考试，一定要带护照和笔，还可以带几张（ ）。",
+              "answer": "纸"
+            },
+            {
+              "no": 4,
+              "sentence": "这几个月他的学习（ ）提高了很多。",
+              "answer": "成绩"
+            },
+            {
+              "no": 5,
+              "sentence": "这本书太好看了，我想再读一（ ）。",
+              "answer": "遍"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l10_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "炼",
+              "练"
+            ],
+            "examples": [
+              {
+                "char": "炼",
+                "words": [
+                  "锻炼"
+                ],
+                "sentence": "他每天早上都锻炼身体。"
+              },
+              {
+                "char": "练",
+                "words": [
+                  "练习"
+                ],
+                "sentence": "这本书上还有几个练习。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "要",
+            "readings": [
+              {
+                "word": "要求",
+                "pinyin": "yāoqiú",
+                "sentence": "老师要求我们明天把作业做完。"
+              },
+              {
+                "word": "需要",
+                "pinyin": "xūyào",
+                "sentence": "我们需要把这些句子写在本子上。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l10_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "她一般（bǎ）这些东西放在桌子上。",
+              "target_pinyin": "bǎ",
+              "answer": "把"
+            },
+            {
+              "q_no": 26,
+              "sentence": "老师要求我们这个星期就开始（fù）习。",
+              "target_pinyin": "fù",
+              "answer": "复"
+            },
+            {
+              "q_no": 27,
+              "sentence": "这（jù）话我没听懂，请你再说一遍。",
+              "target_pinyin": "jù",
+              "answer": "句"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "努力",
+              "sample": "同学们上课都很努力。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "后年",
+              "sample": "后年我就要上大学了。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "对话",
+              "sample": "请大家听两遍对话。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 10",
+      "pages": [
+        {
+          "page_id": "hsk3_l10_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/10-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我想在出国前提高我的水平。",
+              "B": "好主意。在数学上我帮你，历史上你多帮帮我。",
+              "C": "你把它写在本子上，每天写几遍就记住了。",
+              "D": "他现在就在办公室，咱们一起去吧。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "对。我读三年级，她读二年级。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "我有几个问题想问李老师，不知道什么时间合适。",
+                "answer": "D"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你为什么每天用这么多时间学外语？",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "你和妹妹在一个学校读书吗？",
+                "answer": "F"
+              },
+              {
+                "q_no": 14,
+                "prompt": "我总是忘了这个字怎么写。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "prompt": "马上就要考试了，咱们一起复习吧。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "差",
+              "B": "要求",
+              "C": "当然",
+              "D": "遇到",
+              "E": "鞋",
+              "F": "清楚"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "我昨天在学校门口（ ）了以前的体育老师。",
+                "answer": "D"
+              },
+              {
+                "q_no": 17,
+                "sentence": "他这次考试考得很（ ），因为没认真复习。",
+                "answer": "A"
+              },
+              {
+                "q_no": 18,
+                "sentence": "我在教室外面，听不（ ）老师说什么。",
+                "answer": "F"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你能帮我把这本书还给李老师吗？ B：（ ）可以。",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：老师（ ）我们明天把错题本拿给他。 B：我的错题太多了，今天晚上一定写不完。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "张老师教我们外语。他上课讲得很清楚，还常在休息的时候让我们听音乐，同学们都很喜欢他。",
+              "question": "关于张老师，可以知道什么？",
+              "options": [
+                "A 他教音乐",
+                "B 他上课听音乐",
+                "C 学生都很喜欢他"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "今天有历史课，但是我忘了带历史课本。上课时，我和同学一起看书、做练习，有点儿不方便。下次我一定会记得带。",
+              "question": "他今天怎么了？",
+              "options": [
+                "A 没带课本",
+                "B 没做练习",
+                "C 没上历史课"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "昨天作业里的几个错题我不太明白，想问问李老师。进办公室的时候，李老师正在给别的同学讲题，我站在旁边听了一会儿，发现我想问的句子跟这几个同学一样。李老师讲得很清楚，听完我们都明白了。我把作业本放进书包里，高高兴兴地走出了办公室。",
+              "question": "他为什么去找李老师？",
+              "options": [
+                "A 他想找作业本",
+                "B 他有不明白的题",
+                "C 李老师要给他讲题"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "关于李老师，可以知道什么？",
+              "options": [
+                "A 在上课",
+                "B 在教室里等他",
+                "C 在给学生讲题"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

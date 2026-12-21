@@ -1,0 +1,866 @@
+{
+  "lesson_id": "hsk2_l03",
+  "hsk_level": 2,
+  "lesson_no": 3,
+  "title": {
+    "zh": "我想去西安旅游",
+    "pinyin": "Wǒ xiǎng qù Xī'ān lǚyóu",
+    "vi": "Em muốn đi Tây An du lịch",
+    "en": "I want to visit Xi'an"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l03_v01",
+      "zh": "回来",
+      "pinyin": "huílái",
+      "pos": "động từ",
+      "en": "come back",
+      "vi": "trở về"
+    },
+    {
+      "id": "hsk2_l03_v02",
+      "zh": "这么",
+      "pinyin": "zhème",
+      "pos": "đại từ",
+      "en": "so; such",
+      "vi": "như thế này; đến thế"
+    },
+    {
+      "id": "hsk2_l03_v03",
+      "zh": "完",
+      "pinyin": "wán",
+      "pos": "động từ",
+      "en": "end; complete; finish",
+      "vi": "xong; hết"
+    },
+    {
+      "id": "hsk2_l03_v04",
+      "zh": "一起",
+      "pinyin": "yìqǐ",
+      "pos": "phó từ",
+      "en": "together",
+      "vi": "cùng nhau"
+    },
+    {
+      "id": "hsk2_l03_v05",
+      "zh": "出去",
+      "pinyin": "chūqù",
+      "pos": "động từ",
+      "en": "go/get out",
+      "vi": "ra ngoài"
+    },
+    {
+      "id": "hsk2_l03_v06",
+      "zh": "洗",
+      "pinyin": "xǐ",
+      "pos": "động từ",
+      "en": "wash",
+      "vi": "rửa; giặt"
+    },
+    {
+      "id": "hsk2_l03_v07",
+      "zh": "自己",
+      "pinyin": "zìjǐ",
+      "pos": "đại từ",
+      "en": "oneself",
+      "vi": "tự mình; bản thân"
+    },
+    {
+      "id": "hsk2_l03_v08",
+      "zh": "拿",
+      "pinyin": "ná",
+      "pos": "động từ",
+      "en": "take; hold",
+      "vi": "cầm; lấy"
+    },
+    {
+      "id": "hsk2_l03_v09",
+      "zh": "手",
+      "pinyin": "shǒu",
+      "pos": "danh từ",
+      "en": "hand",
+      "vi": "tay"
+    },
+    {
+      "id": "hsk2_l03_v10",
+      "zh": "为什么",
+      "pinyin": "wèi shénme",
+      "pos": "cụm từ",
+      "en": "why",
+      "vi": "tại sao"
+    },
+    {
+      "id": "hsk2_l03_v11",
+      "zh": "不错",
+      "pinyin": "búcuò",
+      "pos": "tính từ",
+      "en": "not bad; pretty good",
+      "vi": "không tệ; khá tốt"
+    },
+    {
+      "id": "hsk2_l03_v12",
+      "zh": "送",
+      "pinyin": "sòng",
+      "pos": "động từ",
+      "en": "see off; accompany; give as gift",
+      "vi": "đưa; tiễn; tặng"
+    },
+    {
+      "id": "hsk2_l03_v13",
+      "zh": "回去",
+      "pinyin": "huíqù",
+      "pos": "động từ",
+      "en": "return; go back",
+      "vi": "quay về"
+    },
+    {
+      "id": "hsk2_l03_v14",
+      "zh": "每",
+      "pinyin": "měi",
+      "pos": "đại từ",
+      "en": "each; every",
+      "vi": "mỗi"
+    },
+    {
+      "id": "hsk2_l03_v15",
+      "zh": "累",
+      "pinyin": "lèi",
+      "pos": "tính từ",
+      "en": "tired; weary",
+      "vi": "mệt"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l03_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并询问事情的原因。",
+              "en": "Be able to understand and ask about reasons.",
+              "vi": "Nghe hiểu và biết cách hỏi về nguyên nhân, lý do."
+            },
+            {
+              "zh": "掌握结果补语的用法，能描述动作的结果。",
+              "en": "Master complements of result.",
+              "vi": "Nắm vững bổ ngữ kết quả."
+            },
+            {
+              "zh": "掌握动词重叠的用法，能用来表达动作时间短、数量少、尝试等意义。",
+              "en": "Master verb reduplication (A一A, ABAB, AAB, A了A).",
+              "vi": "Nắm vững hình thức lặp lại của động từ (A一A, ABAB, AAB, A了A)."
+            },
+            {
+              "zh": "了解西安的旅游景点。",
+              "en": "Learn about tourist attractions in Xi'an.",
+              "vi": "Tìm hiểu về các điểm du lịch nổi tiếng ở Tây An."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "洗",
+                "pinyin": "xǐ"
+              },
+              {
+                "label": "B",
+                "zh": "累",
+                "pinyin": "lèi"
+              },
+              {
+                "label": "C",
+                "zh": "拿",
+                "pinyin": "ná"
+              },
+              {
+                "label": "D",
+                "zh": "不错",
+                "pinyin": "búcuò"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l03_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Lưu Minh về muộn",
+          "scene": {
+            "zh": "在家门口，刘明开门进到家里。",
+            "en": "At the doorway, Liu Ming opened the door and went into the house.",
+            "vi": "Ở cửa nhà, Lưu Minh mở cửa bước vào trong."
+          },
+          "audio_dialogue": "audio/hsk2/tb/3-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/3-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l03_v01",
+            "hsk2_l03_v02",
+            "hsk2_l03_v03"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明为什么回来晚了？",
+              "options": [
+                "A 没做完工作",
+                "B 去外边吃饭",
+                "C 在公司休息"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "刘明现在要做什么？",
+              "options": [
+                "A 吃饭",
+                "B 喝水",
+                "C 工作"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "今天回来这么晚啊！",
+              "pinyin": "Jīntiān huílái zhème wǎn a!",
+              "en": "You're back so late today!",
+              "vi": "Hôm nay anh về muộn thế!"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "工作太多了，下班的时候没做完。",
+              "pinyin": "Gōngzuò tài duō le, xiàbān de shíhou méi zuòwán.",
+              "en": "I had too much work to do, and I hadn't finished it when it was time to get off work.",
+              "vi": "Công việc nhiều quá, lúc tan làm vẫn chưa làm xong."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "菜都做好了，过来吃饭吧。",
+              "pinyin": "Cài dōu zuòhǎo le, guòlái chī fàn ba.",
+              "en": "Dinner's ready. Come and eat.",
+              "vi": "Cơm nước nấu xong hết rồi, anh lại đây ăn đi."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我想休息一下，喝杯水。",
+              "pinyin": "Wǒ xiǎng xiūxi yíxià, hē bēi shuǐ.",
+              "en": "I'd like to take a break and have a glass of water first.",
+              "vi": "Anh muốn nghỉ một lát rồi uống cốc nước đã."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好的。",
+              "pinyin": "Hǎo de.",
+              "en": "Okay.",
+              "vi": "Vâng ạ."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "结果补语 · Complement of Result",
+              "explanation": "Verb + Verb/Adj (e.g., 做好, 吃完, 来晚). Negative: 没(有) + V + C (drop 了). Interrogative: 了吗 / (了)没有 / V没V+C.",
+              "examples": [
+                "菜都做好了。",
+                "我没吃完饭。",
+                "你学没学会？"
+              ],
+              "explanation_vi": "Động từ + Động từ/Tính từ (VD: 做好, 吃完, 来晚). Phủ định: 没(有) + Động từ + Bổ ngữ (bỏ 了). Nghi vấn: 了吗 / (了)没有 / Động từ + 没 + Động từ + Bổ ngữ.",
+              "title_vi": "Bổ ngữ kết quả",
+              "title_zh": "结果补语"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l03_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Bàn chuyện đi du lịch",
+          "scene": {
+            "zh": "在客厅，刘明和王一雪在聊天儿。",
+            "en": "In the living room, Liu Ming and Wang Yixue were chatting.",
+            "vi": "Trong phòng khách, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/3-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/3-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l03_v04",
+            "hsk2_l03_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明想找时间做什么？",
+              "options": [
+                "A 去吃饭",
+                "B 去旅游",
+                "C 买东西"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "刘明让王一雪做什么？",
+              "options": [
+                "A 去买票",
+                "B 看一下时间",
+                "C 想想去哪儿玩"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "我们找个时间去旅游，怎么样？",
+              "pinyin": "Wǒmen zhǎo gè shíjiān qù lǚyóu, zěnmeyàng?",
+              "en": "Why don't we find some time to go on a trip?",
+              "vi": "Chúng ta thu xếp thời gian đi du lịch nhé, thấy sao?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好啊，我也很想一起出去玩。",
+              "pinyin": "Hǎo a, wǒ yě hěn xiǎng yìqǐ chūqù wán.",
+              "en": "Great! I also really want to go traveling with you.",
+              "vi": "Tuyệt quá! Em cũng rất muốn đi chơi cùng anh."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你想去哪儿？",
+              "pinyin": "Nǐ xiǎng qù nǎr?",
+              "en": "Where do you want to go?",
+              "vi": "Em muốn đi đâu?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我还没想好呢。",
+              "pinyin": "Wǒ hái méi xiǎnghǎo ne.",
+              "en": "I haven't figured it out yet.",
+              "vi": "Em vẫn chưa nghĩ ra nữa."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "那你再想一想，你想好了，我来买票。",
+              "pinyin": "Nà nǐ zài xiǎng yi xiǎng, nǐ xiǎnghǎo le, wǒ lái mǎi piào.",
+              "en": "Then think about it further. Once you've made up your mind, I'll buy the tickets.",
+              "vi": "Vậy em nghĩ thêm đi, nghĩ xong rồi thì để anh mua vé."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动词重叠(1) · Verb Reduplication (1)",
+              "explanation": "Monosyllabic: A(一)A; Disyllabic: ABAB; Separable: AAB. Expresses brief action, try, or casual tone.",
+              "examples": [
+                "那你再想一想。",
+                "我有点儿累，现在想休息休息。",
+                "你能过来帮帮忙吗？"
+              ],
+              "explanation_vi": "Đơn âm tiết: A(一)A; Song âm tiết: ABAB; Từ ly hợp: AAB. Diễn tả hành động diễn ra trong thời gian ngắn, làm thử hoặc tạo sắc thái nhẹ nhàng, thoải mái.",
+              "title_vi": "Lặp lại động từ (1)",
+              "title_zh": "动词重叠(1)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l03_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Muốn đi Tây An",
+          "scene": {
+            "zh": "在客厅，刘明和王一雪在聊天儿。",
+            "en": "In the living room, Liu Ming and Wang Yixue were chatting.",
+            "vi": "Trong phòng khách, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/3-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/3-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l03_v06",
+            "hsk2_l03_v07",
+            "hsk2_l03_v08",
+            "hsk2_l03_v09",
+            "hsk2_l03_v10",
+            "hsk2_l03_v11"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明让王一雪做什么？",
+              "options": [
+                "A 洗手",
+                "B 洗苹果",
+                "C 吃苹果"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪想去哪儿旅游？",
+              "options": [
+                "A 西安",
+                "B 北京",
+                "C 上海"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "吃个苹果吧，我都洗好了。",
+              "pinyin": "Chī gè píngguǒ ba, wǒ dōu xǐhǎo le.",
+              "en": "Have an apple. I've already washed them.",
+              "vi": "Ăn quả táo đi anh, em rửa sạch hết rồi."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好的。",
+              "pinyin": "Hǎo de.",
+              "en": "Okay.",
+              "vi": "Vâng ạ."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "就在桌子上，你自己拿。",
+              "pinyin": "Jiù zài zhuōzi shang, nǐ zìjǐ ná.",
+              "en": "They're on the table. Help yourself.",
+              "vi": "Ở ngay trên bàn đấy, anh tự lấy nhé."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我去洗洗手。对了，我们去西安旅游，怎么样？",
+              "pinyin": "Wǒ qù xǐxi shǒu. Duìle, wǒmen qù Xī'ān lǚyóu, zěnmeyàng?",
+              "en": "I'm going to wash my hands first. By the way, how about taking a trip to Xi'an?",
+              "vi": "Anh đi rửa tay đã. À đúng rồi, chúng ta đi Tây An du lịch nhé, em thấy sao?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "为什么想去西安？",
+              "pinyin": "Wèi shénme xiǎng qù Xī'ān?",
+              "en": "Why do you want to go to Xi'an?",
+              "vi": "Sao anh lại muốn đi Tây An?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我看了看网上的介绍，这个时候去西安很不错！",
+              "pinyin": "Wǒ kànle kàn wǎngshang de jièshào, zhège shíhou qù Xī'ān hěn búcuò!",
+              "en": "I read some introductions online—it's a great time to visit Xi'an!",
+              "vi": "Anh xem qua giới thiệu trên mạng rồi, thời điểm này đi Tây An rất đẹp!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动词重叠(2) · Verb Reduplication (2)",
+              "explanation": "Past actions: Monosyllabic A了A; Disyllabic AB了一下; Separable A了AB.",
+              "examples": [
+                "我看了看网上的介绍。",
+                "我休息了一下，现在觉得不累了。",
+                "他昨天来帮了帮忙。"
+              ],
+              "explanation_vi": "Hành động đã xảy ra trong quá khứ: Đơn âm tiết A了A; Song âm tiết AB了一下; Từ ly hợp A了AB.",
+              "title_vi": "Lặp lại động từ (2)",
+              "title_zh": "动词重叠(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l03_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Gọi điện cho bạn thân",
+          "scene": {
+            "zh": "在家里，王一雪给好朋友打电话。",
+            "en": "At home, Wang Yixue was calling her best friend.",
+            "vi": "Ở nhà, Vương Nhất Tuyết đang gọi điện cho bạn thân."
+          },
+          "audio_dialogue": "audio/hsk2/tb/3-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/3-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l03_v12",
+            "hsk2_l03_v13",
+            "hsk2_l03_v14",
+            "hsk2_l03_v15"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "刘明今天没去医院上班。",
+              "answer": false
+            },
+            {
+              "statement": "今天早上是刘明送孩子去学校的。",
+              "answer": true
+            }
+          ],
+          "paragraph": {
+            "zh": "早上，刘明开车送孩子去学校，送完孩子回家后，医院就来电话了，让他回去上班。我觉得他这个月每天都很累，真想让他休息休息。",
+            "pinyin": "Zǎoshang, Liú Míng kāichē sòng háizi qù xuéxiào, sòngwán háizi huí jiā hòu, yīyuàn jiù lái diànhuà le, ràng tā huíqù shàngbān. Wǒ juéde tā zhège yuè měi tiān dōu hěn lèi, zhēn xiǎng ràng tā xiūxi xiūxi.",
+            "en": "In the morning, Liu Ming drove the child to school. Just after he got home, the hospital called and asked him to go back to work. I think he's been very tired every day this month. I really wish he could get some rest.",
+            "vi": "Buổi sáng, Lưu Minh lái xe đưa con đi học. Vừa về đến nhà thì bệnh viện gọi điện bảo anh ấy quay lại làm việc. Tôi thấy tháng này ngày nào anh ấy cũng rất mệt. Tôi thật sự mong anh ấy có thể nghỉ ngơi một chút."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "刘明是怎么送的孩子？",
+              "options": [
+                "A 打车",
+                "B 开车",
+                "C 坐公交车"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "医院来电话有什么事？",
+              "options": [
+                "A 让刘明休息",
+                "B 让刘明去上班",
+                "C 让刘明去开车"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l03_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "一起",
+              "B": "送",
+              "C": "回去",
+              "D": "拿",
+              "E": "累"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "已经下班了，你为什么还不___？",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "他每天早上都___女朋友去上班。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "爸爸___了一些水果给孩子们吃。",
+                "answer": "D"
+              },
+              {
+                "no": 4,
+                "sentence": "A：我昨天晚上没睡好，今天觉得很___。 B：那你休息休息吧。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "A：你认识家月吗？ B：认识啊，我们每天___坐公交车来学校。",
+                "answer": "A"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l03_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "西安的旅游景点",
+            "title_en": "Tourist Attractions in Xi'an",
+            "video_id": "3-1",
+            "title_vi": "Các điểm du lịch nổi tiếng ở Tây An",
+            "note_en": "Xi’an is home to the Terracotta Army, the Ancient City Wall, the Giant Wild Goose Pagoda, and rich Silk Road history."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l03_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "书桌",
+              "pinyin": "shūzhuō",
+              "from": [
+                "书",
+                "桌子"
+              ],
+              "en": "desk",
+              "vi": "bàn học, bàn làm việc"
+            },
+            {
+              "zh": "洗车",
+              "pinyin": "xǐchē",
+              "from": [
+                "洗",
+                "公交车"
+              ],
+              "en": "wash a car",
+              "vi": "rửa xe"
+            },
+            {
+              "zh": "回国",
+              "pinyin": "huí guó",
+              "from": [
+                "回来",
+                "中国"
+              ],
+              "en": "return to one's home country",
+              "vi": "về nước"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "明天有雨，你别去（ ）了。",
+              "answer": "洗车"
+            },
+            {
+              "no": 2,
+              "sentence": "我的（ ）是在网上买的。",
+              "answer": "书桌"
+            },
+            {
+              "no": 3,
+              "sentence": "安妮有点儿事，她明天要（ ）。",
+              "answer": "回国"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l03_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "三点水",
+              "name_py": "sāndiǎnshuǐ",
+              "radical": "氵",
+              "examples": [
+                "汉",
+                "洗"
+              ]
+            },
+            {
+              "name_zh": "宝盖头",
+              "name_py": "bǎogàitóu",
+              "radical": "宀",
+              "examples": [
+                "家",
+                "完"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "汉",
+              "word": "汉字",
+              "sentence": "我每天都会写写汉字。"
+            },
+            {
+              "char": "洗",
+              "word": "洗手",
+              "sentence": "饭前要洗洗手。"
+            },
+            {
+              "char": "家",
+              "word": "在家",
+              "sentence": "你在家休息休息吧。"
+            },
+            {
+              "char": "完",
+              "word": "做完",
+              "sentence": "我的工作做完了。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l03_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "辶",
+              "B": "氵",
+              "C": "宀",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "sòng nǐ",
+                "given": "关 你",
+                "target_char": "送",
+                "answer": "A"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "xǐ shǒu",
+                "given": "先 手",
+                "target_char": "洗",
+                "answer": "B"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "xiě wán",
+                "given": "写 元",
+                "target_char": "完",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "你今天（wèi）什么来晚了？",
+              "target_pinyin": "wèi",
+              "answer": "为"
+            },
+            {
+              "q_no": 29,
+              "sentence": "外边（zhè）么热，我们还是回去吧。",
+              "target_pinyin": "zhè",
+              "answer": "这"
+            },
+            {
+              "q_no": 30,
+              "sentence": "这个电影很（bú）错，你也可以看看。",
+              "target_pinyin": "bú",
+              "answer": "不"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 3",
+      "pages": [
+        {
+          "page_id": "hsk2_l03_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/3-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "每",
+              "B": "自己",
+              "C": "这么",
+              "D": "出去",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "学校里（ ）间教室都有学生在上课。",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "sentence": "这几天工作忙，我都是早上七点多（ ），晚上八点多回来的。",
+                "answer": "D"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：在我们学校，20多块钱就能看个电影。 男：学校电影院的电影票（ ）便宜啊！",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：今天接你吗？ 女：今天下班后我（ ）回去，你别来接我了。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "她去医院看病了。",
+              "B": "我这个星期工作太多了。",
+              "C": "给我吧，我去洗一洗。",
+              "D": "是的，今天的菜非常好吃。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你们都吃好了吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "prompt": "家月为什么没有来上课？",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "prompt": "你看，我今天买了这么多苹果。",
+                "answer": "C"
+              },
+              {
+                "q_no": 21,
+                "prompt": "你为什么每天都这么晚回来啊？",
+                "answer": "B"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "我这几天看完了一本书。这本书很不错，我想给我的学生们介绍一下，让他们也看看。",
+              "question": "他想让谁看看那本书？",
+              "options": [
+                "A 朋友",
+                "B 学生",
+                "C 老师"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "我买了这个星期六的电影票，想和女朋友一起去看电影，但她公司有事，我就和同学去看电影了。",
+              "question": "他是和谁一起看的电影？",
+              "options": [
+                "A 自己",
+                "B 同学",
+                "C 女朋友"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "我是和朋友一起来北京旅游的。昨天我们到北京大学看了看。北京大学很大，人也很多。网上说有三千多名外国学生在这里学习。",
+              "question": "他到北京大学做什么？",
+              "options": [
+                "A 旅游",
+                "B 学习",
+                "C 看朋友"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "lesson_id": "hsk3_l09",
+  "hsk_level": 3,
+  "lesson_no": 9,
+  "title": {
+    "zh": "打不好没关系",
+    "pinyin": "Dǎ bu hǎo méi guānxi",
+    "vi": "Đánh không giỏi cũng không sao",
+    "en": "It doesn't matter if you don't play well"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l09_v01",
+      "zh": "校园",
+      "pinyin": "xiàoyuán",
+      "pos": "n.",
+      "en": "campus",
+      "vi": "khuôn viên trường"
+    },
+    {
+      "id": "hsk3_l09_v02",
+      "zh": "卡",
+      "pinyin": "kǎ",
+      "pos": "n.",
+      "en": "card",
+      "vi": "thẻ"
+    },
+    {
+      "id": "hsk3_l09_v03",
+      "zh": "球场",
+      "pinyin": "qiúchǎng",
+      "pos": "n.",
+      "en": "court; field",
+      "vi": "sân bóng"
+    },
+    {
+      "id": "hsk3_l09_v04",
+      "zh": "为了",
+      "pinyin": "wèile",
+      "pos": "prep.",
+      "en": "for; in order to",
+      "vi": "để; vì"
+    },
+    {
+      "id": "hsk3_l09_v05",
+      "zh": "运动会",
+      "pinyin": "yùndònghuì",
+      "pos": "n.",
+      "en": "sports meet",
+      "vi": "hội thao"
+    },
+    {
+      "id": "hsk3_l09_v06",
+      "zh": "男生",
+      "pinyin": "nánshēng",
+      "pos": "n.",
+      "en": "boy student",
+      "vi": "nam sinh"
+    },
+    {
+      "id": "hsk3_l09_v07",
+      "zh": "练",
+      "pinyin": "liàn",
+      "pos": "v.",
+      "en": "practice",
+      "vi": "luyện tập"
+    },
+    {
+      "id": "hsk3_l09_v08",
+      "zh": "参加",
+      "pinyin": "cānjiā",
+      "pos": "v.",
+      "en": "join; take part in",
+      "vi": "tham gia"
+    },
+    {
+      "id": "hsk3_l09_v09",
+      "zh": "网球",
+      "pinyin": "wǎngqiú",
+      "pos": "n.",
+      "en": "tennis",
+      "vi": "quần vợt"
+    },
+    {
+      "id": "hsk3_l09_v10",
+      "zh": "比赛",
+      "pinyin": "bǐsài",
+      "pos": "n./v.",
+      "en": "match; competition",
+      "vi": "trận đấu; thi đấu"
+    },
+    {
+      "id": "hsk3_l09_v11",
+      "zh": "练习",
+      "pinyin": "liànxí",
+      "pos": "v./n.",
+      "en": "practice; exercise",
+      "vi": "luyện tập; bài tập"
+    },
+    {
+      "id": "hsk3_l09_v12",
+      "zh": "好多",
+      "pinyin": "hǎoduō",
+      "pos": "num.",
+      "en": "a lot of",
+      "vi": "rất nhiều"
+    },
+    {
+      "id": "hsk3_l09_v13",
+      "zh": "几乎",
+      "pinyin": "jīhū",
+      "pos": "adv.",
+      "en": "almost",
+      "vi": "hầu như"
+    },
+    {
+      "id": "hsk3_l09_v14",
+      "zh": "只是",
+      "pinyin": "zhǐshì",
+      "pos": "adv./conj.",
+      "en": "just; only",
+      "vi": "chỉ là"
+    },
+    {
+      "id": "hsk3_l09_v15",
+      "zh": "啤酒",
+      "pinyin": "píjiǔ",
+      "pos": "n.",
+      "en": "beer",
+      "vi": "bia"
+    },
+    {
+      "id": "hsk3_l09_v16",
+      "zh": "回",
+      "pinyin": "huí",
+      "pos": "m.",
+      "en": "matter; event (怎么回事)",
+      "vi": "việc; hồi"
+    },
+    {
+      "id": "hsk3_l09_v17",
+      "zh": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": "adj.",
+      "en": "nervous",
+      "vi": "căng thẳng; hồi hộp"
+    },
+    {
+      "id": "hsk3_l09_v18",
+      "zh": "主要",
+      "pinyin": "zhǔyào",
+      "pos": "adj.",
+      "en": "main; major",
+      "vi": "chủ yếu"
+    },
+    {
+      "id": "hsk3_l09_v19",
+      "zh": "受到",
+      "pinyin": "shòudào",
+      "pos": "v.",
+      "en": "be subjected to; receive",
+      "vi": "nhận được; chịu"
+    },
+    {
+      "id": "hsk3_l09_v20",
+      "zh": "影响",
+      "pinyin": "yǐngxiǎng",
+      "pos": "n./v.",
+      "en": "effect; affect",
+      "vi": "ảnh hưởng"
+    },
+    {
+      "id": "hsk3_l09_v21",
+      "zh": "得分",
+      "pinyin": "défēn",
+      "pos": "v./n.",
+      "en": "score (points)",
+      "vi": "ghi điểm; điểm số"
+    },
+    {
+      "id": "hsk3_l09_v22",
+      "zh": "体育",
+      "pinyin": "tǐyù",
+      "pos": "n.",
+      "en": "sports; PE",
+      "vi": "thể dục; thể thao"
+    },
+    {
+      "id": "hsk3_l09_v23",
+      "zh": "世界",
+      "pinyin": "shìjiè",
+      "pos": "n.",
+      "en": "world",
+      "vi": "thế giới"
+    },
+    {
+      "id": "hsk3_l09_v24",
+      "zh": "运动员",
+      "pinyin": "yùndòngyuán",
+      "pos": "n.",
+      "en": "athlete",
+      "vi": "vận động viên"
+    },
+    {
+      "id": "hsk3_l09_v25",
+      "zh": "得到",
+      "pinyin": "dédào",
+      "pos": "v.",
+      "en": "get; obtain",
+      "vi": "đạt được"
+    },
+    {
+      "id": "hsk3_l09_v26",
+      "zh": "成绩",
+      "pinyin": "chéngjì",
+      "pos": "n.",
+      "en": "result; achievement; grade",
+      "vi": "thành tích"
+    },
+    {
+      "id": "hsk3_l09_pn01",
+      "zh": "奥运会",
+      "pinyin": "Àoyùnhuì",
+      "pos": "pn.",
+      "en": "Olympic Games",
+      "vi": "Thế vận hội Olympic"
+    },
+    {
+      "id": "hsk3_l09_pn02",
+      "zh": "刘长春",
+      "pinyin": "Liú Chángchūn",
+      "pos": "pn.",
+      "en": "Liu Changchun",
+      "vi": "Lưu Trường Xuân"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l09_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍体育比赛的名称、运动员、影响等信息。",
+              "en": "Be able to understand and introduce sports competitions, athletes, and influence.",
+              "vi": "Nghe hiểu và giới thiệu được các giải đấu thể thao, vận động viên và sức ảnh hưởng của họ."
+            },
+            {
+              "zh": "能听懂并使用可能补语说明情况的可能性。",
+              "en": "Be able to use complements of potentiality (V得C / V不C).",
+              "vi": "Biết sử dụng bổ ngữ khả năng (V得C / V不C)."
+            },
+            {
+              "zh": "掌握“越A越B”格式的用法，能说明事物或情况的变化。",
+              "en": "Master the pattern 越A越B.",
+              "vi": "Nắm vững mẫu câu 越A越B."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "球场",
+                "pinyin": "qiúchǎng"
+              },
+              {
+                "label": "B",
+                "zh": "得分",
+                "pinyin": "défēn"
+              },
+              {
+                "label": "C",
+                "zh": "羽毛球",
+                "pinyin": "yǔmáoqiú"
+              },
+              {
+                "label": "D",
+                "zh": "网球",
+                "pinyin": "wǎngqiú"
+              },
+              {
+                "label": "E",
+                "zh": "足球",
+                "pinyin": "zúqiú"
+              },
+              {
+                "label": "F",
+                "zh": "篮球",
+                "pinyin": "lánqiú"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l09_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Trả thẻ sinh viên & Hội thao",
+          "scene": {
+            "zh": "在图书馆门口，李文向白家月跑过去。",
+            "en": "At the library entrance, Li Wen ran toward Bai Jiayue.",
+            "vi": "Trước cổng thư viện, Lý Văn chạy về phía Bạch Gia Nguyệt."
+          },
+          "audio_dialogue": "audio/hsk3/tb/9-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/9-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l09_v01",
+            "hsk3_l09_v02",
+            "hsk3_l09_v03",
+            "hsk3_l09_v04",
+            "hsk3_l09_v05",
+            "hsk3_l09_v06",
+            "hsk3_l09_v07",
+            "hsk3_l09_v08",
+            "hsk3_l09_v09",
+            "hsk3_l09_v10",
+            "hsk3_l09_v11"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文昨天忘了做什么了？",
+              "options": [
+                "A 去学校打球",
+                "B 还白家月校园卡",
+                "C 给白家月打电话"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "运动会的时候，李文要做什么？",
+              "options": [
+                "A 游泳",
+                "B 踢足球",
+                "C 看白家月的比赛"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "家月，对不起，我昨天忘了还你校园卡了。",
+              "en": "Jiayue, I'm sorry I forgot to return your campus card yesterday."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "没关系。你怎么这么快就过来了？",
+              "en": "That's OK. How did you get here so quickly?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "我正在球场打球呢，接了你的电话就跑过来了。",
+              "en": "I was playing basketball on the court. As soon as you called, I ran right over."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "听说为了准备运动会，你们几个男生每天都练球。",
+              "en": "I heard that you guys have been practicing every day for the sports meet."
+            },
+            {
+              "speaker": "李文",
+              "zh": "是啊！你打算参加运动会吗？",
+              "en": "Yes, we have! Are you planning to take part in it?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我想参加网球比赛，最近一直在练习。",
+              "en": "I'm thinking about joining the tennis competition. I've been practicing a lot lately."
+            },
+            {
+              "speaker": "李文",
+              "zh": "好，到时候我去看你的比赛。",
+              "en": "Great! I'll come and watch your match then."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "目的复句“为了……，……” · Purpose Complex Sentence",
+              "explanation": "为了 introduces the purpose; the second clause states the action taken.",
+              "examples": [
+                "听说为了准备运动会，你们几个男生每天都练球。",
+                "为了考上大学，她每天努力学习。",
+                "为了早点儿到家，我打算坐飞机回去。"
+              ],
+              "title_zh": "目的复句“为了……，……”",
+              "title_vi": "Câu phức mục đích “为了……，……”",
+              "explanation_vi": "为了 nêu mục đích; vế sau nêu hành động thực hiện để đạt mục đích đó (“để…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l09_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Rủ nhau đánh cầu lông",
+          "scene": {
+            "zh": "在校园里，李文和白家月在聊天儿。",
+            "en": "On campus, Li Wen and Bai Jiayue were chatting.",
+            "vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/9-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/9-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l09_v12",
+            "hsk3_l09_v13",
+            "hsk3_l09_v14"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文和白家月在说什么？",
+              "options": [
+                "A 运动会",
+                "B 打网球",
+                "C 打羽毛球"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "大家为什么一起打球？",
+              "options": [
+                "A 为了比赛",
+                "B 为了锻炼身体",
+                "C 为了参加运动会"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "家月，你跟我们一起打羽毛球吧？",
+              "en": "Jiayue, why don't you come and play badminton with us?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我好多年没打羽毛球了，几乎忘了怎么打了。",
+              "en": "I haven't played in years. I've almost forgotten how."
+            },
+            {
+              "speaker": "李文",
+              "zh": "不是比赛，打不好没关系。",
+              "en": "It's not a competition. Don't worry if you're not good at it."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "这么多同学一起打，如果总是接不住球，就太不好意思了。",
+              "en": "But there are so many classmates playing, I'd feel embarrassed if I kept missing the shuttlecock."
+            },
+            {
+              "speaker": "李文",
+              "zh": "你想得太多了！大家打球只是为了锻炼身体。",
+              "en": "You're overthinking it! We're just playing for exercise."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我先自己练练吧，下周再跟你们一起打。",
+              "en": "I'd better practice on my own first. I'll join you guys next week."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我在教天中打羽毛球，你可以过来跟我们一起练。",
+              "en": "I'll be playing badminton with Tianzhong. You can come and practice with us."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "可能补语 · Complement of Potentiality",
+              "explanation": "Verb + 得/不 + Complement indicates whether a result or direction is possible.",
+              "examples": [
+                "打不好没关系。",
+                "这本书你看得懂看不懂？",
+                "你只有一个星期的时间，学得会游泳吗？"
+              ],
+              "title_zh": "可能补语",
+              "title_vi": "Bổ ngữ khả năng",
+              "explanation_vi": "Động từ + 得/不 + Bổ ngữ biểu thị một kết quả hoặc xu hướng có thể xảy ra hay không."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l09_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Xem bóng đá trên TV",
+          "scene": {
+            "zh": "在李文家，李文、白家月和陈天中一起看电视。",
+            "en": "At Li Wen's home, Li Wen, Bai Jiayue, and Chen Tianzhong were watching TV together.",
+            "vi": "Tại nhà Lý Văn, Lý Văn, Bạch Gia Nguyệt và Trần Thiên Trung cùng xem tivi."
+          },
+          "audio_dialogue": "audio/hsk3/tb/9-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/9-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l09_v15",
+            "hsk3_l09_v16",
+            "hsk3_l09_v17",
+            "hsk3_l09_v18",
+            "hsk3_l09_v19",
+            "hsk3_l09_v20",
+            "hsk3_l09_v21"
+          ],
+          "pre_listening": [
+            {
+              "q": "他们在做什么？",
+              "options": [
+                "A 看足球比赛",
+                "B 准备踢足球",
+                "C 准备参加比赛"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "白家月为什么着急？",
+              "options": [
+                "A 老球员生病了",
+                "B 球一直踢不进去",
+                "C 看不到比赛的得分"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "陈天中",
+              "zh": "足球比赛已经开始了，快过来看吧！",
+              "en": "The soccer game has started! Hurry up and come watch!"
+            },
+            {
+              "speaker": "李文",
+              "zh": "你们先看，冰箱里有啤酒和饮料，我去拿一下。",
+              "en": "You guys go ahead and watch. There's some beer and drinks in the fridge—I'll grab them."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "今天怎么回事？总是踢不进去！",
+              "en": "What's wrong with them today? They just can't seem to score!"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "几个老球员生病了，新球员第一次参加这么重要的比赛，太紧张了。",
+              "en": "Several veteran players are sick. The new players are too nervous—it's their first big game."
+            },
+            {
+              "speaker": "李文",
+              "zh": "是啊，主要的球员没参加比赛，所以大家也都受到影响了。",
+              "en": "Yeah, since the main players aren't playing, everyone else seems affected."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "越看越着急。我不看了，你们告诉我得分吧。",
+              "en": "The more I watch, the more anxious I feel. I'm done watching. Just tell me the score later."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“越A越B” · Fixed Pattern 越A越B",
+              "explanation": "Indicates B changes along with A ('the more A, the more B').",
+              "examples": [
+                "今天的足球比赛我越看越着急。",
+                "妈妈越说，他越不高兴。",
+                "我想认识中国朋友，越多越好。"
+              ],
+              "title_zh": "固定格式“越A越B”",
+              "title_vi": "Mẫu câu cố định “越A越B”",
+              "explanation_vi": "Biểu thị B thay đổi tương ứng theo mức độ của A (“càng A càng B”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l09_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Thế vận hội Olympic & Lưu Trường Xuân",
+          "scene": {
+            "zh": "在家里，李文准备演讲稿。",
+            "en": "At home, Li Wen prepared his speech.",
+            "vi": "Ở nhà, Lý Văn đang chuẩn bị bài phát biểu."
+          },
+          "audio_dialogue": "audio/hsk3/tb/9-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/9-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l09_v22",
+            "hsk3_l09_v23",
+            "hsk3_l09_v24",
+            "hsk3_l09_v25",
+            "hsk3_l09_v26",
+            "hsk3_l09_pn01",
+            "hsk3_l09_pn02"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文在说什么体育比赛？",
+              "options": [
+                "A 奥运会",
+                "B 短跑比赛",
+                "C 中国的体育比赛"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "刘长春参加了哪个比赛？",
+              "options": [
+                "A 100米短跑",
+                "B 200米游泳",
+                "C 5000米长跑"
+              ],
+              "answer": "A"
+            }
+          ],
+          "paragraph": {
+            "zh": "我喜欢看体育比赛，最爱看的就是奥运会。奥运会是世界上影响最大的体育比赛。从1896年到2024年，每次奥运会都有非常多的运动员参加。第一位参加奥运会的中国运动员是刘长春，他1932年参加了100米和200米短跑比赛。虽然他没有得到好成绩，但是他让世界认识了中国。",
+            "en": "I love watching sporting events, and my favorite is the Olympic Games. The Olympics are the most influential sporting event in the world. From 1896 to 2024, each edition of the Games has attracted a huge number of athletes from around the globe. The first Chinese athlete to take part in the Olympics was Liu Changchun, who competed in the 100 m and 200 m sprint races in 1932. Although he didn't achieve great results, he helped introduce China to the world."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l09_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "世界",
+              "B": "成绩",
+              "C": "球场",
+              "D": "参加",
+              "E": "影响"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我的腿不舒服，所以没___这次网球比赛。",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "学校的___上，每天都有很多同学在那儿做运动。",
+                "answer": "C"
+              },
+              {
+                "no": 3,
+                "sentence": "运动员们为了得到好___，每天要练十多个小时。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "受到天气的___，今天的足球比赛要晚两个小时开始。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "这位运动员觉得___上最重要的运动会就是奥运会。",
+                "answer": "A"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "只是",
+              "B": "几乎",
+              "C": "主要",
+              "D": "得到",
+              "E": "受到"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：她游泳游得快吗？ B：她___每天都游，现在游得特别快。",
+                "answer": "B"
+              },
+              {
+                "no": 7,
+                "sentence": "A：他们以前每年都是第一名，为什么今年成绩这么不好？ B：我觉得___是因为好多老球员病了。",
+                "answer": "C"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你打得这么好，是羽毛球运动员吗？ B：打羽毛球___我的兴趣，我不是运动员。",
+                "answer": "A"
+              },
+              {
+                "no": 9,
+                "sentence": "A：___我爸爸的影响，我十几岁就开始打网球了。 B：现在你也开始影响我，我也喜欢上了打网球。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：我听说你参加了学校的运动会？ B：是的。虽然没有___很好的成绩，但是我认识了很多新朋友。",
+                "answer": "D"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l09_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "比赛与成绩 (Competition and Results)",
+              "words": [
+                "比赛",
+                "奥运会",
+                "运动会",
+                "运动员",
+                "球场",
+                "体育馆",
+                "练",
+                "练习",
+                "参加",
+                "受到",
+                "受",
+                "影响",
+                "得到",
+                "得",
+                "成绩",
+                "得分",
+                "分",
+                "名单"
+              ]
+            },
+            {
+              "theme": "运动与锻炼 (Sports and Exercise)",
+              "words": [
+                "体育",
+                "运动",
+                "锻炼",
+                "网球",
+                "羽毛球",
+                "篮球",
+                "足球",
+                "跑步",
+                "跑",
+                "跳舞",
+                "爬山"
+              ]
+            }
+          ],
+          "collocations": [
+            "参加比赛",
+            "看奥运会",
+            "学校运动会",
+            "一名运动员",
+            "受到影响",
+            "得到好成绩",
+            "做运动",
+            "锻炼身体",
+            "练球",
+            "打网球",
+            "打羽毛球",
+            "踢足球"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "现在有羽毛球（ ），快打开电视看看吧。",
+              "answer": "比赛"
+            },
+            {
+              "no": 2,
+              "sentence": "运动会结束了吗？我们班的（ ）怎么样？",
+              "answer": "成绩"
+            },
+            {
+              "no": 3,
+              "sentence": "那名（ ）觉得不舒服，现在要休息一下。",
+              "answer": "运动员"
+            },
+            {
+              "no": 4,
+              "sentence": "下课以后我要去球场（ ）球，你也一起去吧。",
+              "answer": "练"
+            },
+            {
+              "no": 5,
+              "sentence": "我最喜欢看网球比赛，你喜欢看什么（ ）比赛？",
+              "answer": "体育"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l09_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "爱",
+              "受"
+            ],
+            "examples": [
+              {
+                "char": "爱",
+                "words": [
+                  "爱好",
+                  "爱人"
+                ],
+                "sentence": "你有什么爱好？"
+              },
+              {
+                "char": "受",
+                "words": [
+                  "受到"
+                ],
+                "sentence": "我受到姐姐的影响，也喜欢拍照了。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "几",
+            "readings": [
+              {
+                "word": "几个",
+                "pinyin": "jǐ gè",
+                "sentence": "为了准备篮球比赛，我们几个每天都练习。"
+              },
+              {
+                "word": "几乎",
+                "pinyin": "jīhū",
+                "sentence": "天太黑了，我几乎看不见前面的路。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l09_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "这本书（zhǔ）要介绍了中国人的姓名。",
+              "target_pinyin": "zhǔ",
+              "answer": "主"
+            },
+            {
+              "q_no": 26,
+              "sentence": "你感冒好了吗？会不会影响你（cān）加比赛？",
+              "target_pinyin": "cān",
+              "answer": "参"
+            },
+            {
+              "q_no": 27,
+              "sentence": "（Shì）界很大，很多人都想走出去看看。",
+              "target_pinyin": "shì",
+              "answer": "世"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "校园",
+              "sample": "我们学校的校园很大。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "练习",
+              "sample": "她正在球场上练习打网球。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "运动会",
+              "sample": "同学们正在参加学校的运动会。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 9",
+      "pages": [
+        {
+          "page_id": "hsk3_l09_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/9-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我有点儿不舒服，就先回来了。",
+              "B": "晚上还要开车呢，来杯饮料吧。",
+              "C": "他搬家了，现在住的地方离公司很远。",
+              "D": "真的吗？那我多做一些练习，希望能考好。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "是啊，从南边走到北边要一个小时呢。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你们的校园真大啊！",
+                "answer": "F"
+              },
+              {
+                "q_no": 12,
+                "prompt": "大家都去上体育课了，你怎么没去？",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "小李最近经常迟到，你知道怎么回事吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 14,
+                "prompt": "菜点好了，你想喝点儿什么？来瓶啤酒？",
+                "answer": "B"
+              },
+              {
+                "q_no": 15,
+                "prompt": "如果你这次考试能得到好成绩，我就送你一个相机。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "卡",
+              "B": "只是",
+              "C": "网球",
+              "D": "练习",
+              "E": "鞋",
+              "F": "运动会"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "老师让我们参加完（ ）回教室。",
+                "answer": "F"
+              },
+              {
+                "q_no": 17,
+                "sentence": "我听得懂中国人说话，（ ）看不懂汉字。",
+                "answer": "B"
+              },
+              {
+                "q_no": 18,
+                "sentence": "很多事情都是这样：（ ）得越多，得到的成绩就会越好。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你会打（ ）吗？ B：我不会打，但是我经常去看比赛。",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：张老师，还您公交（ ），谢谢您。 B：别客气。我有两张，如果以后忘带了，就告诉我。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "儿子最近天天上网看电影，影响了学习成绩，我和妻子都很着急。",
+              "question": "关于儿子，可以知道什么？",
+              "options": [
+                "A 很着急",
+                "B 不喜欢看电影",
+                "C 最近总是上网"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "大家注意，山路越来越难走，都小心一点儿。大家可以穿上大衣，因为越高越冷，别感冒了。",
+              "question": "他们在做什么？",
+              "options": [
+                "A 爬山",
+                "B 看病",
+                "C 买大衣"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "为了参加唱歌比赛，妹妹准备了一个多月，每天晚饭后都给我们唱一个小时，我们觉得她唱得好极了。比赛那天，妹妹穿上漂亮的衣服，高高兴兴地去了。晚上我下课回到家，发现妹妹难过得很，我以为她没有得到好成绩，没想到她告诉我，她记错时间了，她到的时候，比赛早就结束了。",
+              "question": "关于妹妹，可以知道什么？",
+              "options": [
+                "A 没有漂亮的衣服",
+                "B 没时间准备比赛",
+                "C 每天在家练习唱歌"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "妹妹为什么很难过？",
+              "options": [
+                "A 她唱错了",
+                "B 比赛迟到了",
+                "C 比赛成绩不好"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

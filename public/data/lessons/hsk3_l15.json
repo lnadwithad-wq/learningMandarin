@@ -1,0 +1,1037 @@
+{
+  "lesson_id": "hsk3_l15",
+  "hsk_level": 3,
+  "lesson_no": 15,
+  "title": {
+    "zh": "我是半个南京人",
+    "pinyin": "Wǒ shì bàn gè Nánjīngrén",
+    "vi": "Tôi coi như là nửa người Nam Kinh",
+    "en": "I am basically half a Nanjing local"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l15_v01",
+      "zh": "蓝",
+      "pinyin": "lán",
+      "pos": "adj.",
+      "en": "blue",
+      "vi": "màu xanh lam"
+    },
+    {
+      "id": "hsk3_l15_v02",
+      "zh": "段",
+      "pinyin": "duàn",
+      "pos": "m.",
+      "en": "period; section",
+      "vi": "đoạn; khoảng (thời gian)"
+    },
+    {
+      "id": "hsk3_l15_v03",
+      "zh": "附近",
+      "pinyin": "fùjìn",
+      "pos": "n.",
+      "en": "nearby",
+      "vi": "gần đây; xung quanh"
+    },
+    {
+      "id": "hsk3_l15_v04",
+      "zh": "马路",
+      "pinyin": "mǎlù",
+      "pos": "n.",
+      "en": "road; street",
+      "vi": "đường cái"
+    },
+    {
+      "id": "hsk3_l15_v05",
+      "zh": "平时",
+      "pinyin": "píngshí",
+      "pos": "n.",
+      "en": "usually; normal times",
+      "vi": "bình thường"
+    },
+    {
+      "id": "hsk3_l15_v06",
+      "zh": "放学",
+      "pinyin": "fàngxué",
+      "pos": "v.",
+      "en": "finish school",
+      "vi": "tan học"
+    },
+    {
+      "id": "hsk3_l15_v07",
+      "zh": "游戏",
+      "pinyin": "yóuxì",
+      "pos": "n.",
+      "en": "game",
+      "vi": "trò chơi"
+    },
+    {
+      "id": "hsk3_l15_v08",
+      "zh": "老人",
+      "pinyin": "lǎorén",
+      "pos": "n.",
+      "en": "elderly people",
+      "vi": "người già"
+    },
+    {
+      "id": "hsk3_l15_v09",
+      "zh": "根据",
+      "pinyin": "gēnjù",
+      "pos": "prep./v.",
+      "en": "according to; depend on",
+      "vi": "căn cứ vào; dựa theo"
+    },
+    {
+      "id": "hsk3_l15_v10",
+      "zh": "了解",
+      "pinyin": "liǎojiě",
+      "pos": "v.",
+      "en": "understand; know",
+      "vi": "hiểu rõ"
+    },
+    {
+      "id": "hsk3_l15_v11",
+      "zh": "可是",
+      "pinyin": "kěshì",
+      "pos": "conj.",
+      "en": "but; yet",
+      "vi": "nhưng mà"
+    },
+    {
+      "id": "hsk3_l15_v12",
+      "zh": "以上",
+      "pinyin": "yǐshàng",
+      "pos": "n.",
+      "en": "more than; over",
+      "vi": "trở lên"
+    },
+    {
+      "id": "hsk3_l15_v13",
+      "zh": "有名",
+      "pinyin": "yǒumíng",
+      "pos": "adj.",
+      "en": "famous; well-known",
+      "vi": "nổi tiếng"
+    },
+    {
+      "id": "hsk3_l15_v14",
+      "zh": "景点",
+      "pinyin": "jǐngdiǎn",
+      "pos": "n.",
+      "en": "scenic spot",
+      "vi": "điểm tham quan"
+    },
+    {
+      "id": "hsk3_l15_v15",
+      "zh": "游客",
+      "pinyin": "yóukè",
+      "pos": "n.",
+      "en": "tourist",
+      "vi": "du khách"
+    },
+    {
+      "id": "hsk3_l15_v16",
+      "zh": "外地",
+      "pinyin": "wàidì",
+      "pos": "n.",
+      "en": "other place (outside one's city)",
+      "vi": "nơi khác; ngoại tỉnh"
+    },
+    {
+      "id": "hsk3_l15_v17",
+      "zh": "聊",
+      "pinyin": "liáo",
+      "pos": "v.",
+      "en": "chat",
+      "vi": "trò chuyện"
+    },
+    {
+      "id": "hsk3_l15_v18",
+      "zh": "河",
+      "pinyin": "hé",
+      "pos": "n.",
+      "en": "river",
+      "vi": "con sông"
+    },
+    {
+      "id": "hsk3_l15_v19",
+      "zh": "关系",
+      "pinyin": "guānxì",
+      "pos": "n.",
+      "en": "relationship",
+      "vi": "quan hệ"
+    },
+    {
+      "id": "hsk3_l15_v20",
+      "zh": "养",
+      "pinyin": "yǎng",
+      "pos": "v.",
+      "en": "raise; keep; nurture",
+      "vi": "nuôi; nuôi dưỡng"
+    },
+    {
+      "id": "hsk3_l15_v21",
+      "zh": "西北",
+      "pinyin": "xīběi",
+      "pos": "n.",
+      "en": "northwest",
+      "vi": "tây bắc"
+    },
+    {
+      "id": "hsk3_l15_v22",
+      "zh": "经过",
+      "pinyin": "jīngguò",
+      "pos": "v./n.",
+      "en": "pass by; process",
+      "vi": "đi qua; trải qua"
+    },
+    {
+      "id": "hsk3_l15_v23",
+      "zh": "草地",
+      "pinyin": "cǎodì",
+      "pos": "n.",
+      "en": "meadow; lawn",
+      "vi": "bãi cỏ"
+    },
+    {
+      "id": "hsk3_l15_v24",
+      "zh": "遇见",
+      "pinyin": "yùjiàn",
+      "pos": "v.",
+      "en": "meet; run into",
+      "vi": "gặp"
+    },
+    {
+      "id": "hsk3_l15_pn01",
+      "zh": "南京",
+      "pinyin": "Nánjīng",
+      "pos": "pn.",
+      "en": "Nanjing",
+      "vi": "Nam Kinh"
+    },
+    {
+      "id": "hsk3_l15_pn02",
+      "zh": "黄河",
+      "pinyin": "Huáng Hé",
+      "pos": "pn.",
+      "en": "the Yellow River",
+      "vi": "Sông Hoàng Hà"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l15_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述某地的位置和环境信息。",
+              "en": "Be able to understand and describe location and environment.",
+              "vi": "Nghe hiểu và miêu tả được vị trí địa lý và môi trường xung quanh."
+            },
+            {
+              "zh": "能听懂并介绍某地的自然景观或历史文化。",
+              "en": "Be able to introduce natural scenery, history, or culture.",
+              "vi": "Biết giới thiệu cảnh quan thiên nhiên, lịch sử hoặc văn hóa."
+            },
+            {
+              "zh": "掌握“在……看来”短语，能表达个人或某个群体的观点。",
+              "en": "Master 在……看来 to express viewpoints.",
+              "vi": "Nắm vững cấu trúc 在……看来 để trình bày quan điểm."
+            },
+            {
+              "zh": "了解南京和黄河的基本情况。",
+              "en": "Learn about Nanjing and the Yellow River.",
+              "vi": "Tìm hiểu về Nam Kinh và sông Hoàng Hà."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "河",
+                "pinyin": "hé"
+              },
+              {
+                "label": "B",
+                "zh": "老人",
+                "pinyin": "lǎorén"
+              },
+              {
+                "label": "C",
+                "zh": "草地",
+                "pinyin": "cǎodì"
+              },
+              {
+                "label": "D",
+                "zh": "蓝天",
+                "pinyin": "lán tiān"
+              },
+              {
+                "label": "E",
+                "zh": "马路",
+                "pinyin": "mǎlù"
+              },
+              {
+                "label": "F",
+                "zh": "游戏",
+                "pinyin": "yóuxì"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l15_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Nói về khu chung cư Lam Thiên",
+          "scene": {
+            "zh": "在办公室里，王一雪和杨同乐在聊天儿。",
+            "en": "In the office, Wang Yixue and Yang Tongle were chatting.",
+            "vi": "Trong văn phòng, Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/15-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/15-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l15_v01",
+            "hsk3_l15_v02",
+            "hsk3_l15_v03",
+            "hsk3_l15_v04",
+            "hsk3_l15_v05",
+            "hsk3_l15_v06",
+            "hsk3_l15_v07",
+            "hsk3_l15_v08",
+            "hsk3_l15_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "杨同乐和王一雪在说什么？",
+              "options": [
+                "A 小区里的老人",
+                "B 小区里的孩子",
+                "C 蓝天小区怎么样"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "杨同乐为什么对蓝天小区感兴趣？",
+              "options": [
+                "A 他想搬家",
+                "B 他想买房子",
+                "C 他想跟王一雪做邻居"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "杨同乐",
+              "zh": "您搬到蓝天小区一段时间了，觉得怎么样？",
+              "en": "You've been living in the Lantian Neighborhood for a while now. How do you like it?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "小区环境挺好的，附近买东西也很方便，过马路就是超市。",
+              "en": "The surroundings are quite nice, and it's very convenient for shopping. There's a supermarket right across the street."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "平时孩子们在哪儿玩？",
+              "en": "Where do the kids usually play?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "小区里有很多树，孩子们放学后就在树下做游戏。你想买房子吗？",
+              "en": "There are plenty of trees in the community, so after school, the kids play games under them. Are you thinking about buying a house?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "是。我想买一个大房子，让我爸妈过来跟我一起住。",
+              "en": "Yes, I want to buy a big house so my parents can come and live with me."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "蓝天小区的老人挺多的，这几年小区根据他们的需要，有了很多变化。",
+              "en": "There are quite a few elderly people in Lantian Neighborhood, and in recent years the community has made many changes to suit them."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "真不错！过几天我去蓝天小区看看。",
+              "en": "That sounds great! I'll go check out Lantian Neighborhood in a few days."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "介词“根据” · Preposition 根据",
+              "explanation": "Introduces the basis or reason ('according to / based on').",
+              "examples": [
+                "这几年小区根据他们的需要，有了很多变化。",
+                "根据要求，我们必须参加明天的会议。"
+              ],
+              "title_zh": "介词“根据”",
+              "title_vi": "Giới từ “根据”",
+              "explanation_vi": "Giới thiệu căn cứ, cơ sở hoặc nguồn thông tin (“căn cứ vào / theo như”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l15_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Hỏi thăm về Nam Kinh",
+          "scene": {
+            "zh": "在办公室里，王一雪和杨同乐在聊天儿。",
+            "en": "In the office, Wang Yixue and Yang Tongle were chatting.",
+            "vi": "Trong văn phòng, Vương Nhất Tuyết và Dương Đồng Lạc tiếp tục trao đổi."
+          },
+          "audio_dialogue": "audio/hsk3/tb/15-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/15-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l15_v10",
+            "hsk3_l15_v11",
+            "hsk3_l15_v12",
+            "hsk3_l15_v13",
+            "hsk3_l15_v14",
+            "hsk3_l15_v15",
+            "hsk3_l15_v16",
+            "hsk3_l15_v17",
+            "hsk3_l15_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和杨同乐在聊什么？",
+              "options": [
+                "A 在南京旅游",
+                "B 下班后吃什么",
+                "C 杨同乐的大学"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "南京是一个什么样的城市？",
+              "options": [
+                "A 有很多游客去旅游",
+                "B 有一千年以上的历史",
+                "C 有很多南京人不知道的景点"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "假期我想去南京旅游，但是我不太了解那里。",
+              "en": "I'm thinking of going to Nanjing for the vacation, but I don't know much about it."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "我虽然不是南京人，可是我是在南京上的大学，可以说是半个南京人。",
+              "en": "Although I'm not from Nanjing, I went to university there, so I'm basically half a local."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "太好了！你快给我介绍一下南京吧。",
+              "en": "That's great! Could you tell me more about Nanjing?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "南京有两千年以上的历史，有老城、老街，还有很多有名的景点，每年去旅游的游客特别多。",
+              "en": "Nanjing has a history of over 2000 years. It's got ancient city walls, historic streets, and famous landmarks. It attracts countless tourists every year."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "除了这些以外，你再告诉我一些外地人不知道的地方。",
+              "en": "Besides those popular tourist spots, do you have any recommendations for hidden gems?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "那太多了，我得一点儿一点儿给您讲。",
+              "en": "There are so many! It would take a while to list them all."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "行，下班后我请你吃晚饭，咱们边吃边聊。",
+              "en": "Sounds good. Let me buy you dinner after work, and we can chat over a meal."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "数量重叠“数词+量词+数词+量词” · Reduplication of Numeral-MW",
+              "explanation": "Num+MW+Num+MW + (地) + Verb describes manner vividly ('bit by bit, day by day').",
+              "examples": [
+                "我得一点儿一点儿给您讲。",
+                "学生们的汉语水平一天一天地提高了。",
+                "他们两个两个地走进去了。"
+              ],
+              "title_zh": "数量重叠“数词+量词+数词+量词”",
+              "title_vi": "Lặp lại số lượng từ “Số từ + Lượng từ + Số từ + Lượng từ”",
+              "explanation_vi": "Số từ + Lượng từ lặp lại + (地) + Động từ miêu tả cách thức sinh động (“từng chút một / từng ngày một”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l15_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Câu chuyện về sông Hoàng Hà",
+          "scene": {
+            "zh": "在家里，王一雪和刘小明在聊天儿。",
+            "en": "At home, Wang Yixue and Liu Xiaoming were chatting.",
+            "vi": "Ở nhà, Vương Nhất Tuyết và Lưu Tiểu Minh đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/15-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/15-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l15_v18",
+            "hsk3_l15_v19",
+            "hsk3_l15_v20",
+            "hsk3_l15_pn02"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘小明在聊什么？",
+              "options": [
+                "A 最长的河",
+                "B 黄河的历史",
+                "C 学校的作业"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "刘小明对黄河了解多少？",
+              "options": [
+                "A 一点儿都不了解",
+                "B 了解一些",
+                "C 什么都知道"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "小明，中国有一条大河，它的名字跟颜色有关系，你知道是什么河吗？",
+              "en": "Xiaoming, there is a major river in China named after a color. Do you know which river it is?"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "我知道，是黄河！",
+              "en": "I know! It's the Yellow River!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你说对了。我再问问你，你知道它为什么叫黄河吗？",
+              "en": "That's right. Here's another question—do you know why it's called the Yellow River?"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "因为河水看起来是黄色的，所以叫这个名字。黄河是中国最长的河吗？",
+              "en": "It's because the water looks yellow! By the way, is the Yellow River the longest river in China?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "不是。黄河虽然不是最长的河，可是在历史上很重要。",
+              "en": "No, the Yellow River isn't the longest, but it is historically very important."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "这个我知道。很久以前，很多中国人都住在黄河边上。",
+              "en": "I know! A long time ago, many Chinese people lived along the Yellow River."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "对。在我们中国人看来，黄河像妈妈一样，养了我们几千年。",
+              "en": "Exactly. To us Chinese, the Yellow River is like a mother—it has nurtured us for thousands of years."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定短语“在……看来” · Set Phrase 在……看来",
+              "explanation": "Expresses the viewpoint of an individual or group ('in ...'s view').",
+              "examples": [
+                "在我们中国人看来，黄河像妈妈一样，养了我们几千年。",
+                "在同事们看来，她工作非常认真。"
+              ],
+              "title_zh": "固定短语“在……看来”",
+              "title_vi": "Cụm từ cố định “在……看来”",
+              "explanation_vi": "Biểu thị góc nhìn hoặc quan điểm của một cá nhân hay tập thể (“theo cách nhìn của…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l15_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Con sông tuổi thơ",
+          "scene": {
+            "zh": "在家里，王一雪在写日记。",
+            "en": "At home, Wang Yixue was writing in her diary.",
+            "vi": "Ở nhà, Vương Nhất Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/15-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/15-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l15_v21",
+            "hsk3_l15_v22",
+            "hsk3_l15_v23",
+            "hsk3_l15_v24"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪小时候住的地方是什么样的？",
+              "options": [
+                "A 她家住在河边",
+                "B 她家在北京的南边",
+                "C 离她家很远的地方有一条河"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "遇到不开心的事情，王一雪怎么办？",
+              "options": [
+                "A 去河里游泳",
+                "B 去河边坐着",
+                "C 一个人在家"
+              ],
+              "answer": "B"
+            }
+          ],
+          "paragraph": {
+            "zh": "我小时候住在北京的西北边，有一条非常有名的河经过那里。我家就住在河边。那里有高高的大树和绿绿的草地。春天，河边的花都开了，看起来特别漂亮。还记得小时候，一到夏天我就去河里游泳。长大以后，遇到什么不开心的事情，我就去河边的树下坐着，听听鸟叫，看看河水，跟遇见的朋友聊聊天儿，难过的事情不一会儿就忘了。那是我最喜欢的地方。",
+            "en": "When I was little, I lived in the northwest part of Beijing, where a very famous river flowed by. My home was right by the river. There were tall trees and lush green grass all around. In spring, flowers along the riverbank would bloom, making the scenery especially beautiful. I still remember that every summer, I would go swimming in the river. As I grew older, whenever I felt unhappy, I would sit under the trees by the river, listening to the birds, watching the flowing water, and chatting with friends I met there. My sadness would melt away in no time. That's my favorite place."
+          },
+          "grammar_points": [
+            {
+              "title": "固定短语“不一会儿” · Set Phrase 不一会儿",
+              "explanation": "Means 'in a short while / in no time' (adverbial).",
+              "examples": [
+                "难过的事情不一会儿就忘了。",
+                "不一会儿，张校长就来了。"
+              ],
+              "title_zh": "固定短语“不一会儿”",
+              "title_vi": "Cụm từ cố định “不一会儿”",
+              "explanation_vi": "Làm trạng ngữ mang nghĩa “chẳng mấy chốc / một lát sau”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l15_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "段",
+              "B": "养",
+              "C": "外地",
+              "D": "遇见",
+              "E": "有名"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我爷爷喜欢___花，他家有很多漂亮的花。",
+                "answer": "B"
+              },
+              {
+                "no": 2,
+                "sentence": "昨天我在公园___了一位老朋友，聊了很久。",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "他是从___来的，还不太习惯这里的天气。",
+                "answer": "C"
+              },
+              {
+                "no": 4,
+                "sentence": "这家饭馆在我们城市很___，很多人都来这里吃饭。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "这本书我已经看了一___时间了，越看越觉得有意思。",
+                "answer": "A"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "了解",
+              "B": "经过",
+              "C": "可是",
+              "D": "根据",
+              "E": "平时"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：这家饭馆很有名，咱们去尝尝吧！ B：今天是假期，人一定很多，___人少的时候再去吧。",
+                "answer": "E"
+              },
+              {
+                "no": 7,
+                "sentence": "A：公园有两个门，咱们进哪个门？ B：进东门吧，进去以后会___一条很漂亮的小河。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：我早就想去南京旅游了，___一直没时间去。 B：有机会咱们一起去吧。",
+                "answer": "C"
+              },
+              {
+                "no": 9,
+                "sentence": "A：我选什么课好呢？ B：你可以___自己的兴趣来选择。",
+                "answer": "D"
+              },
+              {
+                "no": 10,
+                "sentence": "A：你对这座城市___多少？ B：我只知道这里有很多好吃的，别的还不太清楚。",
+                "answer": "A"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l15_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "长江与黄河",
+            "title_en": "The Yangtze River and the Yellow River",
+            "video_id": "15-1",
+            "title_vi": "Sông Trường Giang và sông Hoàng Hà",
+            "note_en": "The Yangtze (longest river in Asia) and Yellow River (cradle of Chinese civilization) are celebrated as China’s two mother rivers."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l15_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "社区与方位 (Community and Location)",
+              "words": [
+                "小区",
+                "附近",
+                "马路",
+                "经过",
+                "花园",
+                "公园",
+                "路边",
+                "东",
+                "南",
+                "西",
+                "北",
+                "西北",
+                "西南",
+                "东北",
+                "东南"
+              ]
+            },
+            {
+              "theme": "旅行与景观 (Travel and Landscape)",
+              "words": [
+                "旅游",
+                "游客",
+                "景点",
+                "外地",
+                "山",
+                "河",
+                "海",
+                "黄河",
+                "南京",
+                "有名",
+                "草地"
+              ]
+            }
+          ],
+          "collocations": [
+            "小区附近",
+            "过马路",
+            "经过超市",
+            "东北人",
+            "西北风",
+            "外地人",
+            "外地游客",
+            "旅游景点",
+            "有名的景点",
+            "高山",
+            "一条大河",
+            "蓝蓝的海"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "黄河是中国一条（ ）的大河。",
+              "answer": "有名"
+            },
+            {
+              "no": 2,
+              "sentence": "你过（ ）后再走200米就到了。",
+              "answer": "马路"
+            },
+            {
+              "no": 3,
+              "sentence": "听说你去南京了？你去了哪些（ ）？",
+              "answer": "景点"
+            },
+            {
+              "no": 4,
+              "sentence": "你看，前面是绿绿的（ ），我们过去坐一会儿吧。",
+              "answer": "草地"
+            },
+            {
+              "no": 5,
+              "sentence": "我住的小区（ ）有好几家超市，买东西方便极了。",
+              "answer": "附近"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l15_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "怕",
+              "拍"
+            ],
+            "examples": [
+              {
+                "char": "怕",
+                "words": [
+                  "不怕"
+                ],
+                "sentence": "我还有很多时间，不怕干不完。"
+              },
+              {
+                "char": "拍",
+                "words": [
+                  "拍照"
+                ],
+                "sentence": "你能帮我们拍张照吗？"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "了",
+            "readings": [
+              {
+                "word": "为了",
+                "pinyin": "wèile",
+                "sentence": "为了早点儿出去玩，孩子不一会儿就把作业写完了。"
+              },
+              {
+                "word": "了解",
+                "pinyin": "liǎojiě",
+                "sentence": "根据我对他的了解，他一定会想办法帮助你的。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l15_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "这（duàn）时间，我一直住在朋友家里。",
+              "target_pinyin": "duàn",
+              "answer": "段"
+            },
+            {
+              "q_no": 26,
+              "sentence": "中国银行在（mǎ）路的北边还是南边？",
+              "target_pinyin": "mǎ",
+              "answer": "马"
+            },
+            {
+              "q_no": 27,
+              "sentence": "我家门前有一条小（hé），我常去游泳。",
+              "target_pinyin": "hé",
+              "answer": "河"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "聊",
+              "sample": "两个朋友正在一边吃东西，一边聊得很高兴。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "经过",
+              "sample": "她们经过一家商店门口。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "放学",
+              "sample": "孩子们放学后一起回家。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 15",
+      "pages": [
+        {
+          "page_id": "hsk3_l15_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/15-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "对，我去过中国十个以上的城市。",
+              "B": "我不太了解他，只跟他见过几次。",
+              "C": "我知道有一位老人很了解那里。",
+              "D": "不是的，昨晚看足球比赛，睡得太晚了。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "我明天要去南京旅游，把它放到朋友家了。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你和小王的关系怎么样？",
+                "answer": "B"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你平时也是十点多才起床吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 13,
+                "prompt": "听说你对中国文化特别感兴趣？",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "我记得你养了一条狗，怎么不见了？",
+                "answer": "F"
+              },
+              {
+                "q_no": 15,
+                "prompt": "我想找个人给我讲讲那个城市的历史。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "了解",
+              "B": "游客",
+              "C": "根据",
+              "D": "遇见",
+              "E": "鞋",
+              "F": "附近"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "大家可以（ ）自己的需要选择要买的东西。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "这些（ ）不一会儿就把要送人的礼物买好了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 18,
+                "sentence": "我家（ ）有个公园，我经常去公园的草地上看书。",
+                "answer": "F"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你（ ）黄河的历史吗？ B：当然，我们上课的时候学过。",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：你今天怎么回来这么晚？ B：我在路上（ ）了一个老朋友，跟他聊了好久。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "你看课文的时候别着急，一段一段地看，一个词一个词地看，一定能看懂的。",
+              "question": "看课文的时候应该怎么做？",
+              "options": [
+                "A 慢慢看",
+                "B 越看越快",
+                "C 边写边看"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 22,
+              "passage": "他爸爸是音乐学校的校长，妈妈是有名的音乐老师，可是他对音乐没什么兴趣。他想以后做个医生，帮助那些生病的人。",
+              "question": "他以后想做什么工作？",
+              "options": [
+                "A 校长",
+                "B 医生",
+                "C 音乐老师"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "我每天都刷牙，而且每次都刷三分钟以上，可是没想到还是牙疼。可能是因为最近一段时间，我吃了太多甜的东西。以后我应该少吃点儿甜的，有时间还要再去医院检查一下。",
+              "question": "他为什么会牙疼？",
+              "options": [
+                "A 不是每天刷牙",
+                "B 吃了太多甜的",
+                "C 刷牙时间太短了"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "他要做什么？",
+              "options": [
+                "A 多刷牙",
+                "B 少吃东西",
+                "C 去医院检查"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

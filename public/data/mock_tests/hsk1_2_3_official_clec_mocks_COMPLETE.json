@@ -1,0 +1,1813 @@
+{
+  "pack_id": "hsk1_2_3_official_clec_mocks",
+  "version": "1.1-complete",
+  "source": "Official CLEC (中外语言交流合作中心) HSK 3.0 Sample Papers (Levels 1-3)",
+  "note": "Distinct from the FLTRP workbook mock tests — push these as Official Mock Exam Set 2 for HSK 1, 2, and 3.",
+  "mocks": {
+    "hsk1": {
+      "test_id": "hsk1_official_mock_clec",
+      "hsk_level": 1,
+      "title": {
+        "zh": "HSK（一级）官方样卷（3.0）",
+        "en": "Official CLEC HSK 1 Mock Test (3.0)",
+        "vi": "Đề thi mẫu chính thức HSK 1 (3.0)"
+      },
+      "meta": {
+        "total_questions": 40,
+        "duration_minutes": 40,
+        "audio": "audio/official_mock/hsk1.mp3",
+        "sections": [
+          {
+            "name": "Listening",
+            "zh": "听力",
+            "questions": 20,
+            "minutes": 12,
+            "name_vi": "Nghe hiểu"
+          },
+          {
+            "name": "Reading",
+            "zh": "阅读",
+            "questions": 20,
+            "minutes": 20,
+            "name_vi": "Đọc hiểu"
+          }
+        ]
+      },
+      "listening": {
+        "audio": "audio/official_mock/hsk1.mp3",
+        "part1_image_choice": {
+          "range": "1-5",
+          "instruction": "听句子，选择最匹配的图片。(Listen and choose the matching picture A/B/C.)",
+          "items": [
+            {
+              "q_no": 1,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk1/q1_a.jpg",
+                "images/official_mock/hsk1/q1_b.jpg",
+                "images/official_mock/hsk1/q1_c.jpg"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 2,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk1/q2_a.jpg",
+                "images/official_mock/hsk1/q2_b.jpg",
+                "images/official_mock/hsk1/q2_c.jpg"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 3,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk1/q3_a.jpg",
+                "images/official_mock/hsk1/q3_b.jpg",
+                "images/official_mock/hsk1/q3_c.jpg"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 4,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk1/q4_a.jpg",
+                "images/official_mock/hsk1/q4_b.jpg",
+                "images/official_mock/hsk1/q4_c.jpg"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 5,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk1/q5_a.jpg",
+                "images/official_mock/hsk1/q5_b.jpg",
+                "images/official_mock/hsk1/q5_c.jpg"
+              ],
+              "answer": "C"
+            }
+          ],
+          "instruction_vi": "Nghe câu và chọn hình ảnh phù hợp nhất (A/B/C)."
+        },
+        "part2_best_reply": {
+          "range": "6-10",
+          "instruction": "听问句，选择最恰当的回答。(Listen to the question and choose the best reply.)",
+          "items": [
+            {
+              "q_no": 6,
+              "options": [
+                "A 星期四 (xīngqīsì)",
+                "B 三块钱 (sān kuài qián)",
+                "C 五口人 (wǔ kǒu rén)"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 7,
+              "options": [
+                "A 前边 (qiánbian)",
+                "B 做饭 (zuò fàn)",
+                "C 不客气 (bú kèqi)"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 8,
+              "options": [
+                "A 不会 (bú huì)",
+                "B 写字 (xiě zì)",
+                "C 昨天晚上 (zuótiān wǎnshang)"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 9,
+              "options": [
+                "A 好玩儿 (hǎowánr)",
+                "B 玩电脑 (wán diànnǎo)",
+                "C 上大学了 (shàng dàxué le)"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 10,
+              "options": [
+                "A 汉语课 (Hànyǔ kè)",
+                "B 男学生 (nán xuéshēng)",
+                "C 我也不认识 (wǒ yě bú rènshi)"
+              ],
+              "answer": "C"
+            }
+          ],
+          "instruction_vi": "Nghe câu hỏi và chọn câu trả lời phù hợp nhất."
+        },
+        "part3_dialogue_image": {
+          "range": "11-15",
+          "instruction": "听对话，选择最匹配的图片。(Listen to the dialogue and choose the matching picture A-F.)",
+          "image_set": {
+            "A": "images/official_mock/hsk1/p3_a.jpg",
+            "B": "images/official_mock/hsk1/p3_b.jpg",
+            "C": "images/official_mock/hsk1/p3_c.jpg",
+            "D": "images/official_mock/hsk1/p3_d.jpg",
+            "E": "images/official_mock/hsk1/p3_e.jpg",
+            "F": "images/official_mock/hsk1/p3_f.jpg"
+          },
+          "items": [
+            {
+              "q_no": 11,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "E"
+            },
+            {
+              "q_no": 12,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "F"
+            },
+            {
+              "q_no": 13,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 14,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "D"
+            },
+            {
+              "q_no": 15,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "A"
+            }
+          ],
+          "instruction_vi": "Nghe hội thoại và chọn hình ảnh phù hợp nhất (A–F)."
+        },
+        "part4_passage_mcq": {
+          "range": "16-20",
+          "instruction": "听短文或对话，选择正确答案。(Listen and choose the correct answer.)",
+          "items": [
+            {
+              "q_no": 16,
+              "options": [
+                "A 病了 (bìng le)",
+                "B 没来上学 (méi lái shàngxué)",
+                "C 不想睡觉 (bù xiǎng shuìjiào)"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 17,
+              "options": [
+                "A 卖车 (mài chē)",
+                "B 打电话 (dǎ diànhuà)",
+                "C 找手机 (zhǎo shǒujī)"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 18,
+              "options": [
+                "A 很新 (hěn xīn)",
+                "B 太贵了 (tài guì le)",
+                "C 不好看 (bù hǎokàn)"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 19,
+              "options": [
+                "A 学校里边 (xuéxiào lǐbian)",
+                "B 医院后边 (yīyuàn hòubian)",
+                "C 超市后面 (chāoshì hòumiàn)"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 20,
+              "options": [
+                "A 一个月 (yí gè yuè)",
+                "B 三个月 (sān gè yuè)",
+                "C 六个月 (liù gè yuè)"
+              ],
+              "answer": "C"
+            }
+          ],
+          "instruction_vi": "Nghe đoạn văn hoặc hội thoại và chọn đáp án đúng."
+        }
+      },
+      "reading": {
+        "part1_sentence_image": {
+          "range": "21-25",
+          "example_option": "E",
+          "image_set": {
+            "A": "images/official_mock/hsk1/r1_a.jpg",
+            "B": "images/official_mock/hsk1/r1_b.jpg",
+            "C": "images/official_mock/hsk1/r1_c.jpg",
+            "D": "images/official_mock/hsk1/r1_d.jpg",
+            "E": "images/official_mock/hsk1/r1_e.jpg",
+            "F": "images/official_mock/hsk1/r1_f.jpg"
+          },
+          "items": [
+            {
+              "q_no": 21,
+              "sentence": "王先生，再见。",
+              "pinyin": "Wáng xiānsheng, zàijiàn.",
+              "answer": "F"
+            },
+            {
+              "q_no": 22,
+              "sentence": "弟弟很爱唱歌。",
+              "pinyin": "Dìdi hěn ài chàng gē.",
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "sentence": "早饭吃鸡蛋和牛奶，怎么样？",
+              "pinyin": "Zǎofàn chī jīdàn hé niúnǎi, zěnmeyàng?",
+              "answer": "D"
+            },
+            {
+              "q_no": 24,
+              "sentence": "今天是妹妹上小学的第一天。",
+              "pinyin": "Jīntiān shì mèimei shàng xiǎoxué de dì-yī tiān.",
+              "answer": "B"
+            },
+            {
+              "q_no": 25,
+              "sentence": "早上下雨了，有点儿冷。",
+              "pinyin": "Zǎoshang xià yǔ le, yǒudiǎnr lěng.",
+              "answer": "C"
+            }
+          ]
+        },
+        "part2_match": {
+          "range": "26-30",
+          "options": {
+            "A": "2500元。",
+            "B": "坐出租车。",
+            "C": "十岁了。",
+            "D": "我女朋友。",
+            "E": "没关系。",
+            "F": "好的，谢谢！"
+          },
+          "items": [
+            {
+              "q_no": 26,
+              "prompt": "她是谁？",
+              "pinyin": "Tā shì shéi?",
+              "answer": "D"
+            },
+            {
+              "q_no": 27,
+              "prompt": "对不起。",
+              "pinyin": "Duìbuqǐ.",
+              "answer": "E"
+            },
+            {
+              "q_no": 28,
+              "prompt": "你女儿多大了？",
+              "pinyin": "Nǐ nǚ'ér duō dà le?",
+              "answer": "C"
+            },
+            {
+              "q_no": 29,
+              "prompt": "你怎么回学校？",
+              "pinyin": "Nǐ zěnme huí xuéxiào?",
+              "answer": "B"
+            },
+            {
+              "q_no": 30,
+              "prompt": "请问，这个电视多少钱？",
+              "pinyin": "Qǐngwèn, zhège diànshì duōshao qián?",
+              "answer": "A"
+            }
+          ]
+        },
+        "part3_cloze": {
+          "range": "31-35",
+          "options": {
+            "A": "上午",
+            "B": "漂亮",
+            "C": "休息",
+            "D": "叫",
+            "E": "事",
+            "F": "很"
+          },
+          "items": [
+            {
+              "q_no": 31,
+              "sentence": "今天书店里有（ ）多小朋友。",
+              "answer": "F"
+            },
+            {
+              "q_no": 32,
+              "sentence": "他们（ ）学了中文。",
+              "answer": "A"
+            },
+            {
+              "q_no": 33,
+              "sentence": "我觉得第二个杯子（ ），买那个吧。",
+              "answer": "B"
+            },
+            {
+              "q_no": 34,
+              "sentence": "下课，同学们（ ）一下。",
+              "answer": "C"
+            },
+            {
+              "q_no": 35,
+              "sentence": "A：你说什么？我没听见。 B：我说，我明天白天有（ ），不能来了。",
+              "answer": "E"
+            }
+          ]
+        },
+        "part4_mcq": {
+          "range": "36-40",
+          "items": [
+            {
+              "q_no": 36,
+              "passage": "它叫多多，是我的好朋友，也是我的家人。",
+              "question": "“多多”是：",
+              "options": [
+                "A 小学生",
+                "B 他的家人",
+                "C 他男朋友"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 37,
+              "passage": "我星期天不上班，要和孩子去看电影。",
+              "question": "他星期天要：",
+              "options": [
+                "A 上班",
+                "B 看电影",
+                "C 见同学"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 38,
+              "passage": "妈妈中午做了面条儿，大家都觉得好吃。",
+              "question": "大家觉得什么好吃？",
+              "options": [
+                "A 包子",
+                "B 面包",
+                "C 面条儿"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 39,
+              "passage": "八点太早了，我们九点半见吧。",
+              "question": "他想几点见？",
+              "options": [
+                "A 8:00",
+                "B 9:00",
+                "C 9:30"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 40,
+              "passage": "我姐姐是医生，她工作很忙。",
+              "question": "姐姐：",
+              "options": [
+                "A 工作忙",
+                "B 还在读书",
+                "C 到国外了"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      }
+    },
+    "hsk2": {
+      "test_id": "hsk2_official_mock_clec",
+      "hsk_level": 2,
+      "title": {
+        "zh": "HSK（二级）官方样卷（3.0）",
+        "en": "Official CLEC HSK 2 Mock Test (3.0)",
+        "vi": "Đề thi mẫu chính thức HSK 2 (3.0)"
+      },
+      "meta": {
+        "total_questions": 60,
+        "duration_minutes": 60,
+        "audio": "audio/official_mock/hsk2.mp3",
+        "sections": [
+          {
+            "name": "Listening",
+            "zh": "听力",
+            "questions": 25,
+            "minutes": 17,
+            "name_vi": "Nghe hiểu"
+          },
+          {
+            "name": "Reading",
+            "zh": "阅读",
+            "questions": 25,
+            "minutes": 25,
+            "name_vi": "Đọc hiểu"
+          },
+          {
+            "name": "Writing",
+            "zh": "书写",
+            "questions": 10,
+            "minutes": 10,
+            "name_vi": "Viết"
+          }
+        ]
+      },
+      "listening": {
+        "audio": "audio/official_mock/hsk2.mp3",
+        "part1_image_choice": {
+          "range": "1-5",
+          "items": [
+            {
+              "q_no": 1,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk2/q1_a.jpg",
+                "images/official_mock/hsk2/q1_b.jpg",
+                "images/official_mock/hsk2/q1_c.jpg"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 2,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk2/q2_a.jpg",
+                "images/official_mock/hsk2/q2_b.jpg",
+                "images/official_mock/hsk2/q2_c.jpg"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 3,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk2/q3_a.jpg",
+                "images/official_mock/hsk2/q3_b.jpg",
+                "images/official_mock/hsk2/q3_c.jpg"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 4,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk2/q4_a.jpg",
+                "images/official_mock/hsk2/q4_b.jpg",
+                "images/official_mock/hsk2/q4_c.jpg"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 5,
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "images": [
+                "images/official_mock/hsk2/q5_a.jpg",
+                "images/official_mock/hsk2/q5_b.jpg",
+                "images/official_mock/hsk2/q5_c.jpg"
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        "part2_dialogue_image": {
+          "range": "6-15",
+          "set1_6_10": [
+            {
+              "q_no": 6,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "E"
+            },
+            {
+              "q_no": 7,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 8,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 9,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 10,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "F"
+            }
+          ],
+          "set2_11_15": [
+            {
+              "q_no": 11,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 12,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "D"
+            },
+            {
+              "q_no": 13,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 14,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "E"
+            },
+            {
+              "q_no": 15,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        "part3_dialogue_mcq": {
+          "range": "16-25",
+          "items": [
+            {
+              "q_no": 16,
+              "options": [
+                "A 坐地铁",
+                "B 坐火车",
+                "C 坐公交车"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 17,
+              "options": [
+                "A 医院旁边",
+                "B 酒店外面",
+                "C 商场里面"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 18,
+              "options": [
+                "A 下雪了",
+                "B 下雨了",
+                "C 阴天了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 19,
+              "options": [
+                "A 裤子长了",
+                "B 太贵了",
+                "C 不好听"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 20,
+              "options": [
+                "A 2012年",
+                "B 2020年",
+                "C 2024年"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 21,
+              "options": [
+                "A 开飞机",
+                "B 吃面包",
+                "C 买书包"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "options": [
+                "A 妻子",
+                "B 同学",
+                "C 李女士"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "options": [
+                "A 没吃早饭",
+                "B 不想学习",
+                "C 眼睛不舒服"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "options": [
+                "A 喜欢的歌",
+                "B 超市在哪儿",
+                "C 最好的朋友"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 25,
+              "options": [
+                "A 机场",
+                "B 车站",
+                "C 电影院"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      },
+      "reading": {
+        "part1_sentence_image": {
+          "range": "26-30",
+          "example_option": "D",
+          "image_set": {
+            "A": "images/official_mock/hsk2/r1_a.jpg",
+            "B": "images/official_mock/hsk2/r1_b.jpg",
+            "C": "images/official_mock/hsk2/r1_c.jpg",
+            "D": "images/official_mock/hsk2/r1_d.jpg",
+            "E": "images/official_mock/hsk2/r1_e.jpg",
+            "F": "images/official_mock/hsk2/r1_f.jpg"
+          },
+          "items": [
+            {
+              "q_no": 26,
+              "sentence": "喂，电脑出问题了，不能上网了。",
+              "answer": "B"
+            },
+            {
+              "q_no": 27,
+              "sentence": "可以和我一起跳个舞吗？",
+              "answer": "E"
+            },
+            {
+              "q_no": 28,
+              "sentence": "这只小猫的眼睛是绿色的。",
+              "answer": "A"
+            },
+            {
+              "q_no": 29,
+              "sentence": "这个药一天吃三次。",
+              "answer": "C"
+            },
+            {
+              "q_no": 30,
+              "sentence": "那里不能游泳，不要过去！",
+              "answer": "F"
+            }
+          ]
+        },
+        "part2_cloze": {
+          "range": "31-35",
+          "options": {
+            "A": "跟",
+            "B": "打车",
+            "C": "从小",
+            "D": "楼",
+            "E": "多",
+            "F": "远"
+          },
+          "items": [
+            {
+              "q_no": 31,
+              "sentence": "他（ ）就爱运动。",
+              "answer": "C"
+            },
+            {
+              "q_no": 32,
+              "sentence": "中国怎么样？快（ ）我说说。",
+              "answer": "A"
+            },
+            {
+              "q_no": 33,
+              "sentence": "你出来了吗？我到（ ）下了。",
+              "answer": "D"
+            },
+            {
+              "q_no": 34,
+              "sentence": "A：你一会儿怎么去商店？ B：我（ ）去。",
+              "answer": "B"
+            },
+            {
+              "q_no": 35,
+              "sentence": "A：这个新开的电影院在哪儿？ B：离你家不（ ），走路十几分钟。",
+              "answer": "F"
+            }
+          ]
+        },
+        "part3_match": {
+          "range": "36-45",
+          "set1_36_40": {
+            "options": {
+              "A": "谁在外面？怎么不进来？",
+              "B": "我姓“高”，我叫“高汉文”。",
+              "C": "所以现在还不能住。",
+              "D": "时间还早呢，11点到就可以。",
+              "E": "李老师在哪儿？你看见他了吗？",
+              "F": "我最大的爱好是唱歌，你呢？"
+            },
+            "items": [
+              {
+                "q_no": 36,
+                "prompt": "你慢一点儿，别跑了。",
+                "answer": "D"
+              },
+              {
+                "q_no": 37,
+                "prompt": "虽然我是外国人，但我有一个中文名字。",
+                "answer": "B"
+              },
+              {
+                "q_no": 38,
+                "prompt": "是我，帮我开一下门。",
+                "answer": "A"
+              },
+              {
+                "q_no": 39,
+                "prompt": "我喜欢读书，每天都要读半小时。",
+                "answer": "F"
+              },
+              {
+                "q_no": 40,
+                "prompt": "这个房间里有桌椅，但是没有床。",
+                "answer": "C"
+              }
+            ]
+          },
+          "set2_41_45": {
+            "options": {
+              "A": "我记得是360元。",
+              "B": "你的新工作怎么样？",
+              "C": "一年两三次吧。",
+              "D": "就是“很高兴”。",
+              "E": "从手机上看，他已经到了，我打个电话问问。"
+            },
+            "items": [
+              {
+                "q_no": 41,
+                "prompt": "你经常出国旅游吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 42,
+                "prompt": "你告诉老师，“快乐”是什么意思？",
+                "answer": "D"
+              },
+              {
+                "q_no": 43,
+                "prompt": "你叫的出租车怎么还没来？",
+                "answer": "E"
+              },
+              {
+                "q_no": 44,
+                "prompt": "那个包多少钱？",
+                "answer": "A"
+              },
+              {
+                "q_no": 45,
+                "prompt": "很累，每天从早忙到晚。",
+                "answer": "B"
+              }
+            ]
+          }
+        },
+        "part4_mcq": {
+          "range": "46-50",
+          "items": [
+            {
+              "q_no": 46,
+              "passage": "这块手表是爸爸给我买的，虽然便宜，但是很好看。",
+              "question": "那块手表：",
+              "options": [
+                "A 不便宜",
+                "B 不见了",
+                "C 是爸爸送的"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 47,
+              "passage": "哥哥考上大学了。家里人都很高兴，最高兴的就是爷爷。",
+              "question": "家里人因为谁高兴？",
+              "options": [
+                "A 哥哥",
+                "B 爷爷",
+                "C 弟弟"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 48,
+              "passage": "这本书里写了，飞鱼是“鱼”，不是“鸟”，所以它不会飞。",
+              "question": "他们在说飞鱼：",
+              "options": [
+                "A 头大不大",
+                "B 会不会飞",
+                "C 游得快不快"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 49,
+              "passage": "时间过得真快啊！过了今天，你就18岁了。在我眼里，你还是个小孩儿呢。",
+              "question": "他们最可能在做什么？",
+              "options": [
+                "A 看病",
+                "B 过生日",
+                "C 吃水果"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 50,
+              "passage": "姐姐，我学中文好长时间了，但汉字还是写得不太好，你可以教教我吗？",
+              "question": "说话人让姐姐教他：",
+              "options": [
+                "A 踢球",
+                "B 做饭",
+                "C 写汉字"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      },
+      "writing": {
+        "part1_radical_assembly": {
+          "range": "51-55",
+          "options": {
+            "A": "寸",
+            "B": "子",
+            "C": "日",
+            "D": "文",
+            "E": "十",
+            "F": "氵"
+          },
+          "items": [
+            {
+              "q_no": 51,
+              "word_pinyin": "xiězì",
+              "prompt": "写 + 宀 + ( )",
+              "answer_option": "B",
+              "answer_word": "写字"
+            },
+            {
+              "q_no": 52,
+              "word_pinyin": "zhèyàng",
+              "prompt": "辶 + ( ) + 样",
+              "answer_option": "D",
+              "answer_word": "这样"
+            },
+            {
+              "q_no": 53,
+              "word_pinyin": "fángjiān",
+              "prompt": "房 + 门 + ( )",
+              "answer_option": "C",
+              "answer_word": "房间"
+            },
+            {
+              "q_no": 54,
+              "word_pinyin": "xiǎoshí",
+              "prompt": "小 + 日 + ( )",
+              "answer_option": "A",
+              "answer_word": "小时"
+            },
+            {
+              "q_no": 55,
+              "word_pinyin": "méiyǒu",
+              "prompt": "( ) + 殳 + 有",
+              "answer_option": "F",
+              "answer_word": "没有"
+            }
+          ]
+        },
+        "part2_pinyin_to_hanzi": {
+          "range": "56-60",
+          "items": [
+            {
+              "q_no": 56,
+              "sentence": "我还在路上，我（de）车坏了。",
+              "target_pinyin": "de",
+              "answer": "的"
+            },
+            {
+              "q_no": 57,
+              "sentence": "你（kě）以在网上买机票。",
+              "target_pinyin": "kě",
+              "answer": "可"
+            },
+            {
+              "q_no": 58,
+              "sentence": "我不（hǎo）意思让朋友帮忙。",
+              "target_pinyin": "hǎo",
+              "answer": "好"
+            },
+            {
+              "q_no": 59,
+              "sentence": "开（xué）后的第一个星期就要考试。",
+              "target_pinyin": "xué",
+              "answer": "学"
+            },
+            {
+              "q_no": 60,
+              "sentence": "儿子，（xǐ）完手再吃苹果吧。",
+              "target_pinyin": "xǐ",
+              "answer": "洗"
+            }
+          ]
+        }
+      }
+    },
+    "hsk3": {
+      "test_id": "hsk3_official_mock_clec",
+      "hsk_level": 3,
+      "title": {
+        "zh": "HSK（三级）官方样卷（3.0）",
+        "en": "Official CLEC HSK 3 Mock Test (3.0)",
+        "vi": "Đề thi mẫu chính thức HSK 3 (3.0)"
+      },
+      "meta": {
+        "total_questions": 70,
+        "duration_minutes": 83,
+        "audio": "audio/official_mock/hsk3.mp3",
+        "sections": [
+          {
+            "name": "Listening",
+            "zh": "听力",
+            "questions": 30,
+            "minutes": 23,
+            "name_vi": "Nghe hiểu"
+          },
+          {
+            "name": "Reading",
+            "zh": "阅读",
+            "questions": 30,
+            "minutes": 30,
+            "name_vi": "Đọc hiểu"
+          },
+          {
+            "name": "Writing",
+            "zh": "书写",
+            "questions": 10,
+            "minutes": 20,
+            "name_vi": "Viết"
+          }
+        ]
+      },
+      "listening": {
+        "audio": "audio/official_mock/hsk3.mp3",
+        "part1_dialogue_image": {
+          "range": "1-10",
+          "set1_1_5": [
+            {
+              "q_no": 1,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 2,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 3,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 4,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "E"
+            },
+            {
+              "q_no": 5,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "answer": "F"
+            }
+          ],
+          "set2_6_10": [
+            {
+              "q_no": 6,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 7,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 8,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "E"
+            },
+            {
+              "q_no": 9,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 10,
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        "part2_dialogue_mcq": {
+          "range": "11-20",
+          "items": [
+            {
+              "q_no": 11,
+              "options": [
+                "A 跳舞",
+                "B 讲故事",
+                "C 唱中文歌"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 12,
+              "options": [
+                "A 住院了",
+                "B 变胖了",
+                "C 太累了"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 13,
+              "options": [
+                "A 9:05",
+                "B 10:15",
+                "C 10:30"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 14,
+              "options": [
+                "A 手表坏了",
+                "B 书包丢了",
+                "C 电脑不能开机"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 15,
+              "options": [
+                "A 宾馆",
+                "B 球场",
+                "C 卫生间"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 16,
+              "options": [
+                "A 是电子书",
+                "B 和历史有关",
+                "C 有五千多页"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 17,
+              "options": [
+                "A 今天",
+                "B 周六",
+                "C 星期天"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 18,
+              "options": [
+                "A 太旧了",
+                "B 离药店远",
+                "C 附近环境好"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 19,
+              "options": [
+                "A 在检票",
+                "B 担心儿子",
+                "C 要出国留学"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 20,
+              "options": [
+                "A 三层的",
+                "B 红色的",
+                "C 水果的"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        "part3_passage_mcq": {
+          "range": "21-30",
+          "items": [
+            {
+              "q_no": 21,
+              "options": [
+                "A 不做难题",
+                "B 复习汉字",
+                "C 看清楚要求"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "options": [
+                "A 河边",
+                "B 街上",
+                "C 草地上"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "options": [
+                "A 习惯差",
+                "B 每晚扫地",
+                "C 正在洗碗"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "options": [
+                "A 凉快",
+                "B 刮大风",
+                "C 晴天少"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 25,
+              "options": [
+                "A 经常哭",
+                "B 总是吃糖",
+                "C 刷牙时间短"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 26,
+              "options": [
+                "A 出院了",
+                "B 要来做客",
+                "C 已经搬家了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 27,
+              "options": [
+                "A 害怕水",
+                "B 没人教她",
+                "C 练习不认真"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 28,
+              "options": [
+                "A 叔叔",
+                "B 名人",
+                "C 女朋友"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 29,
+              "options": [
+                "A 北京市",
+                "B 中国东北",
+                "C 其他国家"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 30,
+              "options": [
+                "A 假期长",
+                "B 想看世界",
+                "C 能学外语"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      },
+      "reading": {
+        "part1_match": {
+          "range": "31-40",
+          "set1_31_35": {
+            "options": {
+              "A": "那我们还是买别的衣服吧。",
+              "B": "您刚才坐几号桌？我让服务员找一下。",
+              "C": "我会在里面加菜和肉，其实挺健康的。",
+              "D": "小矮马，它们个子比较小，可爱极了。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "我水平不高，怕影响大家。"
+            },
+            "items": [
+              {
+                "q_no": 31,
+                "prompt": "这条裙子很漂亮，但是我有一条几乎一样的。",
+                "answer": "A"
+              },
+              {
+                "q_no": 32,
+                "prompt": "你为什么不参加后天的篮球比赛？",
+                "answer": "F"
+              },
+              {
+                "q_no": 33,
+                "prompt": "我把一个本子忘在这儿了，是黑色的，大概这么大。",
+                "answer": "B"
+              },
+              {
+                "q_no": 34,
+                "prompt": "你不能每天只吃方便面，会生病的。",
+                "answer": "C"
+              },
+              {
+                "q_no": 35,
+                "prompt": "你喜欢动物园里的哪种动物？",
+                "answer": "D"
+              }
+            ]
+          },
+          "set2_36_40": {
+            "options": {
+              "A": "您好！我是李冰，是您妻子的同事。",
+              "B": "八元五角。要不要来点儿？",
+              "C": "经理怎么不在办公室？",
+              "D": "你到哪儿了？表演快开始了。",
+              "E": "我上节数学课没来，能看看你的笔记吗？明天还你。"
+            },
+            "items": [
+              {
+                "q_no": 36,
+                "prompt": "没问题，有不明白的问我就行。",
+                "answer": "E"
+              },
+              {
+                "q_no": 37,
+                "prompt": "这位是我爱人张南，他在图书馆上班。",
+                "answer": "A"
+              },
+              {
+                "q_no": 38,
+                "prompt": "他休假了，你有事可以给他发邮件。",
+                "answer": "C"
+              },
+              {
+                "q_no": 39,
+                "prompt": "别急，我已经上电梯了。",
+                "answer": "D"
+              },
+              {
+                "q_no": 40,
+                "prompt": "请问香蕉多少钱一公斤？",
+                "answer": "B"
+              }
+            ]
+          }
+        },
+        "part2_cloze": {
+          "range": "41-50",
+          "set1_41_45": {
+            "options": {
+              "A": "地方",
+              "B": "迟到",
+              "C": "封",
+              "D": "学期",
+              "E": "鞋",
+              "F": "终于"
+            },
+            "items": [
+              {
+                "q_no": 41,
+                "sentence": "女儿下（ ）要上初中三年级了。",
+                "answer": "D"
+              },
+              {
+                "q_no": 42,
+                "sentence": "那个男孩儿这个月一共（ ）七回了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 43,
+                "sentence": "这儿有一（ ）信，好像是给你的。",
+                "answer": "C"
+              },
+              {
+                "q_no": 44,
+                "sentence": "洗手间（ ）小，放不下那么大的洗衣机。",
+                "answer": "A"
+              },
+              {
+                "q_no": 45,
+                "sentence": "在大人的帮助下，妹妹（ ）学会了用筷子吃饭。",
+                "answer": "F"
+              }
+            ]
+          },
+          "set2_46_50": {
+            "options": {
+              "A": "或者",
+              "B": "一块儿",
+              "C": "以上",
+              "D": "护照",
+              "E": "马路",
+              "F": "感冒"
+            },
+            "items": [
+              {
+                "q_no": 46,
+                "sentence": "A：你的声音怎么变成这样了？ B：我昨天开了一晚上空调，早上起来就（ ）了。",
+                "answer": "F"
+              },
+              {
+                "q_no": 47,
+                "sentence": "A：您口渴了吧？要不要喝杯茶（ ）咖啡？ B：不用了，我喝矿泉水就行。",
+                "answer": "A"
+              },
+              {
+                "q_no": 48,
+                "sentence": "A：别一边过（ ），一边玩手机，小心路上的车！ B：对不起，我以后不这样了。",
+                "answer": "E"
+              },
+              {
+                "q_no": 49,
+                "sentence": "A：等我一下，我去洗个澡，然后跟你们（ ）聊天儿。 B：好，快去吧。",
+                "answer": "B"
+              },
+              {
+                "q_no": 50,
+                "sentence": "A：你网球为什么打得这么好？ B：因为我去年一半（ ）的时间都在练习打球。",
+                "answer": "C"
+              }
+            ]
+          }
+        },
+        "part3_mcq": {
+          "range": "51-60",
+          "items": [
+            {
+              "q_no": 51,
+              "passage": "小海刚来中国生活，除了我以外，没什么认识的人。快要到春节了，我想请他来咱们家过节，一起包饺子、看电视。",
+              "question": "小海：",
+              "options": [
+                "A 是游客",
+                "B 打算请客",
+                "C 来中国不久"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 52,
+              "passage": "难过的时候，我会选择做一些运动，比如出去跑跑步、骑会儿车。每次不需要锻炼太久，只要让身体动起来，我心里就会觉得舒服很多。",
+              "question": "他难过时会怎么做？",
+              "options": [
+                "A 笑一笑",
+                "B 锻炼身体",
+                "C 喝几瓶饮料"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 53,
+              "passage": "那个公园非常有名，它有个好听的名字，叫“城市花园”，因为里面到处都开着漂亮的花。",
+              "question": "那个公园：",
+              "options": [
+                "A 在山上",
+                "B 花特别多",
+                "C 可以坐船"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 54,
+              "passage": "爷爷在一个小学旁边开了家饭店，只卖面条儿、鸡腿和羊肉包子，孩子们放学后都会去那儿买吃的。",
+              "question": "关于那家饭店，可以知道什么？",
+              "options": [
+                "A 没有菜单",
+                "B 在校园里",
+                "C 受小学生欢迎"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 55,
+              "passage": "我把名单发给大家了，请再检查一下自己的姓名、电话、邮箱，如果有问题，请在星期日中午前找我。",
+              "question": "他让大家检查：",
+              "options": [
+                "A 电话号码",
+                "B 上衣大小",
+                "C 银行卡号"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 56,
+              "passage": "为了让班里的学生看得更清楚，我会用不同颜色的笔在黑板上写字：黄色的是常用的字词和句子，白色的是课文，蓝色的是作业。",
+              "question": "他用什么颜色的笔写常用字词？",
+              "options": [
+                "A 绿色",
+                "B 蓝色",
+                "C 黄色"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 57,
+              "passage": "兴趣是最好的老师。如果对一件事情很感兴趣，人们一般会花更多时间学习，也更容易坚持。比如我对照相很感兴趣，为了提高自己的水平，我常常去外边拍照，还会在网上学习不同的拍照方法。",
+              "question": "根据这段话，感兴趣的事情：",
+              "options": [
+                "A 不难坚持",
+                "B 可能变化",
+                "C 必须是有用的"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 58,
+              "passage": "（同上）",
+              "question": "为了提高拍照水平，他：",
+              "options": [
+                "A 去大学上课",
+                "B 常出门拍照",
+                "C 买不同的相机"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 59,
+              "passage": "我过去一直不快乐，因为我总是在努力让别人满意，以为这样才能得到大家的关注和喜爱。后来我慢慢懂得了：让自己满意才是最重要的。我开始学会对别人说“不”，开始认真地关心和照顾自己。这不但让我感到快乐，而且也让我和家人、朋友的关系越来越近了。",
+              "question": "他过去：",
+              "options": [
+                "A 非常爱生气",
+                "B 希望别人满意",
+                "C 不相信身边的人"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 60,
+              "passage": "（同上）",
+              "question": "他现在学会了：",
+              "options": [
+                "A 关心自己",
+                "B 照顾老人",
+                "C 怎样养小孩儿"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      },
+      "writing": {
+        "part1_pinyin_to_hanzi": {
+          "range": "61-65",
+          "items": [
+            {
+              "q_no": 61,
+              "sentence": "听说这些鸟是从北（fāng）飞过来的。",
+              "target_pinyin": "fāng",
+              "answer": "方"
+            },
+            {
+              "q_no": 62,
+              "sentence": "没有经过我的同意，你不（gāi）动我的东西。",
+              "target_pinyin": "gāi",
+              "answer": "该"
+            },
+            {
+              "q_no": 63,
+              "sentence": "这里一个鸡蛋只要八（máo）钱。",
+              "target_pinyin": "máo",
+              "answer": "毛"
+            },
+            {
+              "q_no": 64,
+              "sentence": "小东这次中文考试考了第一，（chéng）绩比上次高十分。",
+              "target_pinyin": "chéng",
+              "answer": "成"
+            },
+            {
+              "q_no": 65,
+              "sentence": "牛先生认为这个办（fǎ）不能解决问题。",
+              "target_pinyin": "fǎ",
+              "answer": "法"
+            }
+          ]
+        },
+        "part2_sentence_making": {
+          "range": "66-70",
+          "items": [
+            {
+              "q_no": 66,
+              "prompt_word": "羽毛球",
+              "image": "images/official_mock/hsk3/w66.jpg",
+              "sample": "姐姐羽毛球打得很好。"
+            },
+            {
+              "q_no": 67,
+              "prompt_word": "饱",
+              "image": "images/official_mock/hsk3/w67.jpg",
+              "sample": "我已经饱了，不吃了。"
+            },
+            {
+              "q_no": 68,
+              "prompt_word": "爬",
+              "image": "images/official_mock/hsk3/w68.jpg",
+              "sample": "我周末常常去爬山。"
+            },
+            {
+              "q_no": 69,
+              "prompt_word": "结婚",
+              "image": "images/official_mock/hsk3/w69.jpg",
+              "sample": "他们两个今天结婚了。"
+            },
+            {
+              "q_no": 70,
+              "prompt_word": "地图",
+              "image": "images/official_mock/hsk3/w70.jpg",
+              "sample": "根据地图，我们应该向那边走。"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "status": "100% answered (all 170 questions across HSK 1, 2, 3 verified against official CLEC answer keys)",
+  "note_vi": "Tách biệt với đề thi thử trong sách bài tập FLTRP — đưa vào web làm Bộ Đề Thi Mẫu Chính Thức số 2 cho HSK 1, 2 và 3.",
+  "status_vi": "Đã có đầy đủ đáp án (toàn bộ 170 câu HSK 1, 2, 3 đã đối chiếu với đáp án chính thức của CLEC)."
+}

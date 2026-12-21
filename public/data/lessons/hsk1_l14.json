@@ -1,0 +1,1848 @@
+{
+  "lesson_id": "hsk1_l14",
+  "hsk_level": 1,
+  "lesson_no": 14,
+  "title": {
+    "zh": "我看了一个电影",
+    "pinyin": "Wǒ kànle yí gè diànyǐng",
+    "vi": "Tôi đã xem một bộ phim",
+    "en": "I watched a movie"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0312",
+    "HSK1_0159",
+    "HSK1_0477",
+    "HSK1_0186",
+    "SUP_0047",
+    "HSK1_0439",
+    "HSK1_0208",
+    "HSK1_0406",
+    "HSK1_0088",
+    "HSK1_0360",
+    "HSK2_0035",
+    "HSK1_0347",
+    "HSK1_0358",
+    "HSK1_0251",
+    "HSK1_0485",
+    "HSK1_0135",
+    "HSK1_0136",
+    "HSK1_0245",
+    "HSK1_0478",
+    "HSK1_0403",
+    "HSK1_0479",
+    "HSK1_0404",
+    "HSK1_0320",
+    "HSK1_0352",
+    "HSK1_0354",
+    "HSK2_0515",
+    "HSK1_0369"
+  ],
+  "char_ids": [
+    "C_0005",
+    "C_0556",
+    "C_0798",
+    "C_0015",
+    "C_0158",
+    "C_0353",
+    "C_0470",
+    "C_0040",
+    "C_0601",
+    "C_0032",
+    "C_0115",
+    "C_0829",
+    "C_0205",
+    "C_0739",
+    "C_0007",
+    "C_0738",
+    "C_0771",
+    "C_0767",
+    "C_0221",
+    "C_0290",
+    "C_0528",
+    "C_0769",
+    "C_0453",
+    "C_0339",
+    "C_0292",
+    "C_0312",
+    "C_0588",
+    "C_0054",
+    "C_0277",
+    "C_0294",
+    "C_0058",
+    "C_0460"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l14_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Dùng trợ từ động thái “了(2)” đặt sau động từ biểu thị hành động đã xảy ra/hoàn thành.",
+              "en": "Be able to understand and use the aspect particle “了(2)”."
+            },
+            {
+              "vi": "Nắm vững phó từ phạm vi “都” (đều).",
+              "en": "Master the use of the scope adverb “都”."
+            },
+            {
+              "vi": "Nắm vững cách dùng cơ bản của từ ly hợp (离合词: 上了课, 睡了一觉, 生了病).",
+              "en": "Master the basic use of some separable words."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "火车",
+                "pinyin": "huǒchē",
+                "vi": "Tàu hỏa",
+                "emoji": "🚆",
+                "image_url": null,
+                "en": "train"
+              },
+              {
+                "key": "B",
+                "zh": "看见",
+                "pinyin": "kànjiàn",
+                "vi": "Nhìn thấy",
+                "emoji": "🔍👀",
+                "image_url": null,
+                "en": "to see; to catch sight of"
+              },
+              {
+                "key": "C",
+                "zh": "汉字",
+                "pinyin": "Hànzì",
+                "vi": "Chữ Hán",
+                "emoji": "🖌️春",
+                "image_url": null,
+                "en": "Chinese character"
+              },
+              {
+                "key": "D",
+                "zh": "听",
+                "pinyin": "tīng",
+                "vi": "Nghe",
+                "emoji": "🎧👂",
+                "image_url": null,
+                "en": "to listen; to hear"
+              },
+              {
+                "key": "E",
+                "zh": "小学生",
+                "pinyin": "xiǎoxuéshēng",
+                "vi": "Học sinh tiểu học",
+                "emoji": "👧🙋‍♀️",
+                "image_url": null,
+                "en": "primary school pupil"
+              },
+              {
+                "key": "F",
+                "zh": "说话",
+                "pinyin": "shuōhuà",
+                "vi": "Nói chuyện",
+                "emoji": "🗣️👥",
+                "image_url": null,
+                "en": "to speak; to talk"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l14_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在教室里，下课后，白家月和陈天中在谈论上一次课外旅行。",
+            "vi": "Trong lớp học sau giờ tan lớp, Bạch Gia Nguyệt và Trần Thiên Trung nói về chuyến dã ngoại trước.",
+            "en": "After class, Bai Jiayue and Chen Tianzhong were talking about their last school trip in the classroom."
+          },
+          "pre_listening": [
+            {
+              "id": "l14_pl1_1",
+              "question_zh": "陈天中（ ）王老师。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "正在看"
+                },
+                {
+                  "key": "B",
+                  "zh": "没看见"
+                },
+                {
+                  "key": "C",
+                  "zh": "看见了"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l14_pl1_2",
+              "question_zh": "陈天中在火车上（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "读书"
+                },
+                {
+                  "key": "B",
+                  "zh": "找王老师"
+                },
+                {
+                  "key": "C",
+                  "zh": "看了一个电影"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/14-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/14-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0312",
+            "HSK1_0159",
+            "HSK1_0477",
+            "HSK1_0186",
+            "SUP_0047",
+            "HSK1_0439",
+            "HSK1_0208"
+          ],
+          "lines": [
+            {
+              "line_id": "l14_t1_1",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "你们上火车后看见王老师了吗？",
+              "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+              "vi": "Sau khi lên tàu các cậu có thấy cô Vương không?",
+              "en": "Did you see Ms. Wang after boarding the train?",
+              "tokens": [
+                {
+                  "text": "你们",
+                  "ref_id": "HSK1_0269"
+                },
+                {
+                  "text": "上",
+                  "ref_id": "HSK1_0312"
+                },
+                {
+                  "text": "火车",
+                  "ref_id": "HSK1_0159"
+                },
+                {
+                  "text": "后",
+                  "ref_id": "HSK1_0146"
+                },
+                {
+                  "text": "看见",
+                  "ref_id": "HSK1_0193"
+                },
+                {
+                  "text": "王老师",
+                  "ref_id": "SUP_0002"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t1_2",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+              "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kàn shū, yǒuxiē rén shuì jiào le.",
+              "vi": "Không thấy. Buổi trưa sau khi tàu chạy, một số người đọc sách, một số người đi ngủ.",
+              "en": "No, we didn't. After the train departed at noon, some people were reading, while others fell asleep.",
+              "tokens": [
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "看见",
+                  "ref_id": "HSK1_0193"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "中午",
+                  "ref_id": "HSK1_0477"
+                },
+                {
+                  "text": "车",
+                  "ref_id": "HSK1_0042"
+                },
+                {
+                  "text": "开",
+                  "ref_id": "HSK1_0186"
+                },
+                {
+                  "text": "后",
+                  "ref_id": "HSK1_0146"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "有些",
+                  "ref_id": "SUP_0047"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "书",
+                  "ref_id": "HSK1_0338"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "有些",
+                  "ref_id": "SUP_0047"
+                },
+                {
+                  "text": "人",
+                  "ref_id": "HSK1_0302"
+                },
+                {
+                  "text": "睡觉",
+                  "ref_id": "HSK1_0345"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t1_3",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "你呢？",
+              "pinyin": "Nǐ ne?",
+              "vi": "Còn cậu?",
+              "en": "What about you?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t1_4",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "我看了一个电影。",
+              "pinyin": "Wǒ kànle yí gè diànyǐng.",
+              "vi": "Tớ đã xem một bộ phim.",
+              "en": "I watched a movie.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "电影",
+                  "ref_id": "HSK1_0081"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 有些 = 有的",
+              "zh": "本课“有些”也可以说“有的”。",
+              "vi": "Trong bài này, “有些” (một số) có thể thay bằng “有的”.",
+              "title_en": "Xiaoyu Tip: 有些 = 有的",
+              "en": "In this lesson, “有些” (some) can be used interchangeably with “有的”."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "你们上火车后看见王老师了吗？",
+                "vi": "Sau khi lên tàu các cậu có thấy cô Vương không?",
+                "en": "Did you see Ms. Wang after boarding the train?"
+              },
+              {
+                "zh": "我看了一个电影。",
+                "vi": "Tớ đã xem một bộ phim.",
+                "en": "I watched a movie."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g37",
+              "title_zh": "动态助词“了(2)”",
+              "title_vi": "Trợ từ động thái “了(2)”",
+              "title_en": "Aspect Particle “了(2)”",
+              "explanation_vi": "Đặt ngay sau động từ để biểu thị hành động đã xảy ra hoặc hoàn thành. Phủ định dùng 没 và bỏ 了: 我看了一个电影。 / 我昨天没去商店。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我看了一个电影。 / 我买了一个新电脑。",
+                  "pinyin": "Wǒ kànle yí gè diànyǐng. / Wǒ mǎile yí gè xīn diànnǎo.",
+                  "vi": "Tôi đã xem một bộ phim. / Tôi đã mua một máy tính mới.",
+                  "audio": null,
+                  "en": "I watched a movie. / I bought a new computer."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed right after a verb to indicate completion. Negate with 没 and omit 了: 我昨天没去商店."
+            },
+            {
+              "grammar_id": "hsk1_g38",
+              "title_zh": "离合词（1）",
+              "title_vi": "Từ ly hợp (1)",
+              "title_en": "Separable Words (1)",
+              "explanation_vi": "Các từ như 上课, 下班, 睡觉, 生病, 说话 có thể tách ra để chèn 了, số lượng từ hoặc định ngữ vào giữa: 睡了觉 / 睡了一觉 / 上中文课 / 生了大病 / 说了很多话.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "睡了一觉 / 上中文课 / 生了大病",
+                  "pinyin": "shuìle yí jiào / shàng Zhōngwén kè / shēngle dà bìng",
+                  "vi": "ngủ một giấc / học tiết tiếng Trung / ốm nặng",
+                  "audio": null,
+                  "en": "had a sleep / attend Chinese class / fell seriously ill"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Verb-object compounds like 上课, 睡觉, 生病, 说话 can split to insert 了, durations, or modifiers: 睡了一觉, 上中文课."
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在课堂上，王一飞询问学生们的学习情况。",
+            "vi": "Trên lớp, Vương Nhất Phi hỏi thăm tình hình học tập của các sinh viên.",
+            "en": "In class, Wang Yifei was asking the students about their learning process."
+          },
+          "pre_listening": [
+            {
+              "id": "l14_pl2_1",
+              "question_zh": "同学们（ ）汉语了。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "想说"
+                },
+                {
+                  "key": "B",
+                  "zh": "不会说"
+                },
+                {
+                  "key": "C",
+                  "zh": "都会说"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l14_pl2_2",
+              "question_zh": "陈天中（ ）王老师在说什么。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "听见了"
+                },
+                {
+                  "key": "B",
+                  "zh": "没听见"
+                },
+                {
+                  "key": "C",
+                  "zh": "不想听"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/14-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/14-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0406",
+            "HSK1_0088",
+            "HSK1_0360",
+            "HSK2_0035",
+            "HSK1_0347",
+            "HSK1_0358",
+            "HSK1_0251",
+            "HSK1_0485",
+            "HSK1_0135",
+            "HSK1_0136"
+          ],
+          "lines": [
+            {
+              "line_id": "l14_t2_1",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "你们会说汉语了，也会写汉字了吗？",
+              "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+              "vi": "Các em đã biết nói tiếng Hán rồi, thế đã biết viết chữ Hán chưa?",
+              "en": "You can speak Chinese now. Can you also write Chinese characters?",
+              "tokens": [
+                {
+                  "text": "你们",
+                  "ref_id": "HSK1_0269"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "说",
+                  "ref_id": "HSK1_0346"
+                },
+                {
+                  "text": "汉语",
+                  "ref_id": "HSK1_0135"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "写",
+                  "ref_id": "HSK1_0406"
+                },
+                {
+                  "text": "汉字",
+                  "ref_id": "HSK1_0136"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t2_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我们都会写了。",
+              "pinyin": "Wǒmen dōu huì xiě le.",
+              "vi": "Bọn em đều biết viết rồi ạ.",
+              "en": "We can all write them now.",
+              "tokens": [
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "都",
+                  "ref_id": "HSK1_0088"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "写",
+                  "ref_id": "HSK1_0406"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t2_3",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "老师，我听不见。",
+              "pinyin": "Lǎoshī, wǒ tīng bú jiàn.",
+              "vi": "Cô ơi, em không nghe rõ ạ.",
+              "en": "Teacher, I can't hear you.",
+              "tokens": [
+                {
+                  "text": "老师",
+                  "ref_id": "HSK1_0207"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "听",
+                  "ref_id": "HSK1_0358"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "见",
+                  "ref_id": "HSK1_0171"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t2_4",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "请大家不要说话！请听老师的问题：你们都会写哪些汉字了？",
+              "pinyin": "Qǐng dàjiā búyào shuōhuà! Qǐng tīng lǎoshī de wèntí: Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+              "vi": "Mọi người đừng nói chuyện nữa! Hãy nghe câu hỏi của cô: Các em đã biết viết những chữ Hán nào rồi?",
+              "en": "Everyone, please stop talking! Listen to my question: Which Chinese characters can you write?",
+              "tokens": [
+                {
+                  "text": "请",
+                  "ref_id": "HSK1_0293"
+                },
+                {
+                  "text": "大家",
+                  "ref_id": "HSK2_0093"
+                },
+                {
+                  "text": "不要",
+                  "ref_id": "HSK2_0035"
+                },
+                {
+                  "text": "说话",
+                  "ref_id": "HSK1_0347"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "请",
+                  "ref_id": "HSK1_0293"
+                },
+                {
+                  "text": "听",
+                  "ref_id": "HSK1_0358"
+                },
+                {
+                  "text": "老师",
+                  "ref_id": "HSK1_0207"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "问题",
+                  "ref_id": "HSK2_0577"
+                },
+                {
+                  "text": "：",
+                  "ref_id": null
+                },
+                {
+                  "text": "你们",
+                  "ref_id": "HSK1_0269"
+                },
+                {
+                  "text": "都",
+                  "ref_id": "HSK1_0088"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "写",
+                  "ref_id": "HSK1_0406"
+                },
+                {
+                  "text": "哪些",
+                  "ref_id": "HSK1_0251"
+                },
+                {
+                  "text": "汉字",
+                  "ref_id": "HSK1_0136"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t2_5",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "我会写这些字了，您看！",
+              "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+              "vi": "Em biết viết mấy chữ này rồi, cô xem ạ!",
+              "en": "I can write these characters. Look!",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "会",
+                  "ref_id": "HSK1_0158"
+                },
+                {
+                  "text": "写",
+                  "ref_id": "HSK1_0406"
+                },
+                {
+                  "text": "这些",
+                  "ref_id": "HSK1_0465"
+                },
+                {
+                  "text": "字",
+                  "ref_id": "HSK1_0485"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我们都会写了。",
+                "vi": "Bọn em đều biết viết rồi.",
+                "en": "We can all write them now."
+              },
+              {
+                "zh": "请大家不要说话！",
+                "vi": "Mọi người đừng nói chuyện nữa!",
+                "en": "Everyone, please do not talk!"
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g39",
+              "title_zh": "范围副词“都”",
+              "title_vi": "Phó từ phạm vi “都”",
+              "title_en": "Scope Adverb “都”",
+              "explanation_vi": "“都” (đều) tổng quát toàn bộ đối tượng đứng TRƯỚC nó. Khi phủ định toàn bộ, từ phủ định đặt SAU “都”: 同学们都没听见。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我们都会写了。 / 同学们都没听见。",
+                  "pinyin": "Wǒmen dōu huì xiě le. / Tóngxuémen dōu méi tīngjiàn.",
+                  "vi": "Chúng em đều biết viết rồi. / Các bạn đều không nghe thấy.",
+                  "audio": null,
+                  "en": "We all know how to write it now. / None of the classmates heard it."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "“都” (all/both) refers to everything BEFORE it. For total negation, place 不/没 AFTER 都: 同学们都没听见."
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在谈论孩子的升学情况。",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết nói chuyện về việc lên cấp của hai con.",
+            "en": "At home, Liu Ming and Wang Yixue were talking about their children's school admission."
+          },
+          "pre_listening": [
+            {
+              "id": "l14_pl3_1",
+              "question_zh": "明年刘明和王一雪的女儿（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "上小学"
+                },
+                {
+                  "key": "B",
+                  "zh": "上中学"
+                },
+                {
+                  "key": "C",
+                  "zh": "上大学"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l14_pl3_2",
+              "question_zh": "（ ）孩子们都忙了。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "上学"
+                },
+                {
+                  "key": "B",
+                  "zh": "上学前"
+                },
+                {
+                  "key": "C",
+                  "zh": "上学后"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/14-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/14-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0245",
+            "HSK1_0478",
+            "HSK1_0403",
+            "HSK1_0479",
+            "HSK1_0404",
+            "HSK1_0320",
+            "HSK1_0352",
+            "HSK1_0354",
+            "HSK2_0515",
+            "HSK1_0369"
+          ],
+          "lines": [
+            {
+              "line_id": "l14_t3_1",
+              "speaker_id": "LIU_MING",
+              "zh": "明年女儿上中学。",
+              "pinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+              "vi": "Năm sau con gái lên cấp hai rồi.",
+              "en": "Our daughter will start middle school next year.",
+              "tokens": [
+                {
+                  "text": "明年",
+                  "ref_id": "HSK1_0245"
+                },
+                {
+                  "text": "女儿",
+                  "ref_id": "HSK1_0274"
+                },
+                {
+                  "text": "上",
+                  "ref_id": "HSK1_0312"
+                },
+                {
+                  "text": "中学",
+                  "ref_id": "HSK1_0478"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t3_2",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "对。儿子也上小学了。",
+              "pinyin": "Duì. Érzi yě shàng xiǎoxué le.",
+              "vi": "Đúng rồi. Con trai cũng vào tiểu học luôn.",
+              "en": "That's right. Our son will also start primary school.",
+              "tokens": [
+                {
+                  "text": "对",
+                  "ref_id": "HSK1_0091"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "儿子",
+                  "ref_id": "HSK1_0096"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "上",
+                  "ref_id": "HSK1_0312"
+                },
+                {
+                  "text": "小学",
+                  "ref_id": "HSK1_0403"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t3_3",
+              "speaker_id": "LIU_MING",
+              "zh": "我们家有了一个中学生。",
+              "pinyin": "Wǒmen jiā yǒule yí gè zhōngxuéshēng.",
+              "vi": "Nhà mình có một học sinh trung học rồi.",
+              "en": "We will have a middle school student in our family.",
+              "tokens": [
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "家",
+                  "ref_id": "HSK1_0167"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "中学生",
+                  "ref_id": "HSK1_0479"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t3_4",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "还有了一个小学生。",
+              "pinyin": "Hái yǒule yí gè xiǎoxuéshēng.",
+              "vi": "Và có thêm một học sinh tiểu học nữa.",
+              "en": "And a primary school student.",
+              "tokens": [
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "小学生",
+                  "ref_id": "HSK1_0404"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t3_5",
+              "speaker_id": "LIU_MING",
+              "zh": "上学后，他们都忙了。",
+              "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+              "vi": "Sau khi đi học, cả hai đứa đều bận rồi.",
+              "en": "Once they start school, they will both be busy.",
+              "tokens": [
+                {
+                  "text": "上学",
+                  "ref_id": "HSK1_0320"
+                },
+                {
+                  "text": "后",
+                  "ref_id": "HSK1_0146"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "他们",
+                  "ref_id": "HSK1_0352"
+                },
+                {
+                  "text": "都",
+                  "ref_id": "HSK1_0088"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l14_t3_6",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "是的。太晚了，睡觉吧。",
+              "pinyin": "Shì de. Tài wǎn le, shuì jiào ba.",
+              "vi": "Đúng vậy. Muộn quá rồi, đi ngủ thôi.",
+              "en": "Yes. It's too late. Let's go to bed.",
+              "tokens": [
+                {
+                  "text": "是的",
+                  "ref_id": "SUP_0017"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "太",
+                  "ref_id": "HSK1_0355"
+                },
+                {
+                  "text": "晚",
+                  "ref_id": "HSK1_0369"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "睡觉",
+                  "ref_id": "HSK1_0345"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 他们 / 她们 / 它们",
+              "zh": "三个词读音一样 (tāmen)，但所指意义不同。",
+              "vi": "他们 (họ - nam hoặc cả nam nữ), 她们 (họ - chỉ nữ), 它们 (chúng nó - động vật/đồ vật).",
+              "title_en": "Xiaoyu Tip: 他们 / 她们 / 它们",
+              "en": "他们 (they — male or mixed), 她们 (they — female only), 它们 (they — animals/objects)."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "上学后，他们都忙了。",
+                "vi": "Sau khi đi học, cả hai đứa đều bận rồi.",
+                "en": "Once they start school, they will both be busy."
+              },
+              {
+                "zh": "太晚了，睡觉吧。",
+                "vi": "Muộn quá rồi, đi ngủ thôi.",
+                "en": "It's too late, let's go to sleep."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l14_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "上学"
+              },
+              {
+                "key": "B",
+                "zh": "了"
+              },
+              {
+                "key": "C",
+                "zh": "都"
+              },
+              {
+                "key": "D",
+                "zh": "听见"
+              },
+              {
+                "key": "E",
+                "zh": "有的"
+              }
+            ],
+            "items": [
+              {
+                "id": "l14_c1",
+                "prompt_zh": "我写____很多汉字。",
+                "answer": "B"
+              },
+              {
+                "id": "l14_c2",
+                "prompt_zh": "他没____老师说什么。",
+                "answer": "D"
+              },
+              {
+                "id": "l14_c3",
+                "prompt_zh": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，____人在睡觉。",
+                "answer": "E"
+              },
+              {
+                "id": "l14_c4",
+                "prompt_zh": "刘明：明年____后，他们____忙了。 王一雪：是的。",
+                "answer": [
+                  "A",
+                  "C"
+                ]
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l14_dp1",
+              "image_url": null,
+              "fallback_en": "Sister and younger brother walking to school: Older sister and younger brother both go to school.",
+              "template_zh": "姐姐和弟弟____。",
+              "sample_answer_zh": "姐姐和弟弟都去上学了。"
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "我看了一个电影。",
+              "pinyin": "Wǒ kànle yí gè diànyǐng.",
+              "vi": "Tôi đã xem một bộ phim.",
+              "en": "I watched a movie."
+            },
+            {
+              "zh": "你们会说汉语了，也会写汉字了吗？",
+              "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+              "vi": "Các bạn biết nói tiếng Hán rồi, cũng biết viết chữ Hán chưa?",
+              "en": "You can speak Chinese now. Can you also write Chinese characters?"
+            },
+            {
+              "zh": "上学后，他们都忙了。",
+              "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+              "vi": "Sau khi đi học, chúng đều bận rồi.",
+              "en": "Once they start school, they will both be busy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l14_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Ngữ điệu câu (Trần thuật vs. Nghi vấn)",
+          "audio": "audio/hsk1/wb/14-1.mp3",
+          "sections": [
+            {
+              "title": "4 loại ngữ điệu câu tiếng Hán",
+              "explanation_vi": "Câu trần thuật (ngang/hơi xuống), câu nghi vấn (lên giọng cuối câu, trừ câu hỏi có từ nghi vấn), câu cảm thán (kéo dài/nhấn mạnh), câu cầu khiến (xuống giọng).",
+              "title_en": "4 Types of Chinese Sentence Intonation",
+              "explanation_en": "Declarative (level/slightly falling), interrogative (rising at the end, except wh-questions), exclamatory (lengthened/emphatic), and imperative (falling)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l14_p4_workbook_strokes",
+          "type": "workbook_char_lesson",
+          "label_vi": "Cấu trúc chữ Hán (VII): Trên-Dưới & Bao quanh",
+          "structures": [
+            {
+              "type_zh": "上下结构",
+              "vi": "Trên-Dưới",
+              "examples": [
+                "苹"
+              ],
+              "en": "Top–Bottom structure"
+            },
+            {
+              "type_zh": "上中下结构",
+              "vi": "Trên-Giữa-Dưới",
+              "examples": [
+                "爱"
+              ],
+              "en": "Top–Center–Bottom structure"
+            },
+            {
+              "type_zh": "半包围结构",
+              "vi": "Bán bao vây",
+              "examples": [
+                "同",
+                "病"
+              ],
+              "en": "Half-enclosed structure"
+            },
+            {
+              "type_zh": "全包围结构",
+              "vi": "Bao vây toàn phần",
+              "examples": [
+                "国",
+                "回"
+              ],
+              "en": "Fully-enclosed structure"
+            }
+          ],
+          "copy_words": [
+            "苹果",
+            "爱读书",
+            "看病",
+            "回家"
+          ]
+        },
+        {
+          "page_id": "l14_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0140",
+            "R_0321",
+            "R_0087",
+            "R_0014",
+            "R_0304",
+            "R_0104",
+            "R_0359",
+            "R_0031",
+            "R_0030",
+            "R_0013"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0140",
+              "char_ids": [
+                "C_0713"
+              ]
+            },
+            {
+              "component_id": "R_0321",
+              "char_ids": [
+                "C_0713"
+              ]
+            },
+            {
+              "component_id": "R_0087",
+              "char_ids": [
+                "C_0567"
+              ]
+            },
+            {
+              "component_id": "R_0014",
+              "char_ids": [
+                "C_0567"
+              ]
+            },
+            {
+              "component_id": "R_0304",
+              "char_ids": [
+                "C_0567"
+              ]
+            },
+            {
+              "component_id": "R_0104",
+              "char_ids": [
+                "C_0597"
+              ]
+            },
+            {
+              "component_id": "R_0359",
+              "char_ids": [
+                "C_0597"
+              ]
+            },
+            {
+              "component_id": "R_0031",
+              "char_ids": [
+                "C_0236",
+                "C_0242"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0236",
+                "C_0198"
+              ]
+            },
+            {
+              "component_id": "R_0013",
+              "char_ids": [
+                "C_0198"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0713",
+            "C_0567",
+            "C_0597",
+            "C_0236",
+            "C_0198",
+            "C_0242"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0713",
+              "vocab_ids": [
+                "HSK3_0539"
+              ]
+            },
+            {
+              "char_id": "C_0567",
+              "vocab_ids": [
+                "HSK1_0001",
+                "HSK1_0002",
+                "HSK2_0002"
+              ]
+            },
+            {
+              "char_id": "C_0597",
+              "vocab_ids": [
+                "HSK1_0028",
+                "HSK1_0029",
+                "HSK1_0191"
+              ]
+            },
+            {
+              "char_id": "C_0236",
+              "vocab_ids": [
+                "HSK1_0152",
+                "HSK1_0153",
+                "HSK1_0154"
+              ]
+            },
+            {
+              "char_id": "C_0198",
+              "vocab_ids": [
+                "HSK1_0362",
+                "SUP_0018",
+                "SUP_0005"
+              ]
+            },
+            {
+              "char_id": "C_0242",
+              "vocab_ids": [
+                "HSK1_0127",
+                "HSK1_0128",
+                "HSK1_0129"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0159",
+            "HSK1_0135",
+            "HSK1_0136",
+            "HSK1_0347",
+            "HSK1_0320"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Tôi đã xem một bộ phim.",
+              "en": "I watched a movie.",
+              "answer_zh": "我看了一个电影。"
+            },
+            {
+              "vi": "Chúng tôi đều biết viết chữ Hán rồi.",
+              "en": "We can all write Chinese characters now.",
+              "answer_zh": "我们都会写汉字了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l14_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/14-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1
+                },
+                {
+                  "q": 2
+                },
+                {
+                  "q": 3
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "都写"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "听见了"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "都会写了"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "学习"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "超市"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "买面包"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "下课后"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "上课前"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "回家后"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "小狗"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "小猫"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "小狗和小猫"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "王先生今天生病了，没来上班。"
+                },
+                {
+                  "q": 12,
+                  "zh": "火车上，有的人在读书，有的人在睡觉。"
+                },
+                {
+                  "q": 13,
+                  "zh": "喂，他们都来我家了，你也来吧。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "是的，我睡了一觉。"
+                },
+                {
+                  "key": "B",
+                  "zh": "我们都去了。"
+                },
+                {
+                  "key": "C",
+                  "zh": "写字、看书、吃饭。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "谁去学校了？",
+                  "answer": "B"
+                },
+                {
+                  "q": 15,
+                  "zh": "你下午没去医院吗？",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "你今天上午都忙了些什么？",
+                  "answer": "C"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "都"
+                },
+                {
+                  "key": "B",
+                  "zh": "茶"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "我喝了一杯（ ）。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：上课了，请大家不要说话。 女：好的，老师，我们（ ）不说话了。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc hiểu.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "服务员，我想问一下，我们的房间号是多少？",
+                  "question_zh": "说话人想知道什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "时间"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "电话号"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "房间号"
+                    }
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "儿子和女儿都上小学了，他们会写很多字了。",
+                  "question_zh": "说话人的两个孩子是：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "小学生"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "中学生"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "大学生"
+                    }
+                  ],
+                  "answer": "A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l14_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "我看了一个电影。",
+              "tokens": [
+                "我",
+                "看",
+                "了",
+                "一",
+                "个",
+                "电影",
+                "。"
+              ]
+            },
+            {
+              "zh": "上学后，他们都忙了。",
+              "tokens": [
+                "上学",
+                "后",
+                "，",
+                "他们",
+                "都",
+                "忙",
+                "了",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

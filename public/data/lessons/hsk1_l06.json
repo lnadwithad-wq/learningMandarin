@@ -1,0 +1,1737 @@
+{
+  "lesson_id": "hsk1_l06",
+  "hsk_level": 1,
+  "lesson_no": 6,
+  "title": {
+    "zh": "你的手机号是多少？",
+    "pinyin": "Nǐ de shǒujīhào shì duōshao?",
+    "vi": "Số điện thoại của bạn là bao nhiêu?",
+    "en": "What's your cell phone number?"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0337",
+    "HSK1_0078",
+    "HSK1_0142",
+    "HSK1_0246",
+    "HSK1_0299",
+    "HSK1_0250",
+    "HSK1_0397",
+    "HSK2_0060",
+    "HSK1_0226",
+    "HSK1_0085",
+    "SUP_0022",
+    "HSK1_0272",
+    "HSK1_0046",
+    "HSK1_0370",
+    "HSK1_0253",
+    "HSK1_0016",
+    "HSK1_0107",
+    "HSK1_0138",
+    "HSK1_0240",
+    "HSK1_0457",
+    "HSK1_0495",
+    "HSK2_0076",
+    "SUP_0023"
+  ],
+  "char_ids": [
+    "C_0401",
+    "C_0480",
+    "C_0591",
+    "C_0767",
+    "C_0193",
+    "C_0453",
+    "C_0173",
+    "C_0221",
+    "C_0094",
+    "C_0389",
+    "C_0790",
+    "C_0330",
+    "C_0030",
+    "C_0012",
+    "C_0737",
+    "C_0040",
+    "C_0573",
+    "C_0276",
+    "C_0195",
+    "C_0460",
+    "C_0881",
+    "C_0826",
+    "C_0804",
+    "C_0150",
+    "C_0863",
+    "C_0336",
+    "C_0654",
+    "C_0377",
+    "C_0022",
+    "C_0249",
+    "C_0125",
+    "C_0632",
+    "C_0798"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l06_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và đọc số điện thoại di động (đọc từng chữ số, số 1 đọc là yāo).",
+              "en": "Be able to understand cell phone numbers and use them to make calls."
+            },
+            {
+              "vi": "Dùng câu liên động (连动句) biểu thị mục đích hoặc phương thức hành động.",
+              "en": "Be able to understand and use two or more verbal phrases to express the purpose or manner of an action."
+            },
+            {
+              "vi": "Nắm vững động từ năng nguyện “想” (muốn, định).",
+              "en": "Master the use of the modal verb “想”."
+            },
+            {
+              "vi": "Nắm vững đại từ nghi vấn “怎么” hỏi cách thức.",
+              "en": "Master the use of the interrogative pronoun “怎么” to ask about the manner or method of an action."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "手机",
+                "pinyin": "shǒujī",
+                "vi": "Điện thoại di động",
+                "emoji": "📱",
+                "image_url": null,
+                "en": "mobile phone"
+              },
+              {
+                "key": "B",
+                "zh": "晚饭",
+                "pinyin": "wǎnfàn",
+                "vi": "Bữa tối",
+                "emoji": "🌙🍽️",
+                "image_url": null,
+                "en": "dinner; supper"
+              },
+              {
+                "key": "C",
+                "zh": "超市",
+                "pinyin": "chāoshì",
+                "vi": "Siêu thị",
+                "emoji": "🛒🏬",
+                "image_url": null,
+                "en": "supermarket"
+              },
+              {
+                "key": "D",
+                "zh": "牛奶",
+                "pinyin": "niúnǎi",
+                "vi": "Sữa bò",
+                "emoji": "🥛",
+                "image_url": null,
+                "en": "(cow's) milk"
+              },
+              {
+                "key": "E",
+                "zh": "出租车",
+                "pinyin": "chūzūchē",
+                "vi": "Xe taxi",
+                "emoji": "🚕",
+                "image_url": null,
+                "en": "taxi"
+              },
+              {
+                "key": "F",
+                "zh": "米饭",
+                "pinyin": "mǐfàn",
+                "vi": "Cơm trắng",
+                "emoji": "🍚",
+                "image_url": null,
+                "en": "cooked rice"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l06_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在校园里，李文向白家月要手机号。",
+            "vi": "Trong khuôn viên trường, Lý Văn xin số điện thoại của Bạch Gia Nguyệt.",
+            "en": "On campus, Li Wen was asking Bai Jiayue for her cell phone number."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/6-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/6-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0337",
+            "HSK1_0078",
+            "HSK1_0142"
+          ],
+          "lines": [
+            {
+              "line_id": "l06_t1_1",
+              "speaker_id": "LI_WEN",
+              "zh": "家月，你的手机号是多少？",
+              "pinyin": "Jiāyuè, nǐ de shǒujīhào shì duōshao?",
+              "vi": "Gia Nguyệt, số điện thoại của cậu là bao nhiêu?",
+              "en": "Jiayue, what's your cell phone number?",
+              "tokens": [
+                {
+                  "text": "家月",
+                  "ref_id": "SUP_0024"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "手机号",
+                  "ref_id": "SUP_0020"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "多少",
+                  "ref_id": "HSK1_0094"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t1_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我的手机号是+33 601493190。",
+              "pinyin": "Wǒ de shǒujīhào shì sān sān liù líng yāo sì jiǔ sān yāo jiǔ líng.",
+              "vi": "Số điện thoại của tớ là +33 601493190.",
+              "en": "My cell phone number is +33 601493190.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "手机号",
+                  "ref_id": "SUP_0020"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "+33 601493190。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t1_3",
+              "speaker_id": "LI_WEN",
+              "zh": "我的手机号是+86 13552721160。",
+              "pinyin": "Wǒ de shǒujīhào shì bā liù yāo sān wǔ wǔ èr qī èr yāo yāo liù líng.",
+              "vi": "Số điện thoại của tớ là +86 13552721160.",
+              "en": "My cell phone number is +86 13552721160.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "手机号",
+                  "ref_id": "SUP_0020"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "+86 13552721160。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t1_4",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "好的。",
+              "pinyin": "Hǎo de.",
+              "vi": "Được rồi.",
+              "en": "Alright.",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · Số 1 đọc là yāo",
+              "zh": "手机号要一位一位地读，而且数字“1”要读成“yāo”。",
+              "vi": "Số điện thoại đọc từng chữ số một, và số 1 phải đọc là “yāo” để tránh nhầm với số 7 (qī).",
+              "title_en": "Xiaoyu Tip: Digit 1 as “yāo”",
+              "en": "Phone numbers are read digit by digit, with 1 pronounced “yāo” so it is not confused with 7 (qī)."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "家月，你的手机号是多少？",
+                "vi": "Gia Nguyệt, số điện thoại của cậu là bao nhiêu?",
+                "en": "Jiayue, what's your cell phone number?"
+              },
+              {
+                "zh": "好的。",
+                "vi": "Được rồi.",
+                "en": "Alright."
+              }
+            ]
+          },
+          "grammar_points": []
+        },
+        {
+          "page_id": "l06_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在教室里，下课后，白家月和陈天中在聊天儿。",
+            "vi": "Trong lớp học sau giờ tan lớp, Bạch Gia Nguyệt và Trần Thiên Trung đang trò chuyện.",
+            "en": "After class, Bai Jiayue and Chen Tianzhong were chatting in the classroom."
+          },
+          "pre_listening": [
+            {
+              "id": "l06_pl2_1",
+              "question_zh": "白家月（ ）想去超市。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "现在"
+                },
+                {
+                  "key": "B",
+                  "zh": "今天"
+                },
+                {
+                  "key": "C",
+                  "zh": "明天"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l06_pl2_2",
+              "question_zh": "白家月想买（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "菜"
+                },
+                {
+                  "key": "B",
+                  "zh": "牛奶"
+                },
+                {
+                  "key": "C",
+                  "zh": "面条儿和牛奶"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/6-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/6-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0246",
+            "HSK1_0299",
+            "HSK1_0250",
+            "HSK1_0397",
+            "HSK2_0060",
+            "HSK1_0226",
+            "HSK1_0085",
+            "SUP_0022",
+            "HSK1_0272"
+          ],
+          "lines": [
+            {
+              "line_id": "l06_t2_1",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "家月，明天你去哪儿？",
+              "pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?",
+              "vi": "Gia Nguyệt, ngày mai cậu đi đâu?",
+              "en": "Jiayue, where are you going tomorrow?",
+              "tokens": [
+                {
+                  "text": "家月",
+                  "ref_id": "SUP_0024"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "明天",
+                  "ref_id": "HSK1_0246"
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "哪儿",
+                  "ref_id": "HSK1_0250"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t2_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我想去超市买东西。",
+              "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+              "vi": "Tớ muốn đi siêu thị mua đồ.",
+              "en": "I want to go to the supermarket to buy groceries.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "超市",
+                  "ref_id": "HSK2_0060"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "东西",
+                  "ref_id": "HSK1_0085"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t2_3",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "你去超市买什么？",
+              "pinyin": "Nǐ qù chāoshì mǎi shénme?",
+              "vi": "Cậu đi siêu thị mua gì thế?",
+              "en": "What are you going to buy at the supermarket?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "超市",
+                  "ref_id": "HSK2_0060"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t2_4",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我想买些牛奶。",
+              "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
+              "vi": "Tớ muốn mua ít sữa.",
+              "en": "I want to buy some milk.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "些",
+                  "ref_id": "SUP_0022"
+                },
+                {
+                  "text": "牛奶",
+                  "ref_id": "HSK1_0272"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我想去超市买东西。",
+                "vi": "Tớ muốn đi siêu thị mua đồ.",
+                "en": "I want to go to the supermarket to buy groceries."
+              },
+              {
+                "zh": "你去超市买什么？",
+                "vi": "Cậu đi siêu thị mua gì thế?",
+                "en": "What are you going to buy at the supermarket?"
+              },
+              {
+                "zh": "我想买些牛奶。",
+                "vi": "Tớ muốn mua ít sữa.",
+                "en": "I want to buy some milk."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g12",
+              "title_zh": "能愿动词“想”",
+              "title_vi": "Động từ năng nguyện “想”",
+              "title_en": "Modal Verb “想”",
+              "explanation_vi": "“想” đứng trước động từ để biểu thị mong muốn, dự định (muốn). Phủ định là “不想”.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我想去超市。",
+                  "pinyin": "Wǒ xiǎng qù chāoshì.",
+                  "vi": "Tôi muốn đi siêu thị.",
+                  "audio": null,
+                  "en": "I want to go to the supermarket."
+                },
+                {
+                  "zh": "我哥哥不想休息。",
+                  "pinyin": "Wǒ gēge bù xiǎng xiūxi.",
+                  "vi": "Anh trai tôi không muốn nghỉ ngơi.",
+                  "audio": null,
+                  "en": "My older brother doesn't want to rest."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed before a verb to express desire or intention (“want to”). Negative: “不想”."
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在家里，王一雪全家在讨论周末晚餐安排。",
+            "vi": "Ở nhà, cả gia đình Vương Nhất Tuyết đang bàn kế hoạch ăn tối cuối tuần.",
+            "en": "At home, Wang Yixue's family was discussing their plans for the weekend dinner."
+          },
+          "pre_listening": [
+            {
+              "id": "l06_pl3_1",
+              "question_zh": "王一雪一家人想去西安饭店（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "吃早饭"
+                },
+                {
+                  "key": "B",
+                  "zh": "吃午饭"
+                },
+                {
+                  "key": "C",
+                  "zh": "吃晚饭"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l06_pl3_2",
+              "question_zh": "刘小明不想吃（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "米饭"
+                },
+                {
+                  "key": "B",
+                  "zh": "包子"
+                },
+                {
+                  "key": "C",
+                  "zh": "面条儿"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/6-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/6-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0046",
+            "HSK1_0370",
+            "HSK1_0253",
+            "HSK1_0016",
+            "HSK1_0107",
+            "HSK1_0138",
+            "HSK1_0240",
+            "HSK1_0457",
+            "HSK1_0495",
+            "HSK2_0076",
+            "SUP_0023"
+          ],
+          "lines": [
+            {
+              "line_id": "l06_t3_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "星期天我们去哪儿吃晚饭？",
+              "pinyin": "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?",
+              "vi": "Chủ nhật nhà mình đi đâu ăn tối?",
+              "en": "Where are we going for dinner on Sunday?",
+              "tokens": [
+                {
+                  "text": "星期天",
+                  "ref_id": "HSK1_0412"
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "哪儿",
+                  "ref_id": "HSK1_0250"
+                },
+                {
+                  "text": "吃",
+                  "ref_id": "HSK1_0046"
+                },
+                {
+                  "text": "晚饭",
+                  "ref_id": "HSK1_0370"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t3_2",
+              "speaker_id": "LIU_MING",
+              "zh": "我还想去西安饭店。",
+              "pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn.",
+              "vi": "Anh vẫn muốn đi nhà hàng Tây An.",
+              "en": "I'd like to go to Xi'an Restaurant again.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "西安饭店",
+                  "ref_id": "SUP_0023"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t3_3",
+              "speaker_id": "LIU_XIAOXUE",
+              "zh": "那边的包子非常好吃，我想吃包子。",
+              "pinyin": "Nàbiān de bāozi fēicháng hǎochī, wǒ xiǎng chī bāozi.",
+              "vi": "Bánh bao ở bên đó ngon cực kỳ, con muốn ăn bánh bao.",
+              "en": "The steamed stuffed buns there are very delicious—I'd love to eat some.",
+              "tokens": [
+                {
+                  "text": "那边",
+                  "ref_id": "HSK1_0253"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "包子",
+                  "ref_id": "HSK1_0016"
+                },
+                {
+                  "text": "非常",
+                  "ref_id": "HSK1_0107"
+                },
+                {
+                  "text": "好吃",
+                  "ref_id": "HSK1_0138"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "吃",
+                  "ref_id": "HSK1_0046"
+                },
+                {
+                  "text": "包子",
+                  "ref_id": "HSK1_0016"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t3_4",
+              "speaker_id": "LIU_XIAOMING",
+              "zh": "妈妈，我想吃米饭，不想吃包子。",
+              "pinyin": "Māma, wǒ xiǎng chī mǐfàn, bù xiǎng chī bāozi.",
+              "vi": "Mẹ ơi, con muốn ăn cơm, không muốn ăn bánh bao.",
+              "en": "Mom, I'd rather have rice, not steamed stuffed buns.",
+              "tokens": [
+                {
+                  "text": "妈妈",
+                  "ref_id": "HSK1_0222"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "吃",
+                  "ref_id": "HSK1_0046"
+                },
+                {
+                  "text": "米饭",
+                  "ref_id": "HSK1_0240"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "吃",
+                  "ref_id": "HSK1_0046"
+                },
+                {
+                  "text": "包子",
+                  "ref_id": "HSK1_0016"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t3_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "好的。我们怎么去？",
+              "pinyin": "Hǎo de. Wǒmen zěnme qù?",
+              "vi": "Được rồi. Nhà mình đi bằng gì?",
+              "en": "Alright. How shall we get there?",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "怎么",
+                  "ref_id": "HSK1_0457"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l06_t3_6",
+              "speaker_id": "LIU_MING",
+              "zh": "坐出租车去。",
+              "pinyin": "Zuò chūzūchē qù.",
+              "vi": "Đi taxi nhé.",
+              "en": "Let's take a taxi.",
+              "tokens": [
+                {
+                  "text": "坐",
+                  "ref_id": "HSK1_0495"
+                },
+                {
+                  "text": "出租车",
+                  "ref_id": "HSK2_0076"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "星期天我们去哪儿吃晚饭？",
+                "vi": "Chủ nhật nhà mình đi đâu ăn tối?",
+                "en": "Where are we going for dinner on Sunday?"
+              },
+              {
+                "zh": "那边的包子非常好吃。",
+                "vi": "Bánh bao ở bên đó ngon cực kỳ.",
+                "en": "The steamed buns over there are really delicious."
+              },
+              {
+                "zh": "我们怎么去？坐出租车去。",
+                "vi": "Chúng ta đi bằng gì? Đi taxi.",
+                "en": "How shall we go? Let’s take a taxi."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g13",
+              "title_zh": "连动句（1）",
+              "title_vi": "Câu liên động (1)",
+              "title_en": "Serial Verb Sentences (1)",
+              "explanation_vi": "Vị ngữ gồm từ hai cụm động từ trở lên nối tiếp nhau (không có liên từ ở giữa).",
+              "sub_points": [
+                {
+                  "subtitle_vi": "(1) Biểu thị mục đích",
+                  "detail_vi": "我想去超市买东西。 / 我们去西安饭店吃晚饭。"
+                },
+                {
+                  "subtitle_vi": "(2) Biểu thị phương thức",
+                  "detail_vi": "我们坐出租车去西安饭店。 / 她坐出租车去超市。"
+                }
+              ],
+              "read_aloud": [
+                {
+                  "zh": "我想去超市买东西。",
+                  "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+                  "vi": "Tôi muốn đi siêu thị mua đồ.",
+                  "audio": null,
+                  "en": "I want to go to the supermarket to buy groceries."
+                },
+                {
+                  "zh": "我们坐出租车去西安饭店。",
+                  "pinyin": "Wǒmen zuò chūzūchē qù Xī'ān Fàndiàn.",
+                  "vi": "Chúng tôi đi taxi đến nhà hàng Tây An.",
+                  "audio": null,
+                  "en": "We take a taxi to Xi'an Restaurant."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "A predicate containing two or more verb phrases in sequence with no conjunction between them."
+            },
+            {
+              "grammar_id": "hsk1_g14",
+              "title_zh": "疑问代词“怎么”",
+              "title_vi": "Đại từ nghi vấn “怎么”",
+              "title_en": "Interrogative Pronoun “怎么”",
+              "explanation_vi": "Đặt trước động từ để hỏi phương thức, cách thức thực hiện hành động (làm thế nào / đi bằng gì).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我们怎么去？",
+                  "pinyin": "Wǒmen zěnme qù?",
+                  "vi": "Chúng ta đi bằng gì?",
+                  "audio": null,
+                  "en": "How are we going?"
+                },
+                {
+                  "zh": "她怎么去超市？",
+                  "pinyin": "Tā zěnme qù chāoshì?",
+                  "vi": "Cô ấy đi siêu thị bằng gì?",
+                  "audio": null,
+                  "en": "How does she go to the supermarket?"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed before a verb to ask how an action is done or by what means (“how?”)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l06_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "多少"
+              },
+              {
+                "key": "B",
+                "zh": "买"
+              },
+              {
+                "key": "C",
+                "zh": "米饭"
+              },
+              {
+                "key": "D",
+                "zh": "坐"
+              },
+              {
+                "key": "E",
+                "zh": "去"
+              }
+            ],
+            "items": [
+              {
+                "id": "l06_c1",
+                "prompt_zh": "我想____超市____牛奶。",
+                "answer": [
+                  "E",
+                  "B"
+                ]
+              },
+              {
+                "id": "l06_c2",
+                "prompt_zh": "我们____出租车去西安饭店吃晚饭。",
+                "answer": "D"
+              },
+              {
+                "id": "l06_c3",
+                "prompt_zh": "妈妈：你想吃什么？ 孩子：我想吃____。",
+                "answer": "C"
+              },
+              {
+                "id": "l06_c4",
+                "prompt_zh": "老师：你的手机号是____？ 学生：我的手机号是13126975002。",
+                "answer": "A"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l06_dp1",
+              "image_url": null,
+              "fallback_en": "Describe someone holding a phone: What is her cell phone number?",
+              "template_zh": "她的____是多少？",
+              "sample_answer_zh": "她的手机号是多少？"
+            },
+            {
+              "id": "l06_dp2",
+              "image_url": null,
+              "fallback_en": "Describe a supermarket: I want to go to the supermarket to buy milk.",
+              "template_zh": "我想____超市____牛奶。",
+              "sample_answer_zh": "我想去超市买牛奶。"
+            },
+            {
+              "id": "l06_dp3",
+              "image_url": null,
+              "fallback_en": "Describe a taxi: Wang Yixue wants to take a taxi to the supermarket.",
+              "template_zh": "王一雪想____去超市。",
+              "sample_answer_zh": "王一雪想坐出租车去超市。"
+            },
+            {
+              "id": "l06_dp4",
+              "image_url": null,
+              "fallback_en": "Describe steamed buns: These steamed buns are extremely delicious.",
+              "template_zh": "这些包子非常____。",
+              "sample_answer_zh": "这些包子非常好吃。"
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "你的手机号是多少？",
+              "pinyin": "Nǐ de shǒujīhào shì duōshao?",
+              "vi": "Số điện thoại của bạn là bao nhiêu?",
+              "en": "What is your cell phone number?"
+            },
+            {
+              "zh": "我想去超市买东西。",
+              "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+              "vi": "Tôi muốn đi siêu thị mua đồ.",
+              "en": "I want to go to the supermarket to buy groceries."
+            },
+            {
+              "zh": "我想买些牛奶。",
+              "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
+              "vi": "Tôi muốn mua ít sữa.",
+              "en": "I want to buy some milk."
+            },
+            {
+              "zh": "那边的包子非常好吃。",
+              "pinyin": "Nàbiān de bāozi fēicháng hǎochī.",
+              "vi": "Bánh bao bên đó rất ngon.",
+              "en": "The steamed buns over there are really delicious."
+            },
+            {
+              "zh": "我们怎么去？坐出租车去。",
+              "pinyin": "Wǒmen zěnme qù? Zuò chūzūchē qù.",
+              "vi": "Chúng ta đi bằng gì? Đi taxi.",
+              "en": "How shall we go? Let’s take a taxi."
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p2_summary",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Tổng kết Bài 4–6",
+          "classroom_activity_guide": {
+            "vi": "Lập kế hoạch ăn sáng Thứ 2, Thứ 3 và Thứ 7 (包子, 面条儿, 饺子, 米饭) rồi tự nói thành câu hoàn chỉnh.",
+            "ai_roleplay_prompt": "Role-play planning a weekend dinner and asking how to get there, using HSK 1 Lessons 4–6.",
+            "en": "Plan breakfast for Monday, Tuesday, and Saturday (包子, 面条儿, 饺子, 米饭) and describe it in full sentences."
+          },
+          "learning_summary": {
+            "range": "Lessons 4–6",
+            "checklist_vi": [
+              "Câu chữ “有” (1): 她有十个学生。",
+              "Số đếm & lượng từ: 二十二, 九百九十九, 一个, 五口人",
+              "Trợ từ “呢” (1): 我是学生，你呢？",
+              "Ngày tháng & Câu vị ngữ danh từ: 2025年1月1日，今天星期四。",
+              "Động từ năng nguyện “会” và “想”: 我会做饭。 / 我想去超市。",
+              "Câu liên động (1) & “怎么”: 我去超市买东西。 / 你怎么去超市？"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l06_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Âm cuốn lưỡi (儿化) & Dấu cách âm (')",
+          "audio": "audio/hsk1/wb/6-1.mp3",
+          "sections": [
+            {
+              "title": "1. Âm cuốn lưỡi (儿化)",
+              "explanation_vi": "Thêm hậu tố “儿” (r) vào cuối từ để tạo sắc thái thân mật, nhỏ nhắn hoặc đổi từ loại: 这儿 (zhèr), 那儿 (nàr), 面条儿 (miàntiáor), 玩儿 (wánr).",
+              "title_en": "1. Retroflex Suffix “儿” (儿化)",
+              "explanation_en": "Adding “儿” (r) at the end of a syllable adds a casual/diminutive nuance or changes part of speech: 这儿 (zhèr), 那儿 (nàr), 面条儿 (miàntiáor), 玩儿 (wánr)."
+            },
+            {
+              "title": "2. Dấu cách âm (隔音符号 ')",
+              "explanation_vi": "Khi âm tiết bắt đầu bằng a, o, e đứng ngay sau âm tiết khác, dùng dấu (') để tách ranh giới: shí'èr (十二), Xī'ān (西安), Tiān'ān Mén (天安门).",
+              "title_en": "2. Syllable-Dividing Mark (隔音符号 ')",
+              "explanation_en": "When a syllable starting with a, o, or e follows another syllable, insert an apostrophe (') to separate them: shí'èr (十二), Xī'ān (西安), Tiān'ān Mén (天安门)."
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Luyện phân biệt âm cuốn lưỡi",
+          "audio": "audio/hsk1/wb/6-2.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0030",
+                "C_0195",
+                "C_0249",
+                "C_0173"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l06_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0028",
+            "R_0032",
+            "R_0005",
+            "R_0313",
+            "R_0030",
+            "R_0366",
+            "R_0253",
+            "R_0159",
+            "R_0072",
+            "R_0074"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0028",
+              "char_ids": [
+                "C_0173"
+              ]
+            },
+            {
+              "component_id": "R_0032",
+              "char_ids": [
+                "C_0173",
+                "C_0249"
+              ]
+            },
+            {
+              "component_id": "R_0005",
+              "char_ids": [
+                "C_0030"
+              ]
+            },
+            {
+              "component_id": "R_0313",
+              "char_ids": [
+                "C_0030"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0195"
+              ]
+            },
+            {
+              "component_id": "R_0366",
+              "char_ids": [
+                "C_0195"
+              ]
+            },
+            {
+              "component_id": "R_0253",
+              "char_ids": [
+                "C_0249"
+              ]
+            },
+            {
+              "component_id": "R_0159",
+              "char_ids": [
+                "C_0798"
+              ]
+            },
+            {
+              "component_id": "R_0072",
+              "char_ids": [
+                "C_0453"
+              ]
+            },
+            {
+              "component_id": "R_0074",
+              "char_ids": [
+                "C_0453"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0173",
+            "C_0030",
+            "C_0195",
+            "C_0249",
+            "C_0798",
+            "C_0453"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0173",
+              "vocab_ids": [
+                "HSK1_0299"
+              ]
+            },
+            {
+              "char_id": "C_0030",
+              "vocab_ids": [
+                "HSK1_0226"
+              ]
+            },
+            {
+              "char_id": "C_0195",
+              "vocab_ids": [
+                "HSK1_0046",
+                "HSK1_0138"
+              ]
+            },
+            {
+              "char_id": "C_0249",
+              "vocab_ids": [
+                "HSK1_0495"
+              ]
+            },
+            {
+              "char_id": "C_0798",
+              "vocab_ids": [
+                "HSK2_0076"
+              ]
+            },
+            {
+              "char_id": "C_0453",
+              "vocab_ids": [
+                "HSK1_0246"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0337",
+            "HSK1_0246",
+            "HSK2_0060",
+            "HSK1_0085",
+            "HSK1_0272"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Số điện thoại của bạn là bao nhiêu?",
+              "en": "What is your cell phone number?",
+              "answer_zh": "你的手机号是多少？"
+            },
+            {
+              "vi": "Tôi muốn đi siêu thị mua sữa.",
+              "en": "I want to go to the supermarket to buy milk.",
+              "answer_zh": "我想去超市买牛奶。"
+            },
+            {
+              "vi": "Chúng ta đi taxi nhé.",
+              "en": "Let's take a taxi.",
+              "answer_zh": "我们坐出租车去。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l06_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/6-3.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "☎️",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "📱",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🚗",
+                      "image_url": null
+                    }
+                  ]
+                },
+                {
+                  "q": 2,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🥛🥛🥛",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "🥛",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🧃",
+                      "image_url": null
+                    }
+                  ]
+                },
+                {
+                  "q": 3,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🍽️",
+                      "image_url": null
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "🍳",
+                      "image_url": null
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🍜",
+                      "image_url": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn câu trả lời đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "超市"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "做饭"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "东西"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "去"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "西安饭店"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "坐出租车"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "5362805"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "5398205"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "5326085"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "包子"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "饺子"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "面条儿"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "我有一个新电脑。"
+                },
+                {
+                  "q": 12,
+                  "zh": "今天星期二。"
+                },
+                {
+                  "q": 13,
+                  "zh": "我想去超市买东西。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu hỏi với câu trả lời.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "坐出租车。"
+                },
+                {
+                  "key": "B",
+                  "zh": "真好看！"
+                },
+                {
+                  "key": "C",
+                  "zh": "包子。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "你吃什么？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "我们怎么去？",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "这是老师的新电脑。",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Chọn từ điền vào chỗ trống.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "有"
+                },
+                {
+                  "key": "B",
+                  "zh": "牛奶"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "我想买（ ）。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：我的手机号是+8613552721160。 女：我（ ）你的手机号，你的电话号呢？",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc câu và chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我家有三口人：爸爸、妈妈和我。",
+                  "question_zh": "说话人家里有几口人？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "三口人"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "四口人"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "六口人"
+                    }
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "明天星期天，我休息，想去超市买牛奶。",
+                  "question_zh": "说话人想买什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "菜"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "牛奶"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "饺子"
+                    }
+                  ],
+                  "answer": "B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l06_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "我想去超市买东西。",
+              "tokens": [
+                "我",
+                "想",
+                "去",
+                "超市",
+                "买",
+                "东西",
+                "。"
+              ]
+            },
+            {
+              "zh": "星期天我们去哪儿吃晚饭？",
+              "tokens": [
+                "星期天",
+                "我们",
+                "去",
+                "哪儿",
+                "吃",
+                "晚饭",
+                "？"
+              ]
+            },
+            {
+              "zh": "妈妈，我想吃米饭，不想吃包子。",
+              "tokens": [
+                "妈妈",
+                "，",
+                "我",
+                "想",
+                "吃",
+                "米饭",
+                "，",
+                "不",
+                "想",
+                "吃",
+                "包子",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

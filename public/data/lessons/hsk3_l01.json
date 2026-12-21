@@ -1,0 +1,1008 @@
+{
+  "lesson_id": "hsk3_l01",
+  "hsk_level": 3,
+  "lesson_no": 1,
+  "title": {
+    "zh": "我们去机场接你们",
+    "pinyin": "Wǒmen qù jīchǎng jiē nǐmen",
+    "vi": "Chúng tôi ra sân bay đón các bạn",
+    "en": "We will pick you up at the airport"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l01_v01",
+      "zh": "以为",
+      "pinyin": "yǐwéi",
+      "pos": "v.",
+      "en": "think; consider (mistakenly)",
+      "vi": "tưởng rằng; cho rằng"
+    },
+    {
+      "id": "hsk3_l01_v02",
+      "zh": "像",
+      "pinyin": "xiàng",
+      "pos": "v.",
+      "en": "be like; resemble",
+      "vi": "giống"
+    },
+    {
+      "id": "hsk3_l01_v03",
+      "zh": "长",
+      "pinyin": "zhǎng",
+      "pos": "v.",
+      "en": "grow; develop; look",
+      "vi": "lớn lên; trông (diện mạo)"
+    },
+    {
+      "id": "hsk3_l01_v04",
+      "zh": "身高",
+      "pinyin": "shēngāo",
+      "pos": "n.",
+      "en": "height",
+      "vi": "chiều cao"
+    },
+    {
+      "id": "hsk3_l01_v05",
+      "zh": "米",
+      "pinyin": "mǐ",
+      "pos": "m.",
+      "en": "meter",
+      "vi": "mét"
+    },
+    {
+      "id": "hsk3_l01_v06",
+      "zh": "瘦",
+      "pinyin": "shòu",
+      "pos": "adj.",
+      "en": "thin; slim",
+      "vi": "gầy"
+    },
+    {
+      "id": "hsk3_l01_v07",
+      "zh": "接",
+      "pinyin": "jiē",
+      "pos": "v.",
+      "en": "meet; pick up",
+      "vi": "đón"
+    },
+    {
+      "id": "hsk3_l01_v08",
+      "zh": "行李",
+      "pinyin": "xíngli",
+      "pos": "n.",
+      "en": "luggage",
+      "vi": "hành lý"
+    },
+    {
+      "id": "hsk3_l01_v09",
+      "zh": "丢",
+      "pinyin": "diū",
+      "pos": "v.",
+      "en": "lose",
+      "vi": "mất; đánh mất"
+    },
+    {
+      "id": "hsk3_l01_v10",
+      "zh": "箱子",
+      "pinyin": "xiāngzi",
+      "pos": "n.",
+      "en": "case; suitcase; trunk",
+      "vi": "vali; thùng"
+    },
+    {
+      "id": "hsk3_l01_v11",
+      "zh": "号码",
+      "pinyin": "hàomǎ",
+      "pos": "n.",
+      "en": "number",
+      "vi": "số; mã số"
+    },
+    {
+      "id": "hsk3_l01_v12",
+      "zh": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "adv.",
+      "en": "seemingly",
+      "vi": "hình như"
+    },
+    {
+      "id": "hsk3_l01_v13",
+      "zh": "重要",
+      "pinyin": "zhòngyào",
+      "pos": "adj.",
+      "en": "important",
+      "vi": "quan trọng"
+    },
+    {
+      "id": "hsk3_l01_v14",
+      "zh": "着急",
+      "pinyin": "zháojí",
+      "pos": "adj.",
+      "en": "worried; anxious",
+      "vi": "lo lắng; sốt ruột"
+    },
+    {
+      "id": "hsk3_l01_v15",
+      "zh": "护照",
+      "pinyin": "hùzhào",
+      "pos": "n.",
+      "en": "passport",
+      "vi": "hộ chiếu"
+    },
+    {
+      "id": "hsk3_l01_v16",
+      "zh": "服务台",
+      "pinyin": "fúwùtái",
+      "pos": "n.",
+      "en": "service desk",
+      "vi": "quầy dịch vụ"
+    },
+    {
+      "id": "hsk3_l01_v17",
+      "zh": "应该",
+      "pinyin": "yīnggāi",
+      "pos": "mod.",
+      "en": "should",
+      "vi": "nên; chắc là"
+    },
+    {
+      "id": "hsk3_l01_v18",
+      "zh": "站",
+      "pinyin": "zhàn",
+      "pos": "v.",
+      "en": "stand",
+      "vi": "đứng"
+    },
+    {
+      "id": "hsk3_l01_v19",
+      "zh": "中间",
+      "pinyin": "zhōngjiān",
+      "pos": "n.",
+      "en": "middle",
+      "vi": "ở giữa"
+    },
+    {
+      "id": "hsk3_l01_v20",
+      "zh": "短",
+      "pinyin": "duǎn",
+      "pos": "adj.",
+      "en": "short (in length)",
+      "vi": "ngắn"
+    },
+    {
+      "id": "hsk3_l01_v21",
+      "zh": "头发",
+      "pinyin": "tóufa",
+      "pos": "n.",
+      "en": "hair",
+      "vi": "tóc"
+    },
+    {
+      "id": "hsk3_l01_v22",
+      "zh": "年轻",
+      "pinyin": "niánqīng",
+      "pos": "adj.",
+      "en": "young",
+      "vi": "trẻ tuổi"
+    },
+    {
+      "id": "hsk3_l01_v23",
+      "zh": "发现",
+      "pinyin": "fāxiàn",
+      "pos": "v.",
+      "en": "discover; find",
+      "vi": "phát hiện"
+    },
+    {
+      "id": "hsk3_l01_v24",
+      "zh": "不见",
+      "pinyin": "bújiàn",
+      "pos": "v.",
+      "en": "be lost; disappear",
+      "vi": "biến mất; không thấy"
+    },
+    {
+      "id": "hsk3_l01_v25",
+      "zh": "带",
+      "pinyin": "dài",
+      "pos": "v.",
+      "en": "take; bring; have",
+      "vi": "mang; dẫn"
+    },
+    {
+      "id": "hsk3_l01_v26",
+      "zh": "帮助",
+      "pinyin": "bāngzhù",
+      "pos": "v.",
+      "en": "help",
+      "vi": "giúp đỡ"
+    },
+    {
+      "id": "hsk3_l01_v27",
+      "zh": "照片",
+      "pinyin": "zhàopiàn",
+      "pos": "n.",
+      "en": "photo",
+      "vi": "bức ảnh"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l01_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并使用多项定语描述人或事物的特征。",
+              "en": "Be able to understand and use multiple attributives to describe people or things.",
+              "vi": "Nghe hiểu và sử dụng được nhiều định ngữ để miêu tả đặc điểm của người hoặc sự vật."
+            },
+            {
+              "zh": "能听懂并解决物品丢失的问题。",
+              "en": "Be able to understand and handle situations involving lost items.",
+              "vi": "Nghe hiểu và xử lý được các tình huống liên quan đến thất lạc hành lý, đồ đạc."
+            },
+            {
+              "zh": "掌握疑问代词的用法，能表达不确定的人、事物或地方等信息。",
+              "en": "Master the non-interrogative use of interrogative pronouns for uncertain people, things, or places.",
+              "vi": "Nắm vững cách dùng phi nghi vấn của đại từ nghi vấn để chỉ người, sự vật hoặc nơi chốn không xác định."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "照片",
+                "pinyin": "zhàopiàn"
+              },
+              {
+                "label": "B",
+                "zh": "行李箱",
+                "pinyin": "xínglixiāng"
+              },
+              {
+                "label": "C",
+                "zh": "头发",
+                "pinyin": "tóufa"
+              },
+              {
+                "label": "D",
+                "zh": "身高",
+                "pinyin": "shēngāo"
+              },
+              {
+                "label": "E",
+                "zh": "护照",
+                "pinyin": "hùzhào"
+              },
+              {
+                "label": "F",
+                "zh": "接人",
+                "pinyin": "jiē rén"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l01_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Xem ảnh ở nhà",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在沙发上聊天儿。",
+            "en": "At home, Liu Ming and Wang Yixue were chatting on the sofa.",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện trên ghế sofa."
+          },
+          "audio_dialogue": "audio/hsk3/tb/1-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/1-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l01_v01",
+            "hsk3_l01_v02",
+            "hsk3_l01_v03",
+            "hsk3_l01_v04",
+            "hsk3_l01_v05",
+            "hsk3_l01_v06",
+            "hsk3_l01_v07"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明和王一雪在做什么？",
+              "options": [
+                "A 看电视",
+                "B 看手机",
+                "C 去机场"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "刘明跟王一雪一起去机场做什么？",
+              "options": [
+                "A 坐飞机",
+                "B 找朋友",
+                "C 接白家月"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "这是杨同乐吗？他怎么跟白家月在一起？",
+              "en": "Is that Yang Tongle? Why is he with Bai Jiayue?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "他不是杨同乐，他叫李文，是白家月的好朋友。",
+              "en": "That's not Yang Tongle. That's Li Wen. He's a good friend of Bai Jiayue."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我还以为是同乐呢，他们看上去有点儿像。",
+              "en": "Oh, I thought it was Tongle. They do look a bit alike."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "是长得有点儿像，但是他比同乐高，身高有一米八。",
+              "en": "Yes, they look somewhat alike, but he's taller than Tongle—about 1.8 meters."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "看起来也比同乐瘦一点儿。",
+              "en": "And he looks a bit thinner, too."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "下个星期家月和李文要来北京，我去机场接他们。",
+              "en": "Jiayue and Li Wen are coming to Beijing next week. I'm going to pick them up at the airport."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "他们哪天到北京？我跟你一起去机场接他们吧。",
+              "en": "What day will they get here? I'll come with you to pick them up."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定短语“看上去/看起来” · Set Phrases 看上去/看起来",
+              "explanation": "Used to describe the appearance or condition of a person or an object ('look/seem').",
+              "examples": [
+                "他们看上去有点儿像。",
+                "这些菜看起来都很好吃。",
+                "那个新来的老师看上去很年轻。"
+              ],
+              "title_zh": "固定短语“看上去/看起来”",
+              "title_vi": "Cụm từ cố định “看上去/看起来”",
+              "explanation_vi": "Dùng để miêu tả vẻ bề ngoài hoặc tình trạng của người hay sự vật (“trông có vẻ / nhìn có vẻ”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l01_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Tìm hành lý ở sân bay",
+          "scene": {
+            "zh": "在机场，李文和白家月在行李领取处。",
+            "en": "At the airport, Li Wen and Bai Jiayue were at baggage claim.",
+            "vi": "Tại sân bay, Lý Văn và Bạch Gia Nguyệt đang ở khu vực nhận hành lý."
+          },
+          "audio_dialogue": "audio/hsk3/tb/1-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/1-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l01_v08",
+            "hsk3_l01_v09",
+            "hsk3_l01_v10",
+            "hsk3_l01_v11",
+            "hsk3_l01_v12",
+            "hsk3_l01_v13",
+            "hsk3_l01_v14",
+            "hsk3_l01_v15",
+            "hsk3_l01_v16"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文和白家月在机场做什么？",
+              "options": [
+                "A 等箱子",
+                "B 等同学",
+                "C 等王一雪"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "白家月为什么很着急？",
+              "options": [
+                "A 护照丢了",
+                "B 行李箱丢了",
+                "C 拿错行李箱了"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "我的行李怎么还没出来？是不是丢了？",
+              "en": "Why hasn't my luggage shown up yet? Could it be lost?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "你的行李箱是什么样的？",
+              "en": "What does your suitcase look like?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "是一个黑色的箱子，上面写着我的名字和电话号码。",
+              "en": "It's a black one with my name and phone number on it."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我好像在哪儿看到过这个箱子，是不是有人拿错了？",
+              "en": "It seems I've seen one like that somewhere. Could someone have taken it by mistake?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我们快找谁问一下吧，箱子里有不少重要的东西。",
+              "en": "Let's quickly find someone to ask. There are quite a few important things in it."
+            },
+            {
+              "speaker": "李文",
+              "zh": "别着急，我们拿着护照和机票，去服务台问问吧。",
+              "en": "Don't worry. Let's take our passports and plane tickets to the service desk and ask there."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "疑问代词的非疑问用法(1) · Non-Interrogative Use of Interrogative Pronouns (1)",
+              "explanation": "哪儿, 什么, 谁, 哪 used in declarative sentences to indicate unspecified places, things, or people ('somewhere, something, someone, some day').",
+              "examples": [
+                "我好像在哪儿看到过这个箱子。",
+                "你吃点儿什么再走吧。",
+                "我们哪天一起去踢足球吧。"
+              ],
+              "title_zh": "疑问代词的非疑问用法(1)",
+              "title_vi": "Cách dùng phi nghi vấn của đại từ nghi vấn (1)",
+              "explanation_vi": "Dùng 哪儿, 什么, 谁, 哪 trong câu trần thuật để chỉ nơi chốn, sự vật hoặc người không xác định (“đâu đó, cái gì đó, ai đó, hôm nào đó”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l01_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Đón bạn ở sảnh đến",
+          "scene": {
+            "zh": "在机场大厅，刘明和王一雪接机。",
+            "en": "In the airport arrival hall, Liu Ming and Wang Yixue were waiting to meet their friends.",
+            "vi": "Tại sảnh đến sân bay, Lưu Minh và Vương Nhất Tuyết đang chờ đón bạn."
+          },
+          "audio_dialogue": "audio/hsk3/tb/1-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/1-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l01_v17",
+            "hsk3_l01_v18",
+            "hsk3_l01_v19",
+            "hsk3_l01_v20",
+            "hsk3_l01_v21",
+            "hsk3_l01_v22"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明和王一雪在机场做什么？",
+              "options": [
+                "A 接人",
+                "B 坐飞机",
+                "C 找行李箱"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "刘明为什么要站到中间？",
+              "options": [
+                "A 旁边人太多了",
+                "B 他看见白家月了",
+                "C 白家月好找他们"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "飞机早就到了，你看见白家月他们了吗？",
+              "en": "The plane arrived a while ago. Have you seen Bai Jiayue and Li Wen?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "没有，他们应该快出来了。",
+              "en": "No, they should be coming out any minute now."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我们站到中间去吧，这样他们好找一些。",
+              "en": "Let's stand in the middle so it'll be easier for them to spot us."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你看那个高个子的人是李文吗？",
+              "en": "Look, is that tall guy Li Wen?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你说的是哪个？那个穿着黑衣服的短头发的年轻人？",
+              "en": "Which one do you mean? The young man with short hair, wearing black?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "对，那个人就是李文！你看，家月在他后面呢。",
+              "en": "Yes, that's Li Wen! And look, Jiayue is right behind him."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "多项定语 · Multiple Attributives",
+              "explanation": "General order before a noun: Time/Location → Action/State → Characteristic. Numeral-MW phrases are flexible.",
+              "examples": [
+                "李文是那个穿着黑衣服的短头发的年轻人吗？",
+                "昨天和家月一起看电影的两个人是我的朋友。",
+                "我那件新买的白色的衣服在哪儿？"
+              ],
+              "title_zh": "多项定语",
+              "title_vi": "Định ngữ nhiều tầng (Đa định ngữ)",
+              "explanation_vi": "Trật tự chung trước danh từ: Thời gian/Nơi chốn → Hành động/Trạng thái → Đặc điểm. Cụm số lượng từ có thể đặt linh hoạt."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l01_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Lý Văn",
+          "scene": {
+            "zh": "在宾馆房间，李文在写日记。",
+            "en": "In the hotel room, Li Wen was writing in his diary.",
+            "vi": "Trong phòng khách sạn, Lý Văn đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/1-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/1-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l01_v23",
+            "hsk3_l01_v24",
+            "hsk3_l01_v25",
+            "hsk3_l01_v26",
+            "hsk3_l01_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文回北京的路上花了多长时间？",
+              "options": [
+                "A 几个小时",
+                "B 十几个小时",
+                "C 几十个小时"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "李文觉得王老师的姐姐看起来怎么样？",
+              "options": [
+                "A 很累",
+                "B 很年轻",
+                "C 很像王老师"
+              ],
+              "answer": "B"
+            }
+          ],
+          "paragraph": {
+            "zh": "昨天我到北京了。虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。晚上，一雪姐带我们去吃了一家很好吃的中国菜。",
+            "en": "Yesterday I arrived in Beijing. Though the journey took more than ten hours, sitting next to Jiayue made the time pass quickly. When we arrived at the airport, Jiayue found her suitcase missing. So I took her to the service desk and helped her retrieve it. By the time we left the airport, it was already past 8 p.m. As soon as we stepped outside, we saw Ms. Wang's cousin, who looked younger than in her photos. In the evening, Yixue took us to a Chinese restaurant with amazing food."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l01_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "带",
+              "B": "接",
+              "C": "丢",
+              "D": "重要",
+              "E": "应该"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "服务台___在前面，我们过去问问吧。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "他已经到了，我们快出去___他吧。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "我的护照不见了，是不是___在机场了？",
+                "answer": "C"
+              },
+              {
+                "no": 4,
+                "sentence": "行李票很___，你们出机场的时候有人看。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "我___了两个行李箱和一个大包，所以走得非常慢。",
+                "answer": "A"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "发现",
+              "B": "以为",
+              "C": "好像",
+              "D": "年轻",
+              "E": "帮助"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：这个头发很短的男孩儿是我弟弟。 B：我___这个是你，你们长得太像了。",
+                "answer": "B"
+              },
+              {
+                "no": 7,
+                "sentence": "A：我___坐飞机来北京的人非常多。 B：对，很多人这个时候来北京旅游。",
+                "answer": "A"
+              },
+              {
+                "no": 8,
+                "sentence": "A：这是我和哥哥的照片，你看我们像吗？ B：你们很像，你哥哥看起来也很___。",
+                "answer": "D"
+              },
+              {
+                "no": 9,
+                "sentence": "A：你的行李箱找到了，你看看是不是这个？ B：对，太好了！谢谢您的___。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：那个穿着黑衣服的高个子的人是王老师吗？ B：___是吧，我也不知道。",
+                "answer": "C"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l01_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "人物信息 (Describing People)",
+              "words": [
+                "男人",
+                "女人",
+                "姐妹",
+                "小孩儿",
+                "爱人",
+                "妻子",
+                "丈夫",
+                "身高",
+                "头发",
+                "瘦",
+                "年轻",
+                "高",
+                "个子"
+              ]
+            },
+            {
+              "theme": "物品信息 (Describing Objects)",
+              "words": [
+                "行李",
+                "箱子",
+                "护照",
+                "服务台",
+                "照片",
+                "上衣",
+                "米",
+                "重要",
+                "中间",
+                "长",
+                "短"
+              ]
+            }
+          ],
+          "collocations": [
+            "高个子",
+            "瘦瘦高高的女人",
+            "身高一米八",
+            "小男孩儿",
+            "头发很长",
+            "短头发",
+            "年轻男人",
+            "好姐妹",
+            "黑箱子",
+            "一本护照",
+            "朋友的照片",
+            "站在中间"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "站在服务台前面的短头发的（ ）就是小李。",
+              "answer": "男人/女人"
+            },
+            {
+              "no": 2,
+              "sentence": "她们是（ ），所以长得很像。",
+              "answer": "姐妹"
+            },
+            {
+              "no": 3,
+              "sentence": "他虽然70多岁了，但看起来还是很（ ）。",
+              "answer": "年轻"
+            },
+            {
+              "no": 4,
+              "sentence": "穿红色上衣的这个（ ）是我朋友的妻子。",
+              "answer": "女人"
+            },
+            {
+              "no": 5,
+              "sentence": "我的箱子里有很多（ ）的东西。",
+              "answer": "重要"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l01_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "问",
+              "间"
+            ],
+            "examples": [
+              {
+                "char": "问",
+                "words": [
+                  "问题",
+                  "请问"
+                ],
+                "sentence": "我去服务台问问。"
+              },
+              {
+                "char": "间",
+                "words": [
+                  "时间",
+                  "房间"
+                ],
+                "sentence": "站在中间的人是我弟弟。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "发",
+            "readings": [
+              {
+                "word": "长发",
+                "pinyin": "cháng fà",
+                "sentence": "我觉得长发看起来很漂亮。"
+              },
+              {
+                "word": "发现",
+                "pinyin": "fāxiàn",
+                "sentence": "我发现前面那个穿黑衣服的高个子的人是李老师。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l01_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "他看上去很着（jí）。",
+              "target_pinyin": "jí",
+              "answer": "急"
+            },
+            {
+              "q_no": 26,
+              "sentence": "这是我的（hù）照号码。",
+              "target_pinyin": "hù",
+              "answer": "护"
+            },
+            {
+              "q_no": 27,
+              "sentence": "这件事很（zhòng）要，你不要忘了。",
+              "target_pinyin": "zhòng",
+              "answer": "重"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "以为",
+              "sample": "我以为我的行李箱丢了。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "应该",
+              "sample": "我们应该去服务台问问。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "好像",
+              "sample": "她看起来好像很不舒服。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 1",
+      "pages": [
+        {
+          "page_id": "hsk3_l01_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/1-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我们身高都是一米七，但是她比我瘦。",
+              "B": "别着急，我去服务台问问，会找到的。",
+              "C": "左边第二个。他跟我长得不像。",
+              "D": "那是我妹妹，我带她来的。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "不客气，我可以看一下您的护照吗？"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "那是谁？我怎么没有见过她？",
+                "answer": "D"
+              },
+              {
+                "q_no": 12,
+                "prompt": "照片上哪个是你哥哥？我没找到。",
+                "answer": "C"
+              },
+              {
+                "q_no": 13,
+                "prompt": "谢谢您，这就是我的箱子。",
+                "answer": "F"
+              },
+              {
+                "q_no": 14,
+                "prompt": "她看起来好像比你高一些。",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "prompt": "我的箱子不见了，里面有很多重要的东西。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "像",
+              "B": "以为",
+              "C": "重要",
+              "D": "帮助",
+              "E": "鞋",
+              "F": "应该"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "我的手机在国外不能用，你有（ ）的事情可以给我妈妈打电话。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "箱子就放在这里吧，谢谢你们的（ ）。",
+                "answer": "D"
+              },
+              {
+                "q_no": 18,
+                "sentence": "别着急，你的箱子（ ）可以找到。",
+                "answer": "F"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：这是我爱人的弟弟，叫刘东，在电脑公司工作。 B：他们长得很（ ）。",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：你怎么这么高兴？ B：我（ ）钱包丢了，但是在书包里找到了。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "照片上的人个子不高，穿着一件红色的上衣，头发很长也很黑。我好像在哪儿见过她。",
+              "question": "照片上的人：",
+              "options": [
+                "A 个子很高",
+                "B 长得很黑",
+                "C 他好像见过"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "李先生以为护照不见了，着急地找了很长时间。没想到妻子一回家就帮他找到了，他忘了护照在箱子里了。",
+              "question": "关于李先生，可以知道什么？",
+              "options": [
+                "A 护照在妻子那儿",
+                "B 他的东西找到了",
+                "C 他的行李箱丢了"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "你们看，照片里那个短头发的男孩儿就是我，我站在中间。我左边是一个头发很长的年轻女孩儿，她穿着黑色的上衣、红色的裤子，正在看书；我右边是一个个子很高的男孩儿，他穿着白色的上衣，手里拿着一个大包，看起来有点儿不高兴。",
+              "question": "关于照片，可以知道什么？",
+              "options": [
+                "A 照片里有四个人",
+                "B 女孩儿穿着红裤子",
+                "C 男孩儿的个子不高"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "关于他右边的男孩儿，可以知道什么？",
+              "options": [
+                "A 头发很短",
+                "B 站在中间",
+                "C 拿着一个大包"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1010 @@
+{
+  "lesson_id": "hsk3_l14",
+  "hsk_level": 3,
+  "lesson_no": 14,
+  "title": {
+    "zh": "这本书被别人借走了",
+    "pinyin": "Zhè běn shū bèi biérén jièzǒu le",
+    "vi": "Cuốn sách này bị người khác mượn mất rồi",
+    "en": "This book is checked out"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l14_v01",
+      "zh": "词典",
+      "pinyin": "cídiǎn",
+      "pos": "n.",
+      "en": "dictionary",
+      "vi": "từ điển"
+    },
+    {
+      "id": "hsk3_l14_v02",
+      "zh": "最好",
+      "pinyin": "zuìhǎo",
+      "pos": "adv.",
+      "en": "had better",
+      "vi": "tốt nhất là"
+    },
+    {
+      "id": "hsk3_l14_v03",
+      "zh": "节",
+      "pinyin": "jié",
+      "pos": "m.",
+      "en": "class period; section",
+      "vi": "tiết (học)"
+    },
+    {
+      "id": "hsk3_l14_v04",
+      "zh": "图书馆",
+      "pinyin": "túshūguǎn",
+      "pos": "n.",
+      "en": "library",
+      "vi": "thư viện"
+    },
+    {
+      "id": "hsk3_l14_v05",
+      "zh": "被",
+      "pinyin": "bèi",
+      "pos": "prep.",
+      "en": "by (passive voice)",
+      "vi": "bị; được (câu bị động)"
+    },
+    {
+      "id": "hsk3_l14_v06",
+      "zh": "名人",
+      "pinyin": "míngrén",
+      "pos": "n.",
+      "en": "celebrity",
+      "vi": "người nổi tiếng"
+    },
+    {
+      "id": "hsk3_l14_v07",
+      "zh": "故事",
+      "pinyin": "gùshi",
+      "pos": "n.",
+      "en": "story",
+      "vi": "câu chuyện"
+    },
+    {
+      "id": "hsk3_l14_v08",
+      "zh": "然后",
+      "pinyin": "ránhòu",
+      "pos": "conj.",
+      "en": "then",
+      "vi": "sau đó"
+    },
+    {
+      "id": "hsk3_l14_v09",
+      "zh": "报纸",
+      "pinyin": "bàozhǐ",
+      "pos": "n.",
+      "en": "newspaper",
+      "vi": "báo giấy"
+    },
+    {
+      "id": "hsk3_l14_v10",
+      "zh": "忘记",
+      "pinyin": "wàngjì",
+      "pos": "v.",
+      "en": "forget",
+      "vi": "quên"
+    },
+    {
+      "id": "hsk3_l14_v11",
+      "zh": "电子书",
+      "pinyin": "diànzǐshū",
+      "pos": "n.",
+      "en": "e-book",
+      "vi": "sách điện tử"
+    },
+    {
+      "id": "hsk3_l14_v12",
+      "zh": "女生",
+      "pinyin": "nǚshēng",
+      "pos": "n.",
+      "en": "girl student",
+      "vi": "nữ sinh"
+    },
+    {
+      "id": "hsk3_l14_v13",
+      "zh": "表演",
+      "pinyin": "biǎoyǎn",
+      "pos": "v.",
+      "en": "perform",
+      "vi": "biểu diễn"
+    },
+    {
+      "id": "hsk3_l14_v14",
+      "zh": "节目",
+      "pinyin": "jiémù",
+      "pos": "n.",
+      "en": "program; performance",
+      "vi": "tiết mục; chương trình"
+    },
+    {
+      "id": "hsk3_l14_v15",
+      "zh": "怎么办",
+      "pinyin": "zěnme bàn",
+      "pos": "phr.",
+      "en": "what to do",
+      "vi": "làm thế nào"
+    },
+    {
+      "id": "hsk3_l14_v16",
+      "zh": "校长",
+      "pinyin": "xiàozhǎng",
+      "pos": "n.",
+      "en": "principal",
+      "vi": "hiệu trưởng"
+    },
+    {
+      "id": "hsk3_l14_v17",
+      "zh": "面前",
+      "pinyin": "miànqián",
+      "pos": "n.",
+      "en": "in front of; presence",
+      "vi": "trước mặt"
+    },
+    {
+      "id": "hsk3_l14_v18",
+      "zh": "有些",
+      "pinyin": "yǒuxiē",
+      "pos": "adv.",
+      "en": "somewhat; rather",
+      "vi": "hơi; có chút"
+    },
+    {
+      "id": "hsk3_l14_v19",
+      "zh": "相信",
+      "pinyin": "xiāngxìn",
+      "pos": "v.",
+      "en": "believe",
+      "vi": "tin tưởng"
+    },
+    {
+      "id": "hsk3_l14_v20",
+      "zh": "新年",
+      "pinyin": "xīnnián",
+      "pos": "n.",
+      "en": "New Year",
+      "vi": "năm mới"
+    },
+    {
+      "id": "hsk3_l14_v21",
+      "zh": "班级",
+      "pinyin": "bānjí",
+      "pos": "n.",
+      "en": "class; grade",
+      "vi": "lớp học"
+    },
+    {
+      "id": "hsk3_l14_v22",
+      "zh": "跳",
+      "pinyin": "tiào",
+      "pos": "v.",
+      "en": "jump; dance",
+      "vi": "nhảy"
+    },
+    {
+      "id": "hsk3_l14_v23",
+      "zh": "留学生",
+      "pinyin": "liúxuéshēng",
+      "pos": "n.",
+      "en": "international student",
+      "vi": "du học sinh"
+    },
+    {
+      "id": "hsk3_l14_v24",
+      "zh": "最后",
+      "pinyin": "zuìhòu",
+      "pos": "n.",
+      "en": "the last; in the end",
+      "vi": "cuối cùng"
+    },
+    {
+      "id": "hsk3_l14_v25",
+      "zh": "一块儿",
+      "pinyin": "yíkuàir",
+      "pos": "adv./n.",
+      "en": "together",
+      "vi": "cùng nhau"
+    },
+    {
+      "id": "hsk3_l14_v26",
+      "zh": "网站",
+      "pinyin": "wǎngzhàn",
+      "pos": "n.",
+      "en": "website",
+      "vi": "trang web"
+    },
+    {
+      "id": "hsk3_l14_v27",
+      "zh": "视频",
+      "pinyin": "shìpín",
+      "pos": "n.",
+      "en": "video",
+      "vi": "video"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l14_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍校园活动。",
+              "en": "Be able to understand and introduce campus activities.",
+              "vi": "Nghe hiểu và giới thiệu được các hoạt động trong trường học."
+            },
+            {
+              "zh": "能听懂并表达对他人的鼓励。",
+              "en": "Be able to understand and express encouragement.",
+              "vi": "Nghe hiểu và biết cách diễn đạt lời khích lệ, động viên."
+            },
+            {
+              "zh": "掌握被动句(1)的用法，能表达被动意义。",
+              "en": "Master passive sentences with 被.",
+              "vi": "Nắm vững câu bị động với 被."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "词典",
+                "pinyin": "cídiǎn"
+              },
+              {
+                "label": "B",
+                "zh": "报纸",
+                "pinyin": "bàozhǐ"
+              },
+              {
+                "label": "C",
+                "zh": "图书馆",
+                "pinyin": "túshūguǎn"
+              },
+              {
+                "label": "D",
+                "zh": "电子书",
+                "pinyin": "diànzǐshū"
+              },
+              {
+                "label": "E",
+                "zh": "班级",
+                "pinyin": "bānjí"
+              },
+              {
+                "label": "F",
+                "zh": "校长",
+                "pinyin": "xiàozhǎng"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l14_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Nhờ trả sách thư viện",
+          "scene": {
+            "zh": "在校园餐厅，李文和白家月在聊天儿。",
+            "en": "In the campus cafeteria, Li Wen and Bai Jiayue were chatting.",
+            "vi": "Tại căng-tin trường, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/14-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/14-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l14_v01",
+            "hsk3_l14_v02",
+            "hsk3_l14_v03",
+            "hsk3_l14_v04",
+            "hsk3_l14_v05",
+            "hsk3_l14_v06",
+            "hsk3_l14_v07"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月下午要帮李文做什么？",
+              "options": [
+                "A 借词典",
+                "B 还词典",
+                "C 找一本书"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "白家月是怎么知道《名人的故事》这本书的？",
+              "options": [
+                "A 她有一本",
+                "B 她听说过",
+                "C 她在图书馆借过"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "我借的这本词典最好今天还，但是我没时间去。",
+              "en": "The dictionary I borrowed is due today, but I don't have time to return it."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "下午我只有两节课，可以帮你去图书馆还书。",
+              "en": "I only have two classes this afternoon, so I can help you return it to the library."
+            },
+            {
+              "speaker": "李文",
+              "zh": "那太谢谢了。你能再帮我借本书吗？",
+              "en": "Thank you so much! Could you also help me borrow another book?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "行，你告诉我书名。",
+              "en": "Sure, just tell me the title."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我把名字写在纸上吧。我去了好几次图书馆，这本书都被别人借走了。",
+              "en": "I'll write it down for you. I've been to the library several times, but this book is always checked out."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "《名人的故事》？我有这本书。明天我借给你吧。",
+              "en": "Stories of Celebrities? I have that book—I'll lend it to you tomorrow."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "被动句(1) · Passive Sentences (1)",
+              "explanation": "Subject + 被 + (Object) + Verb + Other Elements.",
+              "examples": [
+                "这本书被别人借走了。",
+                "水果可能被弟弟吃了。",
+                "我们俩经常被叫错名字。"
+              ],
+              "title_zh": "被动句(1)",
+              "title_vi": "Câu bị động (1): Câu chữ “被”",
+              "explanation_vi": "Chủ ngữ + 被 + (Tác nhân) + Động từ + Thành phần khác (diễn tả chủ ngữ chịu tác động từ hành động)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l14_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Quên thẻ sinh viên",
+          "scene": {
+            "zh": "在校园里，白家月和安妮在聊天儿。",
+            "en": "On campus, Bai Jiayue and Annie were chatting.",
+            "vi": "Trong khuôn viên trường, Bạch Gia Nguyệt và An Ni đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/14-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/14-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l14_v08",
+            "hsk3_l14_v09",
+            "hsk3_l14_v10",
+            "hsk3_l14_v11"
+          ],
+          "pre_listening": [
+            {
+              "q": "下课以后白家月要做什么？",
+              "options": [
+                "A 去图书馆",
+                "B 找校园卡",
+                "C 跟陈天中去游泳"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "安妮觉得进不去图书馆可以怎么做？",
+              "options": [
+                "A 找李文借书",
+                "B 上网借电子书",
+                "C 借朋友的校园卡"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "安妮",
+              "zh": "今天下课早，你一会儿做什么？",
+              "en": "Classes ended early today. What are your plans for later?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我今天忙得很，要先去图书馆借书，然后去游泳。",
+              "en": "I'm really busy today. First, I need to go to the library to borrow some books, and then I'm going swimming."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "咱们一起走吧，我想去图书馆看看中文报纸。",
+              "en": "Let's go together. I want to check out some Chinese newspapers at the library."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "等等，我的校园卡不见了，没有卡进不去图书馆。",
+              "en": "Wait a minute—my campus card is missing. I won't be able to enter the library without it."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "你想想上一次用是什么时候？",
+              "en": "Do you remember when you last used it?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我忘记了，可能被我放在家里了。",
+              "en": "I don't remember. Maybe I left it at home."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "进不去图书馆也没关系，上网看看有没有电子书。",
+              "en": "It's okay if you can't get into the library. You can look for e-books online instead."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "不行，我必须去，我还得帮李文还书呢。",
+              "en": "No, I have to go—I have to return Li Wen's book."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "承接复句“先……，再/然后……” · Successive Complex Sentence",
+              "explanation": "Indicates chronological order of actions ('first..., then...').",
+              "examples": [
+                "我要先去图书馆借书，然后去游泳。",
+                "你先去买门票，再来这里找我。"
+              ],
+              "title_zh": "承接复句“先……，再/然后……”",
+              "title_vi": "Câu phức liên tiếp “先……，再/然后……”",
+              "explanation_vi": "Biểu thị trình tự thời gian của các hành động (“trước tiên…, sau đó…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l14_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Chuẩn bị biểu diễn văn nghệ",
+          "scene": {
+            "zh": "在校园餐厅，李文和白家月边吃边聊。",
+            "en": "In the campus cafeteria, Li Wen and Bai Jiayue were chatting while eating.",
+            "vi": "Tại căng-tin trường, Lý Văn và Bạch Gia Nguyệt vừa ăn vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/14-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/14-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l14_v12",
+            "hsk3_l14_v13",
+            "hsk3_l14_v14",
+            "hsk3_l14_v15",
+            "hsk3_l14_v16",
+            "hsk3_l14_v17",
+            "hsk3_l14_v18",
+            "hsk3_l14_v19"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文和白家月在说什么？",
+              "options": [
+                "A 学校的晚会",
+                "B 学唱中文歌",
+                "C 参加唱歌比赛"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "李文想怎么表演节目？",
+              "options": [
+                "A 自己跳舞",
+                "B 一个人唱歌",
+                "C 找人一起表演"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "下周学校有晚会，你知道吗？",
+              "en": "There's a school party next week. Have you heard about it?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "知道，我和几个女生要表演一个节目。你也参加吗？",
+              "en": "Yes, a few other girls and I are going to perform. Are you joining too?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "我想唱中文歌，但是还没找到人一起表演，不知道怎么办。",
+              "en": "I want to sing a Chinese song, but I haven't found anyone to perform with yet. I'm not sure what to do."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "找不到人，你就一个人唱吧。",
+              "en": "If you can't find anyone, just perform solo."
+            },
+            {
+              "speaker": "李文",
+              "zh": "一想到要在校长、老师和那么多同学面前表演，我就有些紧张。",
+              "en": "Just thinking about performing in front of the principal, teachers, and so many classmates makes me a bit nervous."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "紧张什么啊，我们都喜欢听你唱歌，你要相信自己。",
+              "en": "What's there to be nervous about? We all love hearing you sing. You just need to believe in yourself."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“×什么(啊)” · Fixed Pattern ×什么(啊)",
+              "explanation": "Dismisses concerns or reassures ('What's there to... about?').",
+              "examples": [
+                "紧张什么啊，我们都喜欢听你唱歌。",
+                "胖什么啊，你看起来不胖也不瘦。",
+                "急什么啊，马上就到了。"
+              ],
+              "title_zh": "固定格式“×什么(啊)”",
+              "title_vi": "Mẫu câu cố định “×什么(啊)”",
+              "explanation_vi": "Dùng để xua tan lo lắng hoặc trấn an người nghe (“Có gì đâu mà phải… / …làm gì chứ”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l14_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký đêm liên hoan năm mới",
+          "scene": {
+            "zh": "在家里，白家月在写日记。",
+            "en": "At home, Bai Jiayue was writing in her diary.",
+            "vi": "Ở nhà, Bạch Gia Nguyệt đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/14-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/14-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l14_v20",
+            "hsk3_l14_v21",
+            "hsk3_l14_v22",
+            "hsk3_l14_v23",
+            "hsk3_l14_v24",
+            "hsk3_l14_v25",
+            "hsk3_l14_v26",
+            "hsk3_l14_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "昨天的晚会谁表演节目了？",
+              "options": [
+                "A 校长",
+                "B 一些老师",
+                "C 每个班级的同学"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月为什么累坏了？",
+              "options": [
+                "A 又唱又跳",
+                "B 给同学们拍照",
+                "C 表演了很多节目"
+              ],
+              "answer": "A"
+            }
+          ],
+          "paragraph": {
+            "zh": "昨天是我们学校的新年晚会，每个班级的同学都表演节目了。晚会是八点开始的，差不多十二点才结束。我一个晚上跟大家一起又唱又跳，开心极了，也累坏了。我最喜欢的节目是留学生们跳舞，最后老师和校长也被叫起来一块儿跳，特别有意思。过几天学校的网站上会有晚会的视频，我打算再看一遍。",
+            "en": "Yesterday was our school's New Year's party, and students from every class put on performances. The party started at 8 p.m. and didn't end until nearly midnight. I spent the whole evening singing and dancing with everyone—it was so much fun, but I was completely worn out. My favorite act was the dance by the international students. Toward the end, even the teachers and the principal were invited to join the dance floor, which made it especially entertaining. In a few days, the videos will be uploaded to the school's website, and I'm planning to watch them again."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l14_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "故事",
+              "B": "最好",
+              "C": "有些",
+              "D": "一块儿",
+              "E": "表演"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你今天看起来___难过，遇到什么问题了？",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "图书馆的这本书我已经看完了，我很喜欢这个___。",
+                "answer": "A"
+              },
+              {
+                "no": 3,
+                "sentence": "她读不懂中文报纸，你___把那个新闻给她讲一下。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "网站上已经可以看到晚会的视频了，咱们___看吧。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "她学过___，可以跟你们一起准备这个节目。",
+                "answer": "E"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "最后",
+              "B": "面前",
+              "C": "相信",
+              "D": "留学生",
+              "E": "忘记"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：你要___自己，这次一定能比上次更好！ B：谢谢你，我会努力的。",
+                "answer": "C"
+              },
+              {
+                "no": 7,
+                "sentence": "A：我刚才想说什么？突然就___了。 B：你再想想，我们刚才在说运动会的事情。",
+                "answer": "E"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你们学校的___多吗？ B：越来越多，今年有三千多人。",
+                "answer": "D"
+              },
+              {
+                "no": 9,
+                "sentence": "A：你唱歌唱得那么好听，为什么没参加昨天的晚会？ B：我不喜欢在很多人___表演。",
+                "answer": "B"
+              },
+              {
+                "no": 10,
+                "sentence": "A：这次考试你考得怎么样？ B：我已经很努力了，希望___的成绩能好一些！",
+                "answer": "A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l14_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "校园生活 (Campus Life)",
+              "words": [
+                "留学生",
+                "女生",
+                "男生",
+                "校长",
+                "名人",
+                "班级",
+                "节",
+                "网站",
+                "视频",
+                "报纸",
+                "电子书",
+                "词典",
+                "字典",
+                "图书馆",
+                "语言"
+              ]
+            },
+            {
+              "theme": "文艺活动 (Arts and Culture)",
+              "words": [
+                "故事",
+                "表演",
+                "节目",
+                "新年",
+                "难听",
+                "难看",
+                "好听",
+                "好看"
+              ]
+            }
+          ],
+          "collocations": [
+            "讲故事",
+            "读报纸",
+            "借词典",
+            "看视频",
+            "视频网站",
+            "表演节目",
+            "新年晚会",
+            "大学校长",
+            "一节课",
+            "一本电子书",
+            "一位名人",
+            "一种语言"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "爷爷喜欢每天一边吃早饭，一边读（ ）。",
+              "answer": "报纸"
+            },
+            {
+              "no": 2,
+              "sentence": "李老师上课的时候讲了一个有意思的（ ），我们听得很开心。",
+              "answer": "故事"
+            },
+            {
+              "no": 3,
+              "sentence": "我没看视频，我在看昨天从图书馆网站上借的一本（ ）。",
+              "answer": "电子书"
+            },
+            {
+              "no": 4,
+              "sentence": "今天我只上了一（ ）课就回家了。",
+              "answer": "节"
+            },
+            {
+              "no": 5,
+              "sentence": "这个节目介绍了一位中国的（ ），几乎每个中国人都认识他。",
+              "answer": "名人"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l14_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "听",
+              "诉"
+            ],
+            "examples": [
+              {
+                "char": "听",
+                "words": [
+                  "听说",
+                  "听见"
+                ],
+                "sentence": "听说你们要表演一个节目。"
+              },
+              {
+                "char": "诉",
+                "words": [
+                  "告诉"
+                ],
+                "sentence": "老师告诉我们明天不上课。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "相",
+            "readings": [
+              {
+                "word": "相信",
+                "pinyin": "xiāngxìn",
+                "sentence": "你要先相信自己，然后才能找到解决问题的方法。"
+              },
+              {
+                "word": "照相",
+                "pinyin": "zhàoxiàng",
+                "sentence": "晚会结束后，同学们找到校长，和他一起照相。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l14_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "老师一直相（xìn）我们能学好中文。",
+              "target_pinyin": "xìn",
+              "answer": "信"
+            },
+            {
+              "q_no": 26,
+              "sentence": "我很喜欢听妈妈讲我小时候的（gù）事。",
+              "target_pinyin": "gù",
+              "answer": "故"
+            },
+            {
+              "q_no": 27,
+              "sentence": "那个女生在电影里表演得特别好，所以她（bèi）大家记住了。",
+              "target_pinyin": "bèi",
+              "answer": "被"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "一块儿",
+              "sample": "老师和孩子们一块儿表演节目。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "最后",
+              "sample": "晚会最后，大家都拍手笑了。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "忘记",
+              "sample": "她忘记把书放进书包里了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 14",
+      "pages": [
+        {
+          "page_id": "hsk3_l14_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/14-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我有一个，不常用，我借给你吧。",
+              "B": "我也不知道，我有事很早就离开了。",
+              "C": "我的电脑打不开那个视频，怎么办？",
+              "D": "我昨天去找了，这几本书都被别人借走了。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "一本介绍中国历史和文化的电子书。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你在看什么呢？",
+                "answer": "F"
+              },
+              {
+                "q_no": 12,
+                "prompt": "这本词典太旧了，我想买个电子词典。",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "昨天的新年晚会是几点结束的？",
+                "answer": "B"
+              },
+              {
+                "q_no": 14,
+                "prompt": "老师说先看视频，再开始写作业。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "prompt": "你不用去书店，图书馆有这些书。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "最好",
+              "B": "忘记",
+              "C": "怎么办",
+              "D": "面前",
+              "E": "鞋",
+              "F": "有些"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "昨天的作业我（ ）写了，老师会不会不高兴？",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "来看我们表演节目的人太多了，我们都（ ）紧张。",
+                "answer": "F"
+              },
+              {
+                "q_no": 18,
+                "sentence": "昨天的晚会上，我第一次在同学们（ ）跳了一个舞。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：我借的那本书不见了，（ ）？ B：我刚才还看见了，我跟你一块儿去教室里找找。",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：我想学好中文，你有什么好办法？ B：你（ ）每天读一会儿中文书，或者看一些中文视频。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "我们班的新年晚会很有意思，有很多节目。除了同学们表演了节目，老师们也一起跳了一个舞。",
+              "question": "关于新年晚会，可以知道什么？",
+              "options": [
+                "A 节目不多",
+                "B 老师唱歌了",
+                "C 晚会有意思"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "我的汉语词典被弟弟拿走了，老师让我们用词典学汉字，我现在不知道怎么办。",
+              "question": "他遇到什么问题了？",
+              "options": [
+                "A 他不想写作业",
+                "B 老师不让用词典",
+                "C 词典被弟弟拿走了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "我们学校的图书馆很大，有很多种语言的书，中文书是最多的。有的书我们可以借回家看，有的书只能在图书馆里看。现在越来越多的学生喜欢看电子书，所以图书馆的网站上也准备了很多电子书。学生不用来图书馆，在家里打开电脑或者手机就可以借到自己想看的书。",
+              "question": "关于图书馆，可以知道：",
+              "options": [
+                "A 比较小",
+                "B 有不少中文书",
+                "C 书都可以借回家"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "学生可以怎么借电子书？",
+              "options": [
+                "A 去书店借",
+                "B 去图书馆借",
+                "C 自己在网站上借"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

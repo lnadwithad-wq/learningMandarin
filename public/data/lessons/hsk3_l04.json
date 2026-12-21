@@ -1,0 +1,1017 @@
+{
+  "lesson_id": "hsk3_l04",
+  "hsk_level": 3,
+  "lesson_no": 4,
+  "title": {
+    "zh": "这家宾馆跟别的都不一样",
+    "pinyin": "Zhè jiā bīnguǎn gēn biéde dōu bù yíyàng",
+    "vi": "Khách sạn này không giống những nơi khác",
+    "en": "This hotel is unlike any other"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l04_v01",
+      "zh": "假期",
+      "pinyin": "jiàqī",
+      "pos": "n.",
+      "en": "vacation; holiday",
+      "vi": "kỳ nghỉ"
+    },
+    {
+      "id": "hsk3_l04_v02",
+      "zh": "海",
+      "pinyin": "hǎi",
+      "pos": "n.",
+      "en": "sea",
+      "vi": "biển"
+    },
+    {
+      "id": "hsk3_l04_v03",
+      "zh": "草原",
+      "pinyin": "cǎoyuán",
+      "pos": "n.",
+      "en": "grassland",
+      "vi": "thảo nguyên"
+    },
+    {
+      "id": "hsk3_l04_v04",
+      "zh": "主意",
+      "pinyin": "zhǔyi",
+      "pos": "n.",
+      "en": "idea",
+      "vi": "ý kiến; chủ ý"
+    },
+    {
+      "id": "hsk3_l04_v05",
+      "zh": "骑",
+      "pinyin": "qí",
+      "pos": "v.",
+      "en": "ride",
+      "vi": "cưỡi; đi (xe đạp/ngựa)"
+    },
+    {
+      "id": "hsk3_l04_v06",
+      "zh": "马",
+      "pinyin": "mǎ",
+      "pos": "n.",
+      "en": "horse",
+      "vi": "ngựa"
+    },
+    {
+      "id": "hsk3_l04_v07",
+      "zh": "羊",
+      "pinyin": "yáng",
+      "pos": "n.",
+      "en": "sheep; goat",
+      "vi": "cừu; dê"
+    },
+    {
+      "id": "hsk3_l04_v08",
+      "zh": "月亮",
+      "pinyin": "yuèliang",
+      "pos": "n.",
+      "en": "moon",
+      "vi": "mặt trăng"
+    },
+    {
+      "id": "hsk3_l04_v09",
+      "zh": "一定",
+      "pinyin": "yídìng",
+      "pos": "adv.",
+      "en": "certainly",
+      "vi": "nhất định"
+    },
+    {
+      "id": "hsk3_l04_v10",
+      "zh": "刻",
+      "pinyin": "kè",
+      "pos": "m.",
+      "en": "quarter (of an hour)",
+      "vi": "khắc (15 phút)"
+    },
+    {
+      "id": "hsk3_l04_v11",
+      "zh": "起飞",
+      "pinyin": "qǐfēi",
+      "pos": "v.",
+      "en": "take off",
+      "vi": "cất cánh"
+    },
+    {
+      "id": "hsk3_l04_v12",
+      "zh": "宾馆",
+      "pinyin": "bīnguǎn",
+      "pos": "n.",
+      "en": "hotel",
+      "vi": "khách sạn"
+    },
+    {
+      "id": "hsk3_l04_v13",
+      "zh": "特别",
+      "pinyin": "tèbié",
+      "pos": "adj./adv.",
+      "en": "special; especially",
+      "vi": "đặc biệt"
+    },
+    {
+      "id": "hsk3_l04_v14",
+      "zh": "别的",
+      "pinyin": "biéde",
+      "pos": "pron.",
+      "en": "other",
+      "vi": "cái khác"
+    },
+    {
+      "id": "hsk3_l04_v15",
+      "zh": "一样",
+      "pinyin": "yíyàng",
+      "pos": "adj.",
+      "en": "the same",
+      "vi": "giống nhau"
+    },
+    {
+      "id": "hsk3_l04_v16",
+      "zh": "牛",
+      "pinyin": "niú",
+      "pos": "n.",
+      "en": "cattle; cow",
+      "vi": "bò; trâu"
+    },
+    {
+      "id": "hsk3_l04_v17",
+      "zh": "相机",
+      "pinyin": "xiàngjī",
+      "pos": "n.",
+      "en": "camera",
+      "vi": "máy ảnh"
+    },
+    {
+      "id": "hsk3_l04_v18",
+      "zh": "欢迎",
+      "pinyin": "huānyíng",
+      "pos": "v.",
+      "en": "welcome",
+      "vi": "hoan nghênh"
+    },
+    {
+      "id": "hsk3_l04_v19",
+      "zh": "司机",
+      "pinyin": "sījī",
+      "pos": "n.",
+      "en": "driver",
+      "vi": "tài xế"
+    },
+    {
+      "id": "hsk3_l04_v20",
+      "zh": "晚点",
+      "pinyin": "wǎndiǎn",
+      "pos": "v.",
+      "en": "be late; delayed",
+      "vi": "trễ chuyến"
+    },
+    {
+      "id": "hsk3_l04_v21",
+      "zh": "久",
+      "pinyin": "jiǔ",
+      "pos": "adj.",
+      "en": "long (time)",
+      "vi": "lâu"
+    },
+    {
+      "id": "hsk3_l04_v22",
+      "zh": "除了",
+      "pinyin": "chúle",
+      "pos": "prep.",
+      "en": "besides; except",
+      "vi": "ngoài ra; trừ"
+    },
+    {
+      "id": "hsk3_l04_v23",
+      "zh": "以外",
+      "pinyin": "yǐwài",
+      "pos": "n.",
+      "en": "except; beyond",
+      "vi": "ngoài ra"
+    },
+    {
+      "id": "hsk3_l04_v24",
+      "zh": "先",
+      "pinyin": "xiān",
+      "pos": "adv.",
+      "en": "first",
+      "vi": "trước"
+    },
+    {
+      "id": "hsk3_l04_v25",
+      "zh": "一直",
+      "pinyin": "yìzhí",
+      "pos": "adv.",
+      "en": "all along; continuously",
+      "vi": "luôn luôn; suốt"
+    },
+    {
+      "id": "hsk3_l04_v26",
+      "zh": "干净",
+      "pinyin": "gānjìng",
+      "pos": "adj.",
+      "en": "clean",
+      "vi": "sạch sẽ"
+    },
+    {
+      "id": "hsk3_l04_v27",
+      "zh": "满意",
+      "pinyin": "mǎnyì",
+      "pos": "v.",
+      "en": "be satisfied",
+      "vi": "hài lòng"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l04_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论假期计划，能表达旅游过程中的感受。",
+              "en": "Be able to understand and talk about vacation plans and travel feelings.",
+              "vi": "Nghe hiểu và chia sẻ được về kế hoạch kỳ nghỉ và cảm nhận chuyến du lịch."
+            },
+            {
+              "zh": "能听懂并表达完全否定的意义。",
+              "en": "Be able to express complete negation (一……也/都+不/没).",
+              "vi": "Biết diễn đạt phủ định hoàn toàn với mẫu câu 一……也/都+不/没."
+            },
+            {
+              "zh": "掌握“除了”的用法，能表达排除或补充的意义。",
+              "en": "Master the use of 除了 to express exclusion or addition.",
+              "vi": "Nắm vững cách dùng 除了 để diễn đạt sự loại trừ hoặc bổ sung."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "相机",
+                "pinyin": "xiàngjī"
+              },
+              {
+                "label": "B",
+                "zh": "羊",
+                "pinyin": "yáng"
+              },
+              {
+                "label": "C",
+                "zh": "月亮",
+                "pinyin": "yuèliang"
+              },
+              {
+                "label": "D",
+                "zh": "宾馆",
+                "pinyin": "bīnguǎn"
+              },
+              {
+                "label": "E",
+                "zh": "骑马",
+                "pinyin": "qí mǎ"
+              },
+              {
+                "label": "F",
+                "zh": "海",
+                "pinyin": "hǎi"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l04_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Chọn điểm du lịch",
+          "scene": {
+            "zh": "在王一飞家客厅，杨同乐和王一飞在聊天儿。",
+            "en": "In Wang Yifei's living room, Yang Tongle and Wang Yifei were chatting.",
+            "vi": "Trong phòng khách nhà Vương Nhất Phi, Dương Đồng Lạc và Vương Nhất Phi đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/4-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/4-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l04_v01",
+            "hsk3_l04_v02",
+            "hsk3_l04_v03",
+            "hsk3_l04_v04",
+            "hsk3_l04_v05",
+            "hsk3_l04_v06",
+            "hsk3_l04_v07",
+            "hsk3_l04_v08",
+            "hsk3_l04_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞和杨同乐在说什么？",
+              "options": [
+                "A 明天的天气",
+                "B 喜欢吃什么",
+                "C 假期做什么"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "杨同乐觉得草原怎么样？",
+              "options": [
+                "A 草原天气不好",
+                "B 草原比海边冷",
+                "C 草原很有意思"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "杨同乐",
+              "zh": "这个假期咱们去哪儿玩玩吧。",
+              "en": "How about going somewhere for a vacation?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "好啊，你想去哪儿，咱们就去哪儿。",
+              "en": "Sure, we can go wherever you'd like."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "你喜欢海，找个海边住几天，怎么样？",
+              "en": "You like the sea—how about staying by the coast for a few days?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "现在去海边有点儿冷。",
+              "en": "It's a bit too cold to go to the seaside now."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "那去草原吧？草原一点儿也不冷。",
+              "en": "Then let's go to the grasslands. It's not cold there at all."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "这个主意好！我好久没骑马了。",
+              "en": "Great idea! I haven't ridden a horse in ages."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "对，在草原上骑马、吃羊肉、看月亮，一定很有意思。",
+              "en": "Exactly! Riding horses, eating mutton, and watching the moon on the grasslands must be wonderful."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“一……也/都+不/没……” · Complete Negation",
+              "explanation": "一+MW/一点儿 + 也/都 + 不/没 expresses complete negation ('not at all').",
+              "examples": [
+                "她一件衣服都不想买。",
+                "草原一点儿也不冷。",
+                "他们一点儿也没着急。"
+              ],
+              "title_zh": "固定格式“一……也/都+不/没……”",
+              "title_vi": "Mẫu câu cố định “一……也/都+不/没……”",
+              "explanation_vi": "一 + Lượng từ / 一点儿 + 也/都 + 不/没 diễn đạt sự phủ định hoàn toàn (“một chút cũng không / hoàn toàn không”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l04_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Đặt vé và khách sạn",
+          "scene": {
+            "zh": "在王一飞家客厅，杨同乐和王一飞在聊天儿。",
+            "en": "In Wang Yifei's living room, Yang Tongle and Wang Yifei were chatting.",
+            "vi": "Trong phòng khách nhà Vương Nhất Phi, Dương Đồng Lạc và Vương Nhất Phi tiếp tục trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/4-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/4-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l04_v10",
+            "hsk3_l04_v11",
+            "hsk3_l04_v12",
+            "hsk3_l04_v13",
+            "hsk3_l04_v14",
+            "hsk3_l04_v15",
+            "hsk3_l04_v16",
+            "hsk3_l04_v17"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞觉得这次出去玩要带什么东西？",
+              "options": [
+                "A 什么都不用带",
+                "B 带新买的相机",
+                "C 要带很多东西"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "杨同乐现在去做什么？",
+              "options": [
+                "A 买机票",
+                "B 选宾馆",
+                "C 准备行李"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "杨同乐",
+              "zh": "出去玩的机票买好了吗？",
+              "en": "Have you booked the plane tickets for our trip?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "买好了。星期六上午十点一刻起飞。",
+              "en": "Yes, I have. The flight departs at a quarter past ten on Saturday morning."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "宾馆也选好了吗？",
+              "en": "Have you chosen the hotel as well?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "是的，这家宾馆很特别，跟别的都不一样，一出门就能看见牛和羊！",
+              "en": "Yes. This hotel is really special—it's unlike any other. The moment you step outside, you can see cows and sheep!"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "太好了！你看看要带什么东西？",
+              "en": "Perfect! Let's check what we need to take."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我们不用带太多东西，别忘了拿上新买的相机。",
+              "en": "We don't need to bring too much. Just don't forget the new camera we bought."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "一定不会忘带的。我现在就去准备行李。",
+              "en": "I definitely won't. I'll go pack right now."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(9) · Comparative Sentences (9): A跟B(不)一样",
+              "explanation": "A 跟 B (不)一样 (+ Adjective) expresses sameness or difference.",
+              "examples": [
+                "这家宾馆跟别的都不一样。",
+                "他买的新手机跟我的一样。",
+                "这个房间跟那个房间一样大。"
+              ],
+              "title_zh": "比较句(9)",
+              "title_vi": "Câu so sánh (9): A跟B(不)一样",
+              "explanation_vi": "A 跟 B (不)一样 (+ Tính từ) diễn tả sự giống nhau hoặc khác nhau giữa A và B."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l04_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Gặp tài xế ở sân bay",
+          "scene": {
+            "zh": "在机场，杨同乐和王一飞走出来，跟他们预约的司机兼导游见面。",
+            "en": "At the airport, Yang Tongle and Wang Yifei came out and met their driver-guide.",
+            "vi": "Tại sân bay, Dương Đồng Lạc và Vương Nhất Phi ra ngoài gặp tài xế kiêm hướng dẫn viên."
+          },
+          "audio_dialogue": "audio/hsk3/tb/4-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/4-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l04_v18",
+            "hsk3_l04_v19",
+            "hsk3_l04_v20",
+            "hsk3_l04_v21",
+            "hsk3_l04_v22",
+            "hsk3_l04_v23",
+            "hsk3_l04_v24"
+          ],
+          "pre_listening": [
+            {
+              "q": "小李是谁？",
+              "options": [
+                "A 同乐的朋友",
+                "B 同乐的司机",
+                "C 宾馆的服务员"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "他们到宾馆后先做什么？",
+              "options": [
+                "A 休息",
+                "B 吃晚饭",
+                "C 等朋友"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "小李",
+              "zh": "欢迎你们！我是你们的司机，我姓李，叫我小李就可以。",
+              "en": "Welcome! I'm your driver. My last name is Li—just call me Xiao Li."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "您好！不好意思，飞机晚点了，让您久等了。",
+              "en": "Hello! I'm sorry our flight was delayed, and you've been waiting for a long time."
+            },
+            {
+              "speaker": "小李",
+              "zh": "没关系。除了这个行李箱以外，还有别的东西吗？",
+              "en": "That's all right. Besides this suitcase, do you have anything else?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "还有一个包，我自己拿就可以。",
+              "en": "Just one more bag—I can carry it myself."
+            },
+            {
+              "speaker": "小李",
+              "zh": "车在一层，请跟我来。",
+              "en": "The car is on the first floor. Please follow me."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "我们住的宾馆离机场远吗？",
+              "en": "Is our hotel far from the airport?"
+            },
+            {
+              "speaker": "小李",
+              "zh": "不远，三十分钟就能到。两位到了可以先休息休息，晚饭的时候我叫你们。",
+              "en": "Not far—we'll get there in about thirty minutes. Once you arrive, you can take a short rest first. I'll call you when it's time for dinner."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“除了……(以外)，……都/还/也……” · Exclusion & Addition",
+              "explanation": "除了……(以外)，……都 (except for... all); 除了……(以外)，……还/也 (besides... also).",
+              "examples": [
+                "除了我以外，大家都在玩手机。",
+                "除了这个行李箱以外，还有别的东西吗？",
+                "除了唱歌以外，他也喜欢跳舞。"
+              ],
+              "title_zh": "固定格式“除了……(以外)，……都/还/也……”",
+              "title_vi": "Mẫu câu “除了……(以外)，……都/还/也……”",
+              "explanation_vi": "除了……(以外)，……都 (trừ… ra thì tất cả đều…); 除了……(以外)，……还/也 (ngoài… ra thì còn…)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l04_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Vương Nhất Phi",
+          "scene": {
+            "zh": "在宾馆房间，王一飞在写日记。",
+            "en": "In the hotel room, Wang Yifei was writing in her diary.",
+            "vi": "Trong phòng khách sạn, Vương Nhất Phi đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/4-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/4-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l04_v25",
+            "hsk3_l04_v26",
+            "hsk3_l04_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "飞机晚点后，司机做什么了？",
+              "options": [
+                "A 去宾馆了",
+                "B 去买水果了",
+                "C 一直在机场等"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "他们是什么时候到的？",
+              "options": [
+                "A 上午",
+                "B 中午",
+                "C 晚上"
+              ],
+              "answer": "C"
+            }
+          ],
+          "paragraph": {
+            "zh": "今天是我们旅游的第一天。我们很早就起床去机场了，没想到飞机晚点了。我们到的时候，天已经黑了，但是司机小李一直在机场等我们，一点儿也没着急。他特别热情，路上给我们介绍了很多东西，还准备了水果。宾馆的房间跟我想的一样漂亮，又大又干净，我非常满意。",
+            "en": "Today is the first day of our trip. We got up very early to go to the airport, but to our surprise, the flight was delayed. By the time we arrived, it was already dark. Fortunately, our driver, Xiao Li, had been waiting for us at the airport all along and wasn't the least bit impatient. He was extremely warm and friendly, telling us a lot about the local area along the way and even preparing some fruit for us. The hotel room is just as beautiful as I imagined—spacious and clean. I'm very satisfied with it."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l04_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "先",
+              "B": "久",
+              "C": "刻",
+              "D": "满意",
+              "E": "特别"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "已经八点一___了，快起床吧。",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "飞机晚点了，小李在机场等了很___。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "我___打车过去，你们可以慢慢走过去。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "我对这里的服务非常___，下次还会再来。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "我们这次在草原上住的宾馆很___，跟别的都不一样。",
+                "answer": "E"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "一直",
+              "B": "一样",
+              "C": "一定",
+              "D": "欢迎",
+              "E": "别的"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：草原真是太漂亮了，跟我想的___。 B：我觉得草原比我想的更漂亮。",
+                "answer": "B"
+              },
+              {
+                "no": 7,
+                "sentence": "A：我们搬家了，___你来我们的新家玩。 B：好啊，有时间我一定去。",
+                "answer": "D"
+              },
+              {
+                "no": 8,
+                "sentence": "A：除了要买几个纸箱，还买___东西吗？ B：没有了，谢谢你帮我买。",
+                "answer": "E"
+              },
+              {
+                "no": 9,
+                "sentence": "A：喂，小李，这边天气不好，我们还没起飞呢。 B：没关系，我会___在机场等您。",
+                "answer": "A"
+              },
+              {
+                "no": 10,
+                "sentence": "A：行李准备好了，你看看还需要带什么东西？ B：___别忘了带护照。",
+                "answer": "C"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l04_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "旅游度假 (Travel and Vacation)",
+              "words": [
+                "假期",
+                "旅游",
+                "海",
+                "草原",
+                "骑",
+                "马",
+                "羊",
+                "牛",
+                "草",
+                "地",
+                "月亮"
+              ]
+            },
+            {
+              "theme": "出行体验 (Travel Experience)",
+              "words": [
+                "起飞",
+                "晚点",
+                "司机",
+                "机场",
+                "接",
+                "送",
+                "宾馆",
+                "主意",
+                "干净",
+                "满意",
+                "安全",
+                "特别",
+                "一样",
+                "久"
+              ]
+            }
+          ],
+          "collocations": [
+            "假期旅游",
+            "海边",
+            "绿草",
+            "大大的月亮",
+            "好主意",
+            "一家宾馆",
+            "吃羊肉",
+            "骑马",
+            "飞机起飞",
+            "飞机晚点",
+            "久等",
+            "出租车司机"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我喜欢（ ），假期的时候我想跟朋友一起去海边。",
+              "answer": "旅游"
+            },
+            {
+              "no": 2,
+              "sentence": "因为天气不好，飞机（ ）了两个小时。",
+              "answer": "晚点"
+            },
+            {
+              "no": 3,
+              "sentence": "今天的月亮跟照片上的（ ）漂亮。",
+              "answer": "一样"
+            },
+            {
+              "no": 4,
+              "sentence": "我也想去草原上（ ）马，一定非常有意思。",
+              "answer": "骑"
+            },
+            {
+              "no": 5,
+              "sentence": "你觉得这家（ ）怎么样？",
+              "answer": "宾馆"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l04_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "已",
+              "己"
+            ],
+            "examples": [
+              {
+                "char": "已",
+                "words": [
+                  "已经"
+                ],
+                "sentence": "飞机票我已经买好了。"
+              },
+              {
+                "char": "己",
+                "words": [
+                  "自己"
+                ],
+                "sentence": "我自己去旅游。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "还",
+            "readings": [
+              {
+                "word": "还有",
+                "pinyin": "hái yǒu",
+                "sentence": "除了这个行李箱以外，还有别的东西吗？"
+              },
+              {
+                "word": "还书",
+                "pinyin": "huán shū",
+                "sentence": "我下午去学校还书。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l04_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "今天的天气太热了，咱们下午去（hǎi）边玩吧。",
+              "target_pinyin": "hǎi",
+              "answer": "海"
+            },
+            {
+              "q_no": 26,
+              "sentence": "这个假期我一（dìng）要去草原骑马。",
+              "target_pinyin": "dìng",
+              "answer": "定"
+            },
+            {
+              "q_no": 27,
+              "sentence": "昨天住的那家宾馆很特（bié），服务也很好。",
+              "target_pinyin": "bié",
+              "answer": "别"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "特别",
+              "sample": "这个地方特别漂亮。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "一直",
+              "sample": "她在飞机上一直在睡觉。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "先",
+              "sample": "我们先看看地图再去吧。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 4",
+      "pages": [
+        {
+          "page_id": "hsk3_l04_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/4-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我还在选宾馆呢，你先休息吧。",
+              "B": "您好，不好意思，让您久等了。",
+              "C": "别着急，过几个月，你就什么都会了。",
+              "D": "我也特别喜欢这里，下次假期我还要来。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "我没带出来，一直在宾馆的房间里。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你的相机在哪儿？",
+                "answer": "F"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你为什么还不睡觉？",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "欢迎您来北京，我是您的司机小王。",
+                "answer": "B"
+              },
+              {
+                "q_no": 14,
+                "prompt": "这里真是太好玩儿了。",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "prompt": "除了“谢谢”以外，别的我一点儿都不会说。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "别的",
+              "B": "一样",
+              "C": "一直",
+              "D": "一定",
+              "E": "鞋",
+              "F": "特别"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "小丽想去草原看月亮、吃羊肉，但是（ ）没有时间去。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "我和姐姐都喜欢大海，但是妹妹跟我们不（ ），她喜欢草原。",
+                "answer": "B"
+              },
+              {
+                "q_no": 18,
+                "sentence": "我今天不舒服，不想吃这个，还有（ ）吗？",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你要一个人开车去旅游吗？ B：对，我一个人去，这次（ ）没问题。",
+                "answer": "D"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：昨天住的那家宾馆很（ ），服务也很好，你觉得呢？ B：我也觉得不错，房间又大又舒服。",
+                "answer": "F"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "小王要去国外旅游，但是飞机晚点了，他在机场等了六个小时，飞机才起飞。",
+              "question": "关于小王，可以知道什么？",
+              "options": [
+                "A 要回中国",
+                "B 坐了六小时飞机",
+                "C 在机场等了六小时"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "这个假期我们去中国旅游了，除了北京以外，还去了上海和西安。",
+              "question": "他们假期：",
+              "options": [
+                "A 去了上海",
+                "B 只去了北京",
+                "C 哪儿都没去"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "我们一家人一起旅游的时候，最大的问题就是选宾馆。我觉得住的宾馆一定要去哪儿都方便。我妻子希望房间和床都大一些，休息的时候舒服点儿。儿子和女儿说：“最重要的是宾馆的早饭要好吃。”怎么才能选到大家都满意的宾馆呢？",
+              "question": "谁希望选一个房间大的宾馆？",
+              "options": [
+                "A 妻子",
+                "B 女儿",
+                "C 儿子"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "儿子和女儿觉得宾馆最重要的是什么？",
+              "options": [
+                "A 舒服的床",
+                "B 大的房间",
+                "C 好吃的早饭"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

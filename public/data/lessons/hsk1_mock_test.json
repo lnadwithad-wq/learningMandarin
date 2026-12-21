@@ -1,0 +1,502 @@
+{
+  "test_id": "hsk1_mock_test",
+  "hsk_level": 1,
+  "title": {
+    "zh": "HSK（一级）模拟试卷",
+    "vi": "Đề thi thử HSK Cấp 1 (40 câu)",
+    "en": "HSK Mock Test (Level 1)"
+  },
+  "duration_minutes": 40,
+  "sections": [
+    {
+      "section": "listening",
+      "label_vi": "Phần I: Nghe hiểu (20 câu · ~12 phút)",
+      "parts": [
+        {
+          "part": "I",
+          "range": "1-5",
+          "instruction_vi": "Nghe cụm từ và chọn hình đúng (A/B/C).",
+          "questions": [
+            {
+              "q": 1
+            },
+            {
+              "q": 2
+            },
+            {
+              "q": 3
+            },
+            {
+              "q": 4
+            },
+            {
+              "q": 5
+            }
+          ]
+        },
+        {
+          "part": "II",
+          "range": "6-10",
+          "instruction_vi": "Nghe câu hỏi và chọn câu trả lời đúng.",
+          "questions": [
+            {
+              "q": 6,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "哪里"
+                },
+                {
+                  "key": "B",
+                  "zh": "打电话"
+                },
+                {
+                  "key": "C",
+                  "zh": "做饭好吃"
+                }
+              ]
+            },
+            {
+              "q": 7,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "白天"
+                },
+                {
+                  "key": "B",
+                  "zh": "生病了"
+                },
+                {
+                  "key": "C",
+                  "zh": "水果店"
+                }
+              ]
+            },
+            {
+              "q": 8,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "八元"
+                },
+                {
+                  "key": "B",
+                  "zh": "不是"
+                },
+                {
+                  "key": "C",
+                  "zh": "便宜"
+                }
+              ]
+            },
+            {
+              "q": 9,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "去年"
+                },
+                {
+                  "key": "B",
+                  "zh": "很漂亮"
+                },
+                {
+                  "key": "C",
+                  "zh": "我弟弟"
+                }
+              ]
+            },
+            {
+              "q": 10,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "没有"
+                },
+                {
+                  "key": "B",
+                  "zh": "再见"
+                },
+                {
+                  "key": "C",
+                  "zh": "不要"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": "III",
+          "range": "11-15",
+          "instruction_vi": "Nghe hội thoại và chọn hình phù hợp (A–F).",
+          "questions": [
+            {
+              "q": 11
+            },
+            {
+              "q": 12
+            },
+            {
+              "q": 13
+            },
+            {
+              "q": 14
+            },
+            {
+              "q": 15
+            }
+          ]
+        },
+        {
+          "part": "IV",
+          "range": "16-20",
+          "instruction_vi": "Nghe câu và câu hỏi, chọn đáp án đúng.",
+          "questions": [
+            {
+              "q": 16,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "60岁"
+                },
+                {
+                  "key": "B",
+                  "zh": "60多岁"
+                },
+                {
+                  "key": "C",
+                  "zh": "70岁"
+                }
+              ]
+            },
+            {
+              "q": 17,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "电脑"
+                },
+                {
+                  "key": "B",
+                  "zh": "杯子"
+                },
+                {
+                  "key": "C",
+                  "zh": "手机"
+                }
+              ]
+            },
+            {
+              "q": 18,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "女儿"
+                },
+                {
+                  "key": "B",
+                  "zh": "妹妹"
+                },
+                {
+                  "key": "C",
+                  "zh": "高女士"
+                }
+              ]
+            },
+            {
+              "q": 19,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "包子"
+                },
+                {
+                  "key": "B",
+                  "zh": "面包"
+                },
+                {
+                  "key": "C",
+                  "zh": "面条儿"
+                }
+              ]
+            },
+            {
+              "q": 20,
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "早上"
+                },
+                {
+                  "key": "B",
+                  "zh": "中午"
+                },
+                {
+                  "key": "C",
+                  "zh": "星期天"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "label_vi": "Phần II: Đọc hiểu (20 câu · 20 phút)",
+      "parts": [
+        {
+          "part": "I",
+          "range": "21-25",
+          "instruction_vi": "Chọn hình khớp với câu (A–F).",
+          "questions": [
+            {
+              "q": 21,
+              "zh": "王先生是医生。"
+            },
+            {
+              "q": 22,
+              "zh": "姐姐上午去超市买了菜。"
+            },
+            {
+              "q": 23,
+              "zh": "今天的早饭是牛奶和鸡蛋。"
+            },
+            {
+              "q": 24,
+              "zh": "我家有四口人，爸爸、妈妈、弟弟和我。"
+            },
+            {
+              "q": 25,
+              "zh": "她和好朋友都爱唱歌。"
+            }
+          ]
+        },
+        {
+          "part": "II",
+          "range": "26-30",
+          "instruction_vi": "Ghép câu hỏi với câu trả lời.",
+          "bank": [
+            {
+              "key": "A",
+              "zh": "商店。"
+            },
+            {
+              "key": "B",
+              "zh": "我学生。"
+            },
+            {
+              "key": "C",
+              "zh": "在桌子上。"
+            },
+            {
+              "key": "D",
+              "zh": "还没有。"
+            },
+            {
+              "key": "E",
+              "zh": "下雪了。"
+            },
+            {
+              "key": "F",
+              "zh": "好的，谢谢！"
+            }
+          ],
+          "questions": [
+            {
+              "q": 26,
+              "zh": "这是我的书，你的呢？",
+              "answer": "C"
+            },
+            {
+              "q": 27,
+              "zh": "你去哪儿买苹果？",
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "zh": "昨天天气怎么样？",
+              "answer": "E"
+            },
+            {
+              "q": 29,
+              "zh": "你和谁打电话呢？",
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "zh": "你下班了吗？",
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "part": "III",
+          "range": "31-35",
+          "instruction_vi": "Chọn từ điền vào chỗ trống.",
+          "bank": [
+            {
+              "key": "A",
+              "zh": "认识"
+            },
+            {
+              "key": "B",
+              "zh": "住"
+            },
+            {
+              "key": "C",
+              "zh": "晚饭"
+            },
+            {
+              "key": "D",
+              "zh": "叫"
+            },
+            {
+              "key": "E",
+              "zh": "汉字"
+            },
+            {
+              "key": "F",
+              "zh": "块"
+            }
+          ],
+          "questions": [
+            {
+              "q": 31,
+              "zh": "大家都没吃（ ）呢。",
+              "answer": "C"
+            },
+            {
+              "q": 32,
+              "zh": "在今天的中文课上，我学了很多（ ）。",
+              "answer": "E"
+            },
+            {
+              "q": 33,
+              "zh": "对不起，我不（ ）这个人。",
+              "answer": "A"
+            },
+            {
+              "q": 34,
+              "zh": "我和家人（ ）在北京。",
+              "answer": "B"
+            },
+            {
+              "q": 35,
+              "zh": "男：这些东西可以卖多少钱？ 女：80（ ）。",
+              "answer": "F"
+            }
+          ]
+        },
+        {
+          "part": "IV",
+          "range": "36-40",
+          "instruction_vi": "Đọc câu và chọn đáp án đúng.",
+          "questions": [
+            {
+              "q": 36,
+              "passage_zh": "下雨了，我们坐出租车回家吧。",
+              "question_zh": "说话人想怎么回家？",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "开车"
+                },
+                {
+                  "key": "B",
+                  "zh": "坐飞机"
+                },
+                {
+                  "key": "C",
+                  "zh": "坐出租车"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 37,
+              "passage_zh": "我儿子今年16岁了，正在上中学。",
+              "question_zh": "说话人的儿子是：",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "小学生"
+                },
+                {
+                  "key": "B",
+                  "zh": "中学生"
+                },
+                {
+                  "key": "C",
+                  "zh": "大学生"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 38,
+              "passage_zh": "小猫和小狗都在房间外睡觉呢。",
+              "question_zh": "小狗在：",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "桌子下"
+                },
+                {
+                  "key": "B",
+                  "zh": "房间里"
+                },
+                {
+                  "key": "C",
+                  "zh": "房间外"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 39,
+              "passage_zh": "我同学在这个学校工作很多年了，你有问题可以问他。",
+              "question_zh": "说话人的同学在哪儿上班？",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "饭店"
+                },
+                {
+                  "key": "B",
+                  "zh": "医院"
+                },
+                {
+                  "key": "C",
+                  "zh": "学校"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 40,
+              "passage_zh": "这个小朋友写字真好看。",
+              "question_zh": "那个小朋友：",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "名字好听"
+                },
+                {
+                  "key": "B",
+                  "zh": "写字好看"
+                },
+                {
+                  "key": "C",
+                  "zh": "正在读书"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

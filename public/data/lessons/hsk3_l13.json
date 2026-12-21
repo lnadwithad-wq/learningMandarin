@@ -1,0 +1,1029 @@
+{
+  "lesson_id": "hsk3_l13",
+  "hsk_level": 3,
+  "lesson_no": 13,
+  "title": {
+    "zh": "我的新邻居来自英国",
+    "pinyin": "Wǒ de xīn línjū láizì Yīngguó",
+    "vi": "Hàng xóm mới của tôi đến từ nước Anh",
+    "en": "My new neighbors come from the UK"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l13_v01",
+      "zh": "请客",
+      "pinyin": "qǐngkè",
+      "pos": "v.",
+      "en": "stand treat; host",
+      "vi": "mời khách"
+    },
+    {
+      "id": "hsk3_l13_v02",
+      "zh": "南方",
+      "pinyin": "nánfāng",
+      "pos": "n.",
+      "en": "south",
+      "vi": "phương nam; miền nam"
+    },
+    {
+      "id": "hsk3_l13_v03",
+      "zh": "北方",
+      "pinyin": "běifāng",
+      "pos": "n.",
+      "en": "north",
+      "vi": "phương bắc; miền bắc"
+    },
+    {
+      "id": "hsk3_l13_v04",
+      "zh": "做法",
+      "pinyin": "zuòfǎ",
+      "pos": "n.",
+      "en": "way of doing or making",
+      "vi": "cách làm"
+    },
+    {
+      "id": "hsk3_l13_v05",
+      "zh": "不同",
+      "pinyin": "bù tóng",
+      "pos": "adj.",
+      "en": "different",
+      "vi": "khác nhau"
+    },
+    {
+      "id": "hsk3_l13_v06",
+      "zh": "加",
+      "pinyin": "jiā",
+      "pos": "v.",
+      "en": "add",
+      "vi": "thêm"
+    },
+    {
+      "id": "hsk3_l13_v07",
+      "zh": "的话",
+      "pinyin": "dehuà",
+      "pos": "part.",
+      "en": "if (end of conditional clause)",
+      "vi": "nếu như"
+    },
+    {
+      "id": "hsk3_l13_v08",
+      "zh": "做客",
+      "pinyin": "zuòkè",
+      "pos": "v.",
+      "en": "be a guest",
+      "vi": "làm khách"
+    },
+    {
+      "id": "hsk3_l13_v09",
+      "zh": "邻居",
+      "pinyin": "línjū",
+      "pos": "n.",
+      "en": "neighbor",
+      "vi": "hàng xóm"
+    },
+    {
+      "id": "hsk3_l13_v10",
+      "zh": "放心",
+      "pinyin": "fàngxīn",
+      "pos": "v.",
+      "en": "feel at ease",
+      "vi": "yên tâm"
+    },
+    {
+      "id": "hsk3_l13_v11",
+      "zh": "酒",
+      "pinyin": "jiǔ",
+      "pos": "n.",
+      "en": "alcoholic drink; wine",
+      "vi": "rượu"
+    },
+    {
+      "id": "hsk3_l13_v12",
+      "zh": "放",
+      "pinyin": "fàng",
+      "pos": "v.",
+      "en": "put; place",
+      "vi": "đặt; để"
+    },
+    {
+      "id": "hsk3_l13_v13",
+      "zh": "客人",
+      "pinyin": "kèrén",
+      "pos": "n.",
+      "en": "guest",
+      "vi": "khách"
+    },
+    {
+      "id": "hsk3_l13_v14",
+      "zh": "晚会",
+      "pinyin": "wǎnhuì",
+      "pos": "n.",
+      "en": "evening party",
+      "vi": "tiệc tối; buổi liên hoan tối"
+    },
+    {
+      "id": "hsk3_l13_v15",
+      "zh": "礼物",
+      "pinyin": "lǐwù",
+      "pos": "n.",
+      "en": "gift; present",
+      "vi": "quà tặng"
+    },
+    {
+      "id": "hsk3_l13_v16",
+      "zh": "画家",
+      "pinyin": "huàjiā",
+      "pos": "n.",
+      "en": "painter",
+      "vi": "họa sĩ"
+    },
+    {
+      "id": "hsk3_l13_v17",
+      "zh": "盘子",
+      "pinyin": "pánzi",
+      "pos": "n.",
+      "en": "plate",
+      "vi": "đĩa"
+    },
+    {
+      "id": "hsk3_l13_v18",
+      "zh": "一边",
+      "pinyin": "yìbiān",
+      "pos": "adv.",
+      "en": "at the same time",
+      "vi": "vừa... vừa..."
+    },
+    {
+      "id": "hsk3_l13_v19",
+      "zh": "聊天儿",
+      "pinyin": "liáotiānr",
+      "pos": "v.",
+      "en": "chat",
+      "vi": "trò chuyện"
+    },
+    {
+      "id": "hsk3_l13_v20",
+      "zh": "来自",
+      "pinyin": "láizì",
+      "pos": "v.",
+      "en": "come from",
+      "vi": "đến từ"
+    },
+    {
+      "id": "hsk3_l13_v21",
+      "zh": "夫妻",
+      "pinyin": "fūqī",
+      "pos": "n.",
+      "en": "husband and wife",
+      "vi": "vợ chồng"
+    },
+    {
+      "id": "hsk3_l13_v22",
+      "zh": "直到",
+      "pinyin": "zhídào",
+      "pos": "v.",
+      "en": "until",
+      "vi": "cho đến khi"
+    },
+    {
+      "id": "hsk3_l13_v23",
+      "zh": "地图",
+      "pinyin": "dìtú",
+      "pos": "n.",
+      "en": "map",
+      "vi": "bản đồ"
+    },
+    {
+      "id": "hsk3_l13_v24",
+      "zh": "点",
+      "pinyin": "diǎn",
+      "pos": "n.",
+      "en": "dot; spot",
+      "vi": "điểm; chấm"
+    },
+    {
+      "id": "hsk3_l13_v25",
+      "zh": "感到",
+      "pinyin": "gǎndào",
+      "pos": "v.",
+      "en": "feel",
+      "vi": "cảm thấy"
+    },
+    {
+      "id": "hsk3_l13_v26",
+      "zh": "东方",
+      "pinyin": "dōngfāng",
+      "pos": "n.",
+      "en": "East",
+      "vi": "phương Đông"
+    },
+    {
+      "id": "hsk3_l13_v27",
+      "zh": "文化",
+      "pinyin": "wénhuà",
+      "pos": "n.",
+      "en": "culture",
+      "vi": "văn hóa"
+    },
+    {
+      "id": "hsk3_l13_pn01",
+      "zh": "英国",
+      "pinyin": "Yīngguó",
+      "pos": "pn.",
+      "en": "the United Kingdom (the UK)",
+      "vi": "nước Anh"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l13_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论不同地区生活习惯的差异。",
+              "en": "Be able to understand and discuss regional differences in living habits.",
+              "vi": "Nghe hiểu và thảo luận được về sự khác biệt thói quen sinh hoạt giữa các vùng miền."
+            },
+            {
+              "zh": "能听懂并使用感谢、祝福和夸赞等礼貌用语。",
+              "en": "Be able to use polite expressions of gratitude, good wishes, and compliments.",
+              "vi": "Biết dùng các cách diễn đạt lịch sự để cảm ơn, chúc mừng và khen ngợi."
+            },
+            {
+              "zh": "掌握“一边……，一边……”的用法，能描述同时进行的动作。",
+              "en": "Master 一边……，一边…… for simultaneous actions.",
+              "vi": "Nắm vững cấu trúc 一边……，一边…… cho hai hành động diễn ra đồng thời."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "夫妻",
+                "pinyin": "fūqī"
+              },
+              {
+                "label": "B",
+                "zh": "红茶",
+                "pinyin": "hóngchá"
+              },
+              {
+                "label": "C",
+                "zh": "盘子",
+                "pinyin": "pánzi"
+              },
+              {
+                "label": "D",
+                "zh": "礼物",
+                "pinyin": "lǐwù"
+              },
+              {
+                "label": "E",
+                "zh": "邻居",
+                "pinyin": "línjū"
+              },
+              {
+                "label": "F",
+                "zh": "画家",
+                "pinyin": "huàjiā"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l13_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Dương Đồng Lạc mời đồng nghiệp ăn cơm",
+          "scene": {
+            "zh": "在饭馆，杨同乐请同事吃饭。",
+            "en": "At the restaurant, Yang Tongle treated his colleagues to dinner.",
+            "vi": "Tại nhà hàng, Dương Đồng Lạc mời các đồng nghiệp ăn tối."
+          },
+          "audio_dialogue": "audio/hsk3/tb/13-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/13-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l13_v01",
+            "hsk3_l13_v02",
+            "hsk3_l13_v03",
+            "hsk3_l13_v04",
+            "hsk3_l13_v05",
+            "hsk3_l13_v06",
+            "hsk3_l13_v07",
+            "hsk3_l13_v08"
+          ],
+          "pre_listening": [
+            {
+              "q": "关于这家饭馆，可以知道什么？",
+              "options": [
+                "A 是一家面馆",
+                "B 鱼做得不好吃",
+                "C 是南方菜饭馆"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "南方菜和北方菜有什么不一样？",
+              "options": [
+                "A 做法不同",
+                "B 用的肉不同",
+                "C 吃的鱼不同"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "杨同乐",
+              "zh": "今天我请客，你们想吃什么就点什么！",
+              "en": "Today's my treat—feel free to order anything you like!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那我就不客气了。听说这家饭馆的鱼做得很特别？",
+              "en": "Then I won't hold back. I've heard the fish at this restaurant is quite special."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "对，南方菜跟你们北方菜的做法不同。除了鱼，你们还想吃什么？",
+              "en": "That's right. Southern dishes are prepared differently from northern ones. Besides fish, is there anything else you'd like?"
+            },
+            {
+              "speaker": "同事",
+              "zh": "我不常吃南方菜，还是你决定吧。",
+              "en": "I don't often eat southern food—why don't you decide?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "好，那再加一个鸡肉，一个……",
+              "en": "Okay, let's add a chicken dish and a..."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "咱们就三个人，别点那么多。",
+              "en": "There are only three of us—no need to order so much."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "好，那先来这几个菜。",
+              "en": "Got it. Let's start with these dishes for now."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "对了，下周我儿子过生日，你们有时间的话，就来我家做客，我给你们做北京菜。",
+              "en": "Oh, by the way, my son's birthday is next week. If you're free, come over to my place—I'll cook some Beijing dishes for you."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "假设复句“……的话，就……” · Hypothetical Complex Sentence",
+              "explanation": "Colloquial conditional ('if..., then...').",
+              "examples": [
+                "你们有时间的话，就来我家做客。",
+                "你觉得满意的话，咱们就买。",
+                "明天天气好的话，我就去爬山。"
+              ],
+              "title_zh": "假设复句“……的话，就……”",
+              "title_vi": "Câu phức giả thiết “……的话，就……”",
+              "explanation_vi": "Mẫu câu điều kiện thường dùng trong khẩu ngữ (“nếu… thì…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l13_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Chuẩn bị tiệc sinh nhật ở nhà",
+          "scene": {
+            "zh": "在家里，王一雪和刘明为生日会做准备。",
+            "en": "At home, Wang Yixue and Liu Ming were getting ready for the birthday party.",
+            "vi": "Ở nhà, Vương Nhất Tuyết và Lưu Minh đang chuẩn bị cho tiệc sinh nhật."
+          },
+          "audio_dialogue": "audio/hsk3/tb/13-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/13-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l13_v09",
+            "hsk3_l13_v10",
+            "hsk3_l13_v11",
+            "hsk3_l13_v12",
+            "hsk3_l13_v13"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘明在做什么？",
+              "options": [
+                "A 找东西",
+                "B 打扫房子",
+                "C 准备请客"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪为什么很担心？",
+              "options": [
+                "A 东西都没准备好",
+                "B 饮料和酒找不到了",
+                "C 第一次请新邻居来做客"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "第一次请新邻居来做客，总是担心有什么没准备好。",
+              "en": "It's our first time having the new neighbors over—I keep worrying that we might have missed something."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "放心吧，我帮你看了，都已经准备好了。",
+              "en": "Don't worry, I've double-checked everything. We're all set."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我记得刚才已经把饮料拿出来了，怎么不见了？",
+              "en": "I thought I already took out the drinks—where did they go?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我把饮料和酒都放进冰箱里了，客人来了再拿出来。",
+              "en": "I put all the drinks and alcohol in the fridge. We'll take them out when the guests arrive."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "音乐的声音合适吗？",
+              "en": "Does the music volume sound okay?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你把声音开得太大了，我去关小一点儿。",
+              "en": "You've turned it up too loud. I'll lower it a bit."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好，那我们就等客人来吧。",
+              "en": "Alright, let's wait for the guests now."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“把”字句(4) · 把 Sentence (4)",
+              "explanation": "Subject + 把 + Object + Verb + Complement of Direction / Complement of State.",
+              "examples": [
+                "你把声音开得太大了。",
+                "他把球踢进去了吗？",
+                "你把字写得太小了，我看不清楚。"
+              ],
+              "title_zh": "“把”字句(4)",
+              "title_vi": "Câu chữ “把” (4)",
+              "explanation_vi": "Chủ ngữ + 把 + Tân ngữ + Động từ + Bổ ngữ xu hướng / Bổ ngữ trạng thái."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l13_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Tiệc sinh nhật Lưu Tiểu Minh",
+          "scene": {
+            "zh": "在家里，王一雪和刘明办生日会。",
+            "en": "At home, Wang Yixue and Liu Ming were holding a birthday party.",
+            "vi": "Ở nhà, Vương Nhất Tuyết và Lưu Minh đang tổ chức tiệc sinh nhật."
+          },
+          "audio_dialogue": "audio/hsk3/tb/13-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/13-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l13_v14",
+            "hsk3_l13_v15",
+            "hsk3_l13_v16",
+            "hsk3_l13_v17",
+            "hsk3_l13_v18",
+            "hsk3_l13_v19"
+          ],
+          "pre_listening": [
+            {
+              "q": "朋友们为什么来王一雪家？",
+              "options": [
+                "A 她过生日",
+                "B 她喜欢请客",
+                "C 她儿子过生日"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪和朋友现在准备做什么？",
+              "options": [
+                "A 吃蛋糕",
+                "B 一起画画",
+                "C 吃北京菜"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "谢谢你们来参加我儿子的生日晚会，希望大家今晚玩得开心。",
+              "en": "Thank you all for coming to my son's birthday party. I hope everyone has a wonderful time tonight."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "小明，生日快乐！我准备了一个小礼物，希望你喜欢！",
+              "en": "Happy birthday, Xiaoming! I brought a small gift for you—I hope you like it!"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "谢谢您，我可以打开吗？",
+              "en": "Thank you! May I open it now?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "当然可以，你妈妈说你跟姐姐一样，都喜欢画画，对吗？",
+              "en": "Of course. Your mom mentioned that you love painting, just like your sister. Is that right?"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "对，我想做一名画家。啊！画板和画笔，这正是我需要的。我太喜欢了。",
+              "en": "Yes, I want to be a painter someday. Wow—a drawing board and paintbrushes. This is exactly what I wanted. I love it so much!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我去把盘子拿过来，咱们一边吃蛋糕，一边聊天儿吧。",
+              "en": "I'll go get the plates. How about we have some cake and chat for a while?"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "并列复句“一边……，一边……” · Simultaneous Actions",
+              "explanation": "Indicates two actions taking place simultaneously (can be shortened to 边……边……).",
+              "examples": [
+                "咱们一边吃蛋糕，一边聊天儿吧。",
+                "我喜欢一边跑步，一边听音乐。",
+                "你不应该边开车边打电话。"
+              ],
+              "title_zh": "并列复句“一边……，一边……”",
+              "title_vi": "Câu phức song song “一边……，一边……”",
+              "explanation_vi": "Biểu thị hai hành động diễn ra cùng một lúc (“vừa… vừa…”, có thể rút gọn thành 边……边……)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l13_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Vương Nhất Tuyết",
+          "scene": {
+            "zh": "在家里，王一雪在写日记。",
+            "en": "At home, Wang Yixue was writing in her diary.",
+            "vi": "Ở nhà, Vương Nhất Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/13-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/13-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l13_v20",
+            "hsk3_l13_v21",
+            "hsk3_l13_v22",
+            "hsk3_l13_v23",
+            "hsk3_l13_v24",
+            "hsk3_l13_v25",
+            "hsk3_l13_v26",
+            "hsk3_l13_v27",
+            "hsk3_l13_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪家的新邻居是什么人？",
+              "options": [
+                "A 中国人",
+                "B 英国夫妻",
+                "C 不会说中文的人"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪请邻居来家里做什么？",
+              "options": [
+                "A 教他们说中文",
+                "B 请他们吃中国菜",
+                "C 给他们讲旅游的事"
+              ],
+              "answer": "B"
+            }
+          ],
+          "paragraph": {
+            "zh": "我的新邻居是来自英国的夫妻。上周我去他们家做客了。他们做了很多好吃的，还准备了英国的红茶。那天我跟他们一边喝红茶，一边聊天儿，直到十二点多才回家。他们年轻的时候喜欢旅游，他家有一张世界地图，上面每一个红点都是他们去过的地方。后来，他们感到东方的文化很特别，就开始学习中文。今天是小明的生日，我请他们到我家玩，来看看中国人的家，也尝尝中国菜。",
+            "en": "My new neighbors are a couple from the United Kingdom. Last week, I visited their home. They prepared a lot of delicious food and even served British tea. That day, we chatted over tea until after midnight. When they were young, both of them loved traveling. There's a world map in their home, and each red dot on the map represents a place they've visited. Later, they became fascinated by Eastern culture and started learning Chinese. Today is Xiaoming's birthday, and I've invited them to my home to experience a Chinese household and try some Chinese cuisine."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l13_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "加",
+              "B": "放",
+              "C": "请客",
+              "D": "做客",
+              "E": "聊天儿"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我们一边吃饭一边___，时间过得很快。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "咱们只点了一个鸡肉，再___几个肉菜吧。",
+                "answer": "A"
+              },
+              {
+                "no": 3,
+                "sentence": "谢谢小王今天___，下周你们都去我家，我给大家做饭吃。",
+                "answer": "C"
+              },
+              {
+                "no": 4,
+                "sentence": "在南方的一些城市，你去别人家___的时候会先喝茶。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "桌子上___着一些饮料，你们想喝什么就拿，跟在自己家一样。",
+                "answer": "B"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "不同",
+              "B": "直到",
+              "C": "来自",
+              "D": "感到",
+              "E": "放心"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：昨天的生日晚会玩得怎么样？ B：玩得太开心了，___十一点我才回家。",
+                "answer": "B"
+              },
+              {
+                "no": 7,
+                "sentence": "A：你去外国人家做客，会不会___不太习惯？ B：第一次是有一点儿，但是慢慢就习惯了。",
+                "answer": "D"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你的同学们是哪国人？ B：他们都___不同的地方，大家的文化也不一样。",
+                "answer": "C"
+              },
+              {
+                "no": 9,
+                "sentence": "A：现在你可以___了，吃的喝的都准备好了。 B：我怕他们吃不习惯我做的菜。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：你们国家过生日和这里过生日有什么___？ B：差不多。我们也是先吃饭，再一起吃蛋糕。",
+                "answer": "A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l13_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "请客与做客 (Hosting and Visiting)",
+              "words": [
+                "请客",
+                "做客",
+                "客人",
+                "邻居",
+                "夫妻",
+                "丈夫",
+                "妻子",
+                "老",
+                "欢迎",
+                "礼物",
+                "酒",
+                "咖啡",
+                "茶",
+                "饮料",
+                "菜",
+                "糖",
+                "杯子",
+                "盘子",
+                "晚会",
+                "聊天儿"
+              ]
+            },
+            {
+              "theme": "地图与区域 (Maps and Regions)",
+              "words": [
+                "地图",
+                "南方",
+                "北方",
+                "东方",
+                "西方",
+                "来自"
+              ]
+            }
+          ],
+          "collocations": [
+            "一位客人",
+            "新邻居",
+            "老夫老妻",
+            "欢迎大家",
+            "一个礼物",
+            "送礼物",
+            "生日晚会",
+            "一杯酒",
+            "一个盘子",
+            "一瓶饮料",
+            "世界地图",
+            "西方人"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "邻居常常来我家跟我（ ）。",
+              "answer": "聊天儿"
+            },
+            {
+              "no": 2,
+              "sentence": "欢迎你们来我家（ ），快请进。",
+              "answer": "做客"
+            },
+            {
+              "no": 3,
+              "sentence": "谢谢你们来参加我的生日（ ）。",
+              "answer": "晚会"
+            },
+            {
+              "no": 4,
+              "sentence": "我来自中国（ ），那里冬天特别冷。",
+              "answer": "北方"
+            },
+            {
+              "no": 5,
+              "sentence": "今天我（ ），大家多点点儿、多吃点儿，别客气。",
+              "answer": "请客"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l13_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "白",
+              "自"
+            ],
+            "examples": [
+              {
+                "char": "白",
+                "words": [
+                  "明白",
+                  "白色"
+                ],
+                "sentence": "他说的意思你听明白了吗？"
+              },
+              {
+                "char": "自",
+                "words": [
+                  "来自",
+                  "自行车"
+                ],
+                "sentence": "大家好，我来自英国。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "只",
+            "readings": [
+              {
+                "word": "一只",
+                "pinyin": "yì zhī",
+                "sentence": "这双鞋一只大一只小，不能穿。你把它们拿回去吧。"
+              },
+              {
+                "word": "只能",
+                "pinyin": "zhǐ néng",
+                "sentence": "明天下雨的话，就只能在家看电视了。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l13_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "我下周休假，打算去（nán）方旅游。",
+              "target_pinyin": "nán",
+              "answer": "南"
+            },
+            {
+              "q_no": 26,
+              "sentence": "五个人点四个菜有点儿少，再（jiā）两个吧。",
+              "target_pinyin": "jiā",
+              "answer": "加"
+            },
+            {
+              "q_no": 27,
+              "sentence": "今天是我的生日，这是妈妈送我的生日（lǐ）物。",
+              "target_pinyin": "lǐ",
+              "answer": "礼"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "做客",
+              "sample": "朋友一家来我家做客，还带了礼物。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "盘子",
+              "sample": "她正在洗盘子。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "聊天儿",
+              "sample": "三个朋友一边喝咖啡，一边聊天儿。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 13",
+      "pages": [
+        {
+          "page_id": "hsk3_l13_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/13-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "这些都是我去过的地方。",
+              "B": "谢谢，我很喜欢这位画家。",
+              "C": "不好意思，可能是糖放多了。",
+              "D": "好的，没想到天气越来越冷了。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "那是张先生和王女士，他们是夫妻。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "那边的两个人是谁？",
+                "answer": "F"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你把蛋糕做得太甜了。",
+                "answer": "C"
+              },
+              {
+                "q_no": 13,
+                "prompt": "你的地图上怎么有这么多红点？",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "我觉得你们家的这些画太漂亮了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 15,
+                "prompt": "明天有雪，出去的话，就再加一件衣服吧。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "请客",
+              "B": "感到",
+              "C": "不同",
+              "D": "放心",
+              "E": "鞋",
+              "F": "来自"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "我在比赛中得到了好成绩，（ ）特别快乐。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "老师，我有一个问题：这两个词有什么（ ）？",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "大家好，我（ ）英国，欢迎你们有时间去旅游。",
+                "answer": "F"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：今天我（ ），您想吃什么就点什么。 B：您太客气了，我吃什么都可以。",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：下课后，别忘了把这些书放回办公室去。 B：好的，李老师，您（ ）吧。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "喂，我才看见您的电话，刚才我去楼下接几位客人，没带手机。您找我有什么事？",
+              "question": "他正在做什么？",
+              "options": [
+                "A 打电话",
+                "B 接客人",
+                "C 往楼下走"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 22,
+              "passage": "你写作业以前先复习笔记吗？小安跟你不同，她是遇到不会做的题再看笔记。",
+              "question": "小安是怎么做的？",
+              "options": [
+                "A 先复习",
+                "B 先写作业",
+                "C 边看笔记边写作业"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "明天晚上公司有一个晚会，小丽很想参加，但是她找不到合适的衣服，需要买一条新裙子。小丽希望同事明天有时间的话，能和她一起去买，但是同事明天白天要去开会，没有时间去商场，只能和小丽在晚会上见了。",
+              "question": "小丽明天做什么？",
+              "options": [
+                "A 买衣服",
+                "B 去开会",
+                "C 和朋友吃饭"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "关于同事，可以知道什么？",
+              "options": [
+                "A 要去参加晚会",
+                "B 没有合适的衣服",
+                "C 要跟小丽去买裙子"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

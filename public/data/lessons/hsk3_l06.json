@@ -1,0 +1,1047 @@
+{
+  "lesson_id": "hsk3_l06",
+  "hsk_level": 3,
+  "lesson_no": 6,
+  "title": {
+    "zh": "高铁上还可以点外卖",
+    "pinyin": "Gāotiě shang hái kěyǐ diǎn wàimài",
+    "vi": "Trên tàu cao tốc còn có thể đặt đồ ăn mang về",
+    "en": "You can even order takeout on a high-speed train"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l06_v01",
+      "zh": "该",
+      "pinyin": "gāi",
+      "pos": "mod.",
+      "en": "should; ought to",
+      "vi": "nên; đến lúc"
+    },
+    {
+      "id": "hsk3_l06_v02",
+      "zh": "打算",
+      "pinyin": "dǎsuàn",
+      "pos": "v./n.",
+      "en": "plan; intention",
+      "vi": "dự định"
+    },
+    {
+      "id": "hsk3_l06_v03",
+      "zh": "高铁",
+      "pinyin": "gāotiě",
+      "pos": "n.",
+      "en": "high-speed train",
+      "vi": "tàu cao tốc"
+    },
+    {
+      "id": "hsk3_l06_v04",
+      "zh": "行",
+      "pinyin": "xíng",
+      "pos": "v./adj.",
+      "en": "be all right; capable",
+      "vi": "được; ổn"
+    },
+    {
+      "id": "hsk3_l06_v05",
+      "zh": "路口",
+      "pinyin": "lùkǒu",
+      "pos": "n.",
+      "en": "intersection; crossing",
+      "vi": "ngã tư; giao lộ"
+    },
+    {
+      "id": "hsk3_l06_v06",
+      "zh": "小心",
+      "pinyin": "xiǎoxīn",
+      "pos": "v./adj.",
+      "en": "take care; careful",
+      "vi": "cẩn thận"
+    },
+    {
+      "id": "hsk3_l06_v07",
+      "zh": "迟到",
+      "pinyin": "chídào",
+      "pos": "v.",
+      "en": "be late",
+      "vi": "đến muộn"
+    },
+    {
+      "id": "hsk3_l06_v08",
+      "zh": "红绿灯",
+      "pinyin": "hóng-lǜdēng",
+      "pos": "n.",
+      "en": "traffic lights",
+      "vi": "đèn giao thông"
+    },
+    {
+      "id": "hsk3_l06_v09",
+      "zh": "后来",
+      "pinyin": "hòulái",
+      "pos": "n.",
+      "en": "afterward; later",
+      "vi": "sau này"
+    },
+    {
+      "id": "hsk3_l06_v10",
+      "zh": "急",
+      "pinyin": "jí",
+      "pos": "adj./v.",
+      "en": "urgent; be anxious",
+      "vi": "vội; gấp"
+    },
+    {
+      "id": "hsk3_l06_v11",
+      "zh": "如果",
+      "pinyin": "rúguǒ",
+      "pos": "conj.",
+      "en": "if",
+      "vi": "nếu"
+    },
+    {
+      "id": "hsk3_l06_v12",
+      "zh": "以前",
+      "pinyin": "yǐqián",
+      "pos": "n.",
+      "en": "earlier times; before",
+      "vi": "trước đây"
+    },
+    {
+      "id": "hsk3_l06_v13",
+      "zh": "耳机",
+      "pinyin": "ěrjī",
+      "pos": "n.",
+      "en": "earphone; headphone",
+      "vi": "tai nghe"
+    },
+    {
+      "id": "hsk3_l06_v14",
+      "zh": "充电宝",
+      "pinyin": "chōngdiànbǎo",
+      "pos": "n.",
+      "en": "power bank",
+      "vi": "sạc dự phòng"
+    },
+    {
+      "id": "hsk3_l06_v15",
+      "zh": "常用",
+      "pinyin": "cháng yòng",
+      "pos": "phr.",
+      "en": "commonly used",
+      "vi": "thường dùng"
+    },
+    {
+      "id": "hsk3_l06_v16",
+      "zh": "越",
+      "pinyin": "yuè",
+      "pos": "adv.",
+      "en": "the more...",
+      "vi": "càng"
+    },
+    {
+      "id": "hsk3_l06_v17",
+      "zh": "分开",
+      "pinyin": "fēnkāi",
+      "pos": "v.",
+      "en": "separate",
+      "vi": "tách ra"
+    },
+    {
+      "id": "hsk3_l06_v18",
+      "zh": "检查",
+      "pinyin": "jiǎnchá",
+      "pos": "v.",
+      "en": "check (up); inspect",
+      "vi": "kiểm tra"
+    },
+    {
+      "id": "hsk3_l06_v19",
+      "zh": "刷",
+      "pinyin": "shuā",
+      "pos": "v.",
+      "en": "scan; swipe",
+      "vi": "quét (thẻ/hộ chiếu)"
+    },
+    {
+      "id": "hsk3_l06_v20",
+      "zh": "检票",
+      "pinyin": "jiǎnpiào",
+      "pos": "v.",
+      "en": "check/inspect tickets",
+      "vi": "soát vé"
+    },
+    {
+      "id": "hsk3_l06_v21",
+      "zh": "电梯",
+      "pinyin": "diàntī",
+      "pos": "n.",
+      "en": "elevator; escalator",
+      "vi": "thang máy"
+    },
+    {
+      "id": "hsk3_l06_v22",
+      "zh": "放假",
+      "pinyin": "fàngjià",
+      "pos": "v.",
+      "en": "have a vacation",
+      "vi": "nghỉ lễ"
+    },
+    {
+      "id": "hsk3_l06_v23",
+      "zh": "沙发",
+      "pinyin": "shāfā",
+      "pos": "n.",
+      "en": "sofa",
+      "vi": "ghế sô pha"
+    },
+    {
+      "id": "hsk3_l06_v24",
+      "zh": "安静",
+      "pinyin": "ānjìng",
+      "pos": "adj.",
+      "en": "quiet",
+      "vi": "yên tĩnh"
+    },
+    {
+      "id": "hsk3_l06_v25",
+      "zh": "选择",
+      "pinyin": "xuǎnzé",
+      "pos": "v.",
+      "en": "choose",
+      "vi": "lựa chọn"
+    },
+    {
+      "id": "hsk3_l06_v26",
+      "zh": "必须",
+      "pinyin": "bìxū",
+      "pos": "adv.",
+      "en": "have to; must",
+      "vi": "nhất định phải"
+    },
+    {
+      "id": "hsk3_l06_pn01",
+      "zh": "北京南站",
+      "pinyin": "Běijīng Nán Zhàn",
+      "pos": "pn.",
+      "en": "Beijing South Railway Station",
+      "vi": "Ga Bắc Kinh Nam"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l06_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍交通方式的特点和出行体验。",
+              "en": "Be able to understand and introduce transportation characteristics and travel experiences.",
+              "vi": "Nghe hiểu và giới thiệu được đặc điểm giao thông và trải nghiệm du lịch."
+            },
+            {
+              "zh": "能听懂并使用“如果”表达假设的情况和结果。",
+              "en": "Be able to use 如果……，就…… for hypothetical situations.",
+              "vi": "Biết sử dụng 如果……，就…… cho các tình huống giả định."
+            },
+            {
+              "zh": "掌握“越来越”短语，能描述事物的变化趋势。",
+              "en": "Master 越来越 to describe changing trends.",
+              "vi": "Nắm vững cấu trúc 越来越 để miêu tả xu hướng thay đổi theo thời gian."
+            },
+            {
+              "zh": "了解中国的现代交通方式——高铁。",
+              "en": "Understand China's modern high-speed rail.",
+              "vi": "Tìm hiểu về hệ thống đường sắt cao tốc hiện đại của Trung Quốc."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "高铁",
+                "pinyin": "gāotiě"
+              },
+              {
+                "label": "B",
+                "zh": "检票",
+                "pinyin": "jiǎnpiào"
+              },
+              {
+                "label": "C",
+                "zh": "耳机",
+                "pinyin": "ěrjī"
+              },
+              {
+                "label": "D",
+                "zh": "路口",
+                "pinyin": "lùkǒu"
+              },
+              {
+                "label": "E",
+                "zh": "红绿灯",
+                "pinyin": "hóng-lǜdēng"
+              },
+              {
+                "label": "F",
+                "zh": "沙发",
+                "pinyin": "shāfā"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l06_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Mua vé tàu cao tốc đi Thượng Hải",
+          "scene": {
+            "zh": "在咖啡厅里，李文和白家月在聊天儿。",
+            "en": "In the café, Li Wen and Bai Jiayue were chatting.",
+            "vi": "Trong quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/6-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/6-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l06_v01",
+            "hsk3_l06_v02",
+            "hsk3_l06_v03",
+            "hsk3_l06_v04"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文和白家月打算怎么去上海？",
+              "options": [
+                "A 开车",
+                "B 坐飞机",
+                "C 坐高铁"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "李文觉得高铁怎么样？",
+              "options": [
+                "A 高铁票很贵",
+                "B 又快又舒服",
+                "C 买票不方便"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "家月，咱们该买去上海的票了。你打算怎么去上海？",
+              "en": "Jiayue, it's time to buy our tickets to Shanghai. How do you want to get there?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我还没坐过高铁，咱们坐高铁去，怎么样？",
+              "en": "I've never taken a high-speed train before. How about we go by high-speed train?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "没问题，从北京到上海的高铁很多，非常方便。",
+              "en": "No problem. There are many high-speed trains from Beijing to Shanghai—it's very convenient."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "行！怎么买高铁票？",
+              "en": "Great! How do we buy the tickets?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "用手机App就能买。给我你的护照，我帮你买。",
+              "en": "We can buy them on a mobile App. Give me your passport, and I'll get them for you."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "早就听说过高铁，终于可以坐上了。",
+              "en": "I've heard about the high-speed train for a long time. I'm glad I can finally take it."
+            },
+            {
+              "speaker": "李文",
+              "zh": "高铁又快又舒服，你一定会喜欢的。",
+              "en": "It's fast and comfortable—you're going to love it."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“该……了” · Fixed Pattern 该……了",
+              "explanation": "Indicates it is time to do something (colloquial).",
+              "examples": [
+                "咱们该买去上海的票了。",
+                "八点了，该上课了。",
+                "已经很晚了，我该睡觉了。"
+              ],
+              "title_zh": "固定格式“该……了”",
+              "title_vi": "Mẫu câu cố định “该……了”",
+              "explanation_vi": "Biểu thị đã đến lúc phải làm việc gì đó (thường dùng trong khẩu ngữ: “đến lúc… rồi”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l06_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Trên đường ra ga tàu cao tốc",
+          "scene": {
+            "zh": "在车上，刘明开车送白家月和李文去高铁站。",
+            "en": "In the car, Liu Ming was driving Bai Jiayue and Li Wen to the high-speed train station.",
+            "vi": "Trên ô tô, Lưu Minh đang lái xe đưa Bạch Gia Nguyệt và Lý Văn ra ga tàu cao tốc."
+          },
+          "audio_dialogue": "audio/hsk3/tb/6-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/6-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l06_v05",
+            "hsk3_l06_v06",
+            "hsk3_l06_v07",
+            "hsk3_l06_v08",
+            "hsk3_l06_v09",
+            "hsk3_l06_v10",
+            "hsk3_l06_v11",
+            "hsk3_l06_v12"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文和白家月现在在哪儿？",
+              "options": [
+                "A 在高铁站",
+                "B 在出租车上",
+                "C 在刘明的车上"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "如果没走错，他们什么时候到？",
+              "options": [
+                "A 马上就到了",
+                "B 二十分钟以前就到了",
+                "C 一个小时以前就到了"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "过了前面的路口就到高铁站了。",
+              "en": "Once we pass the intersection up ahead, we'll reach the high-speed train station."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我看见了。马上就到了，这条路车很多，您小心点儿。",
+              "en": "I see it. We'll be there soon. There are a lot of cars on this road. Please drive carefully."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好，你们还有一个小时，应该不会迟到的。",
+              "en": "Okay. You still have an hour, so you probably won't be late."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我发现这条路车多，红绿灯也多。",
+              "en": "I've noticed that this road not only has heavy traffic but also many traffic lights."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "是啊，这条路我走过一次，后来再也不走了。",
+              "en": "Yeah, I took this road once before and never used it again afterward."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "那您今天为什么走了这条路？",
+              "en": "Then why did you take it today?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我一急就走错了。如果没走错，二十分钟以前就到了。",
+              "en": "I got anxious and took a wrong turn. If I hadn't, we would've arrived twenty minutes earlier."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "假设复句“如果……，就……” · Hypothetical Complex Sentence",
+              "explanation": "如果 introduces the hypothesis; 就 introduces the result (second subject goes before 就).",
+              "examples": [
+                "如果没走错，二十分钟以前就到了。",
+                "如果你需要帮忙，就给我打电话。",
+                "如果有时间，我就去上海玩几天。"
+              ],
+              "title_zh": "假设复句“如果……，就……”",
+              "title_vi": "Câu phức giả thiết “如果……，就……”",
+              "explanation_vi": "如果 nêu điều kiện giả định; 就 dẫn ra kết quả (nếu vế sau có chủ ngữ riêng thì đặt trước 就)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l06_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Soát vé vào ga",
+          "scene": {
+            "zh": "在高铁站，李文和白家月排队安检、检票。",
+            "en": "At the high-speed train station, Li Wen and Bai Jiayue were waiting in line for security check and ticket inspection.",
+            "vi": "Tại ga tàu cao tốc, Lý Văn và Bạch Gia Nguyệt đang xếp hàng kiểm tra an ninh và soát vé."
+          },
+          "audio_dialogue": "audio/hsk3/tb/6-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/6-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l06_v13",
+            "hsk3_l06_v14",
+            "hsk3_l06_v15",
+            "hsk3_l06_v16",
+            "hsk3_l06_v17",
+            "hsk3_l06_v18",
+            "hsk3_l06_v19",
+            "hsk3_l06_v20",
+            "hsk3_l06_v21"
+          ],
+          "pre_listening": [
+            {
+              "q": "常用的东西李文放在哪里？",
+              "options": [
+                "A 手里",
+                "B 包里",
+                "C 行李箱里"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "他们在哪里检票进站？",
+              "options": [
+                "A 车站门口",
+                "B 一层门口",
+                "C 二层检票口"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "李文，我的耳机没电了，你有充电宝吗？",
+              "en": "Li Wen, my earphones have run out of battery. Do you have a power bank?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "有，这些常用的东西我都放在包里了，我给你拿。",
+              "en": "Yes, I keep all these daily essentials in my bag. Let me get it for you."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "前面的人越来越多。",
+              "en": "There are more and more people ahead of us."
+            },
+            {
+              "speaker": "李文",
+              "zh": "对，马上就进高铁站了。咱们一起走，别分开。",
+              "en": "Right, we're about to enter the high-speed train station. Let's stay together and don't get separated."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好，你检查一下，高铁票都拿好了吗？",
+              "en": "Okay, could you check if we've got all the high-speed train tickets?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "不用拿票，刷护照就能检票进站。",
+              "en": "No need for a paper ticket. You can just scan your passport to enter."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "去哪里检票？",
+              "en": "Where do we do the ticket check?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "检票口在二层，我们一会儿坐电梯上去。",
+              "en": "The ticket gates are on the second floor. We'll take the elevator up in a moment."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定短语“越来越” · Set Phrase 越来越",
+              "explanation": "越来越 + Adjective / Psychological Verb (no other degree adverb). Indicates change over time.",
+              "examples": [
+                "前面的人越来越多。",
+                "我越来越喜欢这里的生活了。",
+                "她越来越高，也越来越漂亮了。"
+              ],
+              "title_zh": "固定短语“越来越”",
+              "title_vi": "Cụm từ cố định “越来越”",
+              "explanation_vi": "越来越 + Tính từ / Động từ tâm lý (không dùng kèm phó từ mức độ khác) diễn tả mức độ tăng dần theo thời gian (“ngày càng…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l06_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Bạch Gia Nguyệt kể về chuyến đi",
+          "scene": {
+            "zh": "在家里，白家月给安妮打电话介绍自己的旅行。",
+            "en": "At home, Bai Jiayue was calling Annie to tell her about her trip.",
+            "vi": "Ở nhà, Bạch Gia Nguyệt gọi điện kể cho An Ni nghe về chuyến đi của mình."
+          },
+          "audio_dialogue": "audio/hsk3/tb/6-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/6-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l06_v22",
+            "hsk3_l06_v23",
+            "hsk3_l06_v24",
+            "hsk3_l06_v25",
+            "hsk3_l06_v26",
+            "hsk3_l06_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月觉得坐高铁怎么样？",
+              "options": [
+                "A 高铁站很远",
+                "B 高铁上很舒服",
+                "C 高铁上人很多"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "喜欢坐高铁的人多不多？",
+              "options": [
+                "A 不太多",
+                "B 有点儿多",
+                "C 越来越多"
+              ],
+              "answer": "C"
+            }
+          ],
+          "paragraph": {
+            "zh": "这次放假，我去了北京，还去了上海。我是从北京南站坐高铁去的上海。我觉得坐在高铁上跟坐在家里的沙发上一样，又安静又舒服。坐累了就站一会儿，饿了就点外卖。对，你没听错，高铁上可以点外卖，只需要选择好车站和想吃的东西，到站时不用下车，服务员就会给你拿过来。现在喜欢坐高铁的人越来越多。我爸妈来中国旅游的时候，必须带他们也坐一次高铁。",
+            "en": "During the vacation, I went to Beijing and also visited Shanghai. I took the high-speed train from Beijing South Railway Station to Shanghai. Sitting on the train felt just like sitting on my sofa at home. It's quiet and comfortable. When I got tired of sitting, I stood up for a while; when I got hungry, I ordered takeout. Yes, you heard that right—you can order takeout on a high-speed train! Just select your station and the food you want, and you don't need to get off the train when it arrives—the staff will bring it to you. Now, more and more people prefer traveling by high-speed train. When my parents come to China for a visit, I'll definitely take them on a high-speed train ride."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l06_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "该",
+              "B": "刷",
+              "C": "急",
+              "D": "后来",
+              "E": "以前"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我没带钱，可以___信用卡吗？",
+                "answer": "B"
+              },
+              {
+                "no": 2,
+                "sentence": "不用太早，星期五___买票就可以。",
+                "answer": "E"
+              },
+              {
+                "no": 3,
+                "sentence": "飞机马上就要起飞了，你的手机___关机了。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "前面的路口人很多，你开慢一点儿，别___。",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "她开始的时候说要来，___打电话说不来了。",
+                "answer": "D"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "选择",
+              "B": "检查",
+              "C": "小心",
+              "D": "必须",
+              "E": "打算"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：你一个人开车，路上要___。 B：好的，谢谢。",
+                "answer": "C"
+              },
+              {
+                "no": 7,
+                "sentence": "A：马上就要出门了，你再___一下，护照什么的都带了吧？ B：都带了，放在包里了。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：明天晚上六点的火车，你几点出门？ B：我___四点半出门，晚一点儿也没关系。",
+                "answer": "E"
+              },
+              {
+                "no": 9,
+                "sentence": "A：坐高铁四个多小时，坐飞机两个小时，你想坐什么？ B：高铁站比机场近多了，我还是想___高铁。",
+                "answer": "A"
+              },
+              {
+                "no": 10,
+                "sentence": "A：我能坐在你旁边吗？ B：不行，咱们的票是分开的，你___坐在前面。",
+                "answer": "D"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l06_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "12306是什么？",
+            "title_en": "What Is 12306?",
+            "video_id": "6-1",
+            "title_vi": "12306 là gì?",
+            "note_en": "12306 is China Railway’s official app and website for booking high-speed train tickets across the country."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l06_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "交通出行 (Transportation)",
+              "words": [
+                "飞机",
+                "高铁",
+                "火车",
+                "地铁",
+                "汽车",
+                "出租车",
+                "公交车",
+                "自行车",
+                "走路",
+                "车站",
+                "机场",
+                "机票",
+                "起飞",
+                "晚点",
+                "检票",
+                "路上",
+                "路",
+                "路口",
+                "红绿灯",
+                "等",
+                "刷"
+              ]
+            },
+            {
+              "theme": "方位方向 (Directions)",
+              "words": [
+                "东",
+                "南",
+                "西",
+                "北",
+                "前",
+                "后",
+                "左",
+                "右",
+                "上",
+                "下",
+                "里",
+                "外"
+              ]
+            }
+          ],
+          "collocations": [
+            "坐高铁",
+            "高铁票",
+            "公交车站",
+            "检票口",
+            "打/叫出租车",
+            "骑自行车",
+            "前面的路口",
+            "等红灯",
+            "飞机起飞",
+            "火车晚点",
+            "刷护照",
+            "去机场的路上"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "他们的火车（ ）了，咱们还要再等两个小时。",
+              "answer": "晚点"
+            },
+            {
+              "no": 2,
+              "sentence": "现在都晚上十点多了，路上的（ ）还这么多。",
+              "answer": "汽车/车"
+            },
+            {
+              "no": 3,
+              "sentence": "如果你不想坐飞机，咱们就坐（ ），也很快就能到。",
+              "answer": "高铁"
+            },
+            {
+              "no": 4,
+              "sentence": "我已经到机场了，还有一个多小时，飞机就（ ）了。",
+              "answer": "起飞"
+            },
+            {
+              "no": 5,
+              "sentence": "请您往前开，我们在路口等（ ），马上就能过去了。",
+              "answer": "红绿灯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l06_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "心",
+              "必"
+            ],
+            "examples": [
+              {
+                "char": "心",
+                "words": [
+                  "小心"
+                ],
+                "sentence": "小心，前面有车！"
+              },
+              {
+                "char": "必",
+                "words": [
+                  "必须"
+                ],
+                "sentence": "这个工作今天必须做完。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "过",
+            "readings": [
+              {
+                "word": "去过",
+                "pinyin": "qùguo",
+                "sentence": "如果你去过北京，咱们就去西安。"
+              },
+              {
+                "word": "难过",
+                "pinyin": "nánguò",
+                "sentence": "听完后，我觉得越来越难过。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l06_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "你用（ěr）机听音乐吧，我要学习了。",
+              "target_pinyin": "ěr",
+              "answer": "耳"
+            },
+            {
+              "q_no": 26,
+              "sentence": "（Rú）果您想换本书，就告诉我，我帮您拿。",
+              "target_pinyin": "rú",
+              "answer": "如"
+            },
+            {
+              "q_no": 27,
+              "sentence": "你再检（chá）一下，护照和机票都带好了吗？",
+              "target_pinyin": "chá",
+              "answer": "查"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "电梯",
+              "sample": "我们坐电梯上去吧。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "安静",
+              "sample": "这家咖啡馆很安静。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "检查",
+              "sample": "医生正在给他检查眼睛。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 6",
+      "pages": [
+        {
+          "page_id": "hsk3_l06_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/6-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "好的，我会慢慢开的。",
+              "B": "妈妈说她要带我去海边。",
+              "C": "不会，从这儿走过去只要十分钟。",
+              "D": "爸爸让我晚上九点以前必须回家。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "从这儿往前走，到了第一个路口，往右走就是。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "就要放假了，你打算做什么？",
+                "answer": "B"
+              },
+              {
+                "q_no": 12,
+                "prompt": "下雪了，你路上一定要小心。",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "不好意思，请问地铁站怎么走？",
+                "answer": "F"
+              },
+              {
+                "q_no": 14,
+                "prompt": "你一直看手表，有什么急事吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "prompt": "还有30分钟电影就开始了，咱们会迟到吗？",
+                "answer": "C"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "选择",
+              "B": "高铁",
+              "C": "小心",
+              "D": "电梯",
+              "E": "鞋",
+              "F": "检票"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "该（ ）了。拿好票，我们现在就过去吧。",
+                "answer": "F"
+              },
+              {
+                "q_no": 17,
+                "sentence": "路上（ ）点儿，到了那儿就给我打电话。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "你可以（ ）这家宾馆，就在火车站旁边，方便得很。",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你怎么还没到？大家都在等你。 B：不好意思，我已经到楼下了，马上就坐（ ）上去。",
+                "answer": "D"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：我们这次旅游还坐（ ），怎么样？ B：行，又快又舒服，也比坐飞机方便。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "我爱人对现在住的房子比较满意。房子虽然不大，但很干净，也很安静，住着很舒服。",
+              "question": "他现在的房子怎么样？",
+              "options": [
+                "A 很大",
+                "B 很舒服",
+                "C 不太安静"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 22,
+              "passage": "乐乐，你从酒店出来后往西走，到第一个红绿灯再往北走，就能看到咖啡馆了，我就在那儿等你。",
+              "question": "他在哪儿等乐乐？",
+              "options": [
+                "A 酒店",
+                "B 咖啡馆",
+                "C 红绿灯路口"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "明天我是这么打算的：如果天气好，咱们就去爬山，在外面拍拍照、吃吃东西。这几天天气越来越热了，咱们早点儿去，下午就回来。如果明天下雨，咱们就在家里看电影吧。",
+              "question": "如果明天不下雨，他打算做什么？",
+              "options": [
+                "A 去外面爬山",
+                "B 在家看电影",
+                "C 去超市买东西"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "他为什么想下午回来？",
+              "options": [
+                "A 天气热",
+                "B 下午会下雨",
+                "C 想看个电影"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

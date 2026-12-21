@@ -1,0 +1,864 @@
+{
+  "lesson_id": "hsk2_l09",
+  "hsk_level": 2,
+  "lesson_no": 9,
+  "title": {
+    "zh": "我去买杯奶茶",
+    "pinyin": "Wǒ qù mǎi bēi nǎichá",
+    "vi": "Em đi mua cốc trà sữa",
+    "en": "I'm going to buy a cup of bubble tea"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l09_v01",
+      "zh": "坏",
+      "pinyin": "huài",
+      "pos": "tính từ",
+      "en": "bad; broken; ruined",
+      "vi": "hỏng; xấu"
+    },
+    {
+      "id": "hsk2_l09_v02",
+      "zh": "旁边",
+      "pinyin": "pángbiān",
+      "pos": "danh từ",
+      "en": "side; next to",
+      "vi": "bên cạnh"
+    },
+    {
+      "id": "hsk2_l09_v03",
+      "zh": "男孩儿",
+      "pinyin": "nánháir",
+      "pos": "danh từ",
+      "en": "boy",
+      "vi": "bé trai; chàng trai"
+    },
+    {
+      "id": "hsk2_l09_v04",
+      "zh": "这样",
+      "pinyin": "zhèyàng",
+      "pos": "đại từ",
+      "en": "such; like this; so",
+      "vi": "như thế này"
+    },
+    {
+      "id": "hsk2_l09_v05",
+      "zh": "个子",
+      "pinyin": "gèzi",
+      "pos": "danh từ",
+      "en": "height; stature",
+      "vi": "vóc dáng; chiều cao"
+    },
+    {
+      "id": "hsk2_l09_v06",
+      "zh": "那么",
+      "pinyin": "nàme",
+      "pos": "đại từ",
+      "en": "like that; so",
+      "vi": "như thế kia; đến vậy"
+    },
+    {
+      "id": "hsk2_l09_v07",
+      "zh": "高",
+      "pinyin": "gāo",
+      "pos": "tính từ",
+      "en": "tall; high",
+      "vi": "cao"
+    },
+    {
+      "id": "hsk2_l09_v08",
+      "zh": "门口",
+      "pinyin": "ménkǒu",
+      "pos": "danh từ",
+      "en": "doorway; entrance",
+      "vi": "cửa ra vào; cổng"
+    },
+    {
+      "id": "hsk2_l09_v09",
+      "zh": "咖啡",
+      "pinyin": "kāfēi",
+      "pos": "danh từ",
+      "en": "coffee",
+      "vi": "cà phê"
+    },
+    {
+      "id": "hsk2_l09_v10",
+      "zh": "离",
+      "pinyin": "lí",
+      "pos": "động từ",
+      "en": "be away from",
+      "vi": "cách"
+    },
+    {
+      "id": "hsk2_l09_v11",
+      "zh": "近",
+      "pinyin": "jìn",
+      "pos": "tính từ",
+      "en": "close; nearby",
+      "vi": "gần"
+    },
+    {
+      "id": "hsk2_l09_v12",
+      "zh": "走路",
+      "pinyin": "zǒulù",
+      "pos": "động từ",
+      "en": "walk",
+      "vi": "đi bộ"
+    },
+    {
+      "id": "hsk2_l09_v13",
+      "zh": "周",
+      "pinyin": "zhōu",
+      "pos": "danh từ",
+      "en": "week",
+      "vi": "tuần"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l09_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并使用“没有”描述事物之间的差别。",
+              "en": "Be able to use 没有 ('not as...as') for comparisons.",
+              "vi": "Biết dùng câu chữ “没有” (không… bằng) để so sánh."
+            },
+            {
+              "zh": "掌握动词“离”的用法，能表达处所或时间的距离。",
+              "en": "Master the verb 离 for spatial or temporal distance.",
+              "vi": "Nắm vững động từ “离” để diễn tả khoảng cách về không gian hoặc thời gian."
+            },
+            {
+              "zh": "掌握时量补语(1)的用法，能描述动作持续的时间。",
+              "en": "Master complements of duration (1).",
+              "vi": "Nắm vững bổ ngữ thời lượng (1)."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "个子",
+                "pinyin": "gèzi"
+              },
+              {
+                "label": "B",
+                "zh": "走路",
+                "pinyin": "zǒulù"
+              },
+              {
+                "label": "C",
+                "zh": "咖啡",
+                "pinyin": "kāfēi"
+              },
+              {
+                "label": "D",
+                "zh": "门口",
+                "pinyin": "ménkǒu"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l09_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Mua quần cho con trai",
+          "scene": {
+            "zh": "在商店，王一雪和刘明在看裤子。",
+            "en": "In the store, Wang Yixue and Liu Ming were looking at pants.",
+            "vi": "Trong cửa hàng, Vương Nhất Tuyết và Lưu Minh đang xem quần."
+          },
+          "audio_dialogue": "audio/hsk2/tb/9-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/9-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l09_v01",
+            "hsk2_l09_v02",
+            "hsk2_l09_v03",
+            "hsk2_l09_v04",
+            "hsk2_l09_v05",
+            "hsk2_l09_v06",
+            "hsk2_l09_v07"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪为什么想给儿子买裤子？",
+              "options": [
+                "A 儿子的裤子坏了",
+                "B 儿子喜欢新裤子",
+                "C 儿子明天过生日"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "刘明觉得哪条裤子好看？",
+              "options": [
+                "A 黑色的裤子",
+                "B 白色的裤子",
+                "C 上次买的裤子"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "儿子的裤子坏了，我们给他买条新的吧。",
+              "pinyin": "Érzi de kùzi huài le, wǒmen gěi tā mǎi tiáo xīn de ba.",
+              "en": "Our son's pants are torn. Let's buy him a new pair.",
+              "vi": "Quần của con trai bị hỏng rồi, chúng ta mua cho con một chiếc mới đi."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好啊。",
+              "pinyin": "Hǎo a.",
+              "en": "Okay.",
+              "vi": "Được thôi."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你看这条黑色的怎么样？",
+              "pinyin": "Nǐ kàn zhè tiáo hēisè de zěnmeyàng?",
+              "en": "How about this pair of black ones?",
+              "vi": "Anh thấy chiếc màu đen này thế nào?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "没有你上次买的那条好看。",
+              "pinyin": "Méiyǒu nǐ shàng cì mǎi de nà tiáo hǎokàn.",
+              "en": "They're not as nice as the ones you bought last time.",
+              "vi": "Không đẹp bằng chiếc lần trước em mua."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！",
+              "pinyin": "Pángbiān nàge nánháir jiù chuānle zhèyàng de kùzi, wǒ juéde hěn hǎokàn a!",
+              "en": "The boy next to us is wearing pants like these, and I think they look great!",
+              "vi": "Cậu bé bên cạnh cũng mặc chiếc quần như thế này, em thấy đẹp lắm mà!"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "儿子的个子没有他那么高，穿上就不会太好看。",
+              "pinyin": "Érzi de gèzi méiyǒu tā nàme gāo, chuānshàng jiù bú huì tài hǎokàn.",
+              "en": "Our son isn't as tall as him, so they wouldn't look so good on him.",
+              "vi": "Con trai mình không cao bằng cậu bé đó nên mặc vào sẽ không đẹp lắm đâu."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好吧，我们再去那边看看。",
+              "pinyin": "Hǎo ba, wǒmen zài qù nàbiān kànkan.",
+              "en": "Alright, let's go over there and take another look.",
+              "vi": "Thôi được, chúng ta sang bên kia xem thêm vậy."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(3) · Comparative Sentences (3)",
+              "explanation": "A 没有 B + (这么/那么) + Adjective ('not as...as'). Interrogative affirmative uses 有 (妹妹有姐姐高吗？).",
+              "examples": [
+                "儿子的个子没有他那么高。",
+                "昨天没有今天这么冷。",
+                "妹妹有姐姐高吗？"
+              ],
+              "explanation_vi": "A 没有 B + (这么/那么) + Tính từ (A không… bằng B). Dạng nghi vấn khẳng định dùng “有” (VD: 妹妹有姐姐高吗？).",
+              "title_vi": "Câu so sánh (3)",
+              "title_zh": "比较句(3)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l09_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Trà sữa hay cà phê",
+          "scene": {
+            "zh": "在商店门口，王一雪和刘明往外走。",
+            "en": "At the entrance of the store, Wang Yixue and Liu Ming were walking out.",
+            "vi": "Ở cửa cửa hàng, Vương Nhất Tuyết và Lưu Minh đang bước ra ngoài."
+          },
+          "audio_dialogue": "audio/hsk2/tb/9-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/9-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l09_v08",
+            "hsk2_l09_v09",
+            "hsk2_l09_v10"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪想喝什么？",
+              "options": [
+                "A 牛奶",
+                "B 奶茶",
+                "C 咖啡"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "刘明现在想去哪儿？",
+              "options": [
+                "A 家里",
+                "B 奶茶店",
+                "C 咖啡店"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "门口有家奶茶店。你想喝杯奶茶吗？",
+              "pinyin": "Ménkǒu yǒu jiā nǎichádiàn. Nǐ xiǎng hē bēi nǎichá ma?",
+              "en": "There's a bubble tea shop at the entrance. Do you want a cup of bubble tea?",
+              "vi": "Ngay cửa có quán trà sữa kìa. Anh có muốn uống một cốc trà sữa không?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我想喝咖啡，还是去咖啡店吧。",
+              "pinyin": "Wǒ xiǎng hē kāfēi, háishi qù kāfēidiàn ba.",
+              "en": "I'd prefer coffee. Let's go to a coffee shop.",
+              "vi": "Anh muốn uống cà phê hơn, hay là đến quán cà phê đi."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "咖啡店离这儿有点儿远。",
+              "pinyin": "Kāfēidiàn lí zhèr yǒudiǎnr yuǎn.",
+              "en": "The coffee shop is a bit far from here.",
+              "vi": "Quán cà phê cách đây hơi xa một chút."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "没关系，那家店的咖啡很好喝。",
+              "pinyin": "Méi guānxi, nà jiā diàn de kāfēi hěn hǎohē.",
+              "en": "That's fine. The coffee in that shop is very good.",
+              "vi": "Không sao đâu, cà phê ở quán đó ngon lắm."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那你等一下，我去买杯奶茶。",
+              "pinyin": "Nà nǐ děng yíxià, wǒ qù mǎi bēi nǎichá.",
+              "en": "Then wait here for a moment while I go and buy a cup of bubble tea.",
+              "vi": "Vậy anh đợi một chút, em đi mua một cốc trà sữa."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你不想喝咖啡吗？",
+              "pinyin": "Nǐ bù xiǎng hē kāfēi ma?",
+              "en": "Don't you want to drink coffee?",
+              "vi": "Em không muốn uống cà phê à?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "喝了咖啡，晚上就别想睡觉了。",
+              "pinyin": "Hēle kāfēi, wǎnshang jiù bié xiǎng shuì jiào le.",
+              "en": "I can't fall asleep if I drink coffee.",
+              "vi": "Uống cà phê xong thì tối khỏi ngủ luôn đấy."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动词“离” · Verb 离",
+              "explanation": "A 离 B + distance/time. Indicates spatial or temporal distance.",
+              "examples": [
+                "咖啡店离这儿有点儿远。",
+                "学校离医院不远。",
+                "现在离我的生日还有三天。"
+              ],
+              "explanation_vi": "A 离 B + khoảng cách / thời gian. Diễn tả khoảng cách về không gian hoặc thời gian giữa A và B.",
+              "title_vi": "Động từ “离” (cách)",
+              "title_zh": "动词“离”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l09_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Đi bộ về nhà",
+          "scene": {
+            "zh": "在咖啡店门口，王一雪和刘明在聊天儿。",
+            "en": "At the entrance of a coffee shop, Wang Yixue and Liu Ming were chatting.",
+            "vi": "Ở cửa quán cà phê, Vương Nhất Tuyết và Lưu Minh đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/9-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/9-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l09_v11",
+            "hsk2_l09_v12"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明想怎么回家？",
+              "options": [
+                "A 打车",
+                "B 走路",
+                "C 跑步"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "走路回家要多长时间？",
+              "options": [
+                "A 半个多小时",
+                "B 一个多小时",
+                "C 一个半小时"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "我们打车回去吧。",
+              "pinyin": "Wǒmen dǎchē huíqù ba.",
+              "en": "Let's take a taxi home.",
+              "vi": "Chúng ta bắt taxi về đi."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "这里离家很近，还是走路吧。",
+              "pinyin": "Zhèlǐ lí jiā hěn jìn, háishi zǒulù ba.",
+              "en": "It's close to home. Let's walk.",
+              "vi": "Ở đây cách nhà rất gần, hay là đi bộ đi."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "要走多长时间？",
+              "pinyin": "Yào zǒu duō cháng shíjiān?",
+              "en": "How long will it take?",
+              "vi": "Đi bộ mất bao lâu?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "走半个多小时就到了。",
+              "pinyin": "Zǒu bàn gè duō xiǎoshí jiù dào le.",
+              "en": "Walking will take a little more than half an hour.",
+              "vi": "Đi bộ hơn nửa tiếng là tới rồi."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好的。每天上下班都坐车，今天运动运动吧。",
+              "pinyin": "Hǎo de. Měi tiān shàng-xiàbān dōu zuò chē, jīntiān yùndòng yùndòng ba.",
+              "en": "Alright. I take the car to and from work every day, so I'll get some exercise today.",
+              "vi": "Được thôi. Ngày nào đi làm về cũng ngồi xe, hôm nay vận động một chút vậy."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "时量补语(1) · Complement of Duration (1)",
+              "explanation": "Subject + Verb + Duration. Thing object goes after duration (看了一个晚上电视); pronoun goes before (等了她一个小时). Double 了 indicates ongoing action.",
+              "examples": [
+                "走半个多小时就到了。",
+                "李文等了她一个小时。",
+                "他写了半个小时汉字了。"
+              ],
+              "explanation_vi": "Chủ ngữ + Động từ + Thời lượng. Tân ngữ chỉ sự vật đặt sau thời lượng (看了一个晚上电视); đại từ nhân xưng đặt trước thời lượng (等了她一个小时). Hai chữ “了” biểu thị hành động vẫn đang tiếp diễn.",
+              "title_vi": "Bổ ngữ thời lượng (1)",
+              "title_zh": "时量补语(1)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l09_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Vương Nhất Tuyết",
+          "scene": {
+            "zh": "在房间，王一雪在写日记。",
+            "en": "In the room, Wang Yixue was writing in her diary.",
+            "vi": "Trong phòng, Vương Nhất Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/9-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/9-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l09_v13"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "王一雪和刘明给儿子买了几件衣服。",
+              "answer": false
+            },
+            {
+              "statement": "因为想运动，所以王一雪和刘明是走回家的。",
+              "answer": true
+            }
+          ],
+          "paragraph": {
+            "zh": "这周刘明休息，我下班后跟他去了一家商店。商店里边的衣服没有大商场里的好看。我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。因为想运动运动，所以喝完东西，我们就走回家了。",
+            "pinyin": "Zhè zhōu Liú Míng xiūxi, wǒ xiàbān hòu gēn tā qùle yì jiā shāngdiàn. Shāngdiàn lǐbian de yīfu méiyǒu dà shāngchǎng li de hǎokàn. Wǒmen méiyǒu mǎidào xǐhuan de yīfu, cóng shāngdiàn chūlái jiù dào kāfēidiàn zuòle zuò. Yīnwèi xiǎng yùndòng yùndòng, suǒyǐ hēwán dōngxi, wǒmen jiù zǒuhuí jiā le.",
+            "en": "Liu Ming has the whole week off, so I went to a store with him after work. The clothes in the store weren't as nice as those in big shopping malls. We didn't find any clothes we liked, so after leaving the store, we went to a coffee shop to sit for a while. Since we wanted to get some exercise, we walked home after finishing our drinks.",
+            "vi": "Tuần này Lưu Minh được nghỉ nên tan làm tôi đi cửa hàng cùng anh ấy. Quần áo trong cửa hàng không đẹp bằng ở trung tâm thương mại lớn. Không chọn được bộ nào ưng ý nên rời khỏi cửa hàng, chúng tôi đến quán cà phê ngồi một lát. Vì muốn vận động nên uống xong chúng tôi đã đi bộ về nhà."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "王一雪和刘明没有买到什么？",
+              "options": [
+                "A 衣服",
+                "B 水果",
+                "C 咖啡"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "王一雪和刘明去哪儿坐了坐？",
+              "options": [
+                "A 商店",
+                "B 商场",
+                "C 咖啡店"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l09_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "旁边",
+              "B": "走路",
+              "C": "那么",
+              "D": "个子",
+              "E": "这样"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你女儿十多岁，___这么高啊！",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "咖啡店不远，我们是___过去的。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "我们住的酒店___有个公交站，那儿有到火车站的公交车。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "A：我也喜欢___的茶杯，你是在哪儿买的？ B：我是在公司门口那家商店买的。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "A：虽然今天的工作也不少，但是我觉得没有昨天___累。 B：那我们出去走一走吧。",
+                "answer": "C"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l09_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "新中式茶饮",
+            "title_en": "New Chinese Tea Drink",
+            "video_id": "9-1",
+            "title_vi": "Trà thức uống phong cách mới của Trung Quốc",
+            "note_en": "New-style Chinese tea shops blend traditional loose-leaf teas with fresh fruit, milk caps, and modern café culture."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l09_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "咖啡店",
+              "pinyin": "kāfēidiàn",
+              "from": [
+                "咖啡",
+                "商店"
+              ],
+              "en": "coffee shop",
+              "vi": "quán cà phê"
+            },
+            {
+              "zh": "男生",
+              "pinyin": "nánshēng",
+              "from": [
+                "男孩儿",
+                "学生"
+              ],
+              "en": "male student; boy",
+              "vi": "nam sinh, bạn nam"
+            },
+            {
+              "zh": "咖啡杯",
+              "pinyin": "kāfēibēi",
+              "from": [
+                "咖啡",
+                "杯子"
+              ],
+              "en": "coffee cup",
+              "vi": "cốc cà phê"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "您好，这个（ ）多少钱？",
+              "answer": "咖啡杯"
+            },
+            {
+              "no": 2,
+              "sentence": "我认识那个（ ），我们是同学。",
+              "answer": "男生"
+            },
+            {
+              "no": 3,
+              "sentence": "我有点儿累了，我们去（ ）里休息一下吧。",
+              "answer": "咖啡店"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l09_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "木字旁",
+              "name_py": "mùzìpáng",
+              "radical": "木",
+              "examples": [
+                "校",
+                "样"
+              ]
+            },
+            {
+              "name_zh": "口字旁",
+              "name_py": "kǒuzìpáng",
+              "radical": "口",
+              "examples": [
+                "吃",
+                "喝"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "校",
+              "word": "学校",
+              "sentence": "我家离学校不远。"
+            },
+            {
+              "char": "样",
+              "word": "这样",
+              "sentence": "我没穿过这样的衣服。"
+            },
+            {
+              "char": "吃",
+              "word": "好吃",
+              "sentence": "我觉得饺子没有包子好吃。"
+            },
+            {
+              "char": "喝",
+              "word": "好喝",
+              "sentence": "我觉得奶茶没有咖啡好喝。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l09_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "⻊",
+              "B": "木",
+              "C": "方",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "zǒu lù",
+                "given": "走 各",
+                "target_char": "路",
+                "answer": "A"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "zhè yàng",
+                "given": "这 羊",
+                "target_char": "样",
+                "answer": "B"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "páng biān",
+                "given": "立冖 边",
+                "target_char": "旁",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "我的（gè）子比爸爸还高。",
+              "target_pinyin": "gè",
+              "answer": "个"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我的手表（huài）了。",
+              "target_pinyin": "huài",
+              "answer": "坏"
+            },
+            {
+              "q_no": 30,
+              "sentence": "丈夫这两（zhōu）太忙了，每天都很晚回家。",
+              "target_pinyin": "zhōu",
+              "answer": "周"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 9",
+      "pages": [
+        {
+          "page_id": "hsk2_l09_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/9-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "离",
+              "B": "周",
+              "C": "走路",
+              "D": "这样",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "你看，我（ ）写，对吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "sentence": "车站（ ）酒店很近，从酒店出去往左边走五分钟就能到。",
+                "answer": "A"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：下（ ）我休息，我们出去旅游吧。 男：你休息几天？时间长我们可以去上海。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：你每天怎么上下班？ 女：因为公司离家很近，所以我每天（ ）上下班。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "来了两周了。",
+              "B": "没问题，这儿没人。",
+              "C": "不知道为什么，我觉得没有昨天好。",
+              "D": "你都看了一天了，休息休息吧。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "这本书真有意思。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "prompt": "你今天好点儿了吧？",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "prompt": "我可以坐在你旁边吗？",
+                "answer": "B"
+              },
+              {
+                "q_no": 21,
+                "prompt": "你什么时候来上海的？",
+                "answer": "A"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "我家离爷爷、奶奶家不远，我每个星期六都去。每次奶奶都会给我做好吃的，爷爷会跟我一起看书、写字。",
+              "question": "爷爷：",
+              "options": [
+                "A 走路来看他",
+                "B 给他做吃的",
+                "C 和他一起学习"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "老师打来电话，说我儿子不舒服，让我过去接孩子。我公司离儿子的学校很近，走十分钟就到了。我走到学校，就看见儿子已经在门口等我了。",
+              "question": "他是怎么去儿子学校的？",
+              "options": [
+                "A 走路",
+                "B 跑步",
+                "C 打车"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "我女儿今年15岁，她爱好运动，一下课就去打篮球，所以个子高高的，很多男同学都没她高。",
+              "question": "女儿喜欢做什么？",
+              "options": [
+                "A 上课",
+                "B 睡觉",
+                "C 打篮球"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

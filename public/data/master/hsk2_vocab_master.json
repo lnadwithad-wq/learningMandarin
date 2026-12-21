@@ -1,0 +1,2149 @@
+{
+  "hsk_level": 2,
+  "total_vocab_entries": 211,
+  "total_proper_nouns": 3,
+  "vocab": [
+    {
+      "id": "hsk2_l01_v01",
+      "zh": "就",
+      "pinyin": "jiù",
+      "pos": "phó từ",
+      "en": "exactly; precisely",
+      "vi": "chính là; liền",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v02",
+      "zh": "给",
+      "pinyin": "gěi",
+      "pos": "giới từ",
+      "en": "to; for",
+      "vi": "cho",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v03",
+      "zh": "让",
+      "pinyin": "ràng",
+      "pos": "động từ",
+      "en": "let; allow; ask sb to",
+      "vi": "bảo; để; khiến",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v04",
+      "zh": "接",
+      "pinyin": "jiē",
+      "pos": "động từ",
+      "en": "meet; welcome; pick up",
+      "vi": "đón; nghe (điện thoại)",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v05",
+      "zh": "次",
+      "pinyin": "cì",
+      "pos": "lượng từ",
+      "en": "time; occurrence",
+      "vi": "lần",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v06",
+      "zh": "旅游",
+      "pinyin": "lǚyóu",
+      "pos": "động từ",
+      "en": "travel; make a tour",
+      "vi": "du lịch",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v07",
+      "zh": "帮忙",
+      "pinyin": "bāngmáng",
+      "pos": "động từ",
+      "en": "help",
+      "vi": "giúp đỡ",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v08",
+      "zh": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "pos": "cụm từ",
+      "en": "sorry; excuse me; embarrassed",
+      "vi": "ngại quá; xin lỗi",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v09",
+      "zh": "已经",
+      "pinyin": "yǐjīng",
+      "pos": "phó từ",
+      "en": "already",
+      "vi": "đã",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v10",
+      "zh": "那",
+      "pinyin": "nà",
+      "pos": "liên từ",
+      "en": "then; in that case",
+      "vi": "vậy thì",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v11",
+      "zh": "介绍",
+      "pinyin": "jièshào",
+      "pos": "động từ",
+      "en": "introduce",
+      "vi": "giới thiệu",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v12",
+      "zh": "有时",
+      "pinyin": "yǒushí",
+      "pos": "phó từ",
+      "en": "sometimes",
+      "vi": "đôi khi; có lúc",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v13",
+      "zh": "懂",
+      "pinyin": "dǒng",
+      "pos": "động từ",
+      "en": "understand; know",
+      "vi": "hiểu",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l01_v14",
+      "zh": "意思",
+      "pinyin": "yìsi",
+      "pos": "danh từ",
+      "en": "meaning; idea",
+      "vi": "ý nghĩa; ý tứ",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l02_v01",
+      "zh": "公交车",
+      "pinyin": "gōngjiāochē",
+      "pos": "danh từ",
+      "en": "bus",
+      "vi": "xe buýt",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v02",
+      "zh": "但",
+      "pinyin": "dàn",
+      "pos": "liên từ",
+      "en": "but; yet",
+      "vi": "nhưng",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v03",
+      "zh": "车站",
+      "pinyin": "chēzhàn",
+      "pos": "danh từ",
+      "en": "stop; station",
+      "vi": "bến xe; trạm xe",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v04",
+      "zh": "远",
+      "pinyin": "yuǎn",
+      "pos": "tính từ",
+      "en": "far away",
+      "vi": "xa",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v05",
+      "zh": "打车",
+      "pinyin": "dǎchē",
+      "pos": "động từ",
+      "en": "take/hail a taxi",
+      "vi": "bắt taxi",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v06",
+      "zh": "还是",
+      "pinyin": "háishi",
+      "pos": "phó từ",
+      "en": "had better",
+      "vi": "vẫn là; hay là",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v07",
+      "zh": "啊",
+      "pinyin": "a",
+      "pos": "trợ từ",
+      "en": "modal particle (appreciation/agreement)",
+      "vi": "à; nhé; đấy",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v08",
+      "zh": "万",
+      "pinyin": "wàn",
+      "pos": "số từ",
+      "en": "ten thousand",
+      "vi": "vạn (mười nghìn)",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v09",
+      "zh": "名",
+      "pinyin": "míng",
+      "pos": "lượng từ / danh từ",
+      "en": "measure word for people; rank; name",
+      "vi": "người (lượng từ); hạng",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v10",
+      "zh": "网上",
+      "pinyin": "wǎngshang",
+      "pos": "danh từ",
+      "en": "online; on the internet",
+      "vi": "trên mạng",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v11",
+      "zh": "外国",
+      "pinyin": "wàiguó",
+      "pos": "danh từ",
+      "en": "foreign country",
+      "vi": "nước ngoài",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v12",
+      "zh": "间",
+      "pinyin": "jiān",
+      "pos": "lượng từ",
+      "en": "measure word for rooms",
+      "vi": "gian; phòng (lượng từ)",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v13",
+      "zh": "教室",
+      "pinyin": "jiàoshì",
+      "pos": "danh từ",
+      "en": "classroom",
+      "vi": "phòng học",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v14",
+      "zh": "票",
+      "pinyin": "piào",
+      "pos": "danh từ",
+      "en": "ticket",
+      "vi": "vé",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v15",
+      "zh": "别",
+      "pinyin": "bié",
+      "pos": "phó từ",
+      "en": "don't; had better not",
+      "vi": "đừng",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l02_v16",
+      "zh": "过来",
+      "pinyin": "guòlái",
+      "pos": "động từ",
+      "en": "come here; come over",
+      "vi": "qua đây",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l03_v01",
+      "zh": "回来",
+      "pinyin": "huílái",
+      "pos": "động từ",
+      "en": "come back",
+      "vi": "trở về",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v02",
+      "zh": "这么",
+      "pinyin": "zhème",
+      "pos": "đại từ",
+      "en": "so; such",
+      "vi": "như thế này; đến thế",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v03",
+      "zh": "完",
+      "pinyin": "wán",
+      "pos": "động từ",
+      "en": "end; complete; finish",
+      "vi": "xong; hết",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v04",
+      "zh": "一起",
+      "pinyin": "yìqǐ",
+      "pos": "phó từ",
+      "en": "together",
+      "vi": "cùng nhau",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v05",
+      "zh": "出去",
+      "pinyin": "chūqù",
+      "pos": "động từ",
+      "en": "go/get out",
+      "vi": "ra ngoài",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v06",
+      "zh": "洗",
+      "pinyin": "xǐ",
+      "pos": "động từ",
+      "en": "wash",
+      "vi": "rửa; giặt",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v07",
+      "zh": "自己",
+      "pinyin": "zìjǐ",
+      "pos": "đại từ",
+      "en": "oneself",
+      "vi": "tự mình; bản thân",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v08",
+      "zh": "拿",
+      "pinyin": "ná",
+      "pos": "động từ",
+      "en": "take; hold",
+      "vi": "cầm; lấy",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v09",
+      "zh": "手",
+      "pinyin": "shǒu",
+      "pos": "danh từ",
+      "en": "hand",
+      "vi": "tay",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v10",
+      "zh": "为什么",
+      "pinyin": "wèi shénme",
+      "pos": "cụm từ",
+      "en": "why",
+      "vi": "tại sao",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v11",
+      "zh": "不错",
+      "pinyin": "búcuò",
+      "pos": "tính từ",
+      "en": "not bad; pretty good",
+      "vi": "không tệ; khá tốt",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v12",
+      "zh": "送",
+      "pinyin": "sòng",
+      "pos": "động từ",
+      "en": "see off; accompany; give as gift",
+      "vi": "đưa; tiễn; tặng",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v13",
+      "zh": "回去",
+      "pinyin": "huíqù",
+      "pos": "động từ",
+      "en": "return; go back",
+      "vi": "quay về",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v14",
+      "zh": "每",
+      "pinyin": "měi",
+      "pos": "đại từ",
+      "en": "each; every",
+      "vi": "mỗi",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l03_v15",
+      "zh": "累",
+      "pinyin": "lèi",
+      "pos": "tính từ",
+      "en": "tired; weary",
+      "vi": "mệt",
+      "lesson_no": 3,
+      "lesson_id": "hsk2_l03"
+    },
+    {
+      "id": "hsk2_l04_v01",
+      "zh": "过",
+      "pinyin": "guo",
+      "pos": "trợ từ",
+      "en": "aspect particle (past experience)",
+      "vi": "từng; qua (trợ từ động thái)",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v02",
+      "zh": "商场",
+      "pinyin": "shāngchǎng",
+      "pos": "danh từ",
+      "en": "shopping mall; department store",
+      "vi": "trung tâm thương mại",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v03",
+      "zh": "进去",
+      "pinyin": "jìnqù",
+      "pos": "động từ",
+      "en": "go/get in",
+      "vi": "đi vào",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v04",
+      "zh": "条",
+      "pinyin": "tiáo",
+      "pos": "lượng từ",
+      "en": "measure word for long/narrow things",
+      "vi": "chiếc; cái (quần, cá, đường...)",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v05",
+      "zh": "裤子",
+      "pinyin": "kùzi",
+      "pos": "danh từ",
+      "en": "trousers; pants",
+      "vi": "quần",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v06",
+      "zh": "白色",
+      "pinyin": "báisè",
+      "pos": "danh từ",
+      "en": "white",
+      "vi": "màu trắng",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v07",
+      "zh": "因为",
+      "pinyin": "yīnwèi",
+      "pos": "liên từ",
+      "en": "because",
+      "vi": "bởi vì",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v08",
+      "zh": "试",
+      "pinyin": "shì",
+      "pos": "động từ",
+      "en": "try",
+      "vi": "thử",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v09",
+      "zh": "红色",
+      "pinyin": "hóngsè",
+      "pos": "danh từ",
+      "en": "red",
+      "vi": "màu đỏ",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v10",
+      "zh": "所以",
+      "pinyin": "suǒyǐ",
+      "pos": "liên từ",
+      "en": "so; therefore",
+      "vi": "cho nên",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v11",
+      "zh": "书包",
+      "pinyin": "shūbāo",
+      "pos": "danh từ",
+      "en": "schoolbag",
+      "vi": "cặp sách",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v12",
+      "zh": "过去",
+      "pinyin": "guòqù",
+      "pos": "động từ",
+      "en": "pass by; go over",
+      "vi": "qua đó",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v13",
+      "zh": "绿色",
+      "pinyin": "lǜsè",
+      "pos": "danh từ",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v14",
+      "zh": "黑色",
+      "pinyin": "hēisè",
+      "pos": "danh từ",
+      "en": "black",
+      "vi": "màu đen",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v15",
+      "zh": "更",
+      "pinyin": "gèng",
+      "pos": "phó từ",
+      "en": "more; even more",
+      "vi": "càng",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l04_v16",
+      "zh": "颜色",
+      "pinyin": "yánsè",
+      "pos": "danh từ",
+      "en": "color",
+      "vi": "màu sắc",
+      "lesson_no": 4,
+      "lesson_id": "hsk2_l04"
+    },
+    {
+      "id": "hsk2_l05_v01",
+      "zh": "快",
+      "pinyin": "kuài",
+      "pos": "phó từ / tính từ",
+      "en": "hurry up; fast",
+      "vi": "nhanh",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v02",
+      "zh": "下来",
+      "pinyin": "xiàlái",
+      "pos": "động từ",
+      "en": "come down",
+      "vi": "xuống đây",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v03",
+      "zh": "上来",
+      "pinyin": "shànglái",
+      "pos": "động từ",
+      "en": "come up",
+      "vi": "lên đây",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v04",
+      "zh": "上去",
+      "pinyin": "shàngqù",
+      "pos": "động từ",
+      "en": "go up",
+      "vi": "đi lên",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v05",
+      "zh": "下面",
+      "pinyin": "xiàmiàn",
+      "pos": "danh từ",
+      "en": "downstairs; below",
+      "vi": "bên dưới",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v06",
+      "zh": "面",
+      "pinyin": "miàn",
+      "pos": "hậu tố",
+      "en": "suffix for nouns of locality",
+      "vi": "mặt; phía",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v07",
+      "zh": "等",
+      "pinyin": "děng",
+      "pos": "động từ",
+      "en": "wait for",
+      "vi": "đợi",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v08",
+      "zh": "一会儿",
+      "pinyin": "yíhuìr",
+      "pos": "số lượng từ",
+      "en": "soon; a little while",
+      "vi": "một lát",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v09",
+      "zh": "下去",
+      "pinyin": "xiàqù",
+      "pos": "động từ",
+      "en": "go down",
+      "vi": "đi xuống",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v10",
+      "zh": "进来",
+      "pinyin": "jìnlái",
+      "pos": "động từ",
+      "en": "come/get in",
+      "vi": "vào đây",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v11",
+      "zh": "爷爷",
+      "pinyin": "yéye",
+      "pos": "danh từ",
+      "en": "grandfather",
+      "vi": "ông nội",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v12",
+      "zh": "奶奶",
+      "pinyin": "nǎinai",
+      "pos": "danh từ",
+      "en": "grandmother",
+      "vi": "bà nội",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v13",
+      "zh": "礼物",
+      "pinyin": "lǐwù",
+      "pos": "danh từ",
+      "en": "gift; present",
+      "vi": "quà tặng",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v14",
+      "zh": "准备",
+      "pinyin": "zhǔnbèi",
+      "pos": "động từ",
+      "en": "prepare",
+      "vi": "chuẩn bị",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v15",
+      "zh": "奶茶",
+      "pinyin": "nǎichá",
+      "pos": "danh từ",
+      "en": "bubble tea; milk tea",
+      "vi": "trà sữa",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v16",
+      "zh": "跟",
+      "pinyin": "gēn",
+      "pos": "giới từ / liên từ",
+      "en": "with; and",
+      "vi": "cùng; với",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v17",
+      "zh": "走",
+      "pinyin": "zǒu",
+      "pos": "động từ",
+      "en": "walk; go",
+      "vi": "đi bộ; đi",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l05_v18",
+      "zh": "酒店",
+      "pinyin": "jiǔdiàn",
+      "pos": "danh từ",
+      "en": "hotel",
+      "vi": "khách sạn",
+      "lesson_no": 5,
+      "lesson_id": "hsk2_l05"
+    },
+    {
+      "id": "hsk2_l06_v01",
+      "zh": "生日",
+      "pinyin": "shēngrì",
+      "pos": "danh từ",
+      "en": "birthday",
+      "vi": "sinh nhật",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v02",
+      "zh": "忘",
+      "pinyin": "wàng",
+      "pos": "động từ",
+      "en": "forget",
+      "vi": "quên",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v03",
+      "zh": "画",
+      "pinyin": "huà",
+      "pos": "động từ / danh từ",
+      "en": "draw; painting",
+      "vi": "vẽ; bức tranh",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v04",
+      "zh": "画笔",
+      "pinyin": "huàbǐ",
+      "pos": "danh từ",
+      "en": "color pen; paintbrush",
+      "vi": "bút vẽ; bút màu",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v05",
+      "zh": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": "danh từ",
+      "en": "cake",
+      "vi": "bánh kem",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v06",
+      "zh": "快乐",
+      "pinyin": "kuàilè",
+      "pos": "tính từ",
+      "en": "happy",
+      "vi": "vui vẻ",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v07",
+      "zh": "打开",
+      "pinyin": "dǎkāi",
+      "pos": "động từ",
+      "en": "open",
+      "vi": "mở ra",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v08",
+      "zh": "长",
+      "pinyin": "cháng",
+      "pos": "tính từ",
+      "en": "long",
+      "vi": "dài",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v09",
+      "zh": "鱼",
+      "pinyin": "yú",
+      "pos": "danh từ",
+      "en": "fish",
+      "vi": "cá",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v10",
+      "zh": "肉",
+      "pinyin": "ròu",
+      "pos": "danh từ",
+      "en": "meat",
+      "vi": "thịt",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v11",
+      "zh": "过",
+      "pinyin": "guò",
+      "pos": "động từ",
+      "en": "spend time; celebrate",
+      "vi": "đón (sinh nhật, lễ); trải qua",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v12",
+      "zh": "地",
+      "pinyin": "de",
+      "pos": "trợ từ",
+      "en": "structural particle (adverbial)",
+      "vi": "một cách (trợ từ kết cấu)",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v13",
+      "zh": "床",
+      "pinyin": "chuáng",
+      "pos": "danh từ",
+      "en": "bed",
+      "vi": "giường",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l06_v14",
+      "zh": "舒服",
+      "pinyin": "shūfu",
+      "pos": "tính từ",
+      "en": "comfortable",
+      "vi": "thoải mái; dễ chịu",
+      "lesson_no": 6,
+      "lesson_id": "hsk2_l06"
+    },
+    {
+      "id": "hsk2_l07_v01",
+      "zh": "从",
+      "pinyin": "cóng",
+      "pos": "giới từ",
+      "en": "from",
+      "vi": "từ",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v02",
+      "zh": "往",
+      "pinyin": "wǎng",
+      "pos": "giới từ / động từ",
+      "en": "towards; go",
+      "vi": "về phía; hướng về",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v03",
+      "zh": "跑",
+      "pinyin": "pǎo",
+      "pos": "động từ",
+      "en": "run; go to",
+      "vi": "chạy",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v04",
+      "zh": "打",
+      "pinyin": "dǎ",
+      "pos": "động từ",
+      "en": "play (ball games with hands); hit",
+      "vi": "chơi (bóng rổ...); đánh",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v05",
+      "zh": "篮球",
+      "pinyin": "lánqiú",
+      "pos": "danh từ",
+      "en": "basketball",
+      "vi": "bóng rổ",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v06",
+      "zh": "运动",
+      "pinyin": "yùndòng",
+      "pos": "danh từ / động từ",
+      "en": "sports; exercise",
+      "vi": "thể thao; vận động",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v07",
+      "zh": "踢",
+      "pinyin": "tī",
+      "pos": "động từ",
+      "en": "kick",
+      "vi": "đá",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v08",
+      "zh": "足球",
+      "pinyin": "zúqiú",
+      "pos": "danh từ",
+      "en": "soccer; football",
+      "vi": "bóng đá",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v09",
+      "zh": "球",
+      "pinyin": "qiú",
+      "pos": "danh từ",
+      "en": "ball",
+      "vi": "bóng; quả cầu",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v10",
+      "zh": "得",
+      "pinyin": "de",
+      "pos": "trợ từ",
+      "en": "structural particle (complement of state)",
+      "vi": "được (trợ từ bổ ngữ trạng thái)",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v11",
+      "zh": "跑步",
+      "pinyin": "pǎobù",
+      "pos": "động từ",
+      "en": "run; jog",
+      "vi": "chạy bộ",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v12",
+      "zh": "游泳",
+      "pinyin": "yóuyǒng",
+      "pos": "động từ",
+      "en": "swim",
+      "vi": "bơi lội",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v13",
+      "zh": "游",
+      "pinyin": "yóu",
+      "pos": "động từ",
+      "en": "swim",
+      "vi": "bơi",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v14",
+      "zh": "爱好",
+      "pinyin": "àihào",
+      "pos": "danh từ / động từ",
+      "en": "hobby; be fond of",
+      "vi": "sở thích",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l07_v15",
+      "zh": "开始",
+      "pinyin": "kāishǐ",
+      "pos": "động từ / danh từ",
+      "en": "start; beginning",
+      "vi": "bắt đầu",
+      "lesson_no": 7,
+      "lesson_id": "hsk2_l07"
+    },
+    {
+      "id": "hsk2_l08_v01",
+      "zh": "手表",
+      "pinyin": "shǒubiǎo",
+      "pos": "danh từ",
+      "en": "(wrist) watch",
+      "vi": "đồng hồ đeo tay",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v02",
+      "zh": "左边",
+      "pinyin": "zuǒbian",
+      "pos": "danh từ",
+      "en": "left; left side",
+      "vi": "bên trái",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v03",
+      "zh": "左",
+      "pinyin": "zuǒ",
+      "pos": "danh từ",
+      "en": "left",
+      "vi": "trái",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v04",
+      "zh": "比",
+      "pinyin": "bǐ",
+      "pos": "giới từ / động từ",
+      "en": "than; compare",
+      "vi": "so với",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v05",
+      "zh": "右边",
+      "pinyin": "yòubian",
+      "pos": "danh từ",
+      "en": "right; right side",
+      "vi": "bên phải",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v06",
+      "zh": "右",
+      "pinyin": "yòu",
+      "pos": "danh từ",
+      "en": "right",
+      "vi": "phải",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v07",
+      "zh": "记得",
+      "pinyin": "jìde",
+      "pos": "động từ",
+      "en": "remember",
+      "vi": "nhớ",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v08",
+      "zh": "爱情片",
+      "pinyin": "àiqíngpiàn",
+      "pos": "danh từ",
+      "en": "romantic movie",
+      "vi": "phim tình cảm",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v09",
+      "zh": "有意思",
+      "pinyin": "yǒu yìsi",
+      "pos": "cụm từ",
+      "en": "interesting",
+      "vi": "thú vị",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v10",
+      "zh": "点",
+      "pinyin": "diǎn",
+      "pos": "động từ",
+      "en": "select; order (food)",
+      "vi": "gọi (món)",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v11",
+      "zh": "虽然",
+      "pinyin": "suīrán",
+      "pos": "liên từ",
+      "en": "though; although",
+      "vi": "tuy rằng",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v12",
+      "zh": "但是",
+      "pinyin": "dànshì",
+      "pos": "liên từ",
+      "en": "but; yet",
+      "vi": "nhưng mà",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v13",
+      "zh": "花",
+      "pinyin": "huā",
+      "pos": "động từ",
+      "en": "spend (money/time)",
+      "vi": "tiêu (tiền); tốn (thời gian)",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v14",
+      "zh": "妻子",
+      "pinyin": "qīzi",
+      "pos": "danh từ",
+      "en": "wife",
+      "vi": "vợ",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v15",
+      "zh": "丈夫",
+      "pinyin": "zhàngfu",
+      "pos": "danh từ",
+      "en": "husband",
+      "vi": "chồng",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l08_v16",
+      "zh": "饭馆",
+      "pinyin": "fànguǎn",
+      "pos": "danh từ",
+      "en": "restaurant",
+      "vi": "quán ăn; nhà hàng",
+      "lesson_no": 8,
+      "lesson_id": "hsk2_l08"
+    },
+    {
+      "id": "hsk2_l09_v01",
+      "zh": "坏",
+      "pinyin": "huài",
+      "pos": "tính từ",
+      "en": "bad; broken; ruined",
+      "vi": "hỏng; xấu",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v02",
+      "zh": "旁边",
+      "pinyin": "pángbiān",
+      "pos": "danh từ",
+      "en": "side; next to",
+      "vi": "bên cạnh",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v03",
+      "zh": "男孩儿",
+      "pinyin": "nánháir",
+      "pos": "danh từ",
+      "en": "boy",
+      "vi": "bé trai; chàng trai",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v04",
+      "zh": "这样",
+      "pinyin": "zhèyàng",
+      "pos": "đại từ",
+      "en": "such; like this; so",
+      "vi": "như thế này",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v05",
+      "zh": "个子",
+      "pinyin": "gèzi",
+      "pos": "danh từ",
+      "en": "height; stature",
+      "vi": "vóc dáng; chiều cao",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v06",
+      "zh": "那么",
+      "pinyin": "nàme",
+      "pos": "đại từ",
+      "en": "like that; so",
+      "vi": "như thế kia; đến vậy",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v07",
+      "zh": "高",
+      "pinyin": "gāo",
+      "pos": "tính từ",
+      "en": "tall; high",
+      "vi": "cao",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v08",
+      "zh": "门口",
+      "pinyin": "ménkǒu",
+      "pos": "danh từ",
+      "en": "doorway; entrance",
+      "vi": "cửa ra vào; cổng",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v09",
+      "zh": "咖啡",
+      "pinyin": "kāfēi",
+      "pos": "danh từ",
+      "en": "coffee",
+      "vi": "cà phê",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v10",
+      "zh": "离",
+      "pinyin": "lí",
+      "pos": "động từ",
+      "en": "be away from",
+      "vi": "cách",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v11",
+      "zh": "近",
+      "pinyin": "jìn",
+      "pos": "tính từ",
+      "en": "close; nearby",
+      "vi": "gần",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v12",
+      "zh": "走路",
+      "pinyin": "zǒulù",
+      "pos": "động từ",
+      "en": "walk",
+      "vi": "đi bộ",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l09_v13",
+      "zh": "周",
+      "pinyin": "zhōu",
+      "pos": "danh từ",
+      "en": "week",
+      "vi": "tuần",
+      "lesson_no": 9,
+      "lesson_id": "hsk2_l09"
+    },
+    {
+      "id": "hsk2_l10_v01",
+      "zh": "开学",
+      "pinyin": "kāixué",
+      "pos": "động từ",
+      "en": "(of a school) begin; start term",
+      "vi": "khai giảng",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v02",
+      "zh": "门",
+      "pinyin": "mén",
+      "pos": "danh từ",
+      "en": "door",
+      "vi": "cửa",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v03",
+      "zh": "后面",
+      "pinyin": "hòumiàn",
+      "pos": "danh từ",
+      "en": "back; behind",
+      "vi": "phía sau",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v04",
+      "zh": "笔",
+      "pinyin": "bǐ",
+      "pos": "danh từ",
+      "en": "pen; pencil",
+      "vi": "bút",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v05",
+      "zh": "帮",
+      "pinyin": "bāng",
+      "pos": "động từ",
+      "en": "help",
+      "vi": "giúp",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v06",
+      "zh": "考试",
+      "pinyin": "kǎoshì",
+      "pos": "động từ / danh từ",
+      "en": "take an examination; exam",
+      "vi": "thi; kỳ thi",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v07",
+      "zh": "词",
+      "pinyin": "cí",
+      "pos": "danh từ",
+      "en": "word",
+      "vi": "từ ngữ",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v08",
+      "zh": "本子",
+      "pinyin": "běnzi",
+      "pos": "danh từ",
+      "en": "notebook",
+      "vi": "quyển vở",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v09",
+      "zh": "错",
+      "pinyin": "cuò",
+      "pos": "tính từ",
+      "en": "wrong; mistaken",
+      "vi": "sai",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v10",
+      "zh": "题",
+      "pinyin": "tí",
+      "pos": "danh từ",
+      "en": "question; problem",
+      "vi": "đề; câu hỏi; bài tập",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v11",
+      "zh": "还是",
+      "pinyin": "háishi",
+      "pos": "liên từ",
+      "en": "or (in questions)",
+      "vi": "hay là",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v12",
+      "zh": "考",
+      "pinyin": "kǎo",
+      "pos": "động từ",
+      "en": "take an examination",
+      "vi": "thi",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v13",
+      "zh": "快要",
+      "pinyin": "kuàiyào",
+      "pos": "phó từ",
+      "en": "on the verge of; about to",
+      "vi": "sắp; sắp sửa",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l10_v14",
+      "zh": "笑",
+      "pinyin": "xiào",
+      "pos": "động từ",
+      "en": "smile; laugh",
+      "vi": "cười",
+      "lesson_no": 10,
+      "lesson_id": "hsk2_l10"
+    },
+    {
+      "id": "hsk2_l11_v01",
+      "zh": "头",
+      "pinyin": "tóu",
+      "pos": "danh từ",
+      "en": "head",
+      "vi": "đầu",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v02",
+      "zh": "疼",
+      "pinyin": "téng",
+      "pos": "tính từ",
+      "en": "hurt; ache",
+      "vi": "đau",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v03",
+      "zh": "经常",
+      "pinyin": "jīngcháng",
+      "pos": "phó từ",
+      "en": "frequently; often",
+      "vi": "thường xuyên",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v04",
+      "zh": "动",
+      "pinyin": "dòng",
+      "pos": "động từ",
+      "en": "move",
+      "vi": "cử động; di chuyển",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v05",
+      "zh": "着",
+      "pinyin": "zhe",
+      "pos": "trợ từ",
+      "en": "aspect particle (continuation of action/state)",
+      "vi": "đang (trợ từ động thái duy trì trạng thái)",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v06",
+      "zh": "路上",
+      "pinyin": "lùshang",
+      "pos": "danh từ",
+      "en": "on the road; trip",
+      "vi": "trên đường",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v07",
+      "zh": "慢",
+      "pinyin": "màn",
+      "pos": "tính từ",
+      "en": "slow",
+      "vi": "chậm",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v08",
+      "zh": "进",
+      "pinyin": "jìn",
+      "pos": "động từ",
+      "en": "come into; enter",
+      "vi": "vào",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v09",
+      "zh": "药",
+      "pinyin": "yào",
+      "pos": "danh từ",
+      "en": "medicine",
+      "vi": "thuốc",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v10",
+      "zh": "身体",
+      "pinyin": "shēntǐ",
+      "pos": "danh từ",
+      "en": "body; health",
+      "vi": "cơ thể; sức khỏe",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v11",
+      "zh": "时",
+      "pinyin": "shí",
+      "pos": "danh từ",
+      "en": "a period of time; when",
+      "vi": "khi; lúc",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v12",
+      "zh": "最",
+      "pinyin": "zuì",
+      "pos": "phó từ",
+      "en": "most",
+      "vi": "nhất",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l11_v13",
+      "zh": "药店",
+      "pinyin": "yàodiàn",
+      "pos": "danh từ",
+      "en": "pharmacy",
+      "vi": "hiệu thuốc",
+      "lesson_no": 11,
+      "lesson_id": "hsk2_l11"
+    },
+    {
+      "id": "hsk2_l12_v01",
+      "zh": "事情",
+      "pinyin": "shìqing",
+      "pos": "danh từ",
+      "en": "affair; matter",
+      "vi": "sự việc; chuyện",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v02",
+      "zh": "晴",
+      "pinyin": "qíng",
+      "pos": "tính từ",
+      "en": "sunny; clear",
+      "vi": "nắng; quang đãng",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v03",
+      "zh": "正",
+      "pinyin": "zhèng",
+      "pos": "phó từ",
+      "en": "just (in the middle of doing)",
+      "vi": "đang",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v04",
+      "zh": "外面",
+      "pinyin": "wàimiàn",
+      "pos": "danh từ",
+      "en": "outside",
+      "vi": "bên ngoài",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v05",
+      "zh": "阴",
+      "pinyin": "yīn",
+      "pos": "tính từ",
+      "en": "cloudy; overcast",
+      "vi": "âm u; nhiều mây",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v06",
+      "zh": "从小",
+      "pinyin": "cóngxiǎo",
+      "pos": "phó từ",
+      "en": "since childhood",
+      "vi": "từ nhỏ",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v07",
+      "zh": "地铁",
+      "pinyin": "dìtiě",
+      "pos": "danh từ",
+      "en": "subway",
+      "vi": "tàu điện ngầm",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v08",
+      "zh": "楼",
+      "pinyin": "lóu",
+      "pos": "danh từ",
+      "en": "building; floor",
+      "vi": "tòa nhà; tầng",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v09",
+      "zh": "站",
+      "pinyin": "zhàn",
+      "pos": "danh từ",
+      "en": "stop; station",
+      "vi": "trạm; bến",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v10",
+      "zh": "小时候",
+      "pinyin": "xiǎoshíhou",
+      "pos": "danh từ",
+      "en": "childhood",
+      "vi": "lúc nhỏ",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l12_v11",
+      "zh": "好",
+      "pinyin": "hǎo",
+      "pos": "phó từ",
+      "en": "very; quite (exclamatory)",
+      "vi": "rất; thật là",
+      "lesson_no": 12,
+      "lesson_id": "hsk2_l12"
+    },
+    {
+      "id": "hsk2_l13_v01",
+      "zh": "新年",
+      "pinyin": "xīnnián",
+      "pos": "danh từ",
+      "en": "New Year",
+      "vi": "năm mới",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v02",
+      "zh": "教",
+      "pinyin": "jiāo",
+      "pos": "động từ",
+      "en": "teach",
+      "vi": "dạy",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v03",
+      "zh": "花",
+      "pinyin": "huā",
+      "pos": "danh từ",
+      "en": "flower",
+      "vi": "hoa",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v04",
+      "zh": "希望",
+      "pinyin": "xīwàng",
+      "pos": "động từ",
+      "en": "hope; wish",
+      "vi": "hy vọng",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v05",
+      "zh": "上面",
+      "pinyin": "shàngmiàn",
+      "pos": "danh từ",
+      "en": "surface; on top of",
+      "vi": "phía trên; bên trên",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v06",
+      "zh": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "pos": "danh từ",
+      "en": "washroom; restroom",
+      "vi": "nhà vệ sinh",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v07",
+      "zh": "里面",
+      "pinyin": "lǐmiàn",
+      "pos": "danh từ",
+      "en": "inside",
+      "vi": "bên trong",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v08",
+      "zh": "笔",
+      "pinyin": "bǐ",
+      "pos": "lượng từ",
+      "en": "stroke (of a Chinese character)",
+      "vi": "nét (chữ Hán)",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v09",
+      "zh": "可能",
+      "pinyin": "kěnéng",
+      "pos": "động từ",
+      "en": "probably; can; may",
+      "vi": "có thể; có lẽ",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v10",
+      "zh": "上网",
+      "pinyin": "shàngwǎng",
+      "pos": "động từ",
+      "en": "go online",
+      "vi": "lên mạng",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v11",
+      "zh": "那样",
+      "pinyin": "nàyàng",
+      "pos": "đại từ",
+      "en": "so that; like that",
+      "vi": "như vậy",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v12",
+      "zh": "告诉",
+      "pinyin": "gàosu",
+      "pos": "động từ",
+      "en": "tell",
+      "vi": "nói cho biết; bảo",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l13_v13",
+      "zh": "班",
+      "pinyin": "bān",
+      "pos": "danh từ",
+      "en": "class",
+      "vi": "lớp",
+      "lesson_no": 13,
+      "lesson_id": "hsk2_l13"
+    },
+    {
+      "id": "hsk2_l14_v01",
+      "zh": "站",
+      "pinyin": "zhàn",
+      "pos": "động từ",
+      "en": "stand",
+      "vi": "đứng",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v02",
+      "zh": "包",
+      "pinyin": "bāo",
+      "pos": "danh từ / động từ / lượng từ",
+      "en": "bag; wrap; bundle",
+      "vi": "túi; gói",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v03",
+      "zh": "过年",
+      "pinyin": "guònián",
+      "pos": "động từ",
+      "en": "celebrate the Spring Festival",
+      "vi": "đón Tết",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v04",
+      "zh": "没意思",
+      "pinyin": "méi yìsi",
+      "pos": "cụm từ",
+      "en": "boring",
+      "vi": "chán; vô vị",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v05",
+      "zh": "位",
+      "pinyin": "wèi",
+      "pos": "lượng từ",
+      "en": "measure word for people (polite)",
+      "vi": "vị (lượng từ kính trọng cho người)",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v06",
+      "zh": "前面",
+      "pinyin": "qiánmiàn",
+      "pos": "danh từ",
+      "en": "front",
+      "vi": "phía trước",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v07",
+      "zh": "房子",
+      "pinyin": "fángzi",
+      "pos": "danh từ",
+      "en": "house; apartment",
+      "vi": "nhà; căn hộ",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v08",
+      "zh": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "pos": "danh từ",
+      "en": "child; kid",
+      "vi": "trẻ con",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v09",
+      "zh": "女孩儿",
+      "pinyin": "nǚháir",
+      "pos": "danh từ",
+      "en": "girl",
+      "vi": "bé gái; cô gái",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v10",
+      "zh": "姓",
+      "pinyin": "xìng",
+      "pos": "động từ",
+      "en": "be surnamed",
+      "vi": "họ (tên họ)",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v11",
+      "zh": "眼睛",
+      "pinyin": "yǎnjing",
+      "pos": "danh từ",
+      "en": "eye",
+      "vi": "mắt",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l14_v12",
+      "zh": "跳舞",
+      "pinyin": "tiàowǔ",
+      "pos": "động từ",
+      "en": "dance",
+      "vi": "nhảy múa; khiêu vũ",
+      "lesson_no": 14,
+      "lesson_id": "hsk2_l14"
+    },
+    {
+      "id": "hsk2_l15_v01",
+      "zh": "姓名",
+      "pinyin": "xìngmíng",
+      "pos": "danh từ",
+      "en": "full name",
+      "vi": "họ tên",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v02",
+      "zh": "出国",
+      "pinyin": "chūguó",
+      "pos": "động từ",
+      "en": "go abroad",
+      "vi": "ra nước ngoài",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v03",
+      "zh": "门票",
+      "pinyin": "ménpiào",
+      "pos": "danh từ",
+      "en": "entrance ticket",
+      "vi": "vé vào cửa",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v04",
+      "zh": "高中",
+      "pinyin": "gāozhōng",
+      "pos": "danh từ",
+      "en": "high school",
+      "vi": "trường cấp 3",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v05",
+      "zh": "出门",
+      "pinyin": "chūmén",
+      "pos": "động từ",
+      "en": "leave home; go out",
+      "vi": "ra khỏi nhà",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v06",
+      "zh": "路",
+      "pinyin": "lù",
+      "pos": "danh từ",
+      "en": "road; way",
+      "vi": "con đường",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v07",
+      "zh": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "danh từ",
+      "en": "airport",
+      "vi": "sân bay",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v08",
+      "zh": "机票",
+      "pinyin": "jīpiào",
+      "pos": "danh từ",
+      "en": "air ticket",
+      "vi": "vé máy bay",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v09",
+      "zh": "飞",
+      "pinyin": "fēi",
+      "pos": "động từ",
+      "en": "fly",
+      "vi": "bay",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v10",
+      "zh": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "động từ",
+      "en": "be like; seem",
+      "vi": "hình như; giống như",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    },
+    {
+      "id": "hsk2_l15_v11",
+      "zh": "鸟",
+      "pinyin": "niǎo",
+      "pos": "danh từ",
+      "en": "bird",
+      "vi": "con chim",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    }
+  ],
+  "proper_nouns": [
+    {
+      "id": "hsk2_l01_pn01",
+      "zh": "北京烤鸭",
+      "pinyin": "Běijīng Kǎoyā",
+      "pos": "danh từ riêng",
+      "en": "Peking Duck",
+      "vi": "Vịt quay Bắc Kinh",
+      "lesson_no": 1,
+      "lesson_id": "hsk2_l01"
+    },
+    {
+      "id": "hsk2_l02_pn01",
+      "zh": "北京大学",
+      "pinyin": "Běijīng Dàxué",
+      "pos": "danh từ riêng",
+      "en": "Peking University",
+      "vi": "Đại học Bắc Kinh",
+      "lesson_no": 2,
+      "lesson_id": "hsk2_l02"
+    },
+    {
+      "id": "hsk2_l15_pn01",
+      "zh": "颐和园",
+      "pinyin": "Yíhé Yuán",
+      "pos": "danh từ riêng",
+      "en": "Summer Palace (in Beijing)",
+      "vi": "Di Hòa Viên",
+      "lesson_no": 15,
+      "lesson_id": "hsk2_l15"
+    }
+  ]
+}

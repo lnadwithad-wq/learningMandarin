@@ -1,0 +1,876 @@
+{
+  "lesson_id": "hsk2_l15",
+  "hsk_level": 2,
+  "lesson_no": 15,
+  "title": {
+    "zh": "我想再去一次中国",
+    "pinyin": "Wǒ xiǎng zài qù yí cì Zhōngguó",
+    "vi": "Tôi muốn đi Trung Quốc thêm một lần nữa",
+    "en": "I want to go to China again"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l15_v01",
+      "zh": "姓名",
+      "pinyin": "xìngmíng",
+      "pos": "danh từ",
+      "en": "full name",
+      "vi": "họ tên"
+    },
+    {
+      "id": "hsk2_l15_v02",
+      "zh": "出国",
+      "pinyin": "chūguó",
+      "pos": "động từ",
+      "en": "go abroad",
+      "vi": "ra nước ngoài"
+    },
+    {
+      "id": "hsk2_l15_v03",
+      "zh": "门票",
+      "pinyin": "ménpiào",
+      "pos": "danh từ",
+      "en": "entrance ticket",
+      "vi": "vé vào cửa"
+    },
+    {
+      "id": "hsk2_l15_v04",
+      "zh": "高中",
+      "pinyin": "gāozhōng",
+      "pos": "danh từ",
+      "en": "high school",
+      "vi": "trường cấp 3"
+    },
+    {
+      "id": "hsk2_l15_v05",
+      "zh": "出门",
+      "pinyin": "chūmén",
+      "pos": "động từ",
+      "en": "leave home; go out",
+      "vi": "ra khỏi nhà"
+    },
+    {
+      "id": "hsk2_l15_v06",
+      "zh": "路",
+      "pinyin": "lù",
+      "pos": "danh từ",
+      "en": "road; way",
+      "vi": "con đường"
+    },
+    {
+      "id": "hsk2_l15_v07",
+      "zh": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "danh từ",
+      "en": "airport",
+      "vi": "sân bay"
+    },
+    {
+      "id": "hsk2_l15_v08",
+      "zh": "机票",
+      "pinyin": "jīpiào",
+      "pos": "danh từ",
+      "en": "air ticket",
+      "vi": "vé máy bay"
+    },
+    {
+      "id": "hsk2_l15_v09",
+      "zh": "飞",
+      "pinyin": "fēi",
+      "pos": "động từ",
+      "en": "fly",
+      "vi": "bay"
+    },
+    {
+      "id": "hsk2_l15_v10",
+      "zh": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "động từ",
+      "en": "be like; seem",
+      "vi": "hình như; giống như"
+    },
+    {
+      "id": "hsk2_l15_v11",
+      "zh": "鸟",
+      "pinyin": "niǎo",
+      "pos": "danh từ",
+      "en": "bird",
+      "vi": "con chim"
+    },
+    {
+      "id": "hsk2_l15_pn01",
+      "zh": "颐和园",
+      "pinyin": "Yíhé Yuán",
+      "pos": "danh từ riêng",
+      "en": "Summer Palace (in Beijing)",
+      "vi": "Di Hòa Viên"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l15_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论旅游的计划。",
+              "en": "Be able to understand and talk about travel plans.",
+              "vi": "Nghe hiểu và trò chuyện được về các kế hoạch du lịch."
+            },
+            {
+              "zh": "能听懂并使用动量补语表达动作或事情发生的次数。",
+              "en": "Be able to use complements of frequency (Numeral + 次).",
+              "vi": "Biết sử dụng bổ ngữ động lượng (Số từ + 次)."
+            },
+            {
+              "zh": "掌握“有”字句(2)的用法，能说明达到了一定的数量。",
+              "en": "Master 有 + Numeral-MW to indicate reaching a certain quantity.",
+              "vi": "Nắm vững cấu trúc “有 + Số lượng từ” để biểu thị đã đạt đến một mức độ, số lượng nhất định."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "路",
+                "pinyin": "lù"
+              },
+              {
+                "label": "B",
+                "zh": "鸟",
+                "pinyin": "niǎo"
+              },
+              {
+                "label": "C",
+                "zh": "机场",
+                "pinyin": "jīchǎng"
+              },
+              {
+                "label": "D",
+                "zh": "出门",
+                "pinyin": "chūmén"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l15_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Thi xong ở lớp học",
+          "scene": {
+            "zh": "在教室，同学们在考试。",
+            "en": "In the classroom, the students were taking an exam.",
+            "vi": "Trong phòng học, các học sinh đang làm bài thi."
+          },
+          "audio_dialogue": "audio/hsk2/tb/15-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/15-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l15_v01"
+          ],
+          "pre_listening": [
+            {
+              "q": "同学们要开始做什么？",
+              "options": [
+                "A 学习",
+                "B 考试",
+                "C 跑步"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "白家月去过几次中国？",
+              "options": [
+                "A 一次",
+                "B 两次",
+                "C 七次"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一飞",
+              "zh": "考试就要开始了，请大家写上姓名，写好后就可以做题了。",
+              "pinyin": "Kǎoshì jiù yào kāishǐ le, qǐng dàjiā xiě shàng xìngmíng, xiěhǎo hòu jiù kěyǐ zuò tí le.",
+              "en": "The exam is about to begin. Please write down your name, and once you're done, you can start answering the questions.",
+              "vi": "Kỳ thi sắp bắt đầu rồi, mời các em viết họ tên vào, viết xong có thể bắt đầu làm bài."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "老师，我做完了。",
+              "pinyin": "Lǎoshī, wǒ zuòwán le.",
+              "en": "Teacher, I'm finished.",
+              "vi": "Thưa cô, em làm xong rồi ạ."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "老师，我也做完了。",
+              "pinyin": "Lǎoshī, wǒ yě zuòwán le.",
+              "en": "Teacher, I'm finished too.",
+              "vi": "Thưa cô, em cũng làm xong rồi ạ."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "……对了，你们考完试想做什么？",
+              "pinyin": "...Duìle, nǐmen kǎowán shì xiǎng zuò shénme?",
+              "en": "...Oh, what are you going to do after the exam?",
+              "vi": "… À đúng rồi, thi xong các em định làm gì?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我很想去中国，虽然去过一次，但是很想再去一次。",
+              "pinyin": "Wǒ hěn xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+              "en": "I want to go to China. I've been there once, but I really want to go again.",
+              "vi": "Em rất muốn đi Trung Quốc, tuy đã từng đi một lần nhưng em vẫn muốn đi thêm lần nữa."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "不错，到中国后你就可以经常说中文了。",
+              "pinyin": "Búcuò, dào Zhōngguó hòu nǐ jiù kěyǐ jīngcháng shuō Zhōngwén le.",
+              "en": "Good, you can often speak Chinese in China.",
+              "vi": "Tốt lắm, sang Trung Quốc rồi em có thể thường xuyên nói tiếng Trung."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动量补语(1) · Complement of Frequency (1)",
+              "explanation": "Verb + Numeral + 次. Person/place name objects can go before or after 次 (去过一次北京 / 见了杨同乐两次).",
+              "examples": [
+                "我想去中国，虽然去过一次，但是很想再去一次。",
+                "安妮去过一次北京。",
+                "李文见了杨同乐两次。"
+              ],
+              "explanation_vi": "Động từ + Số từ + 次. Tân ngữ chỉ tên người hoặc địa danh có thể đặt trước hoặc sau “次” (VD: 去过一次北京 / 见了杨同乐两次).",
+              "title_vi": "Bổ ngữ động lượng (1)",
+              "title_zh": "动量补语(1)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l15_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Kế hoạch đi Bắc Kinh lần nữa",
+          "scene": {
+            "zh": "在咖啡店，李文和白家月在聊天儿。",
+            "en": "In the café, Li Wen and Bai Jiayue were chatting.",
+            "vi": "Trong quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/15-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/15-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l15_v02",
+            "hsk2_l15_v03",
+            "hsk2_l15_v04",
+            "hsk2_l15_v05",
+            "hsk2_l15_v06",
+            "hsk2_l15_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月要去哪儿？",
+              "options": [
+                "A 北京",
+                "B 学校",
+                "C 同学家"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "李文的高中同学在哪儿工作？",
+              "options": [
+                "A 饭店",
+                "B 电影院",
+                "C 颐和园"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "考完试了，我现在可以出国旅游了。",
+              "pinyin": "Kǎowán shì le, wǒ xiànzài kěyǐ chūguó lǚyóu le.",
+              "en": "The exam is over, so now I can travel abroad.",
+              "vi": "Thi xong rồi, giờ mình có thể đi du lịch nước ngoài rồi."
+            },
+            {
+              "speaker": "李文",
+              "zh": "你要去哪儿？",
+              "pinyin": "Nǐ yào qù nǎr?",
+              "en": "Where are you planning to go?",
+              "vi": "Cậu định đi đâu thế?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我要再去一次北京。",
+              "pinyin": "Wǒ yào zài qù yí cì Běijīng.",
+              "en": "I want to go to Beijing again.",
+              "vi": "Mình muốn đi Bắc Kinh thêm một lần nữa."
+            },
+            {
+              "speaker": "李文",
+              "zh": "为什么还去北京？",
+              "pinyin": "Wèi shénme hái qù Běijīng?",
+              "en": "Why Beijing again?",
+              "vi": "Sao lại đi Bắc Kinh nữa thế?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……",
+              "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá, zài qù Běijīng Dàxué kàn yí cì diànyǐng...",
+              "en": "Because I want to eat Peking Duck again, drink bubble tea again, and watch a movie at Peking University again...",
+              "vi": "Vì mình muốn ăn vịt quay Bắc Kinh thêm lần nữa, uống trà sữa thêm lần nữa, và đến Đại học Bắc Kinh xem phim thêm lần nữa…"
+            },
+            {
+              "speaker": "李文",
+              "zh": "你想做的事情很多啊！",
+              "pinyin": "Nǐ xiǎng zuò de shìqing hěn duō a!",
+              "en": "You want to do a lot of things!",
+              "vi": "Cậu muốn làm nhiều thứ thật đấy!"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "是啊，你看，我还在网上买好颐和园的门票了呢。",
+              "pinyin": "Shì a, nǐ kàn, wǒ hái zài wǎngshang mǎihǎo Yíhé Yuán de ménpiào le ne.",
+              "en": "Yes, look, I've already bought a ticket for the Summer Palace online.",
+              "vi": "Đúng rồi, nhìn này, mình còn mua sẵn vé vào Di Hòa Viên trên mạng rồi cơ."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我的高中同学就在颐和园上班，可以让他给你好好介绍介绍。",
+              "pinyin": "Wǒ de gāozhōng tóngxué jiù zài Yíhé Yuán shàngbān, kěyǐ ràng tā gěi nǐ hǎohǎo jièshào jièshào.",
+              "en": "One of my high school classmates works at the Summer Palace, and he can give you a great tour.",
+              "vi": "Bạn học cấp 3 của mình làm việc ở ngay Di Hòa Viên đấy, mình có thể nhờ cậu ấy dẫn cậu đi tham quan và giới thiệu kỹ cho."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "太好了！出门旅游，多个朋友多条路。",
+              "pinyin": "Tài hǎo le! Chūmén lǚyóu, duō gè péngyou duō tiáo lù.",
+              "en": "That's amazing! When you travel, the more friends you have, the more paths you have.",
+              "vi": "Tuyệt quá! Ra ngoài du lịch, thêm một người bạn là thêm một con đường mà."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动量补语(2) · Complement of Frequency (2)",
+              "explanation": "Thing noun goes AFTER 次 (再吃一次烤鸭); pronoun goes BEFORE 次 (找他一次 / 来过这儿两次).",
+              "examples": [
+                "因为我想再吃一次烤鸭，再喝一次奶茶。",
+                "我想找他一次。",
+                "安妮来过这儿两次。"
+              ],
+              "explanation_vi": "Danh từ chỉ sự vật đặt SAU “次” (再吃一次烤鸭); đại từ đặt TRƯỚC “次” (找他一次 / 来过这儿两次).",
+              "title_vi": "Bổ ngữ động lượng (2)",
+              "title_zh": "动量补语(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l15_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Nói về vé máy bay",
+          "scene": {
+            "zh": "在咖啡店，李文和白家月在聊天儿。",
+            "en": "In the café, Li Wen and Bai Jiayue were chatting.",
+            "vi": "Trong quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/15-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/15-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l15_v07",
+            "hsk2_l15_v08",
+            "hsk2_l15_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文多长时间没回国了？",
+              "options": [
+                "A 一年",
+                "B 六个月",
+                "C 不到一年"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月这次买的机票怎么样？",
+              "options": [
+                "A 很贵",
+                "B 很便宜",
+                "C 有点儿贵"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "李文，你有一年没回国了吧？",
+              "pinyin": "Lǐ Wén, nǐ yǒu yì nián méi huí guó le ba?",
+              "en": "Li Wen, you haven't been back to China for a year, right?",
+              "vi": "Lý Văn, cậu đã một năm chưa về nước rồi đúng không?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "不到一年。我六月的时候回去了一次。",
+              "pinyin": "Bú dào yì nián. Wǒ Liùyuè de shíhou huíqùle yí cì.",
+              "en": "Not quite a year. I went back once this June.",
+              "vi": "Chưa đến một năm đâu. Tháng 6 năm nay mình có về một lần."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我怎么忘了？还是我送你去的机场呢。",
+              "pinyin": "Wǒ zěnme wàng le? Hái shì wǒ sòng nǐ qù de jīchǎng ne.",
+              "en": "How could I forget? I was the one who took you to the airport.",
+              "vi": "Sao mình lại quên mất nhỉ? Chính mình là người tiễn cậu ra sân bay cơ mà."
+            },
+            {
+              "speaker": "李文",
+              "zh": "是啊。",
+              "pinyin": "Shì a.",
+              "en": "Yes.",
+              "vi": "Đúng rồi."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我记得你那次的机票很便宜。",
+              "pinyin": "Wǒ jìde nǐ nà cì de jīpiào hěn piányi.",
+              "en": "I remember your air ticket was very cheap.",
+              "vi": "Mình nhớ vé máy bay lần đó của cậu rẻ lắm."
+            },
+            {
+              "speaker": "李文",
+              "zh": "没错，可能因为那个时候去北京的人不多吧。",
+              "pinyin": "Méi cuò, kěnéng yīnwèi nàge shíhou qù Běijīng de rén bù duō ba.",
+              "en": "Exactly. Maybe it was because there weren't many people going to Beijing at that time.",
+              "vi": "Đúng vậy, chắc tại lúc đó không có nhiều người đi Bắc Kinh."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "这次的机票虽然有点儿贵，但想到就要飞北京了，我还是很高兴的。",
+              "pinyin": "Zhè cì de jīpiào suīrán yǒudiǎnr guì, dàn xiǎngdào jiù yào fēi Běijīng le, wǒ hái shì hěn gāoxìng de.",
+              "en": "The air ticket is a little expensive this time, but I am so happy thinking about going to Beijing.",
+              "vi": "Vé máy bay lần này tuy hơi đắt một chút, nhưng nghĩ đến việc sắp được bay sang Bắc Kinh là mình vẫn thấy vui lắm."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“有”字句(2) · 有 Sentence (2)",
+              "explanation": "有 + Numeral-Measure Word Phrase indicates reaching a certain quantity or duration.",
+              "examples": [
+                "你有一年没回国了吧？",
+                "你女儿今年有10岁了吗？",
+                "我有一个月没给家里打电话了。"
+              ],
+              "explanation_vi": "“有” + Cụm số lượng từ: biểu thị đã đạt đến một con số, mức độ hoặc khoảng thời gian nhất định.",
+              "title_vi": "Câu chữ “有” (2)",
+              "title_zh": "“有”字句(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l15_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Lý Văn",
+          "scene": {
+            "zh": "在房间，李文在写日记。",
+            "en": "In the room, Li Wen was writing in his diary.",
+            "vi": "Trong phòng, Lý Văn đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/15-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/15-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l15_v10",
+            "hsk2_l15_v11"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "李文经常回北京，所以不想家。",
+              "answer": false
+            },
+            {
+              "statement": "李文、白家月跟鸟一起回北京。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "我六月的时候回过一次北京，现在有半年多没回去了，我有点儿想家。就要过年了，我要回家过年。家月这次也要去北京，我们都是星期五的飞机。家月说我们好像小鸟，一起飞到北京，再一起飞回这里。",
+            "pinyin": "Wǒ Liùyuè de shíhou huíguo yí cì Běijīng, xiànzài yǒu bàn nián duō méi huíqù le, wǒ yǒudiǎnr xiǎng jiā. Jiù yào guònián le, wǒ yào huí jiā guònián. Jiāyuè zhè cì yě yào qù Běijīng, wǒmen dōu shì Xīngqīwǔ de fēijī. Jiāyuè shuō wǒmen hǎoxiàng xiǎoniǎo, yìqǐ fēidào Běijīng, zài yìqǐ fēihuí zhèlǐ.",
+            "en": "I went back to Beijing once this June, and now it has been over six months since I last went back. I miss home a bit. The Spring Festival is coming, and I'll be going back to celebrate it. Jiayue is also going to Beijing—we're both on the same flight this Friday. Jiayue said we are like little birds, flying to Beijing together and then flying back here together.",
+            "vi": "Tháng 6 năm nay mình có về Bắc Kinh một lần, tính đến nay đã hơn sáu tháng rồi. Mình hơi nhớ nhà. Sắp đến Tết rồi, mình cũng sắp về đón Tết. Gia Nguyệt cũng đi Bắc Kinh, thứ Sáu tuần này hai đứa bay cùng chuyến. Gia Nguyệt bảo chúng mình giống như hai chú chim nhỏ, cùng bay đến Bắc Kinh rồi lại cùng bay về đây."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "李文坐什么时候的飞机？",
+              "options": [
+                "A 星期五",
+                "B 星期六",
+                "C 星期天"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "白家月要做什么？",
+              "options": [
+                "A 回国",
+                "B 去北京",
+                "C 去朋友家"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l15_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "出国",
+              "B": "姓名",
+              "C": "门票",
+              "D": "鸟",
+              "E": "机票"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你看，那只小___多漂亮啊！",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "我记得这里的___不到10块钱，现在怎么这么贵了？",
+                "answer": "C"
+              },
+              {
+                "no": 3,
+                "sentence": "儿子就要___上大学了，你给他准备了什么东西啊？",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "A：你买的是什么时候的___？ B：明天早上的，下午就到北京了。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "A：请您说一下他的___，我看看有没有这个人。 B：王大明。 A：不好意思，他没住在我们酒店。",
+                "answer": "B"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l15_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国240小时过境免签政策",
+            "title_en": "240-Hour Visa-Free Transit Policy of China",
+            "video_id": "15-1",
+            "title_vi": "Chính sách quá cảnh miễn thị thực 240 giờ của Trung Quốc",
+            "note_en": "Eligible international travelers can stay up to 240 hours visa-free when transiting through designated Chinese ports."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l15_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "车票",
+              "pinyin": "chēpiào",
+              "from": [
+                "车",
+                "机票"
+              ],
+              "en": "bus/train ticket",
+              "vi": "vé xe, vé tàu"
+            },
+            {
+              "zh": "书名",
+              "pinyin": "shūmíng",
+              "from": [
+                "书",
+                "姓名"
+              ],
+              "en": "book title",
+              "vi": "tên sách"
+            },
+            {
+              "zh": "高中生",
+              "pinyin": "gāozhōngshēng",
+              "from": [
+                "高中",
+                "学生"
+              ],
+              "en": "high school student",
+              "vi": "học sinh cấp 3"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "你记得那本书的（ ）吗？",
+              "answer": "书名"
+            },
+            {
+              "no": 2,
+              "sentence": "我哥比我大两岁，是一个（ ）。",
+              "answer": "高中生"
+            },
+            {
+              "no": 3,
+              "sentence": "我买好（ ）了，我们坐车去吧。",
+              "answer": "车票"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l15_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "女字旁",
+              "name_py": "nǚzìpáng",
+              "radical": "女",
+              "examples": [
+                "姐",
+                "姓"
+              ]
+            },
+            {
+              "name_zh": "月字旁",
+              "name_py": "yuèzìpáng",
+              "radical": "月",
+              "examples": [
+                "期",
+                "脑"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "姐",
+              "word": "姐姐",
+              "sentence": "姐姐昨天去了两次超市。"
+            },
+            {
+              "char": "姓",
+              "word": "姓名",
+              "sentence": "请再说一下您的姓名。"
+            },
+            {
+              "char": "期",
+              "word": "星期",
+              "sentence": "我在北京玩了一个星期。"
+            },
+            {
+              "char": "脑",
+              "word": "电脑",
+              "sentence": "她左手拿着手机，右手拿着电脑。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l15_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "木",
+              "B": "夕",
+              "C": "覀",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "mén piào",
+                "given": "门 示",
+                "target_char": "票",
+                "answer": "C"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "jī chǎng",
+                "given": "几 场",
+                "target_char": "机",
+                "answer": "A"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "xìng míng",
+                "given": "姓 口",
+                "target_char": "名",
+                "answer": "B"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "小月是我的高（zhōng）同学。",
+              "target_pinyin": "zhōng",
+              "answer": "中"
+            },
+            {
+              "q_no": 29,
+              "sentence": "这条到学校的（lù），我每天都要走。",
+              "target_pinyin": "lù",
+              "answer": "路"
+            },
+            {
+              "q_no": 30,
+              "sentence": "还有半个月，我就要出（guó）上学了。",
+              "target_pinyin": "guó",
+              "answer": "国"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 15",
+      "pages": [
+        {
+          "page_id": "hsk2_l15_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/15-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "路",
+              "B": "出国",
+              "C": "机票",
+              "D": "高中",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "这条（ ）很长，我每天都来这里跑步。",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "sentence": "姐姐比我大三岁，我上（ ）时，她都上大学了。",
+                "answer": "D"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：请问，有没有明天到上海的（ ）？ 男：我看一下。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：你是第一次（ ）吗？ 女：不是，出过一次了。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "没有，她就比我大四岁。",
+              "B": "是的，她说要去中国上大学。",
+              "C": "这条路我开过很多次，没事。",
+              "D": "我们一起去买吧。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你在这儿等着，我去买门票。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "prompt": "你们的中文老师有30岁吗？",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "prompt": "安妮就要出国了，她告诉你了吗？",
+                "answer": "B"
+              },
+              {
+                "q_no": 21,
+                "prompt": "可能要下雨了，你别开车了。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "大家都说坐飞机比坐火车贵，但是有时候机票比火车票还便宜。你早一点儿买，就可能买到便宜的机票。",
+              "question": "机票：",
+              "options": [
+                "A 都很贵",
+                "B 都很便宜",
+                "C 有时很便宜"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "我去过一次北京的新机场。新机场很大，也很漂亮。网上说每天有十多万人在那里坐飞机。",
+              "question": "北京的新机场怎么样？",
+              "options": [
+                "A 人不多",
+                "B 很漂亮",
+                "C 不太大"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "我每个星期上七次中文课，每天上午都有课，有时候下午也上课。我们的老师是从中国来的。她教得很好，所以我很喜欢上她的中文课。",
+              "question": "他为什么喜欢那位中文老师的课？",
+              "options": [
+                "A 她的课多",
+                "B 她是中国人",
+                "C 她教得很好"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

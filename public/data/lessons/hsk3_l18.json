@@ -1,0 +1,1068 @@
+{
+  "lesson_id": "hsk3_l18",
+  "hsk_level": 3,
+  "lesson_no": 18,
+  "title": {
+    "zh": "我学会了包饺子",
+    "pinyin": "Wǒ xuéhuìle bāo jiǎozi",
+    "vi": "Tôi đã học được cách gói sủi cảo",
+    "en": "I've learned how to make jiaozi"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l18_v01",
+      "zh": "怎样",
+      "pinyin": "zěnyàng",
+      "pos": "pron.",
+      "en": "how",
+      "vi": "như thế nào"
+    },
+    {
+      "id": "hsk3_l18_v02",
+      "zh": "过节",
+      "pinyin": "guòjié",
+      "pos": "v.",
+      "en": "celebrate a festival",
+      "vi": "ăn lễ; đón lễ"
+    },
+    {
+      "id": "hsk3_l18_v03",
+      "zh": "节",
+      "pinyin": "jié",
+      "pos": "n.",
+      "en": "festival",
+      "vi": "lễ; tết"
+    },
+    {
+      "id": "hsk3_l18_v04",
+      "zh": "节日",
+      "pinyin": "jiérì",
+      "pos": "n.",
+      "en": "festival; holiday",
+      "vi": "ngày lễ"
+    },
+    {
+      "id": "hsk3_l18_v05",
+      "zh": "联欢",
+      "pinyin": "liánhuān",
+      "pos": "v.",
+      "en": "have a get-together",
+      "vi": "liên hoan"
+    },
+    {
+      "id": "hsk3_l18_v06",
+      "zh": "大概",
+      "pinyin": "dàgài",
+      "pos": "adv./adj.",
+      "en": "probably; roughly",
+      "vi": "đại khái; khoảng"
+    },
+    {
+      "id": "hsk3_l18_v07",
+      "zh": "阿姨",
+      "pinyin": "āyí",
+      "pos": "n.",
+      "en": "aunt",
+      "vi": "cô; dì"
+    },
+    {
+      "id": "hsk3_l18_v08",
+      "zh": "叔叔",
+      "pinyin": "shūshu",
+      "pos": "n.",
+      "en": "uncle",
+      "vi": "chú"
+    },
+    {
+      "id": "hsk3_l18_v09",
+      "zh": "收",
+      "pinyin": "shōu",
+      "pos": "v.",
+      "en": "accept; receive",
+      "vi": "nhận"
+    },
+    {
+      "id": "hsk3_l18_v10",
+      "zh": "总",
+      "pinyin": "zǒng",
+      "pos": "adv.",
+      "en": "always",
+      "vi": "luôn luôn"
+    },
+    {
+      "id": "hsk3_l18_v11",
+      "zh": "起",
+      "pinyin": "qǐ",
+      "pos": "v.",
+      "en": "used after verb (说起 / 从……起)",
+      "vi": "nhắc tới; từ... trở đi"
+    },
+    {
+      "id": "hsk3_l18_v12",
+      "zh": "见面",
+      "pinyin": "jiànmiàn",
+      "pos": "v.",
+      "en": "meet",
+      "vi": "gặp mặt"
+    },
+    {
+      "id": "hsk3_l18_v13",
+      "zh": "矿泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "pos": "n.",
+      "en": "mineral water",
+      "vi": "nước khoáng"
+    },
+    {
+      "id": "hsk3_l18_v14",
+      "zh": "刚刚",
+      "pinyin": "gānggang",
+      "pos": "adv.",
+      "en": "just now",
+      "vi": "vừa mới"
+    },
+    {
+      "id": "hsk3_l18_v15",
+      "zh": "出发",
+      "pinyin": "chūfā",
+      "pos": "v.",
+      "en": "depart; set off",
+      "vi": "xuất phát"
+    },
+    {
+      "id": "hsk3_l18_v16",
+      "zh": "不久",
+      "pinyin": "bùjiǔ",
+      "pos": "adj.",
+      "en": "soon; not long",
+      "vi": "không lâu"
+    },
+    {
+      "id": "hsk3_l18_v17",
+      "zh": "发生",
+      "pinyin": "fāshēng",
+      "pos": "v.",
+      "en": "happen",
+      "vi": "xảy ra"
+    },
+    {
+      "id": "hsk3_l18_v18",
+      "zh": "刚",
+      "pinyin": "gāng",
+      "pos": "adv.",
+      "en": "just",
+      "vi": "vừa mới"
+    },
+    {
+      "id": "hsk3_l18_v19",
+      "zh": "只要",
+      "pinyin": "zhǐyào",
+      "pos": "conj.",
+      "en": "as long as",
+      "vi": "chỉ cần"
+    },
+    {
+      "id": "hsk3_l18_v20",
+      "zh": "学期",
+      "pinyin": "xuéqī",
+      "pos": "n.",
+      "en": "semester",
+      "vi": "học kỳ"
+    },
+    {
+      "id": "hsk3_l18_v21",
+      "zh": "毕业",
+      "pinyin": "bìyè",
+      "pos": "v.",
+      "en": "graduate",
+      "vi": "tốt nghiệp"
+    },
+    {
+      "id": "hsk3_l18_v22",
+      "zh": "出生",
+      "pinyin": "chūshēng",
+      "pos": "v.",
+      "en": "be born",
+      "vi": "sinh ra"
+    },
+    {
+      "id": "hsk3_l18_v23",
+      "zh": "过去",
+      "pinyin": "guòqù",
+      "pos": "n.",
+      "en": "past",
+      "vi": "quá khứ"
+    },
+    {
+      "id": "hsk3_l18_v24",
+      "zh": "懂得",
+      "pinyin": "dǒngde",
+      "pos": "v.",
+      "en": "understand; know",
+      "vi": "hiểu; thấu hiểu"
+    },
+    {
+      "id": "hsk3_l18_v25",
+      "zh": "坚持",
+      "pinyin": "jiānchí",
+      "pos": "v.",
+      "en": "persevere in",
+      "vi": "kiên trì"
+    },
+    {
+      "id": "hsk3_l18_v26",
+      "zh": "完成",
+      "pinyin": "wánchéng",
+      "pos": "v.",
+      "en": "complete; finish",
+      "vi": "hoàn thành"
+    },
+    {
+      "id": "hsk3_l18_v27",
+      "zh": "目标",
+      "pinyin": "mùbiāo",
+      "pos": "n.",
+      "en": "goal",
+      "vi": "mục tiêu"
+    },
+    {
+      "id": "hsk3_l18_v28",
+      "zh": "发展",
+      "pinyin": "fāzhǎn",
+      "pos": "v.",
+      "en": "develop",
+      "vi": "phát triển"
+    },
+    {
+      "id": "hsk3_l18_pn01",
+      "zh": "春节",
+      "pinyin": "Chūnjié",
+      "pos": "pn.",
+      "en": "Chinese New Year; Spring Festival",
+      "vi": "Tết Nguyên Đán"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l18_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述生活中的变化和成长经历。",
+              "en": "Be able to describe life changes and personal growth.",
+              "vi": "Miêu tả được những thay đổi trong cuộc sống và sự trưởng thành của bản thân."
+            },
+            {
+              "zh": "能听懂并使用概数表达不确定的数量。",
+              "en": "Be able to use adjacent numbers for approximate quantities.",
+              "vi": "Biết dùng hai số liền kề để diễn đạt số ước lượng."
+            },
+            {
+              "zh": "掌握“只要”的用法，能表达充分条件和结果。",
+              "en": "Master 只要……，就…… for sufficient conditions.",
+              "vi": "Nắm vững cấu trúc 只要……，就…… diễn tả điều kiện đủ."
+            },
+            {
+              "zh": "了解中国传统节日“春节”的习俗。",
+              "en": "Understand Spring Festival customs.",
+              "vi": "Tìm hiểu phong tục ngày Tết Nguyên Đán."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "包饺子",
+                "pinyin": "bāo jiǎozi"
+              },
+              {
+                "label": "B",
+                "zh": "给红包",
+                "pinyin": "gěi hóngbāo"
+              },
+              {
+                "label": "C",
+                "zh": "说“过年好”",
+                "pinyin": "shuō 'guònián hǎo'"
+              },
+              {
+                "label": "D",
+                "zh": "吃年夜饭",
+                "pinyin": "chī niányèfàn"
+              },
+              {
+                "label": "E",
+                "zh": "打扫房子",
+                "pinyin": "dǎsǎo fángzi"
+              },
+              {
+                "label": "F",
+                "zh": "看春节联欢晚会",
+                "pinyin": "kàn chūnjié liánhuān wǎnhuì"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l18_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Trò chuyện trên máy bay",
+          "scene": {
+            "zh": "在飞机上，白家月和李文在聊天儿。",
+            "en": "On the plane, Bai Jiayue and Li Wen were chatting.",
+            "vi": "Trên máy bay, Bạch Gia Nguyệt và Lý Văn đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/18-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/18-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l18_v01",
+            "hsk3_l18_v02",
+            "hsk3_l18_v03",
+            "hsk3_l18_v04",
+            "hsk3_l18_v05",
+            "hsk3_l18_v06",
+            "hsk3_l18_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月为什么很开心？",
+              "options": [
+                "A 可以去北京",
+                "B 可以去李文家",
+                "C 可以在中国过春节"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "中国人一般怎么过春节？",
+              "options": [
+                "A 去朋友家过节",
+                "B 出去旅游过节",
+                "C 跟家人一起过节"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "我要在中国过年，真开心。",
+              "en": "I'm going to spend Spring Festival in China. I'm so excited!"
+            },
+            {
+              "speaker": "李文",
+              "zh": "第一次请外国朋友来家里过春节，我也很高兴。",
+              "en": "This is the first time I've invited a foreign friend to my home for the Spring Festival. I'm really happy too."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "你们怎样过节？",
+              "en": "How do you usually celebrate the festival?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "春节是中国最重要的节日，我们一般会回家，跟家人一起过。",
+              "en": "Spring Festival is the most important holiday in China. We usually go back home and celebrate it with our families."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "那你跟家人会一起做什么？",
+              "en": "And what do you do with your family?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "我们家会一边包饺子，一边看春节联欢晚会，一直到十二点以后才睡觉。",
+              "en": "We make jiaozi while watching the Spring Festival Gala, and we stay up past midnight."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "听起来很有意思。春节大概放几天假？",
+              "en": "That sounds really fun. How many days off do you get for Spring Festival?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "大概七八天。",
+              "en": "About seven or eight days."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "概数表达法 · Approximate Numbers",
+              "explanation": "Two adjacent numbers used together indicate an approximate quantity (七八天, 五六个).",
+              "examples": [
+                "春节大概放七八天假。",
+                "教室里来了五六个学生。",
+                "这些照片是三四年前照的吧？"
+              ],
+              "title_zh": "概数表达法",
+              "title_vi": "Cách diễn đạt số ước lượng",
+              "explanation_vi": "Đặt hai chữ số liền kề nhau để chỉ số lượng ước chừng (ví dụ: 七八天 — bảy tám ngày, 五六个 — năm sáu cái)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l18_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Chúc Tết bố mẹ Lý Văn",
+          "scene": {
+            "zh": "在李文家，白家月给李文的父母拜年。",
+            "en": "At Li Wen's home, Bai Jiayue wished Li Wen's parents a Happy New Year.",
+            "vi": "Tại nhà Lý Văn, Bạch Gia Nguyệt chúc Tết bố mẹ Lý Văn."
+          },
+          "audio_dialogue": "audio/hsk3/tb/18-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/18-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l18_v07",
+            "hsk3_l18_v08",
+            "hsk3_l18_v09",
+            "hsk3_l18_v10",
+            "hsk3_l18_v11",
+            "hsk3_l18_v12",
+            "hsk3_l18_v13",
+            "hsk3_l18_v14"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月为什么去李文家？",
+              "options": [
+                "A 送礼物",
+                "B 学包饺子",
+                "C 一起过年"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "李文家今天晚上吃什么？",
+              "options": [
+                "A 饺子",
+                "B 包子",
+                "C 面条儿"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "张阿姨，李叔叔。过年好！这是我准备的礼物，请收下。",
+              "en": "Auntie Zhang, Uncle Li—Happy New Year! I brought a gift for you. I hope you like it."
+            },
+            {
+              "speaker": "李叔叔",
+              "zh": "谢谢家月，你太客气了！",
+              "en": "Thank you, Jiayue. That's very kind of you!"
+            },
+            {
+              "speaker": "张阿姨",
+              "zh": "总听小文说起你，今天终于有机会见面了。",
+              "en": "Xiaowen always talks about you. I'm so glad we finally get to meet."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "谢谢您和叔叔请我来家里做客。",
+              "en": "Thank you for having me over."
+            },
+            {
+              "speaker": "李叔叔",
+              "zh": "桌子上有饮料，还有矿泉水，你想喝什么就自己拿。",
+              "en": "There are drinks and bottled water on the table—help yourself to whatever you'd like."
+            },
+            {
+              "speaker": "张阿姨",
+              "zh": "你先坐着看会儿电视，饺子很快就包好了。",
+              "en": "Have a seat and watch some TV for a bit. The jiaozi will be ready soon."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我刚刚看视频学会了包饺子，我跟你们一起包吧。",
+              "en": "I learned how to make jiaozi from a video. Let me help you make them!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“刚才”和“刚刚” · Comparison of 刚才 and 刚刚",
+              "explanation": "刚才 (time noun, minutes ago, can start sentence); 刚刚 (adverb, subjective short time, after subject).",
+              "examples": [
+                "刚才的电话是我妈妈打来的。",
+                "我刚刚看视频学会了包饺子。",
+                "他刚刚来北京两个月。"
+              ],
+              "title_zh": "“刚才”和“刚刚”",
+              "title_vi": "So sánh “刚才” và “刚刚”",
+              "explanation_vi": "刚才 là danh từ chỉ thời gian (vài phút trước, có thể đứng đầu câu); 刚刚 là phó từ (cảm giác vừa mới xảy ra, đứng sau chủ ngữ)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l18_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Xem ảnh gia đình Lý Văn",
+          "scene": {
+            "zh": "在李文家，李文妈妈和白家月在聊天儿。",
+            "en": "At Li Wen's home, Li Wen's mother and Bai Jiayue were chatting.",
+            "vi": "Tại nhà Lý Văn, mẹ Lý Văn và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/18-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/18-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l18_v15",
+            "hsk3_l18_v16",
+            "hsk3_l18_v17",
+            "hsk3_l18_v18",
+            "hsk3_l18_v19",
+            "hsk3_l18_v20",
+            "hsk3_l18_v21"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月和李文妈妈在做什么？",
+              "options": [
+                "A 一起看电视",
+                "B 一起看视频",
+                "C 一起看照片"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "李文什么时候毕业？",
+              "options": [
+                "A 一个月以后",
+                "B 一个学期以后",
+                "C 三四年以后"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "这张照片是李文出国前照的吗？",
+              "en": "Was this photo taken before Li Wen went abroad?"
+            },
+            {
+              "speaker": "张阿姨",
+              "zh": "对，这是他从北京出发时，我们全家在机场照的。",
+              "en": "Yes, it was taken at the airport in Beijing when our whole family saw him off."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "那是三四年前吧？",
+              "en": "That was about three or four years ago, right?"
+            },
+            {
+              "speaker": "张阿姨",
+              "zh": "是啊，时间过得真快，好像是不久前发生的一样。",
+              "en": "Yes, time really flies—it feels like it happened just yesterday."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "您一定特别想李文吧？",
+              "en": "You must really miss Li Wen, don't you?"
+            },
+            {
+              "speaker": "张阿姨",
+              "zh": "他刚离开家时，我很不习惯，只要几天不跟他视频，就很想他。",
+              "en": "When he first left home, it was hard for me to get used to it. If I didn't video chat with him for a few days, I'd miss him terribly."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "还有最后一个学期就要毕业了，他很快就会回来了。",
+              "en": "Well, just one more semester until he graduates. He'll be back soon."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "条件复句“只要……，就……” · Sufficient Condition",
+              "explanation": "只要 presents a sufficient condition; 就 introduces the guaranteed result.",
+              "examples": [
+                "我只要几天不跟他视频，就很想他。",
+                "只要你同意，我们就这么决定了。",
+                "只要你坚持每天早睡，身体就一定会好起来。"
+              ],
+              "title_zh": "条件复句“只要……，就……”",
+              "title_vi": "Câu phức điều kiện đủ “只要……，就……”",
+              "explanation_vi": "只要 nêu điều kiện đủ; 就 dẫn ra kết quả chắc chắn xảy ra (“chỉ cần… là…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l18_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Bạch Gia Nguyệt",
+          "scene": {
+            "zh": "在家里，白家月在写日记。",
+            "en": "At home, Bai Jiayue was writing in her diary.",
+            "vi": "Ở nhà, Bạch Gia Nguyệt đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/18-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/18-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l18_v22",
+            "hsk3_l18_v23",
+            "hsk3_l18_v24",
+            "hsk3_l18_v25",
+            "hsk3_l18_v26",
+            "hsk3_l18_v27",
+            "hsk3_l18_v28"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月这次来中国，让她最高兴的事是什么？",
+              "options": [
+                "A 过春节",
+                "B 吃饺子",
+                "C 认识李文的父母"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "在李文身上，白家月学到什么了？",
+              "options": [
+                "A 如果想学医，就要努力学习",
+                "B 只有成绩好，才能出国留学",
+                "C 只要坚持努力，就能完成目标"
+              ],
+              "answer": "C"
+            }
+          ],
+          "paragraph": {
+            "zh": "这次来中国，我最高兴的是认识了李文的父母。他们给我看了李文出生时的照片，还给我讲了很多他过去的故事。李文高中的时候想学医，从那时起就努力学习。高三的时候，因为成绩特别好，他得到了出国留学的机会。在他身上，我懂得了，只要一直坚持，就能完成自己的目标。我相信，他以后一定会发展得更好。",
+            "en": "What made me happiest during this trip to China was getting to know Li Wen's parents. They showed me photos taken when Li Wen was born and told me many stories about his childhood. In high school, he wanted to study medicine and has worked hard ever since. In his senior year, his outstanding grades earned him the opportunity to study abroad. Through his story, I learned that as long as you persevere, you can achieve your goals. I believe he will go on to accomplish even greater things in the future."
+          },
+          "grammar_points": [
+            {
+              "title": "固定格式“从……起” · Fixed Pattern 从……起",
+              "explanation": "Means 'starting from...' (usually time), placed at the beginning as an adverbial.",
+              "examples": [
+                "他从那时起就努力学习。",
+                "从那天起，我们就变成了好朋友。"
+              ],
+              "title_zh": "固定格式“从……起”",
+              "title_vi": "Mẫu câu cố định “从……起”",
+              "explanation_vi": "Nghĩa là “bắt đầu từ…” (thường chỉ mốc thời gian), đặt ở đầu câu làm trạng ngữ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l18_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "刚",
+              "B": "总",
+              "C": "起",
+              "D": "收",
+              "E": "见面"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我___来中国几个月，还没在中国过过春节。",
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "sentence": "这是我给您和叔叔准备的小礼物，请您___下。",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "过年的时候，小孩子___会收到大人给的红包。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "从上个月___，妈妈就开始为春节做准备了。",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "春节的时候只要有时间，就一定要跟小时候的朋友们___。",
+                "answer": "E"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "完成",
+              "B": "坚持",
+              "C": "发生",
+              "D": "怎样",
+              "E": "大概"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：你想___过今年的春节？ B：我好几年没回爸爸妈妈家了，今年打算回去过节。",
+                "answer": "D"
+              },
+              {
+                "no": 7,
+                "sentence": "A：这一年___了很多开心的事。 B：希望明年更好，祝我们大家都新年快乐！",
+                "answer": "C"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你今年怎么过春节？ B：我回家住___三四天，然后出去旅游。",
+                "answer": "E"
+              },
+              {
+                "no": 9,
+                "sentence": "A：快12点了，你是不是想睡觉了？ B：我一定要___到12点，新的一年开始以后再睡觉。",
+                "answer": "B"
+              },
+              {
+                "no": 10,
+                "sentence": "A：新年就要到了，可是今年的目标还没___呢。 B：没关系，明年我们一起努力吧。",
+                "answer": "A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l18_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "庆祝节日 (Celebrating Festivals)",
+              "words": [
+                "春节",
+                "新年",
+                "过节",
+                "节日",
+                "收",
+                "总",
+                "见面",
+                "家人",
+                "饺子",
+                "饭馆",
+                "请客",
+                "做客",
+                "聊天儿",
+                "花",
+                "假期",
+                "晚会",
+                "节目"
+              ]
+            },
+            {
+              "theme": "时间与数量 (Time and Quantity)",
+              "words": [
+                "前年",
+                "去年",
+                "今年",
+                "明年",
+                "后年",
+                "前天",
+                "昨天",
+                "今天",
+                "明天",
+                "后天",
+                "以上",
+                "以下"
+              ]
+            }
+          ],
+          "collocations": [
+            "过春节",
+            "过新年",
+            "新年晚会",
+            "送花",
+            "收下",
+            "收到礼物",
+            "跟家人见面",
+            "和朋友聊天儿",
+            "包饺子",
+            "表演节目",
+            "看节目",
+            "一年以上"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "谢谢您的礼物，那我就（ ）下了。",
+              "answer": "收"
+            },
+            {
+              "no": 2,
+              "sentence": "（ ）的时候，北方人都要吃饺子。",
+              "answer": "春节/过节"
+            },
+            {
+              "no": 3,
+              "sentence": "六岁（ ）的孩子和六十岁以上的老人都不用买票。",
+              "answer": "以下"
+            },
+            {
+              "no": 4,
+              "sentence": "就要过春节了，你们打算怎样（ ）？",
+              "answer": "过节"
+            },
+            {
+              "no": 5,
+              "sentence": "去年我去朋友家做客，那是我第一次跟他的家人（ ）。",
+              "answer": "见面"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l18_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "日",
+              "目"
+            ],
+            "examples": [
+              {
+                "char": "日",
+                "words": [
+                  "节日",
+                  "工作日"
+                ],
+                "sentence": "春节是中国最重要的节日。"
+              },
+              {
+                "char": "目",
+                "words": [
+                  "节目"
+                ],
+                "sentence": "你要表演什么节目？"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "得",
+            "readings": [
+              {
+                "word": "得到",
+                "pinyin": "dédào",
+                "sentence": "只要你努力，下次考试就一定能得到好成绩。"
+              },
+              {
+                "word": "懂得",
+                "pinyin": "dǒngde",
+                "sentence": "从那时起，我就懂得了帮助别人就是帮助自己。"
+              },
+              {
+                "word": "得去",
+                "pinyin": "děi qù",
+                "sentence": "因为工作的关系，我每年都得去上海住两三个月。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l18_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "这家公司（fā）展得很快，越来越有名了。",
+              "target_pinyin": "fā",
+              "answer": "发"
+            },
+            {
+              "q_no": 26,
+              "sentence": "小李（gāng）毕业就得到了一个出国工作的机会。",
+              "target_pinyin": "gāng",
+              "answer": "刚"
+            },
+            {
+              "q_no": 27,
+              "sentence": "妈妈（zǒng）为我结婚的事情着急，可对我来说，现在工作更重要。",
+              "target_pinyin": "zǒng",
+              "answer": "总"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "出发",
+              "sample": "她拿着行李箱出发去机场了。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "坚持",
+              "sample": "他每天都坚持打网球。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "完成",
+              "sample": "他终于完成了工作，非常开心。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 18",
+      "pages": [
+        {
+          "page_id": "hsk3_l18_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/18-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "希望你这次能坚持下去。",
+              "B": "谢谢你想着我，那我就收下了。",
+              "C": "是的，她变得比以前更懂得关心别人了。",
+              "D": "这个星期我都有时间，可以带你到处看看。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "我的笔记本电脑坏了，里面有很重要的东西。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "从明天起，我要每天出去跑步。",
+                "answer": "A"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你看起来很难过，发生什么事了？",
+                "answer": "F"
+              },
+              {
+                "q_no": 13,
+                "prompt": "新年快乐，这是我给你准备的礼物。",
+                "answer": "B"
+              },
+              {
+                "q_no": 14,
+                "prompt": "女儿上学后，老师和同学对她的影响很大。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "prompt": "我刚来留学不久，对这里的环境还不太了解。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "学期",
+              "B": "阿姨",
+              "C": "完成",
+              "D": "节日",
+              "E": "鞋",
+              "F": "大概"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "黄叔叔和李（ ）已经结婚15年了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "经理说我们这个月的工作（ ）得特别好。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "今天是这个（ ）的最后一天，明天就放假了。",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你汉语说得真好，学了多长时间了？ B：（ ）有三年了吧。",
+                "answer": "F"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：老师，（ ）快乐！这是我们班同学送您的礼物。 B：谢谢大家，我非常喜欢这个礼物。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "西瓜是夏天最常见的水果，这个季节的西瓜又大又甜，而且很便宜，一斤才一两块钱。",
+              "question": "一斤西瓜多少钱？",
+              "options": [
+                "A 十块钱",
+                "B 一两块钱",
+                "C 十几块钱"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 22,
+              "passage": "我女儿是去年冬天出生的，到今年12月9日就一岁了。到时候，我会请孩子的爷爷奶奶来家里吃饭，给她过第一个生日。",
+              "question": "关于他女儿，可以知道什么？",
+              "options": [
+                "A 已经一岁了",
+                "B 今天过生日",
+                "C 是12月出生的"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "张叔叔，我刚才给您打电话，您没接，是不是已经出发了？真不好意思，经理刚刚告诉我，公司要开一个重要的会议，我们都得参加，所以我会晚到一会儿。您到了的话，就先点杯饮料，等我一会儿。我一开完会就去找您。",
+              "question": "他为什么现在不跟张叔叔见面？",
+              "options": [
+                "A 不想去",
+                "B 要开会",
+                "C 想喝饮料"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "他让张叔叔做什么？",
+              "options": [
+                "A 回家",
+                "B 等等他",
+                "C 参加会议"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

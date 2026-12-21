@@ -1,0 +1,1744 @@
+{
+  "lesson_id": "hsk1_l07",
+  "hsk_level": 1,
+  "lesson_no": 7,
+  "title": {
+    "zh": "我晚上六点半下班",
+    "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān",
+    "vi": "Tôi tan làm lúc 6 giờ rưỡi tối",
+    "en": "I'll finish work at 6:30 in the evening"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0396",
+    "HSK1_0076",
+    "HSK1_0456",
+    "HSK1_0319",
+    "HSK1_0108",
+    "HSK1_0197",
+    "HSK1_0392",
+    "HSK1_0171",
+    "HSK1_0005",
+    "HSK1_0082",
+    "HSK1_0190",
+    "HSK1_0081",
+    "HSK1_0332",
+    "HSK1_0317",
+    "HSK1_0266",
+    "HSK1_0010",
+    "HSK1_0391",
+    "HSK1_0452",
+    "HSK1_0167",
+    "HSK1_0211",
+    "HSK1_0371",
+    "HSK1_0427",
+    "HSK1_0313",
+    "HSK2_0128",
+    "HSK1_0035",
+    "HSK2_0166",
+    "HSK1_0146"
+  ],
+  "char_ids": [
+    "C_0582",
+    "C_0245",
+    "C_0558",
+    "C_0451",
+    "C_0005",
+    "C_0158",
+    "C_0127",
+    "C_0774",
+    "C_0006",
+    "C_0739",
+    "C_0204",
+    "C_0591",
+    "C_0363",
+    "C_0851",
+    "C_0607",
+    "C_0034",
+    "C_0210",
+    "C_0159",
+    "C_0304",
+    "C_0833",
+    "C_0460",
+    "C_0154",
+    "C_0583",
+    "C_0347",
+    "C_0718",
+    "C_0837",
+    "C_0200"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l07_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và nói thời gian cụ thể (giờ, phút, buổi trong ngày).",
+              "en": "Be able to understand and describe the timing of events."
+            },
+            {
+              "vi": "Dùng trợ từ ngữ khí “吧” (1) để đề nghị, thương lượng.",
+              "en": "Master the use of the modal particle “吧” (1) to express suggestions, consultations, and so on."
+            },
+            {
+              "vi": "Dùng trợ từ ngữ khí “呢” (2) để khẳng định sự việc.",
+              "en": "Master the use of the modal particle “呢” (2) to express confirmed facts."
+            },
+            {
+              "vi": "Nắm vững vị trí phó từ và từ chỉ thời gian làm trạng ngữ (đứng trước động từ/tính từ).",
+              "en": "Master the position of adverbs and time expressions as adverbials."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép giờ với đồng hồ",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "八点十五",
+                "pinyin": "bā diǎn shíwǔ",
+                "vi": "8:15",
+                "emoji": "🕗",
+                "image_url": null,
+                "en": "8:15"
+              },
+              {
+                "key": "B",
+                "zh": "十五点二十",
+                "pinyin": "shíwǔ diǎn èrshí",
+                "vi": "15:20",
+                "emoji": "🕒",
+                "image_url": null,
+                "en": "15:20"
+              },
+              {
+                "key": "C",
+                "zh": "十点十分",
+                "pinyin": "shí diǎn shí fēn",
+                "vi": "10:10",
+                "emoji": "🕙",
+                "image_url": null,
+                "en": "10:10"
+              },
+              {
+                "key": "D",
+                "zh": "十三点四十五",
+                "pinyin": "shísān diǎn sìshíwǔ",
+                "vi": "13:45",
+                "emoji": "🕜",
+                "image_url": null,
+                "en": "13:45"
+              },
+              {
+                "key": "E",
+                "zh": "十二点半",
+                "pinyin": "shí'èr diǎn bàn",
+                "vi": "12:30",
+                "emoji": "🕧",
+                "image_url": null,
+                "en": "12:30"
+              },
+              {
+                "key": "F",
+                "zh": "十八点",
+                "pinyin": "shíbā diǎn",
+                "vi": "18:00",
+                "emoji": "🕕",
+                "image_url": null,
+                "en": "18:00"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l07_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "白家月和安妮在打电话。",
+            "vi": "Bạch Gia Nguyệt và Annie đang gọi điện thoại.",
+            "en": "Bai Jiayue and Annie were talking on the phone."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/7-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/7-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0396",
+            "HSK1_0076",
+            "HSK1_0456",
+            "HSK1_0319",
+            "HSK1_0108",
+            "HSK1_0197",
+            "HSK1_0392",
+            "HSK1_0171",
+            "HSK1_0005"
+          ],
+          "lines": [
+            {
+              "line_id": "l07_t1_1",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "现在几点？",
+              "pinyin": "Xiànzài jǐ diǎn?",
+              "vi": "Bây giờ mấy giờ rồi?",
+              "en": "What time is it now?",
+              "tokens": [
+                {
+                  "text": "现在",
+                  "ref_id": "HSK1_0396"
+                },
+                {
+                  "text": "几",
+                  "ref_id": "HSK1_0163"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t1_2",
+              "speaker_id": "ANNI",
+              "zh": "早上八点四十。",
+              "pinyin": "Zǎoshang bā diǎn sìshí.",
+              "vi": "8 giờ 40 sáng.",
+              "en": "It's 8:40 in the morning.",
+              "tokens": [
+                {
+                  "text": "早上",
+                  "ref_id": "HSK1_0456"
+                },
+                {
+                  "text": "八",
+                  "ref_id": "HSK1_0003"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "四十",
+                  "ref_id": "SUP_0025"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t1_3",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我上午十点十分有课。",
+              "pinyin": "Wǒ shàngwǔ shí diǎn shí fēn yǒu kè.",
+              "vi": "Tôi có tiết lúc 10 giờ 10 sáng.",
+              "en": "I have a class at 10:10 in the morning.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "上午",
+                  "ref_id": "HSK1_0319"
+                },
+                {
+                  "text": "十",
+                  "ref_id": "HSK1_0329"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "十",
+                  "ref_id": "HSK1_0329"
+                },
+                {
+                  "text": "分",
+                  "ref_id": "HSK1_0108"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "课",
+                  "ref_id": "HSK1_0197"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t1_4",
+              "speaker_id": "ANNI",
+              "zh": "好的，我们下午两点见吧。",
+              "pinyin": "Hǎo de, wǒmen xiàwǔ liǎng diǎn jiàn ba.",
+              "vi": "Được rồi, 2 giờ chiều gặp nhau nhé.",
+              "en": "Alright, let's meet at 2:00 in the afternoon.",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "下午",
+                  "ref_id": "HSK1_0392"
+                },
+                {
+                  "text": "两",
+                  "ref_id": "HSK1_0213"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "见",
+                  "ref_id": "HSK1_0171"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "现在几点？",
+                "vi": "Bây giờ mấy giờ rồi?",
+                "en": "What time is it now?"
+              },
+              {
+                "zh": "我上午十点十分有课。",
+                "vi": "Tôi có tiết lúc 10 giờ 10 sáng.",
+                "en": "I have a class at 10:10 in the morning."
+              },
+              {
+                "zh": "我们下午两点见吧。",
+                "vi": "2 giờ chiều gặp nhau nhé.",
+                "en": "Let's meet at 2:00 PM."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g15",
+              "title_zh": "时间的表达（2）",
+              "title_vi": "Cách nói giờ phút & buổi (2)",
+              "title_en": "Expression of Time (2)",
+              "explanation_vi": "Dùng 点 (giờ) và 分 (phút). Dưới 10 phút phải đọc 零 (22:05 → 二十二点零五); đúng 10 phút không bỏ 分 (二十一点十分). Buổi đặt trước giờ: 上午/中午/下午/晚上 + giờ.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "二十二点零五 / 下午两点半",
+                  "pinyin": "èrshí'èr diǎn líng wǔ / xiàwǔ liǎng diǎn bàn",
+                  "vi": "22:05 / 2:30 chiều",
+                  "audio": null,
+                  "en": "22:05 / 2:30 PM"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Use 点 (hour) and 分 (minute). Minutes under 10 include 零 (22:05 → 二十二点零五). Time of day comes before the hour: 上午/中午/下午/晚上 + time."
+            },
+            {
+              "grammar_id": "hsk1_g16",
+              "title_zh": "语气助词“吧”（1）",
+              "title_vi": "Trợ từ ngữ khí “吧” (1)",
+              "title_en": "Modal Particle “吧” (1)",
+              "explanation_vi": "Đặt cuối câu, đọc thanh nhẹ (ba), dùng để đưa ra đề nghị, thương lượng hoặc khuyên nhủ (nhé, đi).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我们下午三点见吧。",
+                  "pinyin": "Wǒmen xiàwǔ sān diǎn jiàn ba.",
+                  "vi": "3 giờ chiều gặp nhau nhé.",
+                  "audio": null,
+                  "en": "Let's meet at 3:00 PM."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Neutral-tone particle (ba) at the end of a sentence to make a suggestion or soften a request."
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在校园里，李文遇到白家月。",
+            "vi": "Trong khuôn viên trường, Lý Văn gặp Bạch Gia Nguyệt.",
+            "en": "On campus, Li Wen came across Bai Jiayue."
+          },
+          "pre_listening": [
+            {
+              "id": "l07_pl2_1",
+              "question_zh": "李文下午想去（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "超市"
+                },
+                {
+                  "key": "B",
+                  "zh": "看电影"
+                },
+                {
+                  "key": "C",
+                  "zh": "西安饭店"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l07_pl2_2",
+              "question_zh": "白家月明天下午还（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "上课"
+                },
+                {
+                  "key": "B",
+                  "zh": "有事"
+                },
+                {
+                  "key": "C",
+                  "zh": "去超市"
+                }
+              ],
+              "answer": "A"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/7-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/7-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0082",
+            "HSK1_0190",
+            "HSK1_0081",
+            "HSK1_0332",
+            "HSK1_0317",
+            "HSK1_0266",
+            "HSK1_0010",
+            "HSK1_0391"
+          ],
+          "lines": [
+            {
+              "line_id": "l07_t2_1",
+              "speaker_id": "LI_WEN",
+              "zh": "下午我想去电影院看电影，你去吗？",
+              "pinyin": "Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?",
+              "vi": "Chiều nay tớ muốn đi rạp xem phim, cậu đi không?",
+              "en": "I want to go to the cinema to watch a movie this afternoon. Are you going?",
+              "tokens": [
+                {
+                  "text": "下午",
+                  "ref_id": "HSK1_0392"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "电影院",
+                  "ref_id": "HSK1_0082"
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "电影",
+                  "ref_id": "HSK1_0081"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t2_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我不想去，下午还有事。",
+              "pinyin": "Wǒ bù xiǎng qù, xiàwǔ hái yǒu shì.",
+              "vi": "Tớ không muốn đi, chiều nay còn có việc.",
+              "en": "I don't want to go. I still have something to do this afternoon.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "下午",
+                  "ref_id": "HSK1_0392"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "事",
+                  "ref_id": "HSK1_0332"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t2_3",
+              "speaker_id": "LI_WEN",
+              "zh": "好的。明天呢？",
+              "pinyin": "Hǎo de. Míngtiān ne?",
+              "vi": "Được rồi. Thế ngày mai thì sao?",
+              "en": "Okay. How about tomorrow?",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "明天",
+                  "ref_id": "HSK1_0246"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t2_4",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "我明天下午两点还上课呢，四点半下课。",
+              "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè.",
+              "vi": "2 giờ chiều mai tớ vẫn còn giờ học đấy, 4 giờ rưỡi mới tan học.",
+              "en": "I have a class tomorrow afternoon at 2:00 and it finishes at 4:30.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "明天",
+                  "ref_id": "HSK1_0246"
+                },
+                {
+                  "text": "下午",
+                  "ref_id": "HSK1_0392"
+                },
+                {
+                  "text": "两",
+                  "ref_id": "HSK1_0213"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "上课",
+                  "ref_id": "HSK1_0317"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "四",
+                  "ref_id": "HSK1_0348"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "半",
+                  "ref_id": "HSK1_0010"
+                },
+                {
+                  "text": "下课",
+                  "ref_id": "HSK1_0391"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "下午我想去电影院看电影，你去吗？",
+                "vi": "Chiều nay tớ muốn đi rạp xem phim, cậu đi không?",
+                "en": "I want to go to the cinema to watch a movie this afternoon. Are you going?"
+              },
+              {
+                "zh": "我明天下午两点还上课呢。",
+                "vi": "2 giờ chiều mai tớ vẫn còn giờ học đấy.",
+                "en": "I still have class at 2:00 PM tomorrow."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g17",
+              "title_zh": "副词、时间词语作状语的位置",
+              "title_vi": "Vị trí phó từ & từ chỉ thời gian",
+              "title_en": "Position of Adverbs and Time Expressions as Adverbials",
+              "explanation_vi": "Phó từ và từ chỉ thời gian làm trạng ngữ luôn đứng trước động từ hoặc tính từ: 她上午十点半上课.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "她上午十点半上课。",
+                  "pinyin": "Tā shàngwǔ shí diǎn bàn shàngkè.",
+                  "vi": "Cô ấy vào học lúc 10:30 sáng.",
+                  "audio": null,
+                  "en": "She starts class at 10:30 AM."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Adverbs and time expressions acting as adverbials always precede the verb or adjective: 她上午十点半上课."
+            },
+            {
+              "grammar_id": "hsk1_g18",
+              "title_zh": "语气助词“呢”（2）",
+              "title_vi": "Trợ từ ngữ khí “呢” (2)",
+              "title_en": "Modal Particle “呢” (2)",
+              "explanation_vi": "Đặt cuối câu trần thuật để nhấn mạnh, xác nhận một sự thật (đấy, nhé).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "李文晚上还有事呢。",
+                  "pinyin": "Lǐ Wén wǎnshang hái yǒu shì ne.",
+                  "vi": "Tối nay Lý Văn vẫn còn việc đấy.",
+                  "audio": null,
+                  "en": "Li Wen still has things to do tonight."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed at the end of a declarative sentence to emphasize or confirm a fact."
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "王一雪在办公室给刘明打电话。",
+            "vi": "Vương Nhất Tuyết ở văn phòng gọi điện cho Lưu Minh.",
+            "en": "Wang Yixue was calling Liu Ming at the office."
+          },
+          "pre_listening": [
+            {
+              "id": "l07_pl3_1",
+              "question_zh": "刘明（ ）呢。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "上班"
+                },
+                {
+                  "key": "B",
+                  "zh": "买菜"
+                },
+                {
+                  "key": "C",
+                  "zh": "在家里"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l07_pl3_2",
+              "question_zh": "王一雪（ ）下班。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "五点"
+                },
+                {
+                  "key": "B",
+                  "zh": "六点"
+                },
+                {
+                  "key": "C",
+                  "zh": "六点半"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/7-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/7-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0452",
+            "HSK1_0167",
+            "HSK1_0211",
+            "HSK1_0371",
+            "HSK1_0427",
+            "HSK1_0313",
+            "HSK2_0128",
+            "HSK1_0035",
+            "HSK2_0166",
+            "HSK1_0146"
+          ],
+          "lines": [
+            {
+              "line_id": "l07_t3_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "喂，你在哪儿呢？",
+              "pinyin": "Wèi, nǐ zài nǎr ne?",
+              "vi": "Alo, anh đang ở đâu thế?",
+              "en": "Hey, where are you?",
+              "tokens": [
+                {
+                  "text": "喂",
+                  "ref_id": "HSK2_0573"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "哪儿",
+                  "ref_id": "HSK1_0250"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t3_2",
+              "speaker_id": "LIU_MING",
+              "zh": "我在家里呢。",
+              "pinyin": "Wǒ zài jiā li ne.",
+              "vi": "Anh đang ở nhà.",
+              "en": "I'm at home.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "家里",
+                  "ref_id": "HSK1_0168"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t3_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我晚上六点半下班。",
+              "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
+              "vi": "6 giờ rưỡi tối em tan làm.",
+              "en": "I'll finish work at 6:30 in the evening.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "晚上",
+                  "ref_id": "HSK1_0371"
+                },
+                {
+                  "text": "六",
+                  "ref_id": "HSK1_0215"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "半",
+                  "ref_id": "HSK1_0010"
+                },
+                {
+                  "text": "下班",
+                  "ref_id": "HSK1_0387"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t3_4",
+              "speaker_id": "LIU_MING",
+              "zh": "我八点去医院上班。",
+              "pinyin": "Wǒ bā diǎn qù yīyuàn shàngbān.",
+              "vi": "8 giờ anh đi bệnh viện làm ca tối.",
+              "en": "I'll go to work at the hospital at 8:00.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "八",
+                  "ref_id": "HSK1_0003"
+                },
+                {
+                  "text": "点",
+                  "ref_id": "HSK1_0076"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "医院",
+                  "ref_id": "HSK1_0427"
+                },
+                {
+                  "text": "上班",
+                  "ref_id": "HSK1_0313"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t3_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "好的，你去店里买些菜吧。",
+              "pinyin": "Hǎo de, nǐ qù diàn li mǎi xiē cài ba.",
+              "vi": "Được rồi, anh ra tiệm mua ít rau nhé.",
+              "en": "Alright, could you go to the store to buy some vegetables?",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "店",
+                  "ref_id": "HSK2_0128"
+                },
+                {
+                  "text": "里",
+                  "ref_id": "HSK1_0211"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "些",
+                  "ref_id": "SUP_0022"
+                },
+                {
+                  "text": "菜",
+                  "ref_id": "HSK1_0035"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l07_t3_6",
+              "speaker_id": "LIU_MING",
+              "zh": "好，我十分钟后去。",
+              "pinyin": "Hǎo, wǒ shí fēnzhōng hòu qù.",
+              "vi": "Ừ, 10 phút nữa anh đi.",
+              "en": "Okay, I'll go in ten minutes.",
+              "tokens": [
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "十",
+                  "ref_id": "HSK1_0329"
+                },
+                {
+                  "text": "分钟",
+                  "ref_id": "HSK2_0166"
+                },
+                {
+                  "text": "后",
+                  "ref_id": "HSK1_0146"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · Thanh nhẹ của 里",
+              "zh": "在“家里、超市里”中读轻声 li；在“里边”中读三声 lǐ。",
+              "vi": "Sau danh từ như 家里, 店里, chữ 里 đọc thanh nhẹ (li); trong 里边 đọc thanh 3 (lǐ).",
+              "title_en": "Xiaoyu Tip: Neutral Tone of 里",
+              "en": "After nouns like 家里 or 店里, 里 is neutral tone (li); in 里边 it keeps 3rd tone (lǐ)."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我晚上六点半下班。",
+                "vi": "6 giờ rưỡi tối em tan làm.",
+                "en": "I get off work at 6:30 PM."
+              },
+              {
+                "zh": "我八点去医院上班。",
+                "vi": "8 giờ anh đi bệnh viện làm.",
+                "en": "I'll go to work at the hospital at 8:00."
+              },
+              {
+                "zh": "好，我十分钟后去。",
+                "vi": "Ừ, 10 phút nữa anh đi.",
+                "en": "Okay, I'll go in ten minutes."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l07_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "医院"
+              },
+              {
+                "key": "B",
+                "zh": "十二点半"
+              },
+              {
+                "key": "C",
+                "zh": "课"
+              },
+              {
+                "key": "D",
+                "zh": "现在"
+              },
+              {
+                "key": "E",
+                "zh": "见"
+              }
+            ],
+            "items": [
+              {
+                "id": "l07_c1",
+                "prompt_zh": "她星期天没有____。",
+                "answer": "C"
+              },
+              {
+                "id": "l07_c2",
+                "prompt_zh": "我们中午____下课，下午两点____吧。",
+                "answer": [
+                  "B",
+                  "E"
+                ]
+              },
+              {
+                "id": "l07_c3",
+                "prompt_zh": "白家月：对不起，我____有事呢，你去吧。",
+                "answer": "D"
+              },
+              {
+                "id": "l07_c4",
+                "prompt_zh": "王一雪：你今天晚上几点去____上班？ 刘明：晚上八点。",
+                "answer": "A"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l07_dp1",
+              "image_url": null,
+              "fallback_en": "Clock showing 7:20: It is 7:20 now.",
+              "template_zh": "现在是____分。",
+              "sample_answer_zh": "现在是七点二十分。"
+            },
+            {
+              "id": "l07_dp2",
+              "image_url": null,
+              "fallback_en": "Clock showing 9:00 PM: I still have something to do tonight.",
+              "template_zh": "我今天晚上还____呢。",
+              "sample_answer_zh": "我今天晚上还有事呢。"
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "我上午十点十分有课。",
+              "pinyin": "Wǒ shàngwǔ shí diǎn shí fēn yǒu kè.",
+              "vi": "Tôi có tiết lúc 10:10 sáng.",
+              "en": "I have a class at 10:10 in the morning."
+            },
+            {
+              "zh": "我们下午两点见吧。",
+              "pinyin": "Wǒmen xiàwǔ liǎng diǎn jiàn ba.",
+              "vi": "2 giờ chiều gặp nhau nhé.",
+              "en": "Let's meet at 2:00 PM."
+            },
+            {
+              "zh": "我晚上六点半下班。",
+              "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
+              "vi": "6 giờ rưỡi tối tôi tan làm.",
+              "en": "I get off work at 6:30 PM."
+            },
+            {
+              "zh": "好，我十分钟后去。",
+              "pinyin": "Hǎo, wǒ shí fēnzhōng hòu qù.",
+              "vi": "Được, 10 phút nữa tôi đi.",
+              "en": "Okay, I'll go in ten minutes."
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Góc văn hóa",
+          "bonus_content": {
+            "id": "7-1",
+            "title_zh": "学汉字",
+            "title_vi": "Nhập môn chữ Hán",
+            "note_vi": "Khoảng 90% chữ Hán hiện đại là chữ Hình thanh (形声字), gồm Hình bàng (gợi nghĩa) và Thanh bàng (gợi âm). Ví dụ: 材 (木 gỗ + 才 cái), 花 (艹 hoa cỏ + 化 huà).",
+            "title_en": "Introduction to Chinese Characters",
+            "note_en": "About 90% of modern Chinese characters are phono-semantic compounds (形声字), combining a meaning radical and a phonetic component. Example: 材 (木 wood + 才 cái), 花 (艹 grass + 化 huà)."
+          },
+          "classroom_activity_guide": {
+            "vi": "Ghi lại khung giờ ăn trưa (午饭), nghỉ ngơi (休息), tan học (下课) của bạn và nói thành câu hoàn chỉnh.",
+            "ai_roleplay_prompt": "Role-play scheduling a movie or dinner with the user using specific times and 吧/呢.",
+            "en": "Note your schedule for lunch (午饭), resting (休息), and finishing class (下课), then speak in complete sentences."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l07_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Âm bật hơi & Vận mẫu mũi -n / -ng",
+          "audio": "audio/hsk1/wb/7-1.mp3",
+          "sections": [
+            {
+              "title": "1. Phân biệt âm bật hơi & không bật hơi",
+              "explanation_vi": "6 cặp đối lập: b/p, d/t, g/k, j/q, zh/ch, z/c.",
+              "title_en": "1. Aspirated vs. Unaspirated Initials",
+              "explanation_en": "6 contrasting pairs: b/p, d/t, g/k, j/q, zh/ch, z/c."
+            },
+            {
+              "title": "2. Phân biệt âm mũi trước (-n) & mũi sau (-ng)",
+              "explanation_vi": "pén/péng, gǎn/gǎng, mén/méng, jiàn/jiàng, lín/líng, fàn/fàng.",
+              "title_en": "2. Front Nasal (-n) vs. Back Nasal (-ng)",
+              "explanation_en": "pén/péng, gǎn/gǎng, mén/méng, jiàn/jiàng, lín/líng, fàn/fàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l07_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0096",
+            "R_0147",
+            "R_0032",
+            "R_0540",
+            "R_0086",
+            "R_0259",
+            "R_0018",
+            "R_0012",
+            "R_0024",
+            "R_0093"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0096",
+              "char_ids": [
+                "C_0582"
+              ]
+            },
+            {
+              "component_id": "R_0147",
+              "char_ids": [
+                "C_0582",
+                "C_0739"
+              ]
+            },
+            {
+              "component_id": "R_0032",
+              "char_ids": [
+                "C_0245"
+              ]
+            },
+            {
+              "component_id": "R_0540",
+              "char_ids": [
+                "C_0245"
+              ]
+            },
+            {
+              "component_id": "R_0086",
+              "char_ids": [
+                "C_0558"
+              ]
+            },
+            {
+              "component_id": "R_0259",
+              "char_ids": [
+                "C_0558"
+              ]
+            },
+            {
+              "component_id": "R_0018",
+              "char_ids": [
+                "C_0127"
+              ]
+            },
+            {
+              "component_id": "R_0012",
+              "char_ids": [
+                "C_0127",
+                "C_0159"
+              ]
+            },
+            {
+              "component_id": "R_0024",
+              "char_ids": [
+                "C_0159"
+              ]
+            },
+            {
+              "component_id": "R_0093",
+              "char_ids": [
+                "C_0159"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0582",
+            "C_0245",
+            "C_0558",
+            "C_0127",
+            "C_0159",
+            "C_0739"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0582",
+              "vocab_ids": [
+                "HSK1_0396"
+              ]
+            },
+            {
+              "char_id": "C_0245",
+              "vocab_ids": [
+                "HSK1_0396",
+                "HSK1_0452"
+              ]
+            },
+            {
+              "char_id": "C_0558",
+              "vocab_ids": [
+                "HSK1_0076"
+              ]
+            },
+            {
+              "char_id": "C_0127",
+              "vocab_ids": [
+                "HSK1_0108",
+                "HSK2_0166"
+              ]
+            },
+            {
+              "char_id": "C_0159",
+              "vocab_ids": [
+                "HSK1_0010"
+              ]
+            },
+            {
+              "char_id": "C_0739",
+              "vocab_ids": [
+                "HSK1_0171"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0396",
+            "HSK1_0319",
+            "HSK1_0392",
+            "HSK1_0081",
+            "HSK1_0427"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Bây giờ mấy giờ rồi?",
+              "en": "What time is it now?",
+              "answer_zh": "现在几点？"
+            },
+            {
+              "vi": "Tôi tan làm lúc 6 giờ rưỡi tối.",
+              "en": "I get off work at 6:30 PM.",
+              "answer_zh": "我晚上六点半下班。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l07_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/7-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🕓"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "🕢"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🕛"
+                    }
+                  ]
+                },
+                {
+                  "q": 2,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🏫"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "⚽"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "💻"
+                    }
+                  ]
+                },
+                {
+                  "q": 3,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🎸"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "✍️"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🥬"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "10:00"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "12:00"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "12号"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "8月"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "三分钟"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "7:10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "上课"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "上班"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "看电影"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "饭店"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "菜店"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "超市"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "我在上课呢。"
+                },
+                {
+                  "q": 12,
+                  "zh": "我下午有事，晚上7:00见吧。"
+                },
+                {
+                  "q": 13,
+                  "zh": "今天不上班，我去超市买东西。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "早上七点半。"
+                },
+                {
+                  "key": "B",
+                  "zh": "对不起，我有课。"
+                },
+                {
+                  "key": "C",
+                  "zh": "电影院。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "我们在哪儿见？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "现在几点？",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "我们下午去超市吧。",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "医院"
+                },
+                {
+                  "key": "B",
+                  "zh": "中午"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "我们（ ）12:00下课。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：你现在在哪儿？ 女：我在（ ）呢。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc hiểu.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我今天早上八点半上课，十点十分下课。",
+                  "question_zh": "说话人今天几点下课？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "8:30"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "10:10"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "10:20"
+                    }
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "妈妈今天休息，下午想去菜店买些菜。",
+                  "question_zh": "妈妈下午想去菜店买：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "菜"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "饺子"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "牛奶"
+                    }
+                  ],
+                  "answer": "A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l07_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "我上午十点十分有课。",
+              "tokens": [
+                "我",
+                "上午",
+                "十",
+                "点",
+                "十",
+                "分",
+                "有",
+                "课",
+                "。"
+              ]
+            },
+            {
+              "zh": "我晚上六点半下班。",
+              "tokens": [
+                "我",
+                "晚上",
+                "六",
+                "点",
+                "半",
+                "下班",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

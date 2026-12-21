@@ -1,0 +1,856 @@
+{
+  "lesson_id": "hsk2_l07",
+  "hsk_level": 2,
+  "lesson_no": 7,
+  "title": {
+    "zh": "他篮球打得很好",
+    "pinyin": "Tā lánqiú dǎ de hěn hǎo",
+    "vi": "Cậu ấy chơi bóng rổ rất giỏi",
+    "en": "He plays basketball very well"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l07_v01",
+      "zh": "从",
+      "pinyin": "cóng",
+      "pos": "giới từ",
+      "en": "from",
+      "vi": "từ"
+    },
+    {
+      "id": "hsk2_l07_v02",
+      "zh": "往",
+      "pinyin": "wǎng",
+      "pos": "giới từ / động từ",
+      "en": "towards; go",
+      "vi": "về phía; hướng về"
+    },
+    {
+      "id": "hsk2_l07_v03",
+      "zh": "跑",
+      "pinyin": "pǎo",
+      "pos": "động từ",
+      "en": "run; go to",
+      "vi": "chạy"
+    },
+    {
+      "id": "hsk2_l07_v04",
+      "zh": "打",
+      "pinyin": "dǎ",
+      "pos": "động từ",
+      "en": "play (ball games with hands); hit",
+      "vi": "chơi (bóng rổ...); đánh"
+    },
+    {
+      "id": "hsk2_l07_v05",
+      "zh": "篮球",
+      "pinyin": "lánqiú",
+      "pos": "danh từ",
+      "en": "basketball",
+      "vi": "bóng rổ"
+    },
+    {
+      "id": "hsk2_l07_v06",
+      "zh": "运动",
+      "pinyin": "yùndòng",
+      "pos": "danh từ / động từ",
+      "en": "sports; exercise",
+      "vi": "thể thao; vận động"
+    },
+    {
+      "id": "hsk2_l07_v07",
+      "zh": "踢",
+      "pinyin": "tī",
+      "pos": "động từ",
+      "en": "kick",
+      "vi": "đá"
+    },
+    {
+      "id": "hsk2_l07_v08",
+      "zh": "足球",
+      "pinyin": "zúqiú",
+      "pos": "danh từ",
+      "en": "soccer; football",
+      "vi": "bóng đá"
+    },
+    {
+      "id": "hsk2_l07_v09",
+      "zh": "球",
+      "pinyin": "qiú",
+      "pos": "danh từ",
+      "en": "ball",
+      "vi": "bóng; quả cầu"
+    },
+    {
+      "id": "hsk2_l07_v10",
+      "zh": "得",
+      "pinyin": "de",
+      "pos": "trợ từ",
+      "en": "structural particle (complement of state)",
+      "vi": "được (trợ từ bổ ngữ trạng thái)"
+    },
+    {
+      "id": "hsk2_l07_v11",
+      "zh": "跑步",
+      "pinyin": "pǎobù",
+      "pos": "động từ",
+      "en": "run; jog",
+      "vi": "chạy bộ"
+    },
+    {
+      "id": "hsk2_l07_v12",
+      "zh": "游泳",
+      "pinyin": "yóuyǒng",
+      "pos": "động từ",
+      "en": "swim",
+      "vi": "bơi lội"
+    },
+    {
+      "id": "hsk2_l07_v13",
+      "zh": "游",
+      "pinyin": "yóu",
+      "pos": "động từ",
+      "en": "swim",
+      "vi": "bơi"
+    },
+    {
+      "id": "hsk2_l07_v14",
+      "zh": "爱好",
+      "pinyin": "àihào",
+      "pos": "danh từ / động từ",
+      "en": "hobby; be fond of",
+      "vi": "sở thích"
+    },
+    {
+      "id": "hsk2_l07_v15",
+      "zh": "开始",
+      "pinyin": "kāishǐ",
+      "pos": "động từ / danh từ",
+      "en": "start; beginning",
+      "vi": "bắt đầu"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l07_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述动作进行的状态。",
+              "en": "Be able to understand and describe the state/degree of an action.",
+              "vi": "Hiểu và miêu tả được trạng thái, mức độ của hành động."
+            },
+            {
+              "zh": "掌握紧缩复句“一……就……”的用法，能表达动作接连发生的意思。",
+              "en": "Master the contracted complex sentence 一……就…….",
+              "vi": "Nắm vững câu phức rút gọn “一……就……”."
+            },
+            {
+              "zh": "能谈论常做的运动。",
+              "en": "Be able to talk about regular physical activities.",
+              "vi": "Có thể trò chuyện về các hoạt động thể thao thường ngày."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "跑步",
+                "pinyin": "pǎobù"
+              },
+              {
+                "label": "B",
+                "zh": "篮球",
+                "pinyin": "lánqiú"
+              },
+              {
+                "label": "C",
+                "zh": "游泳",
+                "pinyin": "yóuyǒng"
+              },
+              {
+                "label": "D",
+                "zh": "足球",
+                "pinyin": "zúqiú"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l07_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Tan học đi chơi bóng rổ",
+          "scene": {
+            "zh": "在教室，安妮和陈天中在聊天儿。",
+            "en": "In the classroom, Annie and Chen Tianzhong were chatting.",
+            "vi": "Trong phòng học, An Ni và Trần Thiên Trung đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/7-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/7-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l07_v01",
+            "hsk2_l07_v02",
+            "hsk2_l07_v03",
+            "hsk2_l07_v04",
+            "hsk2_l07_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "安妮是什么时候回来的？",
+              "options": [
+                "A 昨天早上",
+                "B 昨天上午",
+                "C 昨天下午"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "安妮想跟陈天中去做什么？",
+              "options": [
+                "A 去教室",
+                "B 打篮球",
+                "C 去北京"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "陈天中",
+              "zh": "安妮，你是什么时候从北京回来的？",
+              "pinyin": "Ānnī, nǐ shì shénme shíhou cóng Běijīng huílái de?",
+              "en": "Annie, when did you get back from Beijing?",
+              "vi": "An Ni, cậu từ Bắc Kinh về khi nào thế?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "昨天下午。天中，你怎么一下课就往外跑？",
+              "pinyin": "Zuótiān xiàwǔ. Tiānzhōng, nǐ zěnme yí xiàkè jiù wǎng wài pǎo?",
+              "en": "Yesterday afternoon. Tianzhong, why do you rush out as soon as class ends?",
+              "vi": "Chiều hôm qua. Thiên Trung, sao cậu vừa tan học đã chạy ngay ra ngoài thế?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我跟同学说好了，一起去打篮球。",
+              "pinyin": "Wǒ gēn tóngxué shuōhǎo le, yìqǐ qù dǎ lánqiú.",
+              "en": "I made an appointment with my classmates to play basketball together.",
+              "vi": "Mình hẹn với bạn học rồi, cùng nhau đi chơi bóng rổ."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "我也想跟你们一起玩。",
+              "pinyin": "Wǒ yě xiǎng gēn nǐmen yìqǐ wán.",
+              "en": "I want to join you too.",
+              "vi": "Mình cũng muốn đi chơi cùng các cậu."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "没问题，走吧。",
+              "pinyin": "Méi wèntí, zǒu ba.",
+              "en": "No problem, let's go!",
+              "vi": "Không vấn đề gì, đi thôi!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "紧缩复句“一……就……” · Contracted Complex Sentence 一……就……",
+              "explanation": "Indicates the second action occurs immediately after the first, or cause-and-result.",
+              "examples": [
+                "你怎么一下课就往外跑？",
+                "我一到家，妈妈就打来电话了。",
+                "一到星期六，陈天中就跟同学去打篮球。"
+              ],
+              "explanation_vi": "Biểu thị hành động thứ hai xảy ra ngay sau hành động thứ nhất, hoặc chỉ quan hệ điều kiện – kết quả.",
+              "title_vi": "Câu phức rút gọn “一……就……”",
+              "title_zh": "紧缩复句“一……就……”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l07_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Nói về các môn thể thao",
+          "scene": {
+            "zh": "在校园，安妮和陈天中边走边聊。",
+            "en": "On campus, Annie and Chen Tianzhong were chatting as they walked.",
+            "vi": "Trong khuôn viên trường, An Ni và Trần Thiên Trung vừa đi vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/7-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/7-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l07_v06",
+            "hsk2_l07_v07",
+            "hsk2_l07_v08",
+            "hsk2_l07_v09",
+            "hsk2_l07_v10"
+          ],
+          "pre_listening": [
+            {
+              "q": "星期天陈天中做什么？",
+              "options": [
+                "A 学中文",
+                "B 踢足球",
+                "C 打篮球"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "星期天陈天中跟谁去玩？",
+              "options": [
+                "A 李文",
+                "B 同学们",
+                "C 朋友们"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "安妮",
+              "zh": "天中，你是不是很喜欢打篮球？",
+              "pinyin": "Tiānzhōng, nǐ shì bu shì hěn xǐhuan dǎ lánqiú?",
+              "en": "Tianzhong, do you really like playing basketball?",
+              "vi": "Thiên Trung, có phải cậu rất thích chơi bóng rổ không?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "没错。",
+              "pinyin": "Méi cuò.",
+              "en": "Yes, I do.",
+              "vi": "Đúng vậy."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "你还喜欢什么运动？",
+              "pinyin": "Nǐ hái xǐhuan shénme yùndòng?",
+              "en": "What other sports do you enjoy?",
+              "vi": "Cậu còn thích môn thể thao nào khác không?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我还喜欢踢足球，一到星期天就跟朋友们去踢球。",
+              "pinyin": "Wǒ hái xǐhuan tī zúqiú, yí dào Xīngqītiān jiù gēn péngyoumen qù tī qiú.",
+              "en": "I also enjoy playing soccer. I play with my friends every Sunday.",
+              "vi": "Mình còn thích đá bóng nữa, cứ đến Chủ nhật là đi đá bóng với bạn bè."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "你踢得怎么样？",
+              "pinyin": "Nǐ tī de zěnmeyàng?",
+              "en": "How well do you play?",
+              "vi": "Cậu đá có giỏi không?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我踢得还可以。",
+              "pinyin": "Wǒ tī de hái kěyǐ.",
+              "en": "Not bad.",
+              "vi": "Mình đá cũng tạm được."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "状态补语(1) · Complement of State (1)",
+              "explanation": "Verb + 得 + Adjectival Phrase. Negative: Verb + 得 + 不 + Adj. Questions: 吗 / 得+Adj+不+Adj / 得怎么样.",
+              "examples": [
+                "我踢得还可以。",
+                "白家月跑得不快。",
+                "他来得早不早？"
+              ],
+              "explanation_vi": "Động từ + 得 + Cụm tính từ. Phủ định: Động từ + 得 + 不 + Tính từ. Nghi vấn: 吗 / 得 + Tính từ + 不 + Tính từ / 得怎么样.",
+              "title_vi": "Bổ ngữ trạng thái (1)",
+              "title_zh": "状态补语(1)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l07_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Chạy bộ & Bơi lội",
+          "scene": {
+            "zh": "在校园，安妮和陈天中边走边聊。",
+            "en": "On campus, Annie and Chen Tianzhong were chatting as they walked.",
+            "vi": "Trong khuôn viên trường, An Ni và Trần Thiên Trung vừa đi vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/7-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/7-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l07_v11",
+            "hsk2_l07_v12",
+            "hsk2_l07_v13"
+          ],
+          "pre_listening": [
+            {
+              "q": "安妮打篮球打得怎么样？",
+              "options": [
+                "A 很好",
+                "B 不好",
+                "C 还可以"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "安妮喜欢做什么？",
+              "options": [
+                "A 游泳",
+                "B 跑步",
+                "C 踢球"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "陈天中",
+              "zh": "你篮球打得怎么样？",
+              "pinyin": "Nǐ lánqiú dǎ de zěnmeyàng?",
+              "en": "How are your basketball skills?",
+              "vi": "Cậu chơi bóng rổ thế nào?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "打得还可以。",
+              "pinyin": "Dǎ de hái kěyǐ.",
+              "en": "Not too bad.",
+              "vi": "Chơi cũng tạm được."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "跑步呢？你跑得快不快？",
+              "pinyin": "Pǎobù ne? Nǐ pǎo de kuài bu kuài?",
+              "en": "What about running? Are you fast?",
+              "vi": "Còn chạy bộ thì sao? Cậu chạy có nhanh không?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "我跑得不快，也不太喜欢跑步。",
+              "pinyin": "Wǒ pǎo de bú kuài, yě bú tài xǐhuan pǎobù.",
+              "en": "I'm not very fast, and I don't really like running, either.",
+              "vi": "Mình chạy không nhanh, cũng không thích chạy bộ lắm."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "那你喜欢游泳吗？",
+              "pinyin": "Nà nǐ xǐhuan yóuyǒng ma?",
+              "en": "Do you like swimming, then?",
+              "vi": "Thế cậu có thích bơi lội không?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "喜欢，但我游泳游得不快。",
+              "pinyin": "Xǐhuan, dàn wǒ yóuyǒng yóu de bú kuài.",
+              "en": "I do, but I'm not very fast at it, either.",
+              "vi": "Thích chứ, nhưng mình bơi cũng không nhanh lắm."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "状态补语(2) · Complement of State (2)",
+              "explanation": "If the verb is separable (游泳, 跑步) or takes an object (写汉字), either repeat the verb (游泳游得不快) or front the object (你篮球打得怎么样？).",
+              "examples": [
+                "我游泳游得不快。",
+                "你篮球打得怎么样？",
+                "白家月写汉字写得很好看。"
+              ],
+              "explanation_vi": "Nếu động từ là từ ly hợp (游泳, 跑步) hoặc có tân ngữ (写汉字), phải lặp lại động từ (游泳游得不快) hoặc đưa tân ngữ lên trước (你篮球打得怎么样？).",
+              "title_vi": "Bổ ngữ trạng thái (2)",
+              "title_zh": "状态补语(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l07_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Trần Thiên Trung",
+          "scene": {
+            "zh": "在房间，陈天中在写日记。",
+            "en": "In the room, Chen Tianzhong was writing in his diary.",
+            "vi": "Trong phòng, Trần Thiên Trung đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/7-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/7-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l07_v14",
+            "hsk2_l07_v15"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "陈天中非常喜欢运动。",
+              "answer": true
+            },
+            {
+              "statement": "陈天中游泳游得不快。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "我的爱好是运动。从上小学开始，我每天都跟爸爸去运动。现在我篮球打得很好，足球踢得不错，游泳游得也很快。我一有时间就去运动。",
+            "pinyin": "Wǒ de àihào shì yùndòng. Cóng shàng xiǎoxué kāishǐ, wǒ měi tiān dōu gēn bàba qù yùndòng. Xiànzài wǒ lánqiú dǎ de hěn hǎo, zúqiú tī de búcuò, yóuyǒng yóu de yě hěn kuài. Wǒ yì yǒu shíjiān jiù qù yùndòng.",
+            "en": "My hobby is doing sports. Since primary school, I've been exercising with my dad every day. Now I play basketball very well, play football quite well, and swim very fast. Whenever I have time, I go out to play sports.",
+            "vi": "Sở thích của mình là chơi thể thao. Từ hồi tiểu học, ngày nào mình cũng tập thể dục cùng bố. Bây giờ mình chơi bóng rổ rất giỏi, đá bóng cũng khá tốt và bơi rất nhanh. Cứ có thời gian là mình lại ra ngoài vận động."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "陈天中篮球打得怎么样？",
+              "options": [
+                "A 很好",
+                "B 不好",
+                "C 还可以"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "陈天中一有时间就做什么？",
+              "options": [
+                "A 运动",
+                "B 休息",
+                "C 跟爸爸出去"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l07_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "跑步",
+              "B": "运动",
+              "C": "从",
+              "D": "开始",
+              "E": "游泳"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你看过她___吗？游得怎么样？",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "我们9点___上课，你别来晚了。",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "你___跑得快不快？我想跟你一起去运动。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "A：你喜欢什么___？ B：足球、篮球什么的都喜欢。",
+                "answer": "B"
+              },
+              {
+                "no": 5,
+                "sentence": "A：你喜欢学中文吗？ B：喜欢，我___8岁就开始学中文了。",
+                "answer": "C"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l07_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "鱼肉",
+              "pinyin": "yúròu",
+              "from": [
+                "鱼",
+                "肉"
+              ],
+              "en": "fish meat",
+              "vi": "thịt cá"
+            },
+            {
+              "zh": "运动服",
+              "pinyin": "yùndòngfú",
+              "from": [
+                "运动",
+                "衣服"
+              ],
+              "en": "sportswear",
+              "vi": "đồ thể thao"
+            },
+            {
+              "zh": "画师",
+              "pinyin": "huàshī",
+              "from": [
+                "画",
+                "老师"
+              ],
+              "en": "painter; artist",
+              "vi": "họa sĩ"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "今天吃（ ）饺子，好不好？",
+              "answer": "鱼肉"
+            },
+            {
+              "no": 2,
+              "sentence": "我认识那个（ ）。",
+              "answer": "画师"
+            },
+            {
+              "no": 3,
+              "sentence": "这是姐姐新买的（ ）。",
+              "answer": "运动服"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l07_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "足字旁",
+              "name_py": "zúzìpáng",
+              "radical": "⻊",
+              "examples": [
+                "跑",
+                "踢"
+              ]
+            },
+            {
+              "name_zh": "双人旁",
+              "name_py": "shuāngrénpáng",
+              "radical": "彳",
+              "examples": [
+                "往",
+                "很"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "跑",
+              "word": "跑步",
+              "sentence": "他跑步跑得很快。"
+            },
+            {
+              "char": "踢",
+              "word": "踢球",
+              "sentence": "他一到星期天就去踢球。"
+            },
+            {
+              "char": "往",
+              "word": "往外",
+              "sentence": "你怎么一下课就往外跑？"
+            },
+            {
+              "char": "很",
+              "word": "很好",
+              "sentence": "我写汉字写得很好。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l07_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "彳",
+              "B": "⻊",
+              "C": "王",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "wǎng qián",
+                "given": "主 前",
+                "target_char": "往",
+                "answer": "A"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "pǎo bù",
+                "given": "包 步",
+                "target_char": "跑",
+                "answer": "B"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "lán qiú",
+                "given": "篮 求",
+                "target_char": "球",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "你汉字写（de）怎么样？",
+              "target_pinyin": "de",
+              "answer": "得"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我爸爸的（ài）好是游泳。",
+              "target_pinyin": "ài",
+              "answer": "爱"
+            },
+            {
+              "q_no": 30,
+              "sentence": "我现在在足球场（tī）球呢。",
+              "target_pinyin": "tī",
+              "answer": "踢"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 7",
+      "pages": [
+        {
+          "page_id": "hsk2_l07_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/7-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "往",
+              "B": "爱好",
+              "C": "运动",
+              "D": "跑步",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "你（ ）前走，那边有一个公交站。",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "sentence": "爷爷、奶奶的（ ）是看书、画画和写字。",
+                "answer": "B"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：你的爱好是什么？ 男：我喜欢运动，游泳、（ ）什么的。",
+                "answer": "D"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：我们叫小李一起去打篮球吧？ 女：他不爱（ ），还是我们去打吧。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "鱼做得很好，这两个菜也可以。",
+              "B": "会，但踢得不太好。",
+              "C": "那我们出去运动运动吧。",
+              "D": "是，我一下班就过来。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你会踢球吗？",
+                "answer": "B"
+              },
+              {
+                "q_no": 19,
+                "prompt": "今天晚上的菜怎么样？",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "prompt": "你每天都来这儿游泳吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 21,
+                "prompt": "你们不要在家看电视、玩手机了。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "朋友们都知道我是学中文的，他们问我中文说得怎么样，我会跟他们说不太好，但我的中文老师觉得我说得不错。",
+              "question": "老师觉得他的中文怎么样？",
+              "options": [
+                "A 不错",
+                "B 不好",
+                "C 不太好"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "我喜欢旅游，一有时间就往外跑。我去过泰国、加拿大，但我还没去过中国。今年我想去中国看一看。",
+              "question": "他想去哪儿旅游？",
+              "options": [
+                "A 泰国",
+                "B 中国",
+                "C 加拿大"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "今天是奶奶的80岁生日。爸爸、妈妈从早上起床就开始准备饭菜，有鱼、肉什么的，妈妈还做了长长的生日面。奶奶说这个生日过得很高兴。",
+              "question": "生日面是谁做的？",
+              "options": [
+                "A 爸爸",
+                "B 爷爷",
+                "C 妈妈"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

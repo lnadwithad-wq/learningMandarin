@@ -1,0 +1,1052 @@
+{
+  "lesson_id": "hsk3_l16",
+  "hsk_level": 3,
+  "lesson_no": 16,
+  "title": {
+    "zh": "我听说有的熊猫出国了",
+    "pinyin": "Wǒ tīngshuō yǒude xióngmāo chūguó le",
+    "vi": "Con nghe nói có một số gấu trúc đã ra nước ngoài rồi",
+    "en": "I heard that some pandas have gone abroad"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l16_v01",
+      "zh": "脏",
+      "pinyin": "zāng",
+      "pos": "adj.",
+      "en": "dirty",
+      "vi": "bẩn"
+    },
+    {
+      "id": "hsk3_l16_v02",
+      "zh": "可爱",
+      "pinyin": "kě'ài",
+      "pos": "adj.",
+      "en": "cute; lovely",
+      "vi": "đáng yêu"
+    },
+    {
+      "id": "hsk3_l16_v03",
+      "zh": "一会儿",
+      "pinyin": "yíhuìr",
+      "pos": "adv.",
+      "en": "now...now/then...",
+      "vi": "lúc thì... lúc thì..."
+    },
+    {
+      "id": "hsk3_l16_v04",
+      "zh": "脚",
+      "pinyin": "jiǎo",
+      "pos": "n.",
+      "en": "foot",
+      "vi": "bàn chân"
+    },
+    {
+      "id": "hsk3_l16_v05",
+      "zh": "照顾",
+      "pinyin": "zhàogù",
+      "pos": "v.",
+      "en": "take care of; look after",
+      "vi": "chăm sóc"
+    },
+    {
+      "id": "hsk3_l16_v06",
+      "zh": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "v.",
+      "en": "seem; be like",
+      "vi": "giống như"
+    },
+    {
+      "id": "hsk3_l16_v07",
+      "zh": "认得",
+      "pinyin": "rènde",
+      "pos": "v.",
+      "en": "know; recognize",
+      "vi": "nhận ra"
+    },
+    {
+      "id": "hsk3_l16_v08",
+      "zh": "周末",
+      "pinyin": "zhōumò",
+      "pos": "n.",
+      "en": "weekend",
+      "vi": "cuối tuần"
+    },
+    {
+      "id": "hsk3_l16_v09",
+      "zh": "动物园",
+      "pinyin": "dòngwùyuán",
+      "pos": "n.",
+      "en": "zoo",
+      "vi": "sở thú"
+    },
+    {
+      "id": "hsk3_l16_v10",
+      "zh": "动物",
+      "pinyin": "dòngwù",
+      "pos": "n.",
+      "en": "animal",
+      "vi": "động vật"
+    },
+    {
+      "id": "hsk3_l16_v11",
+      "zh": "大熊猫",
+      "pinyin": "dàxióngmāo",
+      "pos": "n.",
+      "en": "giant panda",
+      "vi": "gấu trúc lớn"
+    },
+    {
+      "id": "hsk3_l16_v12",
+      "zh": "奇怪",
+      "pinyin": "qíguài",
+      "pos": "adj.",
+      "en": "strange",
+      "vi": "kỳ lạ"
+    },
+    {
+      "id": "hsk3_l16_v13",
+      "zh": "其实",
+      "pinyin": "qíshí",
+      "pos": "adv.",
+      "en": "actually",
+      "vi": "thật ra"
+    },
+    {
+      "id": "hsk3_l16_v14",
+      "zh": "竹子",
+      "pinyin": "zhúzi",
+      "pos": "n.",
+      "en": "bamboo",
+      "vi": "tre; trúc"
+    },
+    {
+      "id": "hsk3_l16_v15",
+      "zh": "国宝",
+      "pinyin": "guóbǎo",
+      "pos": "n.",
+      "en": "national treasure",
+      "vi": "quốc bảo"
+    },
+    {
+      "id": "hsk3_l16_v16",
+      "zh": "全",
+      "pinyin": "quán",
+      "pos": "adj.",
+      "en": "whole; entire",
+      "vi": "toàn bộ"
+    },
+    {
+      "id": "hsk3_l16_v17",
+      "zh": "野生",
+      "pinyin": "yěshēng",
+      "pos": "adj.",
+      "en": "wild",
+      "vi": "hoang dã"
+    },
+    {
+      "id": "hsk3_l16_v18",
+      "zh": "关于",
+      "pinyin": "guānyú",
+      "pos": "prep.",
+      "en": "about; regarding",
+      "vi": "về; liên quan đến"
+    },
+    {
+      "id": "hsk3_l16_v19",
+      "zh": "饱",
+      "pinyin": "bǎo",
+      "pos": "adj.",
+      "en": "full (after eating)",
+      "vi": "no"
+    },
+    {
+      "id": "hsk3_l16_v20",
+      "zh": "张",
+      "pinyin": "zhāng",
+      "pos": "v.",
+      "en": "open (mouth)",
+      "vi": "mở; há (miệng)"
+    },
+    {
+      "id": "hsk3_l16_v21",
+      "zh": "嘴",
+      "pinyin": "zuǐ",
+      "pos": "n.",
+      "en": "mouth",
+      "vi": "miệng"
+    },
+    {
+      "id": "hsk3_l16_v22",
+      "zh": "身边",
+      "pinyin": "shēnbiān",
+      "pos": "n.",
+      "en": "one's side",
+      "vi": "bên cạnh"
+    },
+    {
+      "id": "hsk3_l16_v23",
+      "zh": "半天",
+      "pinyin": "bàntiān",
+      "pos": "num.-m.",
+      "en": "quite a while; half a day",
+      "vi": "một lúc lâu; nửa ngày"
+    },
+    {
+      "id": "hsk3_l16_v24",
+      "zh": "脸",
+      "pinyin": "liǎn",
+      "pos": "n.",
+      "en": "face",
+      "vi": "khuôn mặt"
+    },
+    {
+      "id": "hsk3_l16_v25",
+      "zh": "大人",
+      "pinyin": "dàren",
+      "pos": "n.",
+      "en": "adult",
+      "vi": "người lớn"
+    },
+    {
+      "id": "hsk3_l16_v26",
+      "zh": "喜爱",
+      "pinyin": "xǐ'ài",
+      "pos": "v.",
+      "en": "love; be fond of",
+      "vi": "yêu thích"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l16_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述动物的特征、习性和生活环境。",
+              "en": "Be able to describe animal characteristics, habits, and habitats.",
+              "vi": "Miêu tả được đặc điểm, tập tính và môi trường sống của các loài động vật."
+            },
+            {
+              "zh": "能听懂并表达个人对动物的看法。",
+              "en": "Be able to express personal opinions about animals.",
+              "vi": "Biết bày tỏ quan điểm cá nhân về động vật."
+            },
+            {
+              "zh": "掌握比较句(11)的用法，能表达事物在数量或时间上的差异。",
+              "en": "Master comparative sentences (11): A比B+多/少/早/晚+V+Num-MW.",
+              "vi": "Nắm vững câu so sánh (11): A比B+多/少/早/晚+Động từ+Số lượng từ."
+            },
+            {
+              "zh": "了解大熊猫的基本情况。",
+              "en": "Gain a basic understanding of giant pandas.",
+              "vi": "Hiểu biết cơ bản về gấu trúc lớn."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "脸",
+                "pinyin": "liǎn"
+              },
+              {
+                "label": "B",
+                "zh": "嘴",
+                "pinyin": "zuǐ"
+              },
+              {
+                "label": "C",
+                "zh": "眼睛",
+                "pinyin": "yǎnjing"
+              },
+              {
+                "label": "D",
+                "zh": "耳朵",
+                "pinyin": "ěrduo"
+              },
+              {
+                "label": "E",
+                "zh": "脚",
+                "pinyin": "jiǎo"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l16_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Ở trung tâm nhận nuôi thú cưng",
+          "scene": {
+            "zh": "在一家宠物领养店，王一雪和孩子们在看动物。",
+            "en": "At a pet adoption center, Wang Yixue and the children were looking at the animals.",
+            "vi": "Tại trung tâm nhận nuôi thú cưng, Vương Nhất Tuyết và các con đang ngắm động vật."
+          },
+          "audio_dialogue": "audio/hsk3/tb/16-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/16-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l16_v01",
+            "hsk3_l16_v02",
+            "hsk3_l16_v03",
+            "hsk3_l16_v04",
+            "hsk3_l16_v05",
+            "hsk3_l16_v06",
+            "hsk3_l16_v07",
+            "hsk3_l16_v08",
+            "hsk3_l16_v09",
+            "hsk3_l16_v10"
+          ],
+          "pre_listening": [
+            {
+              "q": "这只小猫养了多久了？",
+              "options": [
+                "A 第一天养",
+                "B 养了一年多了",
+                "C 养了很多年了"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "现在这只小猫是什么样的？",
+              "options": [
+                "A 特别小",
+                "B 特别可爱",
+                "C 不太干净"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘小雪",
+              "zh": "这只小猫你们养了多久了？",
+              "en": "How long have you been taking care of this kitten?"
+            },
+            {
+              "speaker": "服务员",
+              "zh": "已经一年多了。第一天看见它的时候，它又脏又小。",
+              "en": "Over a year now. When we first found it, it was dirty and tiny."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "现在它变得又干净又漂亮了。",
+              "en": "Now it's so clean and beautiful!"
+            },
+            {
+              "speaker": "服务员",
+              "zh": "是啊。它还特别可爱，一会儿在你脚边睡觉，一会儿在你身上爬。",
+              "en": "Exactly! It's also super cute—sometimes it sleeps by your feet, and sometimes it climbs all over you."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "你们把它照顾得真好。",
+              "en": "You've really taken great care of it."
+            },
+            {
+              "speaker": "服务员",
+              "zh": "它就好像我们的孩子，我们照顾它，它也认得我们了。",
+              "en": "It feels like it's our own child. We take care of it, and now it knows us."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "妈妈，我们家也养一只小猫吧。",
+              "en": "Mom, can we get a kitten?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "咱们没时间照顾，还是别养了，我周末带你们去北京动物园看动物吧。",
+              "en": "We don't have time to take care of one. How about I take you to the Beijing Zoo this weekend to see the animals instead?"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "并列复句“一会儿……，一会儿……” · Alternating Actions",
+              "explanation": "Indicates different actions or alternating states in a short period.",
+              "examples": [
+                "它一会儿在你脚边睡觉，一会儿在你身上爬。",
+                "最近天气变化很快，一会儿冷，一会儿热。"
+              ],
+              "title_zh": "并列复句“一会儿……，一会儿……”",
+              "title_vi": "Câu phức song song “一会儿……，一会儿……”",
+              "explanation_vi": "Biểu thị các hành động hoặc trạng thái thay đổi luân phiên trong thời gian ngắn (“lúc thì…, lúc thì…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l16_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Tìm hiểu về gấu trúc lớn",
+          "scene": {
+            "zh": "在动物园，王一雪和孩子们边走边聊。",
+            "en": "At the zoo, Wang Yixue and her children were chatting while walking.",
+            "vi": "Tại sở thú, Vương Nhất Tuyết và các con vừa đi dạo vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/16-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/16-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l16_v11",
+            "hsk3_l16_v12",
+            "hsk3_l16_v13",
+            "hsk3_l16_v14",
+            "hsk3_l16_v15",
+            "hsk3_l16_v16",
+            "hsk3_l16_v17",
+            "hsk3_l16_v18"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和孩子们在聊什么？",
+              "options": [
+                "A 大熊猫",
+                "B 北京动物园",
+                "C 动物和人的不同"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "刘小雪为什么说弟弟是“十万个为什么”？",
+              "options": [
+                "A 弟弟喜欢看书",
+                "B 弟弟喜欢听故事",
+                "C 弟弟喜欢问问题"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘小明",
+              "zh": "妈妈，大熊猫这个名字很奇怪，它们跟猫有什么关系？",
+              "en": "Mom, the Chinese name 'giant panda' sounds so strange. What do they have to do with cats?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "这个问题问得好，它们跟猫没什么关系，其实应该叫大猫熊。",
+              "en": "That's a great question. They have nothing to do with cats. Actually, they should be called 'Giant Cat-Bears'."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "大熊猫为什么只吃竹子不吃肉？",
+              "en": "Why do giant pandas only eat bamboo and not meat?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "它们跟人一样，也可以吃肉，但是对肉不感兴趣。",
+              "en": "They can eat meat, just like us, but they're simply not interested in it."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "大熊猫为什么是中国的国宝？",
+              "en": "Why are giant pandas considered China's national treasure?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "全世界只有中国有野生大熊猫，中国是大熊猫的家。",
+              "en": "China is the only country with wild giant pandas—it's their natural home."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "我听说有的熊猫出国了，他们去哪儿了？",
+              "en": "I heard some pandas have been sent abroad. Where did they go?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "关于这个问题，我得慢慢给你讲。",
+              "en": "That's a long story! I'll have to tell you about it bit by bit."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "弟弟，你真是“十万个为什么”。",
+              "en": "Little brother, you're like a walking 'One Hundred Thousand Whys'."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "介词“关于” · Preposition 关于",
+              "explanation": "关于 + Noun introduces a topic or subject ('about / regarding').",
+              "examples": [
+                "关于这个问题，我得慢慢给你讲。",
+                "关于比赛的时间，我明天一定告诉大家。"
+              ],
+              "title_zh": "介词“关于”",
+              "title_vi": "Giới từ “关于”",
+              "explanation_vi": "关于 + Danh từ giới thiệu chủ đề hoặc đối tượng được đề cập (“về / liên quan đến”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l16_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Ngắm gấu trúc ở nhà gấu trúc",
+          "scene": {
+            "zh": "在熊猫馆，王一雪和孩子们在看大熊猫。",
+            "en": "At the Panda House, Wang Yixue and the children were watching the giant pandas.",
+            "vi": "Tại Khu Gấu Trúc, Vương Nhất Tuyết và các con đang ngắm gấu trúc lớn."
+          },
+          "audio_dialogue": "audio/hsk3/tb/16-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/16-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l16_v19",
+            "hsk3_l16_v20",
+            "hsk3_l16_v21",
+            "hsk3_l16_v22",
+            "hsk3_l16_v23",
+            "hsk3_l16_v24"
+          ],
+          "pre_listening": [
+            {
+              "q": "一般来说，大熊猫每天做什么？",
+              "options": [
+                "A 爬来爬去",
+                "B 跟人拍照",
+                "C 吃东西和睡觉"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "刘小雪让妈妈帮她做什么？",
+              "options": [
+                "A 照一张照片",
+                "B 买一些吃的",
+                "C 找一只熊猫"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘小雪",
+              "zh": "这只大熊猫一会儿爬上去，一会儿跳下来，可爱极了！",
+              "en": "This giant panda keeps climbing up and down—it's so adorable!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "它好像还没吃饱，站起来张着嘴找吃的呢。",
+              "en": "It seems like it's still hungry. Look, it's standing up with its mouth open, trying to find something to eat."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "它身边那只熊猫半天没动，是不是在睡觉呢？",
+              "en": "The panda next to it hasn't moved in a while. Is it sleeping?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我看不见它的脸，可能是吧。一般来说，熊猫每天要睡很多次觉。",
+              "en": "I can't see its face, so maybe it is. You know, pandas usually nap a lot during the day."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "对，除了睡觉以外，很多时间都在吃东西。",
+              "en": "Right, and when they are not sleeping, they spend most of their time eating."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "大熊猫的生活真舒服啊！",
+              "en": "What a relaxing life!"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "妈妈，您帮我和这两只大熊猫照一张照片吧。",
+              "en": "Mom, can you take a picture of me with these two giant pandas?"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定短语“一般来说” · Set Phrase 一般来说",
+              "explanation": "Means 'generally speaking / in most cases', usually at the start of a sentence.",
+              "examples": [
+                "一般来说，熊猫每天要睡很多次觉。",
+                "一般来说，学习外语需要多练习。"
+              ],
+              "title_zh": "固定短语“一般来说”",
+              "title_vi": "Cụm từ cố định “一般来说”",
+              "explanation_vi": "Nghĩa là “nói chung / thông thường mà nói”, hay đặt ở đầu câu."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l16_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký đi sở thú Bắc Kinh",
+          "scene": {
+            "zh": "在家里，王一雪在写日记。",
+            "en": "At home, Wang Yixue was writing in her diary.",
+            "vi": "Ở nhà, Vương Nhất Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/16-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/16-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l16_v25",
+            "hsk3_l16_v26"
+          ],
+          "pre_listening": [
+            {
+              "q": "游客最喜欢去北京动物园看什么动物？",
+              "options": [
+                "A 牛",
+                "B 羊",
+                "C 大熊猫"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "北京动物园早上几点开门？",
+              "options": [
+                "A 六点",
+                "B 七点",
+                "C 七点半"
+              ],
+              "answer": "C"
+            }
+          ],
+          "paragraph": {
+            "zh": "今天我带小雪和小明去动物园玩了。北京动物园是中国很有名的动物园，里面有非常多的动物，当然，大人和孩子最喜爱的还是大熊猫。每天有很多游客去熊猫馆，他们带着相机去给可爱的大熊猫拍照。动物园早上七点半开门，晚上七点关门，冬天比夏天游客少，所以也比平时早关门一个小时。如果第一次来北京旅游，跟家人一起去北京动物园是个不错的选择。",
+            "en": "Today, I took Xiaoxue and Xiaoming to the zoo. The Beijing Zoo is one of the most famous zoos in China and is home to a wide variety of animals. Of course, the giant pandas are favorites among both adults and children. Every day, many visitors flock to the Panda House, bringing their cameras to take photos of these adorable animals. The zoo opens at 7:30 a.m. and closes at 7:00 p.m. In winter, there are fewer visitors than in summer, so it closes an hour earlier. If it's your first time visiting Beijing, a trip to the Beijing Zoo with your family is definitely a great choice."
+          },
+          "grammar_points": [
+            {
+              "title": "比较句(11) · Comparative Sentences (11)",
+              "explanation": "A 比 B + 多/少/早/晚 + Verb + Numeral-MW Phrase.",
+              "examples": [
+                "冬天比夏天早关门一个小时。",
+                "哥哥比弟弟多吃了三个饺子。",
+                "我比他晚到了十分钟。"
+              ],
+              "title_zh": "比较句(11)",
+              "title_vi": "Câu so sánh (11)",
+              "explanation_vi": "A 比 B + 多/少/早/晚 + Động từ + Cụm số lượng từ (so sánh chênh lệch về số lượng hoặc thời điểm hành động)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l16_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "照顾",
+              "B": "张",
+              "C": "饱",
+              "D": "奇怪",
+              "E": "脏"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "小猫看到妈妈后马上___开嘴要吃的。",
+                "answer": "B"
+              },
+              {
+                "no": 2,
+                "sentence": "这个电影介绍了怎么___离开爸爸妈妈的小动物。",
+                "answer": "A"
+              },
+              {
+                "no": 3,
+                "sentence": "这只大熊猫没吃___，你看它还在找吃的东西呢。",
+                "answer": "C"
+              },
+              {
+                "no": 4,
+                "sentence": "这个饭馆的桌子这么___，碗也不干净，咱们换一家吧。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "这只鸟好像飞不起来，而且吃东西的时候看起来也很___。",
+                "answer": "D"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "认得",
+              "B": "关于",
+              "C": "其实",
+              "D": "一般",
+              "E": "半天"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：小王，你在找什么？ B：我的手机不见了，我找了___也没找到。",
+                "answer": "E"
+              },
+              {
+                "no": 7,
+                "sentence": "A：你想借哪本书？ B：我忘了名字，是一本___动物的书。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：这只小猫在小区里好几天了，是不是找不到家了？ B：我___它，这是我邻居家的小猫。",
+                "answer": "A"
+              },
+              {
+                "no": 9,
+                "sentence": "A：你周末带孩子做什么？ B：如果天气好，我___带孩子去公园里玩。",
+                "answer": "D"
+              },
+              {
+                "no": 10,
+                "sentence": "A：你怎么又去动物园了？ B：___我也不想去，但是妈妈希望我和弟弟一起去。",
+                "answer": "C"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l16_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "大熊猫的“明星”生活",
+            "title_en": "The 'Celebrity' Life of the Giant Panda",
+            "video_id": "16-1",
+            "title_vi": "Cuộc sống “ngôi sao” của gấu trúc lớn",
+            "note_en": "Beloved pandas like Hua Hua at Chengdu’s research base draw fans from around the world with their playful daily routines."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l16_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "动物和相关事物 (Animals and Related Terms)",
+              "words": [
+                "大熊猫",
+                "牛",
+                "羊",
+                "鸡",
+                "狗",
+                "猫",
+                "鸟",
+                "动物",
+                "动物园",
+                "国宝",
+                "头"
+              ]
+            },
+            {
+              "theme": "动物状态和特点 (Animal States)",
+              "words": [
+                "可爱",
+                "脏",
+                "饱",
+                "野生",
+                "奇怪"
+              ]
+            },
+            {
+              "theme": "身体及动作 (Body and Actions)",
+              "words": [
+                "嘴",
+                "脸",
+                "脚",
+                "眼睛",
+                "养",
+                "张",
+                "照顾",
+                "喜爱",
+                "认得"
+              ]
+            }
+          ],
+          "collocations": [
+            "国宝大熊猫",
+            "喜爱小动物",
+            "野生动物",
+            "养猫",
+            "一只猫",
+            "一头牛",
+            "一只/条狗",
+            "一只大熊猫",
+            "张嘴",
+            "脸上很脏",
+            "黄牛",
+            "可爱的小鸡"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "你看，那些（ ）在草地上吃草呢。",
+              "answer": "牛/羊"
+            },
+            {
+              "no": 2,
+              "sentence": "动物园里有很多可爱的（ ）。",
+              "answer": "动物"
+            },
+            {
+              "no": 3,
+              "sentence": "听见我们的话，他的（ ）马上变红了。",
+              "answer": "脸"
+            },
+            {
+              "no": 4,
+              "sentence": "虽然（ ）小猫有点儿难，但是我还是想试试。",
+              "answer": "养"
+            },
+            {
+              "no": 5,
+              "sentence": "外面下雨了，地上挺脏的，你给小狗洗洗（ ）吧。",
+              "answer": "脚"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l16_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "能",
+              "熊"
+            ],
+            "examples": [
+              {
+                "char": "能",
+                "words": [
+                  "只能",
+                  "不能"
+                ],
+                "sentence": "今天关门了，只能明天再去。"
+              },
+              {
+                "char": "熊",
+                "words": [
+                  "熊猫"
+                ],
+                "sentence": "大熊猫可爱极了。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "长",
+            "readings": [
+              {
+                "word": "校长",
+                "pinyin": "xiàozhǎng",
+                "sentence": "校长给新生讲了一个关于野生动物的故事，大家听得很认真。"
+              },
+              {
+                "word": "很长",
+                "pinyin": "hěn cháng",
+                "sentence": "夏天白天很长，所以有的动物园比冬天晚关门一个小时。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l16_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "它已经吃（bǎo）了，现在在我脚边睡觉呢。",
+              "target_pinyin": "bǎo",
+              "answer": "饱"
+            },
+            {
+              "q_no": 26,
+              "sentence": "我妹妹从小就喜欢小动（wù），她一直想养一条小狗。",
+              "target_pinyin": "wù",
+              "answer": "物"
+            },
+            {
+              "q_no": 27,
+              "sentence": "这只小鸟一直（zhāng）着嘴，等着吃东西。",
+              "target_pinyin": "zhāng",
+              "answer": "张"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "脏",
+              "sample": "小狗的脚很脏。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "脸",
+              "sample": "她正在洗脸。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "照顾",
+              "sample": "她每天都要照顾很多只小狗。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 16",
+      "pages": [
+        {
+          "page_id": "hsk3_l16_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/16-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "一般来说，它吃饱了的话就睡觉了。",
+              "B": "医院就在前面那条街上，带它去看看吧。",
+              "C": "不是，这是我去中国西南看大熊猫的时候照的。",
+              "D": "它一边动一边听，它能听见我们听不见的声音。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "公园和动物园我都想去。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "这张照片是在北京动物园照的吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你怎么知道它还想吃东西？",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "它看上去有点儿奇怪，半天没动了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 14,
+                "prompt": "这个周末你想去哪儿玩？",
+                "answer": "F"
+              },
+              {
+                "q_no": 15,
+                "prompt": "这只小狗真可爱，它的耳朵为什么一直动？",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "其实",
+              "B": "好像",
+              "C": "关于",
+              "D": "认得",
+              "E": "鞋",
+              "F": "身边"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "大家都以为他的工作不累，（ ）他每天早上五点多就起床，去照顾这些小动物。",
+                "answer": "A"
+              },
+              {
+                "q_no": 17,
+                "sentence": "我看了一个（ ）大熊猫的节目，现在非常想去动物园看大熊猫。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "虽然我不能每天在它（ ），但是一有时间我就回家看它。",
+                "answer": "F"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：前面那只猫（ ）你家的猫。 B：不是，那是我邻居的猫。",
+                "answer": "B"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：你家的狗看见你以后为什么一直叫？ B：我离开家时间太久了，它已经不（ ）我了。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "这几只小鸟现在什么都不会做，只会张着嘴等吃的，差不多一个星期以后才能用眼睛看这个世界。",
+              "question": "小鸟现在怎么样？",
+              "options": [
+                "A 会自己找吃的",
+                "B 能看清楚东西",
+                "C 只会等着吃东西"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "这种鱼很奇怪，嘴像鸟一样，长长的，还有两只大大的眼睛，它在水里游的时候，一会儿快一会儿慢，好像在做游戏。",
+              "question": "这种鱼：",
+              "options": [
+                "A 喜欢做游戏",
+                "B 游得一直很快",
+                "C 看起来很奇怪"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "丽丽发现她的小猫好像生病了，它一直在沙发上，不吃东西也不愿意动。丽丽很担心，决定带它去家附近的动物医院看看。到了医院门口，她才知道医院冬天比夏天早关门一个小时，现在医生都下班了。丽丽只能先把小猫带回家照顾，明天早上再带它去看医生。",
+              "question": "丽丽带小猫去医院时，发现：",
+              "options": [
+                "A 医生很忙",
+                "B 小猫病好了",
+                "C 医院关门了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "丽丽什么时候再带小猫去医院？",
+              "options": [
+                "A 今天晚上",
+                "B 明天早上",
+                "C 明天中午"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

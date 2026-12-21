@@ -1,0 +1,1024 @@
+{
+  "lesson_id": "hsk3_l03",
+  "hsk_level": 3,
+  "lesson_no": 3,
+  "title": {
+    "zh": "这个小区挺好的",
+    "pinyin": "Zhège xiǎoqū tǐng hǎo de",
+    "vi": "Khu dân cư này khá tốt đấy",
+    "en": "This neighborhood is pretty nice"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l03_v01",
+      "zh": "初中",
+      "pinyin": "chūzhōng",
+      "pos": "n.",
+      "en": "middle school",
+      "vi": "trường cấp 2"
+    },
+    {
+      "id": "hsk3_l03_v02",
+      "zh": "咱们",
+      "pinyin": "zánmen",
+      "pos": "pron.",
+      "en": "we; us (inclusive)",
+      "vi": "chúng ta"
+    },
+    {
+      "id": "hsk3_l03_v03",
+      "zh": "换",
+      "pinyin": "huàn",
+      "pos": "v.",
+      "en": "change; exchange",
+      "vi": "đổi"
+    },
+    {
+      "id": "hsk3_l03_v04",
+      "zh": "房子",
+      "pinyin": "fángzi",
+      "pos": "n.",
+      "en": "house; apartment",
+      "vi": "nhà"
+    },
+    {
+      "id": "hsk3_l03_v05",
+      "zh": "小区",
+      "pinyin": "xiǎoqū",
+      "pos": "n.",
+      "en": "residential complex; neighborhood",
+      "vi": "khu dân cư; khu chung cư"
+    },
+    {
+      "id": "hsk3_l03_v06",
+      "zh": "环境",
+      "pinyin": "huánjìng",
+      "pos": "n.",
+      "en": "surroundings; environment",
+      "vi": "môi trường"
+    },
+    {
+      "id": "hsk3_l03_v07",
+      "zh": "挺",
+      "pinyin": "tǐng",
+      "pos": "adv.",
+      "en": "quite; very",
+      "vi": "khá; rất"
+    },
+    {
+      "id": "hsk3_l03_v08",
+      "zh": "空调",
+      "pinyin": "kōngtiáo",
+      "pos": "n.",
+      "en": "air conditioner",
+      "vi": "điều hòa"
+    },
+    {
+      "id": "hsk3_l03_v09",
+      "zh": "洗衣机",
+      "pinyin": "xǐyījī",
+      "pos": "n.",
+      "en": "washing machine",
+      "vi": "máy giặt"
+    },
+    {
+      "id": "hsk3_l03_v10",
+      "zh": "层",
+      "pinyin": "céng",
+      "pos": "m.",
+      "en": "floor; story",
+      "vi": "tầng"
+    },
+    {
+      "id": "hsk3_l03_v11",
+      "zh": "花园",
+      "pinyin": "huāyuán",
+      "pos": "n.",
+      "en": "garden",
+      "vi": "vườn hoa"
+    },
+    {
+      "id": "hsk3_l03_v12",
+      "zh": "灯",
+      "pinyin": "dēng",
+      "pos": "n.",
+      "en": "light; lamp",
+      "vi": "đèn"
+    },
+    {
+      "id": "hsk3_l03_v13",
+      "zh": "关",
+      "pinyin": "guān",
+      "pos": "v.",
+      "en": "turn off; close",
+      "vi": "tắt; đóng"
+    },
+    {
+      "id": "hsk3_l03_v14",
+      "zh": "冰箱",
+      "pinyin": "bīngxiāng",
+      "pos": "n.",
+      "en": "refrigerator; fridge",
+      "vi": "tủ lạnh"
+    },
+    {
+      "id": "hsk3_l03_v15",
+      "zh": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "pos": "n.",
+      "en": "bathroom",
+      "vi": "nhà vệ sinh"
+    },
+    {
+      "id": "hsk3_l03_v16",
+      "zh": "打扫",
+      "pinyin": "dǎsǎo",
+      "pos": "v.",
+      "en": "clean",
+      "vi": "dọn dẹp"
+    },
+    {
+      "id": "hsk3_l03_v17",
+      "zh": "搬家",
+      "pinyin": "bānjiā",
+      "pos": "v.",
+      "en": "move (house)",
+      "vi": "chuyển nhà"
+    },
+    {
+      "id": "hsk3_l03_v18",
+      "zh": "办",
+      "pinyin": "bàn",
+      "pos": "v.",
+      "en": "do; handle; apply for",
+      "vi": "làm (thủ tục, thẻ)"
+    },
+    {
+      "id": "hsk3_l03_v19",
+      "zh": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "pos": "n.",
+      "en": "credit card",
+      "vi": "thẻ tín dụng"
+    },
+    {
+      "id": "hsk3_l03_v20",
+      "zh": "还",
+      "pinyin": "huán",
+      "pos": "v.",
+      "en": "return; pay back",
+      "vi": "trả lại"
+    },
+    {
+      "id": "hsk3_l03_v21",
+      "zh": "听说",
+      "pinyin": "tīngshuō",
+      "pos": "v.",
+      "en": "hear about",
+      "vi": "nghe nói"
+    },
+    {
+      "id": "hsk3_l03_v22",
+      "zh": "银行",
+      "pinyin": "yínháng",
+      "pos": "n.",
+      "en": "bank",
+      "vi": "ngân hàng"
+    },
+    {
+      "id": "hsk3_l03_v23",
+      "zh": "才",
+      "pinyin": "cái",
+      "pos": "adv.",
+      "en": "not until; only then",
+      "vi": "mới"
+    },
+    {
+      "id": "hsk3_l03_v24",
+      "zh": "纸",
+      "pinyin": "zhǐ",
+      "pos": "n.",
+      "en": "paper",
+      "vi": "giấy"
+    },
+    {
+      "id": "hsk3_l03_v25",
+      "zh": "搬",
+      "pinyin": "bān",
+      "pos": "v.",
+      "en": "move; carry",
+      "vi": "chuyển; bê"
+    },
+    {
+      "id": "hsk3_l03_v26",
+      "zh": "需要",
+      "pinyin": "xūyào",
+      "pos": "v./n.",
+      "en": "need",
+      "vi": "cần"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l03_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论居住环境和居家情况。",
+              "en": "Be able to understand and talk about living environments and home life.",
+              "vi": "Nghe hiểu và trao đổi được về môi trường sống và sinh hoạt gia đình."
+            },
+            {
+              "zh": "能听懂并使用“挺”“坏了”表达程度。",
+              "en": "Be able to use 挺 and 坏了 to express degree or intensity.",
+              "vi": "Biết dùng 挺 và 坏了 để biểu thị mức độ."
+            },
+            {
+              "zh": "掌握“就”和“才”的用法，能表达动作发生的早晚、快慢等信息。",
+              "en": "Master the use of 就 and 才 for timing and speed of actions.",
+              "vi": "Nắm vững cách phân biệt 就 và 才 diễn tả thời điểm và tốc độ hành động."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "卫生间",
+                "pinyin": "wèishēngjiān"
+              },
+              {
+                "label": "B",
+                "zh": "空调",
+                "pinyin": "kōngtiáo"
+              },
+              {
+                "label": "C",
+                "zh": "冰箱",
+                "pinyin": "bīngxiāng"
+              },
+              {
+                "label": "D",
+                "zh": "洗衣机",
+                "pinyin": "xǐyījī"
+              },
+              {
+                "label": "E",
+                "zh": "灯",
+                "pinyin": "dēng"
+              },
+              {
+                "label": "F",
+                "zh": "花园",
+                "pinyin": "huāyuán"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l03_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Tìm nhà mới",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在聊天儿。",
+            "en": "At home, Liu Ming and Wang Yixue were chatting.",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/3-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/3-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l03_v01",
+            "hsk3_l03_v02",
+            "hsk3_l03_v03",
+            "hsk3_l03_v04",
+            "hsk3_l03_v05",
+            "hsk3_l03_v06",
+            "hsk3_l03_v07",
+            "hsk3_l03_v08",
+            "hsk3_l03_v09",
+            "hsk3_l03_v10",
+            "hsk3_l03_v11"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘明想做什么？",
+              "options": [
+                "A 换房子",
+                "B 买空调",
+                "C 去女儿的初中"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "王一雪为什么不喜欢这个房子？",
+              "options": [
+                "A 房子太远",
+                "B 她不喜欢住一层",
+                "C 她不喜欢这个小区"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "小雪的初中离家有点儿远，咱们换一个近点儿的房子吧。",
+              "en": "Since Xiaoxue's middle school is quite far from home, let's find a place to live that's closer."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好啊，我上网看看。你觉得这个小区怎么样？",
+              "en": "Sounds good. I'll check online. What do you think about this neighborhood?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "环境挺好的，离地铁站还不远。",
+              "en": "The surroundings look quite nice, and it's not far from the subway station."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "房子里面也不错，空调和洗衣机都是新的。",
+              "en": "The inside of the apartment looks good, too. The air conditioner and washing machine are both new."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "是不错，但是我不喜欢住一层。",
+              "en": "It is nice, but I'm not a fan of living on the first floor."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "这个一层带一个小花园，我觉得咱们可以去看看。",
+              "en": "This first-floor unit has a small garden. I think we should go and take a look anyway."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "程度副词“挺” · Adverb of Degree 挺",
+              "explanation": "挺 + Adjective / Psychological Verb + 的 (colloquial, 'quite / pretty').",
+              "examples": [
+                "这个小区环境挺好的。",
+                "这家饭馆的菜挺好吃的。",
+                "买这个吧，我挺喜欢这个颜色的。"
+              ],
+              "title_zh": "程度副词“挺”",
+              "title_vi": "Phó từ chỉ mức độ “挺”",
+              "explanation_vi": "Cấu trúc 挺 + Tính từ / Động từ tâm lý + 的 dùng trong khẩu ngữ, nghĩa là “khá / rất”."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l03_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Dọn dẹp nhà mới",
+          "scene": {
+            "zh": "在新家，王一雪在收拾房间，刘明进来了。",
+            "en": "In their new home, Wang Yixue was tidying up the room when Liu Ming came in.",
+            "vi": "Trong căn nhà mới, Vương Nhất Tuyết đang dọn phòng thì Lưu Minh bước vào."
+          },
+          "audio_dialogue": "audio/hsk3/tb/3-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/3-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l03_v12",
+            "hsk3_l03_v13",
+            "hsk3_l03_v14",
+            "hsk3_l03_v15",
+            "hsk3_l03_v16",
+            "hsk3_l03_v17"
+          ],
+          "pre_listening": [
+            {
+              "q": "灯为什么开着？",
+              "options": [
+                "A 灯坏了",
+                "B 是王一雪打开的",
+                "C 刘明走的时候忘关了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "现在新家是什么样的？",
+              "options": [
+                "A 冰箱是旧的",
+                "B 洗衣机是坏的",
+                "C 卫生间没打扫好"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "我今天早上来的时候，灯还开着。",
+              "en": "When I came in this morning, the lights were still on."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我这几天忙坏了，可能走的时候忘关了。",
+              "en": "I've been swamped these days. I probably forgot to turn them off when I left."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "冰箱不能用，这些吃的东西放在哪儿？",
+              "en": "The fridge isn't working. Where should I put all this food?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "不可能吧？冰箱是新买的，我来看看。",
+              "en": "That's impossible! It's brand new. Let me take a look."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "洗衣机也坏了吗？",
+              "en": "Is the washing machine broken, too?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "没坏，但是卫生间没打扫好，还不能洗衣服。",
+              "en": "No, it's fine. But the bathroom hasn't been cleaned yet, so we can't do the laundry."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "星期天我们真的能搬家吗？",
+              "en": "Will we be able to move in this Sunday?"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "程度补语(1) · Complement of Degree (1): 坏了",
+              "explanation": "Adjective + 坏了 indicates an extremely high degree, typically in negative situations.",
+              "examples": [
+                "我这几天忙坏了。",
+                "我渴坏了，哪里能买水？",
+                "这几天非常忙，大家都累坏了。"
+              ],
+              "title_zh": "程度补语(1)",
+              "title_vi": "Bổ ngữ mức độ (1): “坏了”",
+              "explanation_vi": "Tính từ + 坏了 biểu thị mức độ cực kỳ cao, thường dùng cho cảm giác tiêu cực hoặc mệt mỏi (“mệt muốn chết / đói lả”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l03_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Làm thẻ tín dụng",
+          "scene": {
+            "zh": "在家里，刘明和王一雪在客厅聊天儿。",
+            "en": "At home, Liu Ming and Wang Yixue were chatting in the living room.",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện trong phòng khách."
+          },
+          "audio_dialogue": "audio/hsk3/tb/3-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/3-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l03_v18",
+            "hsk3_l03_v19",
+            "hsk3_l03_v20",
+            "hsk3_l03_v21",
+            "hsk3_l03_v22",
+            "hsk3_l03_v23"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘明为什么这个月花了不少钱？",
+              "options": [
+                "A 买衣服了",
+                "B 去饭店吃饭了",
+                "C 买了很多搬家要用的东西"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪想去中国银行做什么？",
+              "options": [
+                "A 买东西",
+                "B 还信用卡",
+                "C 办信用卡"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "这个月花了不少钱。",
+              "en": "We've spent quite a lot of money this month."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "是的，我们买了很多搬家时要用的东西。",
+              "en": "Yes, we bought a lot of things for the move."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "咱们办张信用卡吧，花的钱可以慢慢还。听说中国银行的服务不错，办了信用卡买东西还能便宜。",
+              "en": "Let's get a credit card. That way, we can pay it off over time. I heard Bank of China offers good service, and we can even get discounts when shopping with their credit card."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好啊！中国银行很近，走路几分钟就能到。咱们什么时候去？",
+              "en": "Great! There's a Bank of China branch nearby—just a few minutes' walk from here. When should we go?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "今天下午？",
+              "en": "How about this afternoon?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我下午要去医院，很晚才能回来。",
+              "en": "I have to go to the hospital this afternoon. I probably won't be back until late."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那我下午自己去吧。",
+              "en": "Then I'll go by myself this afternoon."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“就”和“才” · Comparison of 就 and 才",
+              "explanation": "就 indicates early, fast, or smooth; 才 indicates late, slow, or not smooth.",
+              "examples": [
+                "中国银行很近，走路几分钟就能到。",
+                "我下午要去医院，很晚才能回来。",
+                "我早上五点就起床了。"
+              ],
+              "title_zh": "“就”和“才”",
+              "title_vi": "So sánh “就” và “才”",
+              "explanation_vi": "就 biểu thị sự việc xảy ra sớm, nhanh hoặc thuận lợi; 才 biểu thị sự việc xảy ra muộn, chậm hoặc không thuận lợi."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l03_p1_text4",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 4 · Bàn kế hoạch chuyển nhà",
+          "scene": {
+            "zh": "在家里，刘明和王一雪讨论搬家计划。",
+            "en": "At home, Liu Ming and Wang Yixue were discussing their moving plans.",
+            "vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang bàn kế hoạch chuyển nhà."
+          },
+          "audio_dialogue": "audio/hsk3/tb/3-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/3-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l03_v24",
+            "hsk3_l03_v25",
+            "hsk3_l03_v26"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明想什么时候搬家？",
+              "options": [
+                "A 明天",
+                "B 这个星期",
+                "C 下个星期"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪想什么时候搬家？",
+              "options": [
+                "A 这周",
+                "B 下周",
+                "C 下个月"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "我觉得这个星期就能搬家。我明天去买一些纸箱，很快就能准备好。搬家那天，我想请几位朋友来帮忙，最多一天就能搬完。",
+              "en": "I think we can move this week. I'll buy some cardboard boxes tomorrow, and we'll be ready in no time. On moving day, I'd like to ask a few friends to help. We can probably finish everything within a day."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我觉得下个月才能搬家。这周开始准备，下周去打扫新家，这么多事情最少需要两个星期才能做完。搬家那天，我们应该找一家搬家公司。",
+              "en": "I don't think we can move until next month. We can start preparing this week and clean the new place next week. With so much to do, we'll need at least two weeks to get everything done. On moving day, we should hire a moving company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l03_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "才",
+              "B": "挺",
+              "C": "办",
+              "D": "关",
+              "E": "还"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你走的时候要___灯。",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "我要去银行___一张信用卡。",
+                "answer": "C"
+              },
+              {
+                "no": 3,
+                "sentence": "搬家要准备的东西___多的。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "这本书不是我的，明天我要___给朋友。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "我太忙了，没时间打扫新家，可能下个月___搬家。",
+                "answer": "A"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "环境",
+              "B": "需要",
+              "C": "搬家",
+              "D": "听说",
+              "E": "打扫"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：你去哪儿了？怎么这么晚才回来？ B：我一直在___新家，今天真是累坏了。",
+                "answer": "E"
+              },
+              {
+                "no": 7,
+                "sentence": "A：这个小区离学校有点儿远。 B：虽然有点儿远，但是我们很喜欢这个小区的___。",
+                "answer": "A"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你知道她为什么不喜欢这个房子吗？ B：我___她不喜欢住一层。",
+                "answer": "D"
+              },
+              {
+                "no": 9,
+                "sentence": "A：这个小区明天不能___，你知道吗？ B：我知道，我已经告诉搬家公司的人了，他们下周一再来。",
+                "answer": "C"
+              },
+              {
+                "no": 10,
+                "sentence": "A：她家真大，还有个大花园。 B：因为她家人多，___一个大房子。",
+                "answer": "B"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l03_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "在中国租房",
+            "title_en": "Renting an Apartment in China",
+            "video_id": "3-1",
+            "title_vi": "Thuê nhà ở Trung Quốc",
+            "note_en": "Urban renters commonly check proximity to subway stations, utility arrangements, and deposit terms (typically “pay three, deposit one”)."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l03_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "居家生活 (Home Life)",
+              "words": [
+                "小区",
+                "楼",
+                "房子",
+                "层",
+                "环境",
+                "花园",
+                "房间",
+                "卫生间",
+                "洗手间",
+                "门",
+                "门口",
+                "灯",
+                "空调",
+                "洗衣机",
+                "冰箱",
+                "电视",
+                "电脑",
+                "搬家",
+                "搬",
+                "打扫",
+                "扫"
+              ]
+            },
+            {
+              "theme": "银行业务 (Banking)",
+              "words": [
+                "银行卡",
+                "信用卡",
+                "办",
+                "还"
+              ]
+            }
+          ],
+          "collocations": [
+            "小区环境",
+            "6号楼",
+            "二层203房间",
+            "小花园",
+            "开灯",
+            "关灯",
+            "打开空调",
+            "关上空调",
+            "搬东西",
+            "扫一下",
+            "办银行卡",
+            "还信用卡"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "这张（ ）里没钱了，您换一张吧。",
+              "answer": "银行卡"
+            },
+            {
+              "no": 2,
+              "sentence": "明天就要（ ）了，东西都准备好了吗？",
+              "answer": "搬家"
+            },
+            {
+              "no": 3,
+              "sentence": "我到楼下了，您住几（ ）？我现在上去。",
+              "answer": "层"
+            },
+            {
+              "no": 4,
+              "sentence": "服务员，桌子下面还有东西，您再（ ）一下吧。",
+              "answer": "扫"
+            },
+            {
+              "no": 5,
+              "sentence": "我在那个（ ）住了五年，我非常喜欢那里的环境。",
+              "answer": "小区"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l03_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "坏",
+              "环"
+            ],
+            "examples": [
+              {
+                "char": "坏",
+                "words": [
+                  "坏人",
+                  "坏了"
+                ],
+                "sentence": "家里的洗衣机坏了。"
+              },
+              {
+                "char": "环",
+                "words": [
+                  "环境"
+                ],
+                "sentence": "这个小区的环境很好。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "行",
+            "readings": [
+              {
+                "word": "行李",
+                "pinyin": "xíngli",
+                "sentence": "我的行李挺多的。"
+              },
+              {
+                "word": "银行",
+                "pinyin": "yínháng",
+                "sentence": "我明天才有时间去银行。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l03_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "银行（kǎ）明天就能办好。",
+              "target_pinyin": "kǎ",
+              "answer": "卡"
+            },
+            {
+              "q_no": 26,
+              "sentence": "家里的（dēng）坏了，你去买个新的吧。",
+              "target_pinyin": "dēng",
+              "answer": "灯"
+            },
+            {
+              "q_no": 27,
+              "sentence": "我家住在三（céng），302号。",
+              "target_pinyin": "céng",
+              "answer": "层"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "关",
+              "sample": "走的时候别忘了关灯。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "搬",
+              "sample": "他们正在搬箱子。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "打扫",
+              "sample": "一家人正在打扫房间。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 3",
+      "pages": [
+        {
+          "page_id": "hsk3_l03_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/3-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我很喜欢这里的环境。",
+              "B": "好，我马上让小王去买。",
+              "C": "那我去外面再看一会儿书。",
+              "D": "对，我看电视看到两点多才休息。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "周五到下周一不上班，可以休息休息。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "公司里没有白纸了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 12,
+                "prompt": "这几天大家都忙坏了。",
+                "answer": "F"
+              },
+              {
+                "q_no": 13,
+                "prompt": "我要睡觉了，你关一下灯吧。",
+                "answer": "C"
+              },
+              {
+                "q_no": 14,
+                "prompt": "你觉得咱们搬到这个小区怎么样？",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "prompt": "你看起来有点儿累，是不是昨天睡得很晚？",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "需要",
+              "B": "冰箱",
+              "C": "听说",
+              "D": "花园",
+              "E": "鞋",
+              "F": "卫生间"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "（ ）你护照丢了，找到了吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "那边有一个（ ），咱们去走走吧。",
+                "answer": "D"
+              },
+              {
+                "q_no": 18,
+                "sentence": "我家离公司太远了，我（ ）换个近点儿的小区。",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：（ ）在哪儿？你知道吗？ B：知道，在二层，你从这儿上去就能看到。",
+                "answer": "F"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：妈妈，我回来了，现在又热又渴。 B：我买了冰激凌，在（ ）里，你自己去拿。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "我们小区的环境挺好的，里面还有一个花园，很多人吃完晚饭后都会去那里走一走，休息休息。",
+              "question": "那个小区：",
+              "options": [
+                "A 不能休息",
+                "B 环境不错",
+                "C 旁边有个花园"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 22,
+              "passage": "下周就要搬新家了，咱们明天去打扫一下吧。还要再买几个纸箱，你看，这些东西都需要放在箱子里。",
+              "question": "他们明天要做什么？",
+              "options": [
+                "A 搬家",
+                "B 拿箱子",
+                "C 打扫新家"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "下个星期我就要搬家了，我今天给搬家公司打了一个电话，没想到搬家那么贵。我现在住在四层，新家在十层，搬一个箱子要50块钱。看着我那30多个箱子，我想今天晚上我就在家给朋友们打电话吧。",
+              "question": "他的新家在几层？",
+              "options": [
+                "A 一层",
+                "B 四层",
+                "C 十层"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "他可能会怎么搬家？",
+              "options": [
+                "A 自己搬家",
+                "B 请朋友帮忙",
+                "C 找搬家公司"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

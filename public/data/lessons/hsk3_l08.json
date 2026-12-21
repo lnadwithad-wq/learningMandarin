@@ -1,0 +1,1064 @@
+{
+  "lesson_id": "hsk3_l08",
+  "hsk_level": 3,
+  "lesson_no": 8,
+  "title": {
+    "zh": "今天我出院了",
+    "pinyin": "Jīntiān wǒ chūyuàn le",
+    "vi": "Hôm nay tôi xuất viện rồi",
+    "en": "Today I was discharged from the hospital"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l08_v01",
+      "zh": "最近",
+      "pinyin": "zuìjìn",
+      "pos": "n.",
+      "en": "lately; recently",
+      "vi": "gần đây"
+    },
+    {
+      "id": "hsk3_l08_v02",
+      "zh": "常",
+      "pinyin": "cháng",
+      "pos": "adv.",
+      "en": "often",
+      "vi": "thường"
+    },
+    {
+      "id": "hsk3_l08_v03",
+      "zh": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "pos": "n.",
+      "en": "gymnasium",
+      "vi": "nhà thi đấu; phòng gym"
+    },
+    {
+      "id": "hsk3_l08_v04",
+      "zh": "习惯",
+      "pinyin": "xíguàn",
+      "pos": "n./v.",
+      "en": "habit; be used to",
+      "vi": "thói quen; quen với"
+    },
+    {
+      "id": "hsk3_l08_v05",
+      "zh": "胖",
+      "pinyin": "pàng",
+      "pos": "adj.",
+      "en": "fat",
+      "vi": "béo; mập"
+    },
+    {
+      "id": "hsk3_l08_v06",
+      "zh": "健康",
+      "pinyin": "jiànkāng",
+      "pos": "adj.",
+      "en": "healthy",
+      "vi": "khỏe mạnh; sức khỏe"
+    },
+    {
+      "id": "hsk3_l08_v07",
+      "zh": "以后",
+      "pinyin": "yǐhòu",
+      "pos": "n.",
+      "en": "after; afterward",
+      "vi": "sau này; sau khi"
+    },
+    {
+      "id": "hsk3_l08_v08",
+      "zh": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "pos": "n.",
+      "en": "badminton",
+      "vi": "cầu lông"
+    },
+    {
+      "id": "hsk3_l08_v09",
+      "zh": "耳朵",
+      "pinyin": "ěrduo",
+      "pos": "n.",
+      "en": "ear",
+      "vi": "tai"
+    },
+    {
+      "id": "hsk3_l08_v10",
+      "zh": "感冒",
+      "pinyin": "gǎnmào",
+      "pos": "v./n.",
+      "en": "catch a cold; cold",
+      "vi": "cảm cúm"
+    },
+    {
+      "id": "hsk3_l08_v11",
+      "zh": "发烧",
+      "pinyin": "fāshāo",
+      "pos": "v.",
+      "en": "have a fever",
+      "vi": "bị sốt"
+    },
+    {
+      "id": "hsk3_l08_v12",
+      "zh": "低",
+      "pinyin": "dī",
+      "pos": "adj.",
+      "en": "low",
+      "vi": "thấp"
+    },
+    {
+      "id": "hsk3_l08_v13",
+      "zh": "关心",
+      "pinyin": "guānxīn",
+      "pos": "v.",
+      "en": "be concerned about",
+      "vi": "quan tâm"
+    },
+    {
+      "id": "hsk3_l08_v14",
+      "zh": "注意",
+      "pinyin": "zhùyì",
+      "pos": "v.",
+      "en": "pay attention to",
+      "vi": "chú ý"
+    },
+    {
+      "id": "hsk3_l08_v15",
+      "zh": "突然",
+      "pinyin": "tūrán",
+      "pos": "adj.",
+      "en": "sudden",
+      "vi": "đột nhiên"
+    },
+    {
+      "id": "hsk3_l08_v16",
+      "zh": "住院",
+      "pinyin": "zhùyuàn",
+      "pos": "v.",
+      "en": "be in hospital",
+      "vi": "nhập viện"
+    },
+    {
+      "id": "hsk3_l08_v17",
+      "zh": "担心",
+      "pinyin": "dānxīn",
+      "pos": "v.",
+      "en": "worry",
+      "vi": "lo lắng"
+    },
+    {
+      "id": "hsk3_l08_v18",
+      "zh": "腿",
+      "pinyin": "tuǐ",
+      "pos": "n.",
+      "en": "leg",
+      "vi": "chân"
+    },
+    {
+      "id": "hsk3_l08_v19",
+      "zh": "病人",
+      "pinyin": "bìngrén",
+      "pos": "n.",
+      "en": "patient",
+      "vi": "bệnh nhân"
+    },
+    {
+      "id": "hsk3_l08_v20",
+      "zh": "差不多",
+      "pinyin": "chàbuduō",
+      "pos": "adv./adj.",
+      "en": "almost; similar",
+      "vi": "gần như; xấp xỉ"
+    },
+    {
+      "id": "hsk3_l08_v21",
+      "zh": "得",
+      "pinyin": "děi",
+      "pos": "mod.",
+      "en": "need; have to",
+      "vi": "phải"
+    },
+    {
+      "id": "hsk3_l08_v22",
+      "zh": "开心",
+      "pinyin": "kāixīn",
+      "pos": "adj.",
+      "en": "happy",
+      "vi": "vui vẻ"
+    },
+    {
+      "id": "hsk3_l08_v23",
+      "zh": "出院",
+      "pinyin": "chūyuàn",
+      "pos": "v.",
+      "en": "leave hospital; be discharged",
+      "vi": "xuất viện"
+    },
+    {
+      "id": "hsk3_l08_v24",
+      "zh": "开",
+      "pinyin": "kāi",
+      "pos": "v.",
+      "en": "prescribe (medicine)",
+      "vi": "kê (đơn thuốc)"
+    },
+    {
+      "id": "hsk3_l08_v25",
+      "zh": "种",
+      "pinyin": "zhǒng",
+      "pos": "m.",
+      "en": "kind; type",
+      "vi": "loại"
+    },
+    {
+      "id": "hsk3_l08_v26",
+      "zh": "方法",
+      "pinyin": "fāngfǎ",
+      "pos": "n.",
+      "en": "method",
+      "vi": "phương pháp"
+    },
+    {
+      "id": "hsk3_l08_v27",
+      "zh": "其他",
+      "pinyin": "qítā",
+      "pos": "pron.",
+      "en": "other",
+      "vi": "khác"
+    },
+    {
+      "id": "hsk3_l08_v28",
+      "zh": "心里",
+      "pinyin": "xīnlǐ",
+      "pos": "n.",
+      "en": "mind; heart",
+      "vi": "trong lòng"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l08_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述看病经历及用药方法。",
+              "en": "Be able to understand and describe medical visits and medication methods.",
+              "vi": "Nghe hiểu và miêu tả được việc đi khám bệnh và cách uống thuốc."
+            },
+            {
+              "zh": "能听懂并交流身体状况和健康习惯。",
+              "en": "Be able to understand and talk about physical conditions and healthy habits.",
+              "vi": "Nghe hiểu và trao đổi được về tình trạng sức khỏe và thói quen sống lành mạnh."
+            },
+            {
+              "zh": "掌握时量补语(2)的用法，能表达动作结束后延续到现在的时长。",
+              "en": "Master complement of duration (2) for elapsed time since an action ended.",
+              "vi": "Nắm vững bổ ngữ thời lượng (2) diễn tả khoảng thời gian đã trôi qua sau khi hành động kết thúc."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "耳朵",
+                "pinyin": "ěrduo"
+              },
+              {
+                "label": "B",
+                "zh": "腿",
+                "pinyin": "tuǐ"
+              },
+              {
+                "label": "C",
+                "zh": "发烧",
+                "pinyin": "fāshāo"
+              },
+              {
+                "label": "D",
+                "zh": "病人",
+                "pinyin": "bìngrén"
+              },
+              {
+                "label": "E",
+                "zh": "感冒",
+                "pinyin": "gǎnmào"
+              },
+              {
+                "label": "F",
+                "zh": "胖",
+                "pinyin": "pàng"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l08_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Gặp nhau ở phòng tập",
+          "scene": {
+            "zh": "在学校的体育馆，李文遇到了陈天中。",
+            "en": "In the school gymnasium, Li Wen met Chen Tianzhong.",
+            "vi": "Tại nhà thi đấu trường học, Lý Văn gặp Trần Thiên Trung."
+          },
+          "audio_dialogue": "audio/hsk3/tb/8-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/8-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l08_v01",
+            "hsk3_l08_v02",
+            "hsk3_l08_v03",
+            "hsk3_l08_v04",
+            "hsk3_l08_v05",
+            "hsk3_l08_v06",
+            "hsk3_l08_v07",
+            "hsk3_l08_v08"
+          ],
+          "pre_listening": [
+            {
+              "q": "陈天中为什么每天运动？",
+              "options": [
+                "A 他喜欢跑步",
+                "B 他要学打羽毛球",
+                "C 他不想再胖下去了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "李文要教陈天中做什么？",
+              "options": [
+                "A 跑步",
+                "B 打篮球",
+                "C 打羽毛球"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "天中，最近常看见你来体育馆。",
+              "en": "Tianzhong, I've seen you at the gym quite often lately."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我每天下午都来跑一个小时步。",
+              "en": "I come here to run for an hour every afternoon."
+            },
+            {
+              "speaker": "李文",
+              "zh": "你的运动习惯真不错。",
+              "en": "That's a great exercise habit."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "因为我今年胖了十多斤，不能再胖下去了，有点儿不健康。",
+              "en": "I've gained more than ten jin this year. I really can't afford to get any fatter—it's not very healthy."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我下课以后常去打羽毛球，你也来玩吧。",
+              "en": "I often play badminton after class. Why don't you join us sometime?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我知道，但是你们的水平太高了，我打得不怎么样。",
+              "en": "I know, but you guys are way too good. I'm not very good at it."
+            },
+            {
+              "speaker": "李文",
+              "zh": "没关系，我可以教你。",
+              "en": "That's okay. I can teach you."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "趋向补语的引申用法(1) · Extended Use of 下去",
+              "explanation": "Verb/Adjective + 下去 indicates continuation of an action or state.",
+              "examples": [
+                "我今年胖了十多斤，不能再胖下去了。",
+                "她读完了第一个问题，后面的你读下去。",
+                "这几天太热了，如果再热下去就不能出门了。"
+              ],
+              "title_zh": "趋向补语的引申用法(1)",
+              "title_vi": "Nghĩa mở rộng của bổ ngữ xu hướng (1): “下去”",
+              "explanation_vi": "Động từ / Tính từ + 下去 biểu thị sự tiếp tục của một hành động hoặc trạng thái (“tiếp tục…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l08_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Hỏi thăm ở lớp học",
+          "scene": {
+            "zh": "在教室，安妮问候陈天中。",
+            "en": "In the classroom, Annie expressed concern for Chen Tianzhong.",
+            "vi": "Trong lớp học, An Ni hỏi thăm sức khỏe Trần Thiên Trung."
+          },
+          "audio_dialogue": "audio/hsk3/tb/8-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/8-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l08_v09",
+            "hsk3_l08_v10",
+            "hsk3_l08_v11",
+            "hsk3_l08_v12",
+            "hsk3_l08_v13",
+            "hsk3_l08_v14"
+          ],
+          "pre_listening": [
+            {
+              "q": "陈天中怎么了？",
+              "options": [
+                "A 头疼",
+                "B 发高烧",
+                "C 耳朵不舒服"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "如果下午还发烧，应该怎么办？",
+              "options": [
+                "A 去看医生",
+                "B 吃点儿药",
+                "C 回家休息"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "安妮",
+              "zh": "你怎么了？看上去有点儿不舒服。",
+              "en": "What's wrong? You don't look very well."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "昨天游完泳以后，耳朵一直有点儿疼。",
+              "en": "My ear has been hurting since I went swimming yesterday."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "是不是感冒了？发烧吗？",
+              "en": "Maybe you've caught a cold. Do you have a fever?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "好像发低烧了。",
+              "en": "I think I have a mild fever."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "我送你去医院，让医生检查一下吧。",
+              "en": "Let me take you to the hospital so the doctor can check it."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我先回去睡一觉，可能休息休息就好了。",
+              "en": "I'll go home and take a nap first. Maybe I'll feel better after some rest."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "好吧，如果下午还发烧，就一定要去看医生。",
+              "en": "Alright, but if you still have a fever this afternoon, you must see a doctor."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "谢谢关心，我会注意的。",
+              "en": "Thanks for your concern. I'll take care of myself."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "离合词(2) · Separable Words (2)",
+              "explanation": "Complements are inserted between the two parts of a separable word (游完泳, 下了两次雨).",
+              "examples": [
+                "昨天游完泳以后，我的耳朵一直有点儿疼。",
+                "今年夏天只下了两次雨。",
+                "小张下个月跟他女朋友结婚。"
+              ],
+              "title_zh": "离合词(2)",
+              "title_vi": "Từ ly hợp (2)",
+              "explanation_vi": "Bổ ngữ được chèn vào giữa hai thành phần của từ ly hợp (ví dụ: 游完泳, 下了两次雨)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l08_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Thăm bạn ở bệnh viện",
+          "scene": {
+            "zh": "在医院病房，安妮探望陈天中。",
+            "en": "In the hospital ward, Annie visited Chen Tianzhong.",
+            "vi": "Trong phòng bệnh viện, An Ni đến thăm Trần Thiên Trung."
+          },
+          "audio_dialogue": "audio/hsk3/tb/8-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/8-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l08_v15",
+            "hsk3_l08_v16",
+            "hsk3_l08_v17",
+            "hsk3_l08_v18",
+            "hsk3_l08_v19",
+            "hsk3_l08_v20",
+            "hsk3_l08_v21",
+            "hsk3_l08_v22"
+          ],
+          "pre_listening": [
+            {
+              "q": "陈天中上次来医院是什么时候？",
+              "options": [
+                "A 几个星期前",
+                "B 一个月前",
+                "C 两年前"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "陈天中为什么觉得开心多了？",
+              "options": [
+                "A 有人来看他",
+                "B 他的腿不疼了",
+                "C 马上就能回家了"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "安妮",
+              "zh": "你怎么突然住院了？大家都很担心你。",
+              "en": "Why were you suddenly hospitalized? Everyone's really worried about you."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我的腿疼了几个星期了，医生说需要住院做检查。",
+              "en": "My leg has been hurting for weeks. The doctor said I need to stay in the hospital for some tests."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "你看起来一点儿也不像病人。",
+              "en": "You don't look like a patient at all."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "是啊，我很少生病。我上次来医院已经过去差不多两年了。",
+              "en": "I know, I rarely get sick—the last time I came to the hospital was nearly two years ago."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "你每天跑步，有时候还去游泳，是不是运动太多了？",
+              "en": "You run every day and sometimes go swimming. Could it be that you've been exercising too much?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "医生也这么说，但是还得做完检查才能知道。",
+              "en": "The doctor thinks that might be the case, but we will have to wait for the test results to be sure."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "别担心！听医生的话，好好休息，你的腿一定能好。",
+              "en": "Don't worry! Just follow the doctor's advice and get plenty of rest—your leg will soon recover."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "谢谢。有人来看我，我就开心多了。",
+              "en": "Thanks. I always feel much happier when someone comes to visit me."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "时量补语(2) · Complement of Duration (2)",
+              "explanation": "After non-durative verbs, indicates how much time has elapsed since the action completed.",
+              "examples": [
+                "我上次来医院已经过去差不多两年了。",
+                "她回家两个月了。",
+                "开学已经三个多星期了。"
+              ],
+              "title_zh": "时量补语(2)",
+              "title_vi": "Bổ ngữ thời lượng (2)",
+              "explanation_vi": "Đặt sau động từ không kéo dài để biểu thị khoảng thời gian đã trôi qua kể từ lúc hành động kết thúc."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l08_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Xuất viện về nhà",
+          "scene": {
+            "zh": "在家里，陈天中吃药、休息。",
+            "en": "At home, Chen Tianzhong took medicine and rested.",
+            "vi": "Ở nhà, Trần Thiên Trung uống thuốc và nghỉ ngơi."
+          },
+          "audio_dialogue": "audio/hsk3/tb/8-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/8-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l08_v23",
+            "hsk3_l08_v24",
+            "hsk3_l08_v25",
+            "hsk3_l08_v26",
+            "hsk3_l08_v27",
+            "hsk3_l08_v28"
+          ],
+          "pre_listening": [
+            {
+              "q": "陈天中现在怎么样了？",
+              "options": [
+                "A 出院了",
+                "B 病都好了",
+                "C 还不能回家"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "医生说什么最重要？",
+              "options": [
+                "A 多走路",
+                "B 多休息",
+                "C 吃药的方法"
+              ],
+              "answer": "B"
+            }
+          ],
+          "paragraph": {
+            "zh": "今天我出院了。出院前，医生给我开了几种药，而且告诉了我吃药的方法。有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。除了吃药，医生还说最重要的是多休息。我都记在心里了，回家以后一定会多注意。希望我的腿能快一点儿好。",
+            "en": "Today I was discharged from the hospital. Before leaving, the doctor prescribed several kinds of medicine and explained how to take them. One needs to be taken once every night before going to bed, while the others should be taken three times a day after meals. In addition to taking medicine, the doctor told me that getting plenty of rest is the most important. I've kept that in mind and will take good care of myself after returning home. I hope my leg gets better soon."
+          },
+          "grammar_points": [
+            {
+              "title": "固定格式“……以前/以后/前/后” · Time/Event + Before/After",
+              "explanation": "Time/Event + 以前/前 (before); Time/Event + 以后/后 (after).",
+              "examples": [
+                "这种药需要每天睡前吃一次。",
+                "我们决定下班后一起去看个电影。",
+                "考完试以后，咱们一起去旅游吧。"
+              ],
+              "title_zh": "固定格式“……以前/以后/前/后”",
+              "title_vi": "Mẫu câu cố định “……以前/以后/前/后”",
+              "explanation_vi": "Thời gian / Sự kiện + 以前/前 (trước khi…); Thời gian / Sự kiện + 以后/后 (sau khi…)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l08_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "开",
+              "B": "得",
+              "C": "种",
+              "D": "关心",
+              "E": "方法"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "李医生特别___病人。",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "医生说你下个星期___回来检查一下。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "您一直很健康，有什么好的锻炼___吗？",
+                "answer": "E"
+              },
+              {
+                "no": 4,
+                "sentence": "如果你的病好了，医生就不会给你___药了。",
+                "answer": "A"
+              },
+              {
+                "no": 5,
+                "sentence": "感冒的时候能吃这___药吗？你再问一下医生。",
+                "answer": "C"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "注意",
+              "B": "突然",
+              "C": "差不多",
+              "D": "其他",
+              "E": "以后"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：你什么时候能出院？ B：可能两天___，我还需要做几个检查。",
+                "answer": "E"
+              },
+              {
+                "no": 7,
+                "sentence": "A：你是不是生病了？ B：是，我昨天晚上___头疼、发烧，吃完药好多了。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你的腿可以走路，但是还不能运动。 B：我知道了，我会___的。",
+                "answer": "A"
+              },
+              {
+                "no": 9,
+                "sentence": "A：刘医生，您下个星期来医院吗？ B：我下个星期一不来，___时间都在。",
+                "answer": "D"
+              },
+              {
+                "no": 10,
+                "sentence": "A：你疼了多长时间了？ B：有时候疼，有时候不疼，___一个月吧。",
+                "answer": "C"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l08_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "在中国看病",
+            "title_en": "Medical Care in China",
+            "video_id": "8-1",
+            "title_vi": "Dịch vụ y tế tại Trung Quốc",
+            "note_en": "Patients typically register online for a specific department (挂号), see the doctor, pay via mobile app, and pick up medicine on-site."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l08_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "身体与健康 (Body and Health)",
+              "words": [
+                "腿",
+                "耳朵",
+                "牙",
+                "牙刷",
+                "洗澡",
+                "健康",
+                "胖",
+                "瘦",
+                "感冒",
+                "发烧",
+                "疼"
+              ]
+            },
+            {
+              "theme": "就医与心理 (Healthcare and Psychology)",
+              "words": [
+                "生病",
+                "看病",
+                "检查",
+                "住院",
+                "出院",
+                "开(药)",
+                "药",
+                "病人",
+                "心里",
+                "担心",
+                "开心",
+                "关心",
+                "习惯",
+                "注意",
+                "方法"
+              ]
+            }
+          ],
+          "collocations": [
+            "注意身体健康",
+            "好习惯",
+            "坏习惯",
+            "胖了好几斤",
+            "发高烧",
+            "发低烧",
+            "牙疼",
+            "疼极了",
+            "生病住院",
+            "开点儿药",
+            "几种方法",
+            "开心一点儿"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我们都知道早睡早起是一个好（ ）。",
+              "answer": "习惯"
+            },
+            {
+              "no": 2,
+              "sentence": "如果吃完这几种（ ）以后还不舒服，你就再来医院。",
+              "answer": "药"
+            },
+            {
+              "no": 3,
+              "sentence": "医生给你检查完才能告诉你什么时候（ ）。",
+              "answer": "出院"
+            },
+            {
+              "no": 4,
+              "sentence": "他什么运动都不喜欢，也不注意健康，真让我（ ）。",
+              "answer": "担心"
+            },
+            {
+              "no": 5,
+              "sentence": "最近天气热，我每天上班以前都要（ ）。",
+              "answer": "洗澡"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l08_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "休",
+              "体"
+            ],
+            "examples": [
+              {
+                "char": "休",
+                "words": [
+                  "休息"
+                ],
+                "sentence": "你出院以后休息一个星期。"
+              },
+              {
+                "char": "体",
+                "words": [
+                  "体育馆",
+                  "身体"
+                ],
+                "sentence": "弟弟去体育馆看比赛了。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "教",
+            "readings": [
+              {
+                "word": "教室",
+                "pinyin": "jiàoshì",
+                "sentence": "他们到教室已经半个多小时了。"
+              },
+              {
+                "word": "教你",
+                "pinyin": "jiāo nǐ",
+                "sentence": "我每天下班后教你打羽毛球吧。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l08_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "我一直很担（xīn）爷爷的身体。",
+              "target_pinyin": "xīn",
+              "answer": "心"
+            },
+            {
+              "q_no": 26,
+              "sentence": "虽然问题有很多，但是方（fǎ）更多。",
+              "target_pinyin": "fǎ",
+              "answer": "法"
+            },
+            {
+              "q_no": 27,
+              "sentence": "医生说我不能吃这种药，（qí）他的药都可以吃。",
+              "target_pinyin": "qí",
+              "answer": "其"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "差不多",
+              "sample": "两个孩子差不多高。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "发烧",
+              "sample": "他发烧了，38.5度。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "健康",
+              "sample": "他们一家人经常跑步，身体很健康。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 8",
+      "pages": [
+        {
+          "page_id": "hsk3_l08_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/8-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "我知道，咱们两点半以前走就行。",
+              "B": "好的，我少吃一点儿。",
+              "C": "她们都喜欢这么说，因为关心我们。",
+              "D": "我记住了，我一定不会吃错的。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "有个好的习惯，身体一定会越来越好的。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你不能再吃冰激凌了，吃多了会不舒服。",
+                "answer": "B"
+              },
+              {
+                "q_no": 12,
+                "prompt": "明天下午三点要去医院做检查。",
+                "answer": "A"
+              },
+              {
+                "q_no": 13,
+                "prompt": "我差不多运动了半年，现在健康多了。",
+                "answer": "F"
+              },
+              {
+                "q_no": 14,
+                "prompt": "这种药饭前吃，那种药饭后吃。",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "prompt": "我妈妈常说，多吃饭身体才能健康。",
+                "answer": "C"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "其他",
+              "B": "常",
+              "C": "注意",
+              "D": "心里",
+              "E": "鞋",
+              "F": "担心"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "医生说吃药的时候要（ ）时间和方法。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "你别（ ），我没事，睡一觉就好了。",
+                "answer": "F"
+              },
+              {
+                "q_no": 18,
+                "sentence": "虽然她没说，但我知道她（ ）一定很难过。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：我发现你（ ）来体育馆跑步。 B：对，我每天下课以后都来跑一个小时步。",
+                "answer": "B"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：除了羽毛球以外，你还喜欢（ ）运动吗？ B：我什么运动都喜欢。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "前几天妈妈发烧了，这几天她头疼，也没睡好。今天早上妈妈去医院了，医生给她开了药，让她多休息。",
+              "question": "妈妈为什么去医院？",
+              "options": [
+                "A 一直不舒服",
+                "B 孩子生病了",
+                "C 今天发烧了"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 22,
+              "passage": "张先生感冒以后没有去医院，他吃了两天药，今天觉得身体好多了。他准备明天去上班。",
+              "question": "关于张先生，可以知道什么？",
+              "options": [
+                "A 感冒了",
+                "B 去医院了",
+                "C 明天不上班"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "我爸爸以前不太喜欢运动，喜欢吃肉、喝饮料，今年他突然胖了不少。检查身体的时候医生告诉他，如果再胖下去，就会生病。最近他开始每天早上跑步，晚上也不吃太多。他现在不但自己运动，而且还常告诉我们要注意健康。",
+              "question": "爸爸为什么开始跑步？",
+              "options": [
+                "A 他喜欢运动",
+                "B 他不想生病",
+                "C 家人让他跑步"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "关于爸爸，可以知道什么？",
+              "options": [
+                "A 生病了",
+                "B 不吃肉了",
+                "C 开始注意健康了"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1063 @@
+{
+  "lesson_id": "hsk3_l12",
+  "hsk_level": 3,
+  "lesson_no": 12,
+  "title": {
+    "zh": "这个季节天气变化很快",
+    "pinyin": "Zhège jìjié tiānqì biànhuà hěn kuài",
+    "vi": "Mùa này thời tiết thay đổi rất nhanh",
+    "en": "The weather changes rapidly in this season"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l12_v01",
+      "zh": "街",
+      "pinyin": "jiē",
+      "pos": "n.",
+      "en": "street",
+      "vi": "con phố"
+    },
+    {
+      "id": "hsk3_l12_v02",
+      "zh": "开花",
+      "pinyin": "kāihuā",
+      "pos": "v.",
+      "en": "bloom",
+      "vi": "nở hoa"
+    },
+    {
+      "id": "hsk3_l12_v03",
+      "zh": "公园",
+      "pinyin": "gōngyuán",
+      "pos": "n.",
+      "en": "park",
+      "vi": "công viên"
+    },
+    {
+      "id": "hsk3_l12_v04",
+      "zh": "船",
+      "pinyin": "chuán",
+      "pos": "n.",
+      "en": "boat; ship",
+      "vi": "thuyền; tàu"
+    },
+    {
+      "id": "hsk3_l12_v05",
+      "zh": "工作日",
+      "pinyin": "gōngzuòrì",
+      "pos": "n.",
+      "en": "weekday; workday",
+      "vi": "ngày làm việc"
+    },
+    {
+      "id": "hsk3_l12_v06",
+      "zh": "地方",
+      "pinyin": "dìfang",
+      "pos": "n.",
+      "en": "place",
+      "vi": "nơi; chỗ"
+    },
+    {
+      "id": "hsk3_l12_v07",
+      "zh": "刚才",
+      "pinyin": "gāngcái",
+      "pos": "n.",
+      "en": "a moment ago; just now",
+      "vi": "vừa nãy"
+    },
+    {
+      "id": "hsk3_l12_v08",
+      "zh": "刮",
+      "pinyin": "guā",
+      "pos": "v.",
+      "en": "(of wind) blow",
+      "vi": "thổi (gió)"
+    },
+    {
+      "id": "hsk3_l12_v09",
+      "zh": "风",
+      "pinyin": "fēng",
+      "pos": "n.",
+      "en": "wind",
+      "vi": "gió"
+    },
+    {
+      "id": "hsk3_l12_v10",
+      "zh": "新闻",
+      "pinyin": "xīnwén",
+      "pos": "n.",
+      "en": "news",
+      "vi": "tin tức"
+    },
+    {
+      "id": "hsk3_l12_v11",
+      "zh": "伞",
+      "pinyin": "sǎn",
+      "pos": "n.",
+      "en": "umbrella",
+      "vi": "ô; dù"
+    },
+    {
+      "id": "hsk3_l12_v12",
+      "zh": "借",
+      "pinyin": "jiè",
+      "pos": "v.",
+      "en": "lend; borrow",
+      "vi": "cho mượn; mượn"
+    },
+    {
+      "id": "hsk3_l12_v13",
+      "zh": "把",
+      "pinyin": "bǎ",
+      "pos": "m.",
+      "en": "measure word for umbrellas/chairs",
+      "vi": "chiếc; cái (có tay cầm)"
+    },
+    {
+      "id": "hsk3_l12_v14",
+      "zh": "雨衣",
+      "pinyin": "yǔyī",
+      "pos": "n.",
+      "en": "raincoat",
+      "vi": "áo mưa"
+    },
+    {
+      "id": "hsk3_l12_v15",
+      "zh": "变",
+      "pinyin": "biàn",
+      "pos": "v.",
+      "en": "change",
+      "vi": "thay đổi"
+    },
+    {
+      "id": "hsk3_l12_v16",
+      "zh": "季节",
+      "pinyin": "jìjié",
+      "pos": "n.",
+      "en": "season",
+      "vi": "mùa"
+    },
+    {
+      "id": "hsk3_l12_v17",
+      "zh": "变化",
+      "pinyin": "biànhuà",
+      "pos": "v./n.",
+      "en": "change; variation",
+      "vi": "biến hóa; thay đổi"
+    },
+    {
+      "id": "hsk3_l12_v18",
+      "zh": "冬天",
+      "pinyin": "dōngtiān",
+      "pos": "n.",
+      "en": "winter",
+      "vi": "mùa đông"
+    },
+    {
+      "id": "hsk3_l12_v19",
+      "zh": "常常",
+      "pinyin": "chángcháng",
+      "pos": "adv.",
+      "en": "often",
+      "vi": "thường xuyên"
+    },
+    {
+      "id": "hsk3_l12_v20",
+      "zh": "关注",
+      "pinyin": "guānzhù",
+      "pos": "v.",
+      "en": "pay close attention",
+      "vi": "quan tâm; theo dõi"
+    },
+    {
+      "id": "hsk3_l12_v21",
+      "zh": "四季",
+      "pinyin": "sìjì",
+      "pos": "n.",
+      "en": "four seasons",
+      "vi": "bốn mùa"
+    },
+    {
+      "id": "hsk3_l12_v22",
+      "zh": "春天",
+      "pinyin": "chūntiān",
+      "pos": "n.",
+      "en": "spring",
+      "vi": "mùa xuân"
+    },
+    {
+      "id": "hsk3_l12_v23",
+      "zh": "夏天",
+      "pinyin": "xiàtiān",
+      "pos": "n.",
+      "en": "summer",
+      "vi": "mùa hè"
+    },
+    {
+      "id": "hsk3_l12_v24",
+      "zh": "凉快",
+      "pinyin": "liángkuai",
+      "pos": "adj.",
+      "en": "comfortably cool",
+      "vi": "mát mẻ"
+    },
+    {
+      "id": "hsk3_l12_v25",
+      "zh": "秋天",
+      "pinyin": "qiūtiān",
+      "pos": "n.",
+      "en": "autumn",
+      "vi": "mùa thu"
+    },
+    {
+      "id": "hsk3_l12_v26",
+      "zh": "叶子",
+      "pinyin": "yèzi",
+      "pos": "n.",
+      "en": "leaf",
+      "vi": "lá cây"
+    },
+    {
+      "id": "hsk3_l12_v27",
+      "zh": "变成",
+      "pinyin": "biànchéng",
+      "pos": "v.",
+      "en": "become; turn into",
+      "vi": "biến thành"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l12_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论天气变化。",
+              "en": "Be able to understand and talk about weather changes.",
+              "vi": "Nghe hiểu và trò chuyện được về sự thay đổi của thời tiết."
+            },
+            {
+              "zh": "能听懂并介绍某地的气候情况及自己对季节的喜好。",
+              "en": "Be able to describe local climate and seasonal preferences.",
+              "vi": "Miêu tả được khí hậu địa phương và sở thích theo từng mùa."
+            },
+            {
+              "zh": "掌握“就”的用法，能强调数量少或例外情况。",
+              "en": "Master the adverb of scope 就 for small quantities or exceptions.",
+              "vi": "Nắm vững phó từ phạm vi 就 chỉ số lượng ít hoặc trường hợp ngoại lệ."
+            },
+            {
+              "zh": "了解北京的四季特点。",
+              "en": "Understand Beijing's four seasons.",
+              "vi": "Tìm hiểu đặc trưng bốn mùa ở Bắc Kinh."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "冬天",
+                "pinyin": "dōngtiān"
+              },
+              {
+                "label": "B",
+                "zh": "雨衣",
+                "pinyin": "yǔyī"
+              },
+              {
+                "label": "C",
+                "zh": "船",
+                "pinyin": "chuán"
+              },
+              {
+                "label": "D",
+                "zh": "雨伞",
+                "pinyin": "yǔsǎn"
+              },
+              {
+                "label": "E",
+                "zh": "公园",
+                "pinyin": "gōngyuán"
+              },
+              {
+                "label": "F",
+                "zh": "街",
+                "pinyin": "jiē"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l12_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Hoa nở trên phố",
+          "scene": {
+            "zh": "在街上，王一飞和白家月边走边聊。",
+            "en": "On the street, Wang Yifei and Bai Jiayue were chatting while walking.",
+            "vi": "Trên phố, Vương Nhất Phi và Bạch Gia Nguyệt vừa đi vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/12-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/12-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l12_v01",
+            "hsk3_l12_v02",
+            "hsk3_l12_v03",
+            "hsk3_l12_v04",
+            "hsk3_l12_v05",
+            "hsk3_l12_v06"
+          ],
+          "pre_listening": [
+            {
+              "q": "这条街的环境怎么样？",
+              "options": [
+                "A 人很多",
+                "B 树很少",
+                "C 树都开花了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "她们今天为什么不去公园？",
+              "options": [
+                "A 今天天气不好",
+                "B 今天是工作日",
+                "C 王老师没时间"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "王老师，您看，这条街上的树都开花了。",
+              "en": "Ms. Wang, look! The trees along this street are in bloom."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "上周我去公园坐船了，公园里的花也开了。",
+              "en": "Last week, I went boating in the park—the flowers there were blooming, too."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "天气这么好，下午我也想去公园坐船。",
+              "en": "The weather is so nice. I'd like to go boating in the park this afternoon."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "去吧！今天是工作日，人应该不多。",
+              "en": "Go ahead! It's a weekday, so there probably won't be many people."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "您有时间吗？我想跟您一起去。",
+              "en": "Do you have time? I'd like to go with you."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我今天下午有课，不能去太远的地方。",
+              "en": "I have classes this afternoon, so I can't go too far."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "那咱们换一天去？",
+              "en": "Then shall we go another day?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "行。或者明天去，或者后天去，我给你打电话。",
+              "en": "Sure—either tomorrow or the day after. I'll give you a call."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "选择复句“或者……，或者……” · Alternative Complex Sentence",
+              "explanation": "Indicates choosing one among two or more possibilities ('either... or...').",
+              "examples": [
+                "或者明天去，或者后天去，我给你打电话。",
+                "我们或者今天去电影院看电影，或者明天在家看电影。"
+              ],
+              "title_zh": "选择复句“或者……，或者……”",
+              "title_vi": "Câu phức lựa chọn “或者……，或者……”",
+              "explanation_vi": "Biểu thị chọn một trong hai hoặc nhiều khả năng (“hoặc là… hoặc là…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l12_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Trời đột nhiên nổi gió mưa",
+          "scene": {
+            "zh": "在街上，王一飞和白家月一起散步。",
+            "en": "On the street, Wang Yifei and Bai Jiayue were taking a walk together.",
+            "vi": "Trên phố, Vương Nhất Phi và Bạch Gia Nguyệt đang cùng đi dạo."
+          },
+          "audio_dialogue": "audio/hsk3/tb/12-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/12-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l12_v07",
+            "hsk3_l12_v08",
+            "hsk3_l12_v09",
+            "hsk3_l12_v10",
+            "hsk3_l12_v11",
+            "hsk3_l12_v12",
+            "hsk3_l12_v13",
+            "hsk3_l12_v14",
+            "hsk3_l12_v15",
+            "hsk3_l12_v16",
+            "hsk3_l12_v17"
+          ],
+          "pre_listening": [
+            {
+              "q": "新闻里说今天会是什么天气？",
+              "options": [
+                "A 晴天",
+                "B 下雪",
+                "C 下雨"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "这个季节的天气是什么样的？",
+              "options": [
+                "A 变化很快",
+                "B 经常下雨",
+                "C 每天晴天"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "刚才还是大晴天呢，怎么突然就刮起风来了？",
+              "en": "It was sunny just a moment ago. How did it suddenly get so windy?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "好像新闻里说今天有雨。",
+              "en": "I think the news said it's going to rain today."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "啊？我每天书包里都放着雨伞，就今天没带。",
+              "en": "Really? I usually keep an umbrella in my bag, but I didn't bring it today."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我可以借给你，我车里有一把伞和一件雨衣。",
+              "en": "I can lend you one—I have both an umbrella and a raincoat in my car."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "谢谢，希望下午天气能变好。",
+              "en": "Thanks! I hope the weather clears up this afternoon."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "这个季节天气变化很快。",
+              "en": "The weather changes quickly at this time of year."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "雨已经下起来了，咱们快点儿走吧。",
+              "en": "It's already starting to rain—let's hurry and go."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "趋向补语的引申用法(2) · Extended Use of 起来",
+              "explanation": "Verb/Adj + 起来 indicates starting an action or entering a new state (object goes between 起 and 来: 刮起风来).",
+              "examples": [
+                "雨已经下起来了。",
+                "最近天气热起来了。",
+                "怎么突然刮起风来了？"
+              ],
+              "title_zh": "趋向补语的引申用法(2)",
+              "title_vi": "Nghĩa mở rộng của bổ ngữ xu hướng (2): “起来”",
+              "explanation_vi": "Động từ / Tính từ + 起来 biểu thị hành động bắt đầu diễn ra hoặc chuyển sang trạng thái mới (tân ngữ chen giữa 起 và 来: 刮起风来)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l12_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Trú mưa trong lớp học",
+          "scene": {
+            "zh": "在教室里，王一飞和白家月躲雨。",
+            "en": "In the classroom, Wang Yifei and Bai Jiayue were taking shelter from the rain.",
+            "vi": "Trong lớp học, Vương Nhất Phi và Bạch Gia Nguyệt đang trú mưa."
+          },
+          "audio_dialogue": "audio/hsk3/tb/12-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/12-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l12_v18",
+            "hsk3_l12_v19",
+            "hsk3_l12_v20"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞来这里多长时间了？",
+              "options": [
+                "A 一年多了",
+                "B 两年多了",
+                "C 好多年了"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "白家月是怎么知道今年很多地方都下雪少的？",
+              "options": [
+                "A 看新闻",
+                "B 问王老师",
+                "C 听朋友说"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "您来这里已经一年多了，习惯了吧？",
+              "en": "You've been here for over a year now—have you gotten used to it?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "别的早就习惯了，就是天气我还不太习惯。",
+              "en": "I've gotten used to most things, but I'm still not quite used to the weather."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "为什么？您不喜欢这里的天气吗？",
+              "en": "Why? Don't you like the weather here?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我觉得冬天太冷了。",
+              "en": "I think the winters are too cold."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "冬天虽然冷，但是下雪的时候特别漂亮。",
+              "en": "Winter may be cold, but it's especially beautiful when it snows."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我也喜欢雪。北京常常下雪，但听说今年就下了一次。",
+              "en": "I like snow too. It used to snow often in Beijing, but I heard it only snowed once this year."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我没关注过北京的天气，但是新闻里说过，今年冬天很多地方雪下得都少了。",
+              "en": "I haven't kept up with Beijing's weather, but the news said that many places have had less snow this winter."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "范围副词“就” · Adverb of Scope 就",
+              "explanation": "Before Verb+Numeral-MW: small quantity ('only'). Before Noun/Subject: exception ('only / except').",
+              "examples": [
+                "北京常常下雪，但听说今年就下了一次。",
+                "我每天书包里都放着雨伞，就今天没带。"
+              ],
+              "title_zh": "范围副词“就”",
+              "title_vi": "Phó từ phạm vi “就”",
+              "explanation_vi": "Trước Động từ + Số lượng: số lượng ít (“chỉ”). Trước Danh từ / Chủ ngữ: ngoại lệ (“chỉ mỗi…”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l12_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Bốn mùa ở Bắc Kinh",
+          "scene": {
+            "zh": "在家里，王一飞在写日记。",
+            "en": "At home, Wang Yifei was writing in her diary.",
+            "vi": "Ở nhà, Vương Nhất Phi đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/12-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/12-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l12_v21",
+            "hsk3_l12_v22",
+            "hsk3_l12_v23",
+            "hsk3_l12_v24",
+            "hsk3_l12_v25",
+            "hsk3_l12_v26",
+            "hsk3_l12_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞喜欢哪个城市的四季？",
+              "options": [
+                "A 北京",
+                "B 她工作的地方",
+                "C 没有冬天的城市"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "王一飞觉得北京哪个季节最舒服？",
+              "options": [
+                "A 春天",
+                "B 夏天",
+                "C 秋天"
+              ],
+              "answer": "A"
+            }
+          ],
+          "paragraph": {
+            "zh": "我离开北京到这里工作一年多了。这一年多住下来，我还是更喜欢北京的四季。北京的春天最舒服，天气不冷不热。夏天白天很热，但是晚上比较凉快。秋天树上的叶子都变成了红色、黄色，非常漂亮。冬天不但冷，而且风很大，我最不喜欢冬天。每个人都有自己最喜欢的季节，你最喜欢哪个季节呢？",
+            "en": "It's been over a year since I left Beijing to work here. After living here for so long, I still prefer Beijing's four distinct seasons. Spring in Beijing is the most pleasant—it's neither too cold nor too hot. Summer days can be scorching, but evenings are pleasantly cool. In autumn, the leaves turn vibrant shades of red and yellow, creating stunning views. Winter, however, is not only bitterly cold but also extremely windy, making it my least favorite season. Everyone has their own favorite season—which one do you like the most?"
+          },
+          "grammar_points": [
+            {
+              "title": "趋向补语的引申用法(3) · Extended Use of 下来",
+              "explanation": "Verb + 下来 indicates completing a time-consuming or effortful action.",
+              "examples": [
+                "这一年多住下来，我还是更喜欢北京的四季。",
+                "这半年练下来，他画画的水平提高了不少。",
+                "5000米的长跑比赛，没想到我跑下来了。"
+              ],
+              "title_zh": "趋向补语的引申用法(3)",
+              "title_vi": "Nghĩa mở rộng của bổ ngữ xu hướng (3): “下来”",
+              "explanation_vi": "Động từ + 下来 biểu thị hoàn thành hoặc duy trì qua một quá trình tốn thời gian, công sức."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l12_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "刮",
+              "B": "季节",
+              "C": "把",
+              "D": "借",
+              "E": "地方"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "突然___起风来了，可能会下雨。",
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "sentence": "我在昨天拍照的___等你，别走错了。",
+                "answer": "E"
+              },
+              {
+                "no": 3,
+                "sentence": "这___雨伞不大不小，可以放在书包里。",
+                "answer": "C"
+              },
+              {
+                "no": 4,
+                "sentence": "我把这件雨衣___给你吧，我开车不需要穿。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "这个___北京不冷不热，很多人都在这个时候来旅游。",
+                "answer": "B"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "刚才",
+              "B": "关注",
+              "C": "变成",
+              "D": "常常",
+              "E": "变"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：这里的冬天___下雪吗？ B：不是，每年就二月雪最多。",
+                "answer": "D"
+              },
+              {
+                "no": 7,
+                "sentence": "A：___下大雨了，天气凉快了很多。 B：没错，每天都能这么凉快就好了。",
+                "answer": "A"
+              },
+              {
+                "no": 8,
+                "sentence": "A：这几天天气不好，我怕下午的飞机会晚点。 B：放心吧，我一直在___天气，下午是晴天。",
+                "answer": "B"
+              },
+              {
+                "no": 9,
+                "sentence": "A：这里以前是一片草地，现在___了学校和医院。 B：是啊，变化真大，都不认识了。",
+                "answer": "C"
+              },
+              {
+                "no": 10,
+                "sentence": "A：下了一晚上的雪，外面全都___白了。 B：是的，太漂亮了！我是第一次见到这么大的雪，咱们出去看看吧。",
+                "answer": "E"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l12_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国四季的代表城市",
+            "title_en": "Representative Cities of China's Four Seasons",
+            "video_id": "12-1",
+            "title_vi": "Những thành phố tiêu biểu cho bốn mùa Trung Quốc",
+            "note_en": "Spring in Hangzhou, summer in Qingdao, autumn in Beijing, and winter ice festivals in Harbin showcase China’s seasonal variety."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l12_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "季节变换 (Seasonal Changes)",
+              "words": [
+                "季节",
+                "季",
+                "四季",
+                "春天",
+                "夏天",
+                "秋天",
+                "冬天"
+              ]
+            },
+            {
+              "theme": "天气变化 (Weather Changes)",
+              "words": [
+                "刮",
+                "风",
+                "下雨",
+                "下雪",
+                "阴",
+                "晴",
+                "冷",
+                "热",
+                "凉快",
+                "冰",
+                "变",
+                "变化",
+                "变成",
+                "伞",
+                "雨伞",
+                "雨衣"
+              ]
+            },
+            {
+              "theme": "生活环境 (Living Environment)",
+              "words": [
+                "开花",
+                "街",
+                "花园",
+                "公园",
+                "园",
+                "船",
+                "地方"
+              ]
+            }
+          ],
+          "collocations": [
+            "一年四季",
+            "春夏秋冬",
+            "刮起风来",
+            "下大雨",
+            "天气多变",
+            "刮风下雨",
+            "不冷不热",
+            "开了很多花",
+            "一条小船",
+            "一把雨伞",
+            "一个好地方",
+            "街边"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "这些树都（ ）了，公园更漂亮了。",
+              "answer": "开花"
+            },
+            {
+              "no": 2,
+              "sentence": "我喜欢一年有（ ）、春夏秋冬都不一样的城市。",
+              "answer": "四季"
+            },
+            {
+              "no": 3,
+              "sentence": "这条（ ）不太长，旁边都是高高的树，夏天在这里走凉快极了。",
+              "answer": "街"
+            },
+            {
+              "no": 4,
+              "sentence": "这些树现在是绿色的，秋天就会（ ）红色或者黄色。",
+              "answer": "变成"
+            },
+            {
+              "no": 5,
+              "sentence": "听说那个（ ）环境特别好，旁边还有一个大花园。",
+              "answer": "地方"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l12_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "办",
+              "为"
+            ],
+            "examples": [
+              {
+                "char": "办",
+                "words": [
+                  "办公室",
+                  "办法"
+                ],
+                "sentence": "我去办公室找李老师。"
+              },
+              {
+                "char": "为",
+                "words": [
+                  "为了",
+                  "为什么"
+                ],
+                "sentence": "为了得到好成绩，我要认真复习。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "着",
+            "readings": [
+              {
+                "word": "着急",
+                "pinyin": "zháojí",
+                "sentence": "大家都不担心，就你一个人这么着急。"
+              },
+              {
+                "word": "坐着",
+                "pinyin": "zuòzhe",
+                "sentence": "我们在外面坐着喝茶，突然下起雨来了。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l12_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "今天（fēng）刮得很大，我们别去坐船了。",
+              "target_pinyin": "fēng",
+              "answer": "风"
+            },
+            {
+              "q_no": 26,
+              "sentence": "这几年住下来，我最喜欢的（jì）节还是秋天。",
+              "target_pinyin": "jì",
+              "answer": "季"
+            },
+            {
+              "q_no": 27,
+              "sentence": "秋天来了，天气变（liáng）快了。",
+              "target_pinyin": "liáng",
+              "answer": "凉"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "刚才",
+              "sample": "刚才还是晴天，现在突然下起雨来了。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "常常",
+              "sample": "爷爷常常在公园里看书。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "关注",
+              "sample": "她每天早上都很关注天气变化。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 12",
+      "pages": [
+        {
+          "page_id": "hsk3_l12_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/12-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "是啊，每天都热得不想出门，还是房间里凉快。",
+              "B": "李老师把雨伞借给我了，咱们一起走吧。",
+              "C": "希望越来越多的人关注这个问题。",
+              "D": "不一定，去年一次也没下。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "医生也这么说，但是我已经习惯了。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "这里冬天常下雪吗？",
+                "answer": "D"
+              },
+              {
+                "q_no": 12,
+                "prompt": "雨越下越大，一会儿怎么回家？",
+                "answer": "B"
+              },
+              {
+                "q_no": 13,
+                "prompt": "最近天气太热，空调都快要卖完了。",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "环境越来越差，我们得想想办法。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "prompt": "虽然夏天运动完很热，但是你也不应该马上喝很多冰水。",
+                "answer": "F"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "变成",
+              "B": "刚才",
+              "C": "常常",
+              "D": "关注",
+              "E": "鞋",
+              "F": "地方"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "这个花园很安静，我吃完早饭（ ）一个人来这里走走。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "（ ）还晴天呢，怎么突然就下起雨来了？",
+                "answer": "B"
+              },
+              {
+                "q_no": 18,
+                "sentence": "他每天早上都看新闻，非常（ ）天气的变化。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你在这儿住了好几年了，早就习惯了吧？ B：是的。这里已经（ ）我的第二个家了，我会一直住下去。",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：咱们找个（ ）休息一会儿吧，雨可能要下起来了。 B：好。前面有一家咖啡店，马上就到了。",
+                "answer": "F"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "今天早上一出门，我就发现比昨天冷得多。走了一会儿天突然黑了，我马上决定回家去拿雨伞了。",
+              "question": "今天早上的天气怎么样？",
+              "options": [
+                "A 下雨了",
+                "B 一直阴天",
+                "C 比昨天冷多了"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "下了好几天的雨，今天下午终于出太阳了，天气很舒服。我和朋友一起去公园走了走，公园里的花都开了，来看花的人挺多的。",
+              "question": "他为什么和朋友一起去公园？",
+              "options": [
+                "A 天气很舒服",
+                "B 公园里人不多",
+                "C 想找凉快的地方"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "这张照片很有意思，是我跟同学们爬山的时候照的。那天我们爬完山就住在山上了。虽然是夏天，但太阳下山以后天气特别冷，风也很大。别的同学或者带了长裤，或者带了大衣，我只穿了一条短裤和一件衬衫。因为太冷了，同学们把雨衣都借给我了。你看，照片上就我一个人穿着好几件雨衣。",
+              "question": "那天山上的天气怎么样？",
+              "options": [
+                "A 很热",
+                "B 下雨了",
+                "C 太阳下山后很冷"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "同学们为什么把雨衣借给他？",
+              "options": [
+                "A 因为拍照有意思",
+                "B 因为他没带大衣",
+                "C 因为他雨衣丢了"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

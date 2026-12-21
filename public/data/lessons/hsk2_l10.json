@@ -1,0 +1,892 @@
+{
+  "lesson_id": "hsk2_l10",
+  "hsk_level": 2,
+  "lesson_no": 10,
+  "title": {
+    "zh": "就要考试了",
+    "pinyin": "Jiù yào kǎoshì le",
+    "vi": "Sắp thi rồi",
+    "en": "The exam is coming"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l10_v01",
+      "zh": "开学",
+      "pinyin": "kāixué",
+      "pos": "động từ",
+      "en": "(of a school) begin; start term",
+      "vi": "khai giảng"
+    },
+    {
+      "id": "hsk2_l10_v02",
+      "zh": "门",
+      "pinyin": "mén",
+      "pos": "danh từ",
+      "en": "door",
+      "vi": "cửa"
+    },
+    {
+      "id": "hsk2_l10_v03",
+      "zh": "后面",
+      "pinyin": "hòumiàn",
+      "pos": "danh từ",
+      "en": "back; behind",
+      "vi": "phía sau"
+    },
+    {
+      "id": "hsk2_l10_v04",
+      "zh": "笔",
+      "pinyin": "bǐ",
+      "pos": "danh từ",
+      "en": "pen; pencil",
+      "vi": "bút"
+    },
+    {
+      "id": "hsk2_l10_v05",
+      "zh": "帮",
+      "pinyin": "bāng",
+      "pos": "động từ",
+      "en": "help",
+      "vi": "giúp"
+    },
+    {
+      "id": "hsk2_l10_v06",
+      "zh": "考试",
+      "pinyin": "kǎoshì",
+      "pos": "động từ / danh từ",
+      "en": "take an examination; exam",
+      "vi": "thi; kỳ thi"
+    },
+    {
+      "id": "hsk2_l10_v07",
+      "zh": "词",
+      "pinyin": "cí",
+      "pos": "danh từ",
+      "en": "word",
+      "vi": "từ ngữ"
+    },
+    {
+      "id": "hsk2_l10_v08",
+      "zh": "本子",
+      "pinyin": "běnzi",
+      "pos": "danh từ",
+      "en": "notebook",
+      "vi": "quyển vở"
+    },
+    {
+      "id": "hsk2_l10_v09",
+      "zh": "错",
+      "pinyin": "cuò",
+      "pos": "tính từ",
+      "en": "wrong; mistaken",
+      "vi": "sai"
+    },
+    {
+      "id": "hsk2_l10_v10",
+      "zh": "题",
+      "pinyin": "tí",
+      "pos": "danh từ",
+      "en": "question; problem",
+      "vi": "đề; câu hỏi; bài tập"
+    },
+    {
+      "id": "hsk2_l10_v11",
+      "zh": "还是",
+      "pinyin": "háishi",
+      "pos": "liên từ",
+      "en": "or (in questions)",
+      "vi": "hay là"
+    },
+    {
+      "id": "hsk2_l10_v12",
+      "zh": "考",
+      "pinyin": "kǎo",
+      "pos": "động từ",
+      "en": "take an examination",
+      "vi": "thi"
+    },
+    {
+      "id": "hsk2_l10_v13",
+      "zh": "快要",
+      "pinyin": "kuàiyào",
+      "pos": "phó từ",
+      "en": "on the verge of; about to",
+      "vi": "sắp; sắp sửa"
+    },
+    {
+      "id": "hsk2_l10_v14",
+      "zh": "笑",
+      "pinyin": "xiào",
+      "pos": "động từ",
+      "en": "smile; laugh",
+      "vi": "cười"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l10_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并使用主谓谓语句对人、事物或情况进行说明。",
+              "en": "Be able to use sentences with a subject-predicate phrase as the predicate.",
+              "vi": "Biết sử dụng câu vị ngữ chủ vị."
+            },
+            {
+              "zh": "能听懂并使用选择问句表示疑问。",
+              "en": "Be able to use alternative questions (还是).",
+              "vi": "Biết sử dụng câu hỏi lựa chọn với “还是”."
+            },
+            {
+              "zh": "掌握固定格式“要/快/快要/就要……了”的用法。",
+              "en": "Master 要/快/快要/就要……了 ('about to happen').",
+              "vi": "Nắm vững cấu trúc “要 / 快 / 快要 / 就要……了” (sắp xảy ra)."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "门",
+                "pinyin": "mén"
+              },
+              {
+                "label": "B",
+                "zh": "题",
+                "pinyin": "tí"
+              },
+              {
+                "label": "C",
+                "zh": "笑",
+                "pinyin": "xiào"
+              },
+              {
+                "label": "D",
+                "zh": "错",
+                "pinyin": "cuò"
+              },
+              {
+                "label": "E",
+                "zh": "考试",
+                "pinyin": "kǎoshì"
+              },
+              {
+                "label": "F",
+                "zh": "本子",
+                "pinyin": "běnzi"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l10_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Chuẩn bị đồ khai giảng",
+          "scene": {
+            "zh": "在房间，刘明在帮刘小明准备东西。",
+            "en": "In the room, Liu Ming was helping Liu Xiaoming prepare things.",
+            "vi": "Trong phòng, Lưu Minh đang giúp Lưu Tiểu Minh chuẩn bị đồ đạc."
+          },
+          "audio_dialogue": "audio/hsk2/tb/10-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/10-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l10_v01",
+            "hsk2_l10_v02",
+            "hsk2_l10_v03",
+            "hsk2_l10_v04",
+            "hsk2_l10_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "书包在哪儿？",
+              "options": [
+                "A 床上",
+                "B 桌子上",
+                "C 门后面"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "笔在哪儿？",
+              "options": [
+                "A 床上",
+                "B 桌子上",
+                "C 门后面"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "小明，你们明天开学，你准备好了吗？",
+              "pinyin": "Xiǎomíng, nǐmen míngtiān kāixué, nǐ zhǔnbèi hǎo le ma?",
+              "en": "Xiaoming, school will start tomorrow. Are you ready?",
+              "vi": "Tiểu Minh, ngày mai con khai giảng rồi, con đã chuẩn bị xong chưa?"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "明天就开学啊？爸爸，我的书包你看见了吗？",
+              "pinyin": "Míngtiān jiù kāixué a? Bàba, wǒ de shūbāo nǐ kànjiànle ma?",
+              "en": "School starts tomorrow? Dad, did you see my schoolbag?",
+              "vi": "Ngày mai đã khai giảng rồi ạ? Bố ơi, bố có thấy cặp sách của con đâu không?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "书包在门后面。",
+              "pinyin": "Shūbāo zài mén hòumiàn.",
+              "en": "It's behind the door.",
+              "vi": "Cặp sách ở phía sau cửa đấy."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "书在哪儿呢？笔呢？",
+              "pinyin": "Shū zài nǎr ne? Bǐ ne?",
+              "en": "Where are my books? And my pens?",
+              "vi": "Sách ở đâu ạ? Còn bút nữa?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "书在床上，笔在桌子上。",
+              "pinyin": "Shū zài chuáng shang, bǐ zài zhuōzi shang.",
+              "en": "The books are on the bed, and the pens are on the table.",
+              "vi": "Sách ở trên giường, bút ở trên bàn."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "太好了！现在都准备好了。",
+              "pinyin": "Tài hǎo le! Xiànzài dōu zhǔnbèi hǎo le.",
+              "en": "Great! Everything is ready now.",
+              "vi": "Tuyệt quá! Bây giờ chuẩn bị xong hết rồi ạ."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "这次爸爸帮你，下次你自己准备，好不好？",
+              "pinyin": "Zhè cì bàba bāng nǐ, xià cì nǐ zìjǐ zhǔnbèi, hǎo bu hǎo?",
+              "en": "Dad helped you this time. Next time, you prepare it by yourself, okay?",
+              "vi": "Lần này bố giúp con, lần sau con tự chuẩn bị nhé, được không?"
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "好！",
+              "pinyin": "Hǎo!",
+              "en": "Okay!",
+              "vi": "Vâng ạ!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "主谓谓语句 · Sentences with a Subject-Predicate Phrase as the Predicate",
+              "explanation": "Subject + [Subject-Predicate Phrase]. Describes or explains the main subject.",
+              "examples": [
+                "我的书包你看见了吗？",
+                "弟弟手很小。",
+                "这件事他知道。"
+              ],
+              "explanation_vi": "Chủ ngữ chính + [Cụm chủ vị làm vị ngữ]. Dùng để miêu tả hoặc giải thích cho chủ ngữ chính.",
+              "title_vi": "Câu vị ngữ chủ vị",
+              "title_zh": "主谓谓语句"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l10_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Ôn bài trước kỳ thi",
+          "scene": {
+            "zh": "在房间，王一雪和刘小雪在聊学习。",
+            "en": "In the room, Wang Yixue and Liu Xiaoxue were talking about studying.",
+            "vi": "Trong phòng, Vương Nhất Tuyết và Lưu Tiểu Tuyết đang nói chuyện về việc học."
+          },
+          "audio_dialogue": "audio/hsk2/tb/10-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/10-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l10_v06",
+            "hsk2_l10_v07",
+            "hsk2_l10_v08",
+            "hsk2_l10_v09",
+            "hsk2_l10_v10",
+            "hsk2_l10_v11"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘小雪在做什么？",
+              "options": [
+                "A 看书",
+                "B 考试",
+                "C 找本子"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "做错的题在哪儿？",
+              "options": [
+                "A 书上",
+                "B 本子上",
+                "C 书包里"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "小雪，你在做什么呢？",
+              "pinyin": "Xiǎoxuě, nǐ zài zuò shénme ne?",
+              "en": "Xiaoxue, what are you doing?",
+              "vi": "Tiểu Tuyết, con đang làm gì thế?"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "明天考试，我在看书呢。",
+              "pinyin": "Míngtiān kǎoshì, wǒ zài kàn shū ne.",
+              "en": "I have an exam tomorrow, so I'm reading.",
+              "vi": "Ngày mai thi rồi nên con đang xem sách ạ."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "这些词要好好看看。",
+              "pinyin": "Zhèxiē cí yào hǎohǎo kànkan.",
+              "en": "You should review these words carefully.",
+              "vi": "Những từ này con phải xem kỹ vào nhé."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "我看过了，意思也都懂了。",
+              "pinyin": "Wǒ kànguo le, yìsi yě dōu dǒng le.",
+              "en": "I've already reviewed them, and I understand their meanings.",
+              "vi": "Con xem hết rồi, ý nghĩa cũng hiểu cả rồi ạ."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你的本子呢？本子上做错的题也要看一看。",
+              "pinyin": "Nǐ de běnzi ne? Běnzi shang zuòcuò de tí yě yào kàn yi kàn.",
+              "en": "Where's your notebook? You should also go over the questions you got wrong in it.",
+              "vi": "Vở của con đâu? Mấy bài làm sai trong vở cũng phải xem lại nhé."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "妈妈，是您准备考试还是我准备考试？",
+              "pinyin": "Māma, shì nín zhǔnbèi kǎoshì háishi wǒ zhǔnbèi kǎoshì?",
+              "en": "Mom! Are you the one preparing for the exam or am I?",
+              "vi": "Mẹ ơi, là mẹ chuẩn bị thi hay là con chuẩn bị thi thế ạ?"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "选择问句 · Alternative Questions",
+              "explanation": "(是) A 还是 B. Used in interrogative sentences to offer choices.",
+              "examples": [
+                "妈妈，是您准备考试还是我准备考试？",
+                "你更喜欢打篮球、踢足球还是游泳？",
+                "我们什么时候去看电影？今天还是明天？"
+              ],
+              "explanation_vi": "(是) A 还是 B. Dùng trong câu nghi vấn để đưa ra các phương án lựa chọn.",
+              "title_vi": "Câu hỏi lựa chọn",
+              "title_zh": "选择问句"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l10_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Thi xong về nhà",
+          "scene": {
+            "zh": "在客厅，王一雪和孩子们在聊天儿。",
+            "en": "In the living room, Wang Yixue was chatting with the children.",
+            "vi": "Trong phòng khách, Vương Nhất Tuyết đang trò chuyện với các con."
+          },
+          "audio_dialogue": "audio/hsk2/tb/10-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/10-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l10_v12",
+            "hsk2_l10_v13"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘小雪考试考得怎么样？",
+              "options": [
+                "A 很不好",
+                "B 没上次好",
+                "C 比上次好"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪正在做什么？",
+              "options": [
+                "A 考试",
+                "B 做菜",
+                "C 洗手"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘小雪",
+              "zh": "妈妈，我回来了！",
+              "pinyin": "Māma, wǒ huílái le!",
+              "en": "Mom, I'm back!",
+              "vi": "Mẹ ơi, con về rồi ạ!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我买了奶茶，就在桌子上，自己去拿吧。",
+              "pinyin": "Wǒ mǎile nǎichá, jiù zài zhuōzi shang, zìjǐ qù ná ba.",
+              "en": "I bought you a cup of bubble tea; it's on the table, get it by yourself.",
+              "vi": "Mẹ có mua trà sữa đấy, ở ngay trên bàn, con tự ra lấy nhé."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "谢谢妈妈！",
+              "pinyin": "Xièxie māma!",
+              "en": "Thank you, Mom!",
+              "vi": "Con cảm ơn mẹ!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "今天考试考得怎么样？",
+              "pinyin": "Jīntiān kǎoshì kǎo de zěnmeyàng?",
+              "en": "How was your exam today?",
+              "vi": "Hôm nay con làm bài thi thế nào?"
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "我觉得比上次好。",
+              "pinyin": "Wǒ juéde bǐ shàng cì hǎo.",
+              "en": "I think I did better than last time.",
+              "vi": "Con thấy làm tốt hơn lần trước ạ."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "真不错！饭菜快要做好了，你叫弟弟一起去洗手吧。",
+              "pinyin": "Zhēn búcuò! Fàncài kuàiyào zuòhǎo le, nǐ jiào dìdi yìqǐ qù xǐshǒu ba.",
+              "en": "You are amazing! The food is almost ready. Go ask your little brother to wash his hands together with you.",
+              "vi": "Giỏi lắm! Cơm canh sắp xong rồi, con gọi em trai cùng đi rửa tay đi."
+            },
+            {
+              "speaker": "刘小明",
+              "zh": "妈妈，我是第一名，姐姐还没洗完呢。",
+              "pinyin": "Māma, wǒ shì dì-yī míng, jiějie hái méi xǐwán ne.",
+              "en": "Mom, I'm the first one done; my sister hasn't finished yet.",
+              "vi": "Mẹ ơi, con về nhất, chị vẫn chưa rửa xong đâu."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你洗得真快啊！",
+              "pinyin": "Nǐ xǐ de zhēn kuài a!",
+              "en": "You washed your hands so quickly!",
+              "vi": "Con rửa tay nhanh thật đấy!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“要/快/快要/就要……了” · Fixed Pattern (About to Happen)",
+              "explanation": "Indicates something is about to happen. If a specific time adverbial is present, use 就要……了 (我们下星期就要考试了).",
+              "examples": [
+                "饭菜快要做好了。",
+                "火车快开了。",
+                "我们下星期就要考试了。"
+              ],
+              "explanation_vi": "Biểu thị sự việc sắp sửa xảy ra. Nếu trong câu có trạng ngữ chỉ thời gian cụ thể thì phải dùng “就要……了” (VD: 我们下星期就要考试了).",
+              "title_vi": "Cấu trúc cố định chỉ hành động sắp xảy ra",
+              "title_zh": "固定格式“要/快/快要/就要……了”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l10_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Lưu Tiểu Tuyết",
+          "scene": {
+            "zh": "在房间，刘小雪在写日记。",
+            "en": "In the room, Liu Xiaoxue was writing in her diary.",
+            "vi": "Trong phòng, Lưu Tiểu Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/10-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/10-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l10_v14"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "刘小雪考试前，爸爸帮她准备考试。",
+              "answer": false
+            },
+            {
+              "statement": "刘小雪和弟弟上学，爸爸、妈妈比他们还忙。",
+              "answer": true
+            }
+          ],
+          "paragraph": {
+            "zh": "快要开学了，爸爸帮弟弟准备书包、本子和笔。我就要考试了，妈妈让我看书、看做错的题。我们上学，爸爸、妈妈比我们还忙。我问他们：“是我和弟弟上学还是你们上学？”我问完，他们都笑了。",
+            "pinyin": "Kuàiyào kāixué le, bàba bāng dìdi zhǔnbèi shūbāo, běnzi hé bǐ. Wǒ jiù yào kǎoshì le, māma ràng wǒ kàn shū, kàn zuòcuò de tí. Wǒmen shàngxué, bàba, māma bǐ wǒmen hái máng. Wǒ wèn tāmen: 'Shì wǒ hé dìdi shàngxué háishi nǐmen shàngxué?' Wǒ wènwán, tāmen dōu xiào le.",
+            "en": "School is about to start, and dad is helping my younger brother prepare his schoolbag, notebooks, and pens. I'm about to take an exam, and mom asked me to read the books and review the questions I got wrong. It feels like our parents are even busier than us when it comes to school. I asked them, 'Is it my younger brother and me going to school, or is it you?' After I asked, they both burst out laughing.",
+            "vi": "Sắp khai giảng rồi, bố đang giúp em trai chuẩn bị cặp sách, vở và bút. Mình sắp thi nên mẹ bảo mình xem sách và ôn lại những câu làm sai. Cảm giác bố mẹ còn bận hơn cả bọn mình đi học nữa. Mình hỏi bố mẹ: “Là con với em đi học hay là bố mẹ đi học thế ạ?” Hỏi xong cả bố và mẹ đều bật cười."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "爸爸为什么帮弟弟准备书包、本子和笔？",
+              "options": [
+                "A 快要上课了",
+                "B 快要开学了",
+                "C 快要考试了"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "爸爸、妈妈为什么笑了？",
+              "options": [
+                "A 孩子们去上学了",
+                "B 孩子们考试考得很好",
+                "C 孩子上学，他们比孩子还忙"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l10_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "后面",
+              "B": "错",
+              "C": "帮",
+              "D": "考试",
+              "E": "笑"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "看到生日礼物，儿子高兴地___了。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "小雪，你们什么时候___？你准备好了吗？",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "我们公司___有一个商店，下班后我就去那儿买东西。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "A：不好意思，你能___我叫一下白家月吗？ B：没问题，你等一下。",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "A：这个字写___了，左边是“口”，不是“日”。 B：好的，我知道了。",
+                "answer": "B"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l10_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "说错",
+              "pinyin": "shuōcuò",
+              "from": [
+                "说话",
+                "错"
+              ],
+              "en": "say something wrong",
+              "vi": "nói nhầm, nói sai"
+            },
+            {
+              "zh": "门后",
+              "pinyin": "mén hòu",
+              "from": [
+                "门",
+                "后面"
+              ],
+              "en": "behind the door",
+              "vi": "sau cửa"
+            },
+            {
+              "zh": "汉字本",
+              "pinyin": "hànzìběn",
+              "from": [
+                "汉字",
+                "本子"
+              ],
+              "en": "Chinese character notebook",
+              "vi": "vở tập viết chữ Hán"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "你看见我的（ ）了吗？",
+              "answer": "汉字本"
+            },
+            {
+              "no": 2,
+              "sentence": "考试一点开始，不是七点，她（ ）了。",
+              "answer": "说错"
+            },
+            {
+              "no": 3,
+              "sentence": "篮球在（ ），你别忘了拿。",
+              "answer": "门后"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l10_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "言字旁",
+              "name_py": "yánzìpáng",
+              "radical": "讠",
+              "examples": [
+                "词",
+                "试"
+              ]
+            },
+            {
+              "name_zh": "日字旁",
+              "name_py": "rìzìpáng",
+              "radical": "日",
+              "examples": [
+                "昨",
+                "明"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "词",
+              "word": "生词",
+              "sentence": "要学习生词了，请打开书。"
+            },
+            {
+              "char": "试",
+              "word": "考试",
+              "sentence": "我们快要考试了。"
+            },
+            {
+              "char": "昨",
+              "word": "昨天",
+              "sentence": "昨天天气很好。"
+            },
+            {
+              "char": "明",
+              "word": "明天",
+              "sentence": "你今天去还是明天去？"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l10_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "是",
+              "B": "钅",
+              "C": "⺮",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "xiě cuò",
+                "given": "写 昔",
+                "target_char": "错",
+                "answer": "B"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "zuò tí",
+                "given": "做 页",
+                "target_char": "题",
+                "answer": "A"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "xiào le",
+                "given": "夭 了",
+                "target_char": "笑",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "你的书包在门（hòu）面呢。",
+              "target_pinyin": "hòu",
+              "answer": "后"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我们明天就要开（xué）了。",
+              "target_pinyin": "xué",
+              "answer": "学"
+            },
+            {
+              "q_no": 30,
+              "sentence": "这个（cí）写得对还是错？",
+              "target_pinyin": "cí",
+              "answer": "词"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 10",
+      "pages": [
+        {
+          "page_id": "hsk2_l10_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/10-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "题",
+              "B": "考试",
+              "C": "本子",
+              "D": "后面",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "这个（ ）你做错了，再看一下。",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "sentence": "这是你的（ ）吧？上边有你的名字。",
+                "answer": "C"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：这次（ ）你考得怎么样？ 男：这次比上次好。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：小红坐在哪儿？ 女：她个子比我高，坐在我（ ）。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "我26号回去。",
+              "B": "我也不知道，你去问问老师吧。",
+              "C": "都不是，是我自己。",
+              "D": "别去了，我有两个本子，给你一个。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "谁帮你准备的画笔？是爸爸还是妈妈？",
+                "answer": "C"
+              },
+              {
+                "q_no": 19,
+                "prompt": "你看，这个题做对了还是做错了？",
+                "answer": "B"
+              },
+              {
+                "q_no": 20,
+                "prompt": "我忘了拿本子，现在去商店买一个。",
+                "answer": "D"
+              },
+              {
+                "q_no": 21,
+                "prompt": "快要开学了，你什么时候回来？",
+                "answer": "A"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "女儿已经上小学了，她学习不错，她的本子我看过，错题不多，字写得也很好。",
+              "question": "女儿现在：",
+              "options": [
+                "A 很少写字",
+                "B 是小学生",
+                "C 没有本子"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "还有一个星期爷爷就要过生日了。爸爸想去饭馆给爷爷过生日，但是爷爷觉得饭馆的菜没有家里的好吃，所以今年还是在家里过。",
+              "question": "爷爷要在家里过生日，因为：",
+              "options": [
+                "A 饭馆人太多",
+                "B 爸爸不去饭馆",
+                "C 家里的菜好吃"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "就要开学了，儿子的笔、本子什么的都没有准备好。我在网上看了看，网上有很多，今天买完，明天就能送到家，真不错！",
+              "question": "他在网上给儿子买什么？",
+              "options": [
+                "A 笔",
+                "B 衣服",
+                "C 电影票"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

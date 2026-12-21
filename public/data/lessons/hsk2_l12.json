@@ -1,0 +1,841 @@
+{
+  "lesson_id": "hsk2_l12",
+  "hsk_level": 2,
+  "lesson_no": 12,
+  "title": {
+    "zh": "这里比北京冷多了",
+    "pinyin": "Zhèlǐ bǐ Běijīng lěngduō le",
+    "vi": "Ở đây lạnh hơn Bắc Kinh nhiều",
+    "en": "It's much colder here than in Beijing"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l12_v01",
+      "zh": "事情",
+      "pinyin": "shìqing",
+      "pos": "danh từ",
+      "en": "affair; matter",
+      "vi": "sự việc; chuyện"
+    },
+    {
+      "id": "hsk2_l12_v02",
+      "zh": "晴",
+      "pinyin": "qíng",
+      "pos": "tính từ",
+      "en": "sunny; clear",
+      "vi": "nắng; quang đãng"
+    },
+    {
+      "id": "hsk2_l12_v03",
+      "zh": "正",
+      "pinyin": "zhèng",
+      "pos": "phó từ",
+      "en": "just (in the middle of doing)",
+      "vi": "đang"
+    },
+    {
+      "id": "hsk2_l12_v04",
+      "zh": "外面",
+      "pinyin": "wàimiàn",
+      "pos": "danh từ",
+      "en": "outside",
+      "vi": "bên ngoài"
+    },
+    {
+      "id": "hsk2_l12_v05",
+      "zh": "阴",
+      "pinyin": "yīn",
+      "pos": "tính từ",
+      "en": "cloudy; overcast",
+      "vi": "âm u; nhiều mây"
+    },
+    {
+      "id": "hsk2_l12_v06",
+      "zh": "从小",
+      "pinyin": "cóngxiǎo",
+      "pos": "phó từ",
+      "en": "since childhood",
+      "vi": "từ nhỏ"
+    },
+    {
+      "id": "hsk2_l12_v07",
+      "zh": "地铁",
+      "pinyin": "dìtiě",
+      "pos": "danh từ",
+      "en": "subway",
+      "vi": "tàu điện ngầm"
+    },
+    {
+      "id": "hsk2_l12_v08",
+      "zh": "楼",
+      "pinyin": "lóu",
+      "pos": "danh từ",
+      "en": "building; floor",
+      "vi": "tòa nhà; tầng"
+    },
+    {
+      "id": "hsk2_l12_v09",
+      "zh": "站",
+      "pinyin": "zhàn",
+      "pos": "danh từ",
+      "en": "stop; station",
+      "vi": "trạm; bến"
+    },
+    {
+      "id": "hsk2_l12_v10",
+      "zh": "小时候",
+      "pinyin": "xiǎoshíhou",
+      "pos": "danh từ",
+      "en": "childhood",
+      "vi": "lúc nhỏ"
+    },
+    {
+      "id": "hsk2_l12_v11",
+      "zh": "好",
+      "pinyin": "hǎo",
+      "pos": "phó từ",
+      "en": "very; quite (exclamatory)",
+      "vi": "rất; thật là"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l12_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论天气情况。",
+              "en": "Be able to understand and talk about weather conditions.",
+              "vi": "Nghe hiểu và trò chuyện được về tình hình thời tiết."
+            },
+            {
+              "zh": "能听懂并描述动作状态之间的差别。",
+              "en": "Be able to compare states of an action.",
+              "vi": "Biết so sánh trạng thái, mức độ của hành động."
+            },
+            {
+              "zh": "掌握比较句的用法，能说明事物之间的差别很大。",
+              "en": "Master comparative sentences with 多了/得多.",
+              "vi": "Nắm vững câu so sánh với “多了 / 得多”."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "晴",
+                "pinyin": "qíng"
+              },
+              {
+                "label": "B",
+                "zh": "楼",
+                "pinyin": "lóu"
+              },
+              {
+                "label": "C",
+                "zh": "地铁",
+                "pinyin": "dìtiě"
+              },
+              {
+                "label": "D",
+                "zh": "阴",
+                "pinyin": "yīn"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l12_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Gọi điện hỏi thăm thời tiết",
+          "scene": {
+            "zh": "在房间，王一雪接到白家月的电话。",
+            "en": "In the room, Wang Yixue received a call from Bai Jiayue.",
+            "vi": "Trong phòng, Vương Nhất Tuyết nhận được điện thoại của Bạch Gia Nguyệt."
+          },
+          "audio_dialogue": "audio/hsk2/tb/12-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/12-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l12_v01",
+            "hsk2_l12_v02",
+            "hsk2_l12_v03"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月今天什么时候有课？",
+              "options": [
+                "A 上午",
+                "B 下午",
+                "C 晚上"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "北京天气怎么样？",
+              "options": [
+                "A 不是晴天",
+                "B 正下着雪",
+                "C 有点儿冷"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "喂，家月，是你啊！有什么事情吗？",
+              "pinyin": "Wèi, Jiāyuè, shì nǐ a! Yǒu shénme shìqing ma?",
+              "en": "Hello, Jiayue, it's you! Is there anything you need?",
+              "vi": "Alo, Gia Nguyệt à, em đấy hả! Có chuyện gì thế?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "没什么事，就想跟您说说话。",
+              "pinyin": "Méi shénme shì, jiù xiǎng gēn nín shuōshuo huà.",
+              "en": "Nothing important. I just want to talk to you.",
+              "vi": "Không có chuyện gì đâu ạ, em chỉ muốn gọi trò chuyện với chị chút thôi."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好啊。你今天没课吗？",
+              "pinyin": "Hǎo a. Nǐ jīntiān méi kè ma?",
+              "en": "Alright. Don't you have class today?",
+              "vi": "Được chứ. Hôm nay em không có tiết học à?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "下午有课。您那里天气怎么样？",
+              "pinyin": "Xiàwǔ yǒu kè. Nín nàlǐ tiānqì zěnmeyàng?",
+              "en": "The class is in the afternoon. How's the weather in your place?",
+              "vi": "Buổi chiều em mới có tiết. Thời tiết chỗ chị thế nào ạ?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "北京这几天虽然是晴天，但是有点儿冷。",
+              "pinyin": "Běijīng zhè jǐ tiān suīrán shì qíng tiān, dànshì yǒudiǎnr lěng.",
+              "en": "Although it's sunny in Beijing these days, it's a bit cold.",
+              "vi": "Bắc Kinh mấy hôm nay tuy nắng nhưng hơi lạnh."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我这里比北京冷多了，外边还正下着雪呢！",
+              "pinyin": "Wǒ zhèlǐ bǐ Běijīng lěngduō le, wàibian hái zhèng xiàzhe xuě ne!",
+              "en": "It's much colder here than in Beijing, and it's snowing outside right now!",
+              "vi": "Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài trời còn đang có tuyết rơi nữa cơ!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(4) · Comparative Sentences (4)",
+              "explanation": "A 比 B + Adjective + 多了 / 得多. Indicates a significant difference.",
+              "examples": [
+                "我这里比北京冷多了。",
+                "坐飞机比坐火车快得多。",
+                "他觉得红茶比绿茶好喝得多。"
+              ],
+              "explanation_vi": "A 比 B + Tính từ + 多了 / 得多. Diễn tả sự chênh lệch lớn về mức độ.",
+              "title_vi": "Câu so sánh (4)",
+              "title_zh": "比较句(4)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l12_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Vương Nhất Tuyết gọi cho Vương Nhất Phi",
+          "scene": {
+            "zh": "在客厅，王一雪给王一飞打电话。",
+            "en": "In the living room, Wang Yixue was making a call to Wang Yifei.",
+            "vi": "Trong phòng khách, Vương Nhất Tuyết gọi điện cho Vương Nhất Phi."
+          },
+          "audio_dialogue": "audio/hsk2/tb/12-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/12-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l12_v04",
+            "hsk2_l12_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞那里的天气怎么样？",
+              "options": [
+                "A 晴",
+                "B 阴",
+                "C 下雪"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一飞现在要去做什么？",
+              "options": [
+                "A 上课",
+                "B 穿衣服",
+                "C 买吃的"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "喂，一飞，听家月说你那边下雪了，下得大不大？",
+              "pinyin": "Wèi, Yīfēi, tīng Jiāyuè shuō nǐ nàbiān xià xuě le, xià de dà bu dà?",
+              "en": "Hello, Yifei! I heard from Jiayue that it was snowing over there. Is it heavy?",
+              "vi": "Alo, Nhất Phi à, nghe Gia Nguyệt nói chỗ em có tuyết rơi, rơi có to không?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "今天不大，昨天比今天下得大。",
+              "pinyin": "Jīntiān bú dà, zuótiān bǐ jīntiān xià de dà.",
+              "en": "Not heavy today. Yesterday's snow was heavier than today's.",
+              "vi": "Hôm nay không to đâu, hôm qua tuyết rơi to hơn hôm nay."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "天气不好，你去外面的时候多穿点儿衣服。",
+              "pinyin": "Tiānqì bù hǎo, nǐ qù wàimiàn de shíhou duō chuān diǎnr yīfu.",
+              "en": "The weather isn't good. Wear more clothes when you go outside.",
+              "vi": "Thời tiết không đẹp, lúc ra ngoài nhớ mặc thêm nhiều áo vào nhé."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "这几天我在网上上课，没出去过。",
+              "pinyin": "Zhè jǐ tiān wǒ zài wǎngshang shàngkè, méi chūqùguo.",
+              "en": "I've been teaching online these days, so I haven't gone out.",
+              "vi": "Mấy hôm nay em dạy online nên chẳng ra ngoài lần nào."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那就好，有事记得给我打电话。",
+              "pinyin": "Nà jiù hǎo, yǒu shì jìde gěi wǒ dǎ diànhuà.",
+              "en": "Alright, call me if you need any help.",
+              "vi": "Thế thì tốt, có việc gì nhớ gọi điện cho chị nhé."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "好的。现在不下雪了，我出去买点儿吃的。",
+              "pinyin": "Hǎo de. Xiànzài bú xià xuě le, wǒ chūqù mǎi diǎnr chī de.",
+              "en": "Alright. It's not snowing now, so I'll go out to buy some food.",
+              "vi": "Vâng ạ. Giờ hết tuyết rồi, em ra ngoài mua ít đồ ăn đây."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "一次多买点儿，阴天下雪什么的就少出去吧。",
+              "pinyin": "Yí cì duō mǎi diǎnr, yīn tiān xià xuě shénmede jiù shǎo chūqù ba.",
+              "en": "Buy more at once, and try to go out less when it's cloudy or snowy.",
+              "vi": "Mua một lần nhiều nhiều vào, trời âm u hay tuyết rơi thì hạn chế ra ngoài thôi."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(5) · Comparative Sentences (5)",
+              "explanation": "With a complement of state, 比 can go before or after the verb (昨天比今天下得大 / 李文跑得比白家月快).",
+              "examples": [
+                "昨天比今天下得大。",
+                "妈妈比我睡得晚。",
+                "李文跑得比白家月快。"
+              ],
+              "explanation_vi": "Khi câu có bổ ngữ trạng thái, “比” có thể đặt trước hoặc sau động từ (VD: 昨天比今天下得大 / 李文跑得比白家月快).",
+              "title_vi": "Câu so sánh (5)",
+              "title_zh": "比较句(5)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l12_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Hẹn nhau đi chạy bộ",
+          "scene": {
+            "zh": "在房间，李文给白家月打电话。",
+            "en": "In the room, Li Wen was making a call to Bai Jiayue.",
+            "vi": "Trong phòng, Lý Văn gọi điện cho Bạch Gia Nguyệt."
+          },
+          "audio_dialogue": "audio/hsk2/tb/12-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/12-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l12_v06",
+            "hsk2_l12_v07",
+            "hsk2_l12_v08"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文找白家月做什么？",
+              "options": [
+                "A 一起去跑步",
+                "B 一起坐地铁",
+                "C 一起见朋友"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "李文怎么去找白家月？",
+              "options": [
+                "A 跑步",
+                "B 打车",
+                "C 坐地铁"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "喂，家月，今天天气不错，我们去跑步吧！",
+              "pinyin": "Wèi, Jiāyuè, jīntiān tiānqì búcuò, wǒmen qù pǎobù ba!",
+              "en": "Hello, Jiayue! The weather is nice today. Let's go for a run!",
+              "vi": "Alo Gia Nguyệt à, hôm nay thời tiết đẹp quá, chúng mình đi chạy bộ đi!"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "你跑步跑得比我快，我们能一起跑吗？",
+              "pinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài, wǒmen néng yìqǐ pǎo ma?",
+              "en": "You run faster than me. Can we run together?",
+              "vi": "Cậu chạy nhanh hơn mình, chúng mình chạy cùng nhau được không?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "可以的，我慢慢跑，等着你。",
+              "pinyin": "Kěyǐ de, wǒ mànmàn pǎo, děngzhe nǐ.",
+              "en": "It's OK. I'll run slowly and wait for you.",
+              "vi": "Được chứ, mình chạy chậm chậm đợi cậu."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好吧。你真爱跑步啊！",
+              "pinyin": "Hǎo ba. Nǐ zhēn ài pǎobù a!",
+              "en": "Alright. You really love running!",
+              "vi": "Ừ được thôi. Cậu thích chạy bộ thật đấy!"
+            },
+            {
+              "speaker": "李文",
+              "zh": "我从小就经常跟爸爸跑步，跑步能让人快乐！",
+              "pinyin": "Wǒ cóngxiǎo jiù jīngcháng gēn bàba pǎobù, pǎobù néng ràng rén kuàilè!",
+              "en": "I've been running with my dad since I was a child. Running makes people happy!",
+              "vi": "Từ nhỏ mình đã hay chạy bộ với bố rồi, chạy bộ giúp người ta vui vẻ hơn!"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好，那我准备一下。",
+              "pinyin": "Hǎo, nà wǒ zhǔnbèi yíxià.",
+              "en": "Okay, I'll get ready.",
+              "vi": "Được, để mình chuẩn bị một chút."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我现在坐地铁去找你，一会儿楼下见。",
+              "pinyin": "Wǒ xiànzài zuò dìtiě qù zhǎo nǐ, yíhuìr lóu xià jiàn.",
+              "en": "I'm taking the subway to meet you now. See you downstairs in a bit.",
+              "vi": "Giờ mình đi tàu điện ngầm qua chỗ cậu, lát nữa gặp nhau dưới tầng nhé."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(6) · Comparative Sentences (6)",
+              "explanation": "With both object and complement of state, front the object or repeat the verb (你跑步跑得比我快 / 白家月汉字写得比陈天中好).",
+              "examples": [
+                "你跑步跑得比我快。",
+                "白家月汉字写得比陈天中好。",
+                "他踢足球比我踢得好。"
+              ],
+              "explanation_vi": "Khi vừa có tân ngữ vừa có bổ ngữ trạng thái, đưa tân ngữ lên trước hoặc lặp lại động từ (VD: 你跑步跑得比我快 / 白家月汉字写得比陈天中好).",
+              "title_vi": "Câu so sánh (6)",
+              "title_zh": "比较句(6)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l12_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Bạch Gia Nguyệt",
+          "scene": {
+            "zh": "在房间，白家月在写日记。",
+            "en": "In the room, Bai Jiayue was writing in her diary.",
+            "vi": "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/12-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/12-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l12_v09",
+            "hsk2_l12_v10",
+            "hsk2_l12_v11"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "今天是个晴天，白家月去外面跑步了。",
+              "answer": true
+            },
+            {
+              "statement": "白家月很喜欢跟李文一起跑步。",
+              "answer": true
+            }
+          ],
+          "paragraph": {
+            "zh": "前几天天气不好，我没走路，每天坐两站地铁去学校。今天是个大晴天，李文让我跟他去外面跑步。他小时候经常跑步，跑得比我快，但是他会等我。跟李文一起跑步，我好高兴啊！",
+            "pinyin": "Qián jǐ tiān tiānqì bù hǎo, wǒ méi zǒulù, měi tiān zuò liǎng zhàn dìtiě qù xuéxiào. Jīntiān shì gè dà qíng tiān, Lǐ Wén ràng wǒ gēn tā qù wàimiàn pǎobù. Tā xiǎoshíhou jīngcháng pǎobù, pǎo de bǐ wǒ kuài, dànshì tā huì děng wǒ. Gēn Lǐ Wén yìqǐ pǎobù, wǒ hǎo gāoxìng a!",
+            "en": "The weather had been bad over the past few days, so I didn't walk to school; I took the subway for two stops to school every day. Today was a sunny day, and Li Wen asked me to go running outside with him. He often ran when he was a child. He ran faster than me, but he waited for me. Running with Li Wen made me so happy!",
+            "vi": "Mấy hôm trước thời tiết không tốt nên mình không đi bộ đến trường mà ngày nào cũng đi tàu điện ngầm hai trạm. Hôm nay trời nắng đẹp, Lý Văn rủ mình ra ngoài chạy bộ cùng. Hồi nhỏ cậu ấy rất hay chạy bộ. Cậu ấy chạy nhanh hơn mình nhưng vẫn chạy chậm đợi mình. Chạy bộ cùng Lý Văn mình thấy vui lắm!"
+          },
+          "post_reading_mcq": [
+            {
+              "q": "这几天白家月是怎么去学校的？",
+              "options": [
+                "A 跑步",
+                "B 走路",
+                "C 坐地铁"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "李文让白家月跟他去做什么？",
+              "options": [
+                "A 跑步",
+                "B 坐地铁",
+                "C 等朋友"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l12_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "事情",
+              "B": "正",
+              "C": "从小",
+              "D": "外面",
+              "E": "好"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你看，前边的那个人___高啊！",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "今天的天气没有昨天好，___正下着雨呢。",
+                "answer": "D"
+              },
+              {
+                "no": 3,
+                "sentence": "对不起，公司这几天___很多，太忙了，所以忘了你的生日。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "A：我___就爱动，经常跟朋友一起踢球、跑步。 B：所以你身体这么好！",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "A：小雪在做什么呢？ B：快要考试了，她___看书呢。",
+                "answer": "B"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l12_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "阴天",
+              "pinyin": "yīn tiān",
+              "from": [
+                "阴",
+                "天气"
+              ],
+              "en": "cloudy day",
+              "vi": "ngày nhiều mây, trời âm u"
+            },
+            {
+              "zh": "晴天",
+              "pinyin": "qíng tiān",
+              "from": [
+                "晴",
+                "天气"
+              ],
+              "en": "sunny day",
+              "vi": "ngày nắng"
+            },
+            {
+              "zh": "地铁站",
+              "pinyin": "dìtiězhàn",
+              "from": [
+                "地铁",
+                "车站"
+              ],
+              "en": "subway station",
+              "vi": "ga tàu điện ngầm"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "今天是个（ ），我们出去玩吧。",
+              "answer": "晴天"
+            },
+            {
+              "no": 2,
+              "sentence": "现在（ ）了，要下雨了，我们回家吧。",
+              "answer": "阴天"
+            },
+            {
+              "no": 3,
+              "sentence": "我已经从（ ）出来了，没看到你，你到哪儿了？",
+              "answer": "地铁站"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l12_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "金字旁",
+              "name_py": "jīnzìpáng",
+              "radical": "钅",
+              "examples": [
+                "铁",
+                "钱"
+              ]
+            },
+            {
+              "name_zh": "左耳旁",
+              "name_py": "zuǒ'ěrpáng",
+              "radical": "阝",
+              "examples": [
+                "阴",
+                "院"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "铁",
+              "word": "地铁",
+              "sentence": "坐地铁比坐公交车快多了。"
+            },
+            {
+              "char": "钱",
+              "word": "我的钱",
+              "sentence": "我的钱都花完了。"
+            },
+            {
+              "char": "阴",
+              "word": "阴天",
+              "sentence": "今天是阴天，天气比昨天舒服得多。"
+            },
+            {
+              "char": "院",
+              "word": "医院",
+              "sentence": "那家医院最近。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l12_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "阝",
+              "B": "日",
+              "C": "木",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "yīn tiān",
+                "given": "月 天",
+                "target_char": "阴",
+                "answer": "A"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "dà lóu",
+                "given": "大 娄",
+                "target_char": "楼",
+                "answer": "C"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "xiǎo shíhou",
+                "given": "小 寸 候",
+                "target_char": "时",
+                "answer": "B"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "我（cóng）小就经常来这里玩。",
+              "target_pinyin": "cóng",
+              "answer": "从"
+            },
+            {
+              "q_no": 29,
+              "sentence": "坐（dì）铁比坐公交车快多了。",
+              "target_pinyin": "dì",
+              "answer": "地"
+            },
+            {
+              "q_no": 30,
+              "sentence": "小李个子（hǎo）高啊！",
+              "target_pinyin": "hǎo",
+              "answer": "好"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 12",
+      "pages": [
+        {
+          "page_id": "hsk2_l12_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/12-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "晴",
+              "B": "地铁",
+              "C": "楼",
+              "D": "从小",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "我家就在电影院后面那个（ ）里。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "sentence": "他（ ）就爱吃肉，不爱吃菜。",
+                "answer": "D"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：你每天怎么上下班？ 男：我每天都坐（ ）上下班。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：下午我们做什么？ 女：外面天气好，是个（ ）天，我们去踢球吧。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "我觉得比昨天好多了。",
+              "B": "不太远，坐三站地铁就到了。",
+              "C": "我喜欢游泳，每个星期天都跟爸爸去游泳。",
+              "D": "我觉得红色的比黑色的好看多了。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你家离学校远不远？",
+                "answer": "B"
+              },
+              {
+                "q_no": 19,
+                "prompt": "你小时候有什么爱好？",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "prompt": "你今天身体好一些了吗？",
+                "answer": "A"
+              },
+              {
+                "q_no": 21,
+                "prompt": "这两个杯子哪个好看？",
+                "answer": "D"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "我觉得一个人旅游比跟朋友一起旅游好得多。一个人旅游，玩累了，我就在酒店休息，读读书，看看电视，休息好再出去。",
+              "question": "他为什么喜欢一个人旅游？",
+              "options": [
+                "A 不会累",
+                "B 有更多时间",
+                "C 能做想做的事"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "我经常走路去上学。但是今天是阴天，电视上说会下雨，所以我就坐地铁去学校了。坐地铁比走路快多了，我今天是第一个到教室的。",
+              "question": "他今天为什么很早就到学校了？",
+              "options": [
+                "A 地铁很快",
+                "B 今天没下雨",
+                "C 他走路很快"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "我从小个子就高。上小学时，我就坐在教室最后面。到了中学，我还是比同学们高得多，所以老师就让我学习打篮球。",
+              "question": "老师为什么让他学习打篮球？",
+              "options": [
+                "A 他爱打球",
+                "B 他学习好",
+                "C 他个子很高"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

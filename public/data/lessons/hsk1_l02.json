@@ -1,0 +1,1035 @@
+{
+  "lesson_id": "hsk1_l02",
+  "hsk_level": 1,
+  "lesson_no": 2,
+  "title": {
+    "zh": "我叫李文",
+    "pinyin": "Wǒ jiào Lǐ Wén",
+    "vi": "Tôi tên là Lý Văn",
+    "en": "My name is Li Wen"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0296",
+    "HSK1_0268",
+    "HSK1_0174",
+    "HSK1_0325",
+    "HSK1_0243",
+    "HSK1_0377",
+    "HSK1_0034",
+    "HSK1_0334",
+    "HSK1_0092",
+    "HSK1_0231",
+    "SUP_0006",
+    "HSK1_0145",
+    "HSK1_0115",
+    "HSK1_0303",
+    "HSK1_0422"
+  ],
+  "char_ids": [
+    "C_0772",
+    "C_0844",
+    "C_0078",
+    "C_0189",
+    "C_0048",
+    "C_0022",
+    "C_0199",
+    "C_0290",
+    "C_0397",
+    "C_0007",
+    "C_0458",
+    "C_0308",
+    "C_0789",
+    "C_0532",
+    "C_0106",
+    "C_0658",
+    "C_0034",
+    "C_0366",
+    "C_0891",
+    "C_0107",
+    "C_0750",
+    "C_0763",
+    "C_0026"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l02_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và tự giới thiệu bằng tên tiếng Trung.",
+              "en": "Be able to understand others' self-introductions and introduce oneself using a Chinese name."
+            },
+            {
+              "vi": "Nghe hiểu và dùng lời xin lỗi “对不起” cùng cách đáp lại “没关系”.",
+              "en": "Be able to understand and use expressions of apology, including saying “对不起” to apologize and responding with “没关系”."
+            },
+            {
+              "vi": "Nắm vững trật tự từ cơ bản trong tiếng Trung (Chủ ngữ + Vị ngữ + Tân ngữ).",
+              "en": "Master the basic word order in Chinese."
+            },
+            {
+              "vi": "Hiểu cấu tạo họ tên người Trung Quốc (Họ + Tên).",
+              "en": "Understand the structure of Chinese names."
+            }
+          ],
+          "warm_up": null
+        },
+        {
+          "page_id": "l02_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在教室里，王一飞在认识学生。",
+            "vi": "Trong lớp học, Vương Nhất Phi đang làm quen với các sinh viên.",
+            "en": "Wang Yifei was getting to know the students in the classroom."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/2-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/2-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0296",
+            "HSK1_0268",
+            "HSK1_0174",
+            "HSK1_0325",
+            "HSK1_0243",
+            "HSK1_0377"
+          ],
+          "lines": [
+            {
+              "line_id": "l02_t1_1",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "请问，你叫什么名字？",
+              "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+              "vi": "Xin hỏi, bạn tên là gì?",
+              "en": "May I ask, what's your name?",
+              "tokens": [
+                {
+                  "text": "请问",
+                  "ref_id": "HSK1_0296"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "叫",
+                  "ref_id": "HSK1_0174"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "名字",
+                  "ref_id": "HSK1_0243"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t1_2",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "我叫陈天中。",
+              "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+              "vi": "Tôi tên là Trần Thiên Trung.",
+              "en": "My name is Chen Tianzhong.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "叫",
+                  "ref_id": "HSK1_0174"
+                },
+                {
+                  "text": "陈天中",
+                  "ref_id": "SUP_0007"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 请问",
+              "zh": "敬辞，请求对方回答问题。",
+              "vi": "“请问” (xin hỏi) là cách nói lịch sự khi muốn nhờ ai đó trả lời câu hỏi.",
+              "title_en": "Xiaoyu Tip: 请问",
+              "en": "“请问” (excuse me / may I ask) is a polite way to open a question."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "请问，你叫什么名字？",
+                "vi": "Xin hỏi, bạn tên là gì?",
+                "en": "Excuse me, what is your name?"
+              },
+              {
+                "zh": "我叫陈天中。",
+                "vi": "Tôi tên là Trần Thiên Trung.",
+                "en": "My name is Chen Tianzhong."
+              }
+            ]
+          },
+          "grammar_points": []
+        },
+        {
+          "page_id": "l02_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在校园里，陈天中和白家月打招呼时认错了人。",
+            "vi": "Trong khuôn viên trường, Trần Thiên Trung chào Bạch Gia Nguyệt nhưng nhận nhầm người.",
+            "en": "On campus, Chen Tianzhong greeted Bai Jiayue but mistook her for someone else."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/2-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/2-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0034",
+            "HSK1_0334",
+            "HSK1_0092",
+            "HSK1_0231",
+            "SUP_0006"
+          ],
+          "lines": [
+            {
+              "line_id": "l02_t2_1",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "你好，安妮！",
+              "pinyin": "Nǐ hǎo, Ānnī!",
+              "vi": "Chào Annie!",
+              "en": "Hello, Annie!",
+              "tokens": [
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "安妮",
+                  "ref_id": "SUP_0008"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t2_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "你好，陈天中！我不是安妮，我是白家月。",
+              "pinyin": "Nǐ hǎo, Chén Tiānzhōng! Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
+              "vi": "Chào Trần Thiên Trung! Tôi không phải Annie, tôi là Bạch Gia Nguyệt.",
+              "en": "Hello, Chen Tianzhong! I'm not Annie—I'm Bai Jiayue.",
+              "tokens": [
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "陈天中",
+                  "ref_id": "SUP_0007"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "安妮",
+                  "ref_id": "SUP_0008"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "白家月",
+                  "ref_id": "SUP_0009"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t2_3",
+              "speaker_id": "CHEN_TIANZHONG",
+              "zh": "对不起！",
+              "pinyin": "Duìbuqǐ!",
+              "vi": "Xin lỗi nhé!",
+              "en": "Sorry!",
+              "tokens": [
+                {
+                  "text": "对不起",
+                  "ref_id": "HSK1_0092"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t2_4",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "没关系！",
+              "pinyin": "Méi guānxi!",
+              "vi": "Không sao đâu!",
+              "en": "It's okay!",
+              "tokens": [
+                {
+                  "text": "没关系",
+                  "ref_id": "HSK1_0231"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 没事",
+              "zh": "在口语中也说“没事”或“没事没事”。",
+              "vi": "Trong khẩu ngữ, người Trung Quốc cũng hay đáp lại là “没事” hoặc “没事没事” (không có gì đâu).",
+              "title_en": "Xiaoyu Tip: 没事",
+              "en": "In spoken Chinese, people also reply “没事” or “没事没事” (“no worries / it’s nothing”)."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我不是安妮，我是白家月。",
+                "vi": "Tôi không phải Annie, tôi là Bạch Gia Nguyệt.",
+                "en": "I'm not Annie, I'm Bai Jiayue."
+              },
+              {
+                "zh": "对不起！",
+                "vi": "Xin lỗi nhé!",
+                "en": "Sorry!"
+              },
+              {
+                "zh": "没关系！",
+                "vi": "Không sao đâu!",
+                "en": "It's okay!"
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g01",
+              "title_zh": "汉语的基本语序",
+              "title_vi": "Trật tự từ cơ bản trong tiếng Trung",
+              "title_en": "Basic Word Order in Chinese",
+              "explanation_vi": "Trật tự câu cơ bản trong tiếng Trung là: Chủ ngữ + Vị ngữ + Tân ngữ (SVO). Ví dụ: 我 (Chủ ngữ) 叫 (Vị ngữ) 陈天中 (Tân ngữ).",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "你叫什么名字？",
+                  "pinyin": "Nǐ jiào shénme míngzi?",
+                  "vi": "Bạn tên là gì?",
+                  "audio": null,
+                  "en": "What is your name?"
+                },
+                {
+                  "zh": "我叫白家月。",
+                  "pinyin": "Wǒ jiào Bái Jiāyuè.",
+                  "vi": "Tôi tên là Bạch Gia Nguyệt.",
+                  "audio": null,
+                  "en": "My name is Bai Jiayue."
+                },
+                {
+                  "zh": "我是学生。",
+                  "pinyin": "Wǒ shì xuéshēng.",
+                  "vi": "Tôi là sinh viên.",
+                  "audio": null,
+                  "en": "I am a student."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Basic Chinese sentence order is Subject + Predicate + Object (SVO). Example: 我 (S) 叫 (V) 陈天中 (O)."
+            }
+          ]
+        },
+        {
+          "page_id": "l02_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在校园里，李文和白家月第一次相遇。",
+            "vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt lần đầu gặp nhau.",
+            "en": "Li Wen and Bai Jiayue met for the first time on campus."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/2-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/2-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0145",
+            "HSK1_0115",
+            "HSK1_0303",
+            "HSK1_0422"
+          ],
+          "lines": [
+            {
+              "line_id": "l02_t3_1",
+              "speaker_id": "LI_WEN",
+              "zh": "你好！我叫李文。",
+              "pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén.",
+              "vi": "Chào bạn! Tôi tên là Lý Văn.",
+              "en": "Hello! My name is Li Wen.",
+              "tokens": [
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "叫",
+                  "ref_id": "HSK1_0174"
+                },
+                {
+                  "text": "李文",
+                  "ref_id": "SUP_0010"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t3_2",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "你好！我叫白家月。",
+              "pinyin": "Nǐ hǎo! Wǒ jiào Bái Jiāyuè.",
+              "vi": "Chào bạn! Tôi tên là Bạch Gia Nguyệt.",
+              "en": "Hello! My name is Bai Jiayue.",
+              "tokens": [
+                {
+                  "text": "你好",
+                  "ref_id": "SUP_0001"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "叫",
+                  "ref_id": "HSK1_0174"
+                },
+                {
+                  "text": "白家月",
+                  "ref_id": "SUP_0009"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t3_3",
+              "speaker_id": "LI_WEN",
+              "zh": "很高兴认识你。",
+              "pinyin": "Hěn gāoxìng rènshi nǐ.",
+              "vi": "Rất vui được làm quen với bạn.",
+              "en": "Nice to meet you.",
+              "tokens": [
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "高兴",
+                  "ref_id": "HSK1_0115"
+                },
+                {
+                  "text": "认识",
+                  "ref_id": "HSK1_0303"
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l02_t3_4",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "认识你我也很高兴。",
+              "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+              "vi": "Làm quen với bạn tôi cũng rất vui.",
+              "en": "Nice to meet you too.",
+              "tokens": [
+                {
+                  "text": "认识",
+                  "ref_id": "HSK1_0303"
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "高兴",
+                  "ref_id": "HSK1_0115"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · Họ tên tiếng Trung",
+              "zh": "中国人的姓名：姓+名",
+              "vi": "Họ tên người Trung Quốc đặt Họ trước, Tên sau (tương tự tiếng Việt).",
+              "title_en": "Xiaoyu Tip: Chinese Names",
+              "en": "Chinese names place the family name first and the given name second."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "你好！我叫李文。",
+                "vi": "Chào bạn! Tôi tên là Lý Văn.",
+                "en": "Hello! My name is Li Wen."
+              },
+              {
+                "zh": "很高兴认识你。",
+                "vi": "Rất vui được làm quen với bạn.",
+                "en": "Nice to meet you."
+              },
+              {
+                "zh": "认识你我也很高兴。",
+                "vi": "Làm quen với bạn tôi cũng rất vui.",
+                "en": "Nice to meet you too."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l02_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "请问，你叫什么名字？",
+              "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+              "vi": "Xin hỏi, bạn tên là gì?",
+              "en": "Excuse me, what is your name?"
+            },
+            {
+              "zh": "我叫陈天中。",
+              "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+              "vi": "Tôi tên là Trần Thiên Trung.",
+              "en": "My name is Chen Tianzhong."
+            },
+            {
+              "zh": "我不是安妮，我是白家月。",
+              "pinyin": "Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
+              "vi": "Tôi không phải Annie, tôi là Bạch Gia Nguyệt.",
+              "en": "I'm not Annie, I'm Bai Jiayue."
+            },
+            {
+              "zh": "对不起！没关系！",
+              "pinyin": "Duìbuqǐ! Méi guānxi!",
+              "vi": "Xin lỗi! Không sao đâu!",
+              "en": "Sorry! — That's okay!"
+            },
+            {
+              "zh": "很高兴认识你。",
+              "pinyin": "Hěn gāoxìng rènshi nǐ.",
+              "vi": "Rất vui được làm quen với bạn.",
+              "en": "Nice to meet you."
+            },
+            {
+              "zh": "认识你我也很高兴。",
+              "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+              "vi": "Làm quen với bạn tôi cũng rất vui.",
+              "en": "Nice to meet you too."
+            }
+          ]
+        },
+        {
+          "page_id": "l02_p2_tongue_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Vè luyện âm & Mở rộng",
+          "tongue_twister": {
+            "audio": "audio/hsk1/tb/2-7.mp3",
+            "lines": [
+              {
+                "zh": "七加一，再减一，加完减完等于几？",
+                "pinyin": "Qī jiā yī, zài jiǎn yī, jiāwán jiǎnwán děngyú jǐ?",
+                "vi": "Bảy cộng một, lại trừ một, cộng xong trừ xong bằng mấy?",
+                "en": "Seven plus one, minus one again. Add it up, take it down, what's the gain?"
+              },
+              {
+                "zh": "加完减完还是七。",
+                "pinyin": "Jiāwán jiǎnwán hái shì qī.",
+                "vi": "Cộng xong trừ xong vẫn là bảy.",
+                "en": "Add it up, take it down, still just seven!"
+              }
+            ]
+          },
+          "bonus_content": {
+            "id": "2-1",
+            "title_zh": "世界各国的中文名称",
+            "title_vi": "Tên tiếng Trung của các nước trên thế giới",
+            "note_vi": "Một số nước quen thuộc: 越南 (Yuènán - Việt Nam), 中国 (Zhōngguó - Trung Quốc), 法国 (Fǎguó - Pháp), 泰国 (Tàiguó - Thái Lan), 加拿大 (Jiānádà - Canada).",
+            "title_en": "Country Names in Chinese",
+            "note_en": "Common countries: 越南 (Yuènán — Vietnam), 中国 (Zhōngguó — China), 法国 (Fǎguó — France), 泰国 (Tàiguó — Thailand), 加拿大 (Jiānádà — Canada)."
+          },
+          "classroom_activity_guide": {
+            "vi": "Tự giới thiệu tên thật của bạn, giả lập tình huống gọi nhầm tên rồi xin lỗi (对不起 / 没关系) và làm quen (很高兴认识你).",
+            "ai_roleplay_prompt": "Role-play as Bai Jiayue meeting a new classmate on campus. Ask their name and respond politely using HSK 1 Lesson 1–2 vocabulary.",
+            "en": "Introduce your real name, act out mistaking someone’s name and apologizing (对不起 / 没关系), then say nice to meet you (很高兴认识你)."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l02_p3_rules",
+          "type": "pronunciation_rules",
+          "label_vi": "Thanh mẫu j/q/x & Quy tắc chính tả",
+          "audio": "audio/hsk1/wb/2-1.mp3",
+          "sections": [
+            {
+              "title": "1. Thanh mẫu j, q, x & Vận mẫu (2)",
+              "explanation_vi": "j, q, x chỉ ghép với i, ü và các vận mẫu bắt đầu bằng i, ü (ia, ie, iao, iou/iu, ian, in, iang, ing, iong, üe, üan, ün). Không ghép trực tiếp với a, u.",
+              "initials": [
+                "j",
+                "q",
+                "x"
+              ],
+              "finals": [
+                "i",
+                "ü",
+                "ia",
+                "ie",
+                "iao",
+                "iou(iu)",
+                "ian",
+                "in",
+                "iang",
+                "ing",
+                "iong",
+                "üe",
+                "üan",
+                "ün"
+              ],
+              "title_en": "1. Initials j, q, x & Finals (2)",
+              "explanation_en": "j, q, x only combine with i, ü, and finals starting with i or ü (ia, ie, iao, iou/iu, ian, in, iang, ing, iong, üe, üan, ün). They never combine directly with a or u."
+            },
+            {
+              "title": "2. Quy tắc chính tả Pinyin (拼写规则)",
+              "explanation_vi": "(1) i, u, ü đứng một mình viết thành yi, wu, yu. (2) j, q, x ghép với ü phải bỏ hai chấm trên đầu (ju, qu, xu). (3) iou đứng một mình viết là you; ghép với thanh mẫu viết là iu và đánh dấu thanh lên chữ u (jiǔ, niú).",
+              "title_en": "2. Pinyin Spelling Rules (拼写规则)",
+              "explanation_en": "(1) Standalone i, u, ü are spelled yi, wu, yu. (2) After j, q, x, drop the two dots on ü (ju, qu, xu). (3) Standalone iou is spelled you; after an initial it becomes iu with the tone mark on u (jiǔ, niú)."
+            }
+          ]
+        },
+        {
+          "page_id": "l02_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Nghe & Chọn hội thoại",
+          "audio": "audio/hsk1/wb/2-2.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0189",
+                "C_0772",
+                "C_0891",
+                "C_0107"
+              ]
+            },
+            {
+              "exType": "WB_DIALOGUE_MATCH",
+              "label_vi": "Chọn hội thoại phù hợp với tình huống",
+              "items": [
+                {
+                  "prompt_vi": "Học sinh chào tạm biệt giáo viên",
+                  "image_url": null,
+                  "emoji": "👩‍🏫👋",
+                  "answer": "A: 老师，再见！ B: 再见！",
+                  "prompt_en": "A student says goodbye to the teacher"
+                },
+                {
+                  "prompt_vi": "Hai người bắt tay làm quen",
+                  "image_url": null,
+                  "emoji": "🤝😊",
+                  "answer": "A: 很高兴认识你。 B: 认识你我也很高兴。",
+                  "prompt_en": "Two people shake hands and introduce themselves"
+                },
+                {
+                  "prompt_vi": "Một người xin lỗi, người kia an ủi",
+                  "image_url": null,
+                  "emoji": "🙇‍♂️💬",
+                  "answer": "A: 对不起。 B: 没关系。",
+                  "prompt_en": "One person apologizes and the other reassures them"
+                },
+                {
+                  "prompt_vi": "Bạch Gia Nguyệt tự giới thiệu với mọi người",
+                  "image_url": null,
+                  "emoji": "👱‍♀️👋",
+                  "answer": "A: 大家好，我叫白家月。 B: 白家月，你好。",
+                  "prompt_en": "Bai Jiayue introduces herself to everyone"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l02_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0062",
+            "R_0466",
+            "R_0030",
+            "R_0277",
+            "R_0036",
+            "R_0039",
+            "R_0040",
+            "R_0072",
+            "R_0103",
+            "R_0041"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0062",
+              "char_ids": [
+                "C_0397"
+              ]
+            },
+            {
+              "component_id": "R_0466",
+              "char_ids": [
+                "C_0397"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0189",
+                "C_0199"
+              ]
+            },
+            {
+              "component_id": "R_0277",
+              "char_ids": [
+                "C_0189"
+              ]
+            },
+            {
+              "component_id": "R_0036",
+              "char_ids": [
+                "C_0199"
+              ]
+            },
+            {
+              "component_id": "R_0039",
+              "char_ids": [
+                "C_0290"
+              ]
+            },
+            {
+              "component_id": "R_0040",
+              "char_ids": [
+                "C_0290"
+              ]
+            },
+            {
+              "component_id": "R_0072",
+              "char_ids": [
+                "C_0458"
+              ]
+            },
+            {
+              "component_id": "R_0103",
+              "char_ids": [
+                "C_0458"
+              ]
+            },
+            {
+              "component_id": "R_0041",
+              "char_ids": [
+                "C_0308"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l02_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0397",
+            "C_0189",
+            "C_0199",
+            "C_0290",
+            "C_0458",
+            "C_0308"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0397",
+              "vocab_ids": [
+                "HSK1_0377"
+              ]
+            },
+            {
+              "char_id": "C_0189",
+              "vocab_ids": [
+                "HSK1_0174"
+              ]
+            },
+            {
+              "char_id": "C_0199",
+              "vocab_ids": [
+                "HSK1_0243"
+              ]
+            },
+            {
+              "char_id": "C_0290",
+              "vocab_ids": [
+                "HSK1_0243"
+              ]
+            },
+            {
+              "char_id": "C_0458",
+              "vocab_ids": [
+                "HSK1_0334"
+              ]
+            },
+            {
+              "char_id": "C_0308",
+              "vocab_ids": [
+                "HSK1_0092"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l02_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0296",
+            "HSK1_0325",
+            "HSK1_0243",
+            "HSK1_0115",
+            "HSK1_0303"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Xin hỏi, bạn tên là gì?",
+              "en": "Excuse me, what is your name?",
+              "answer_zh": "请问，你叫什么名字？"
+            },
+            {
+              "vi": "Tôi tên là Lý Văn.",
+              "en": "My name is Li Wen.",
+              "answer_zh": "我叫李文。"
+            },
+            {
+              "vi": "Rất vui được làm quen với bạn.",
+              "en": "Nice to meet you.",
+              "answer_zh": "很高兴认识你。"
+            },
+            {
+              "vi": "Xin lỗi! — Không sao đâu!",
+              "en": "Sorry! — That's okay!",
+              "answer_zh": "对不起！没关系！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l02_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "simulated_practice": null,
+          "listen_to_build_hanzi": [
+            {
+              "zh": "请问，你叫什么名字？",
+              "tokens": [
+                "请问",
+                "，",
+                "你",
+                "叫",
+                "什么",
+                "名字",
+                "？"
+              ]
+            },
+            {
+              "zh": "我不是安妮，我是白家月。",
+              "tokens": [
+                "我",
+                "不",
+                "是",
+                "安妮",
+                "，",
+                "我",
+                "是",
+                "白家月",
+                "。"
+              ]
+            },
+            {
+              "zh": "认识你我也很高兴。",
+              "tokens": [
+                "认识",
+                "你",
+                "我",
+                "也",
+                "很",
+                "高兴",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

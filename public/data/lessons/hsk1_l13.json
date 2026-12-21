@@ -1,0 +1,1789 @@
+{
+  "lesson_id": "hsk1_l13",
+  "hsk_level": 1,
+  "lesson_no": 13,
+  "title": {
+    "zh": "请给我一杯茶",
+    "pinyin": "Qǐng gěi wǒ yì bēi chá",
+    "vi": "Xin cho tôi một tách trà",
+    "en": "I'll have a cup of tea, please"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK2_0321",
+    "HSK1_0450",
+    "HSK2_0577",
+    "HSK2_0371",
+    "HSK1_0058",
+    "SUP_0044",
+    "SUP_0045",
+    "SUP_0046",
+    "HSK1_0293",
+    "HSK1_0495",
+    "HSK1_0120",
+    "HSK1_0017",
+    "HSK1_0420",
+    "HSK1_0455",
+    "SUP_0035",
+    "HSK1_0241",
+    "HSK1_0162",
+    "HSK1_0395",
+    "HSK1_0428",
+    "HSK1_0036"
+  ],
+  "char_ids": [
+    "C_0190",
+    "C_0057",
+    "C_0113",
+    "C_0844",
+    "C_0875",
+    "C_0162",
+    "C_0403",
+    "C_0591",
+    "C_0767",
+    "C_0472",
+    "C_0145",
+    "C_0209",
+    "C_0275",
+    "C_0772",
+    "C_0249",
+    "C_0673",
+    "C_0488",
+    "C_0738",
+    "C_0451",
+    "C_0881",
+    "C_0865",
+    "C_0150",
+    "C_0894",
+    "C_0724",
+    "C_0097",
+    "C_0588",
+    "C_0159",
+    "C_0715"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l13_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Dùng câu hai tân ngữ (双宾语句) với “给, 问”.",
+              "en": "Be able to understand and use double-object sentences (1) with “给, 问”."
+            },
+            {
+              "vi": "Nắm vững động từ năng nguyện “可以” (có thể, xin phép).",
+              "en": "Master the use of the modal verb “可以”."
+            },
+            {
+              "vi": "Nắm vững cấu trúc “Động từ + 一下” (làm thử / làm nhanh).",
+              "en": "Master the use of the “Verb+一下” structure."
+            },
+            {
+              "vi": "Hiểu các câu gọi món thông dụng trong quán ăn, quán cà phê.",
+              "en": "Understand common expressions for ordering food."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "面包",
+                "pinyin": "miànbāo",
+                "vi": "Bánh mì",
+                "emoji": "🍞",
+                "image_url": null,
+                "en": "bread"
+              },
+              {
+                "key": "B",
+                "zh": "说",
+                "pinyin": "shuō",
+                "vi": "Nói",
+                "emoji": "🗣️💬",
+                "image_url": null,
+                "en": "to say; to speak"
+              },
+              {
+                "key": "C",
+                "zh": "给",
+                "pinyin": "gěi",
+                "vi": "Đưa, cho",
+                "emoji": "🤝📖",
+                "image_url": null,
+                "en": "to give; for; to"
+              },
+              {
+                "key": "D",
+                "zh": "茶",
+                "pinyin": "chá",
+                "vi": "Trà",
+                "emoji": "🍵",
+                "image_url": null,
+                "en": "tea"
+              },
+              {
+                "key": "E",
+                "zh": "一半",
+                "pinyin": "yíbàn",
+                "vi": "Một nửa",
+                "emoji": "🌗🍎",
+                "image_url": null,
+                "en": "half"
+              },
+              {
+                "key": "F",
+                "zh": "请",
+                "pinyin": "qǐng",
+                "vi": "Mời, xin",
+                "emoji": "🤵‍♂️✋",
+                "image_url": null,
+                "en": "please; to invite; to treat (sb to a meal)"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l13_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在教室里，下课后，白家月问王老师问题。",
+            "vi": "Trong lớp học sau giờ tan lớp, Bạch Gia Nguyệt hỏi cô Vương một câu hỏi.",
+            "en": "In the classroom, after class, Bai Jiayue asked Ms. Wang a question."
+          },
+          "pre_listening": [
+            {
+              "id": "l13_pl1_1",
+              "question_zh": "白家月想再问王老师（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "一个问题"
+                },
+                {
+                  "key": "B",
+                  "zh": "两个问题"
+                },
+                {
+                  "key": "C",
+                  "zh": "这个问题"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": "l13_pl1_2",
+              "question_zh": "王老师（ ）那里卖不卖手机。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "知道"
+                },
+                {
+                  "key": "B",
+                  "zh": "不知道"
+                },
+                {
+                  "key": "C",
+                  "zh": "也想知道"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/13-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/13-2.mp3",
+          "new_vocab_ids": [
+            "HSK2_0321",
+            "HSK1_0450",
+            "HSK2_0577",
+            "HSK2_0371",
+            "HSK1_0058",
+            "SUP_0044"
+          ],
+          "lines": [
+            {
+              "line_id": "l13_t1_1",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "王老师，我可以再问您一个问题吗？",
+              "pinyin": "Wáng lǎoshī, wǒ kěyǐ zài wèn nín yí gè wèntí ma?",
+              "vi": "Cô Vương ơi, em hỏi thêm cô một câu nữa được không ạ?",
+              "en": "Ms. Wang, may I ask you one more question?",
+              "tokens": [
+                {
+                  "text": "王老师",
+                  "ref_id": "SUP_0002"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "可以",
+                  "ref_id": "HSK2_0321"
+                },
+                {
+                  "text": "再",
+                  "ref_id": "HSK1_0450"
+                },
+                {
+                  "text": "问",
+                  "ref_id": "HSK1_0376"
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "问题",
+                  "ref_id": "HSK2_0577"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t1_2",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "可以。你有什么问题？",
+              "pinyin": "Kěyǐ. Nǐ yǒu shénme wèntí?",
+              "vi": "Được chứ. Em có câu hỏi gì?",
+              "en": "Yes, of course. What's your question?",
+              "tokens": [
+                {
+                  "text": "可以",
+                  "ref_id": "HSK2_0321"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "问题",
+                  "ref_id": "HSK2_0577"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t1_3",
+              "speaker_id": "BAI_JIAYUE",
+              "zh": "那个小店卖不卖手机？",
+              "pinyin": "Nàge xiǎo diàn mài bu mài shǒujī?",
+              "vi": "Cửa tiệm nhỏ kia có bán điện thoại không ạ?",
+              "en": "Does that small shop sell cell phones?",
+              "tokens": [
+                {
+                  "text": "那个",
+                  "ref_id": "SUP_0029"
+                },
+                {
+                  "text": "小",
+                  "ref_id": "HSK1_0398"
+                },
+                {
+                  "text": "店",
+                  "ref_id": "HSK2_0128"
+                },
+                {
+                  "text": "卖",
+                  "ref_id": "HSK2_0371"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "卖",
+                  "ref_id": "HSK2_0371"
+                },
+                {
+                  "text": "手机",
+                  "ref_id": "HSK1_0337"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t1_4",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "我不知道。你可以打电话问一下。",
+              "pinyin": "Wǒ bù zhīdào. Nǐ kěyǐ dǎ diànhuà wèn yíxià.",
+              "vi": "Cô không biết nữa. Em có thể gọi điện hỏi thử xem.",
+              "en": "I'm not sure. You can call to ask.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "知道",
+                  "ref_id": "HSK1_0471"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "可以",
+                  "ref_id": "HSK2_0321"
+                },
+                {
+                  "text": "打电话",
+                  "ref_id": "HSK1_0058"
+                },
+                {
+                  "text": "问",
+                  "ref_id": "HSK1_0376"
+                },
+                {
+                  "text": "一下",
+                  "ref_id": "SUP_0044"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我可以再问您一个问题吗？",
+                "vi": "Em hỏi thêm cô một câu nữa được không ạ?",
+                "en": "May I ask you one more question?"
+              },
+              {
+                "zh": "你可以打电话问一下。",
+                "vi": "Em có thể gọi điện hỏi thử xem.",
+                "en": "You can call to ask."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g34",
+              "title_zh": "能愿动词“可以”",
+              "title_vi": "Động từ năng nguyện “可以”",
+              "title_en": "Modal Verb “可以”",
+              "explanation_vi": "Đặt trước động từ để biểu thị sự cho phép, khả năng (có thể, được phép): 我可以坐吗？— 可以，请坐！",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "我可以坐吗？可以，请坐！",
+                  "pinyin": "Wǒ kěyǐ zuò ma? Kěyǐ, qǐng zuò!",
+                  "vi": "Tôi ngồi được không? Được chứ, mời ngồi!",
+                  "audio": null,
+                  "en": "May I sit down? Yes, please sit!"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed before a verb to express permission or possibility (“may / can”): 我可以坐吗？— 可以，请坐！"
+            },
+            {
+              "grammar_id": "hsk1_g35",
+              "title_zh": "“动词+一下”结构",
+              "title_vi": "Cấu trúc “Động từ + 一下”",
+              "title_en": "“Verb+一下” Structure",
+              "explanation_vi": "Biểu thị làm một chút, làm thử hoặc hành động diễn ra nhanh, giúp câu nói nhẹ nhàng hơn: 问一下, 休息一下, 看一下.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "请休息一下。 / 你看一下吧。",
+                  "pinyin": "Qǐng xiūxi yíxià. / Nǐ kàn yíxià ba.",
+                  "vi": "Mời nghỉ một lát. / Bạn xem thử đi.",
+                  "audio": null,
+                  "en": "Please rest a bit. / Take a look."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Expresses doing something briefly or casually, making requests sound softer: 问一下, 休息一下, 看一下."
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在咖啡馆里，王一雪想吃早餐。",
+            "vi": "Trong quán cà phê, Vương Nhất Tuyết muốn ăn sáng.",
+            "en": "In the café, Wang Yixue wanted to have breakfast."
+          },
+          "pre_listening": [
+            {
+              "id": "l13_pl2_1",
+              "question_zh": "王一雪要喝（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "水"
+                },
+                {
+                  "key": "B",
+                  "zh": "茶"
+                },
+                {
+                  "key": "C",
+                  "zh": "牛奶"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l13_pl2_2",
+              "question_zh": "王一雪还想吃（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "包子"
+                },
+                {
+                  "key": "B",
+                  "zh": "面条儿"
+                },
+                {
+                  "key": "C",
+                  "zh": "面包和鸡蛋"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/13-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/13-4.mp3",
+          "new_vocab_ids": [
+            "SUP_0045",
+            "SUP_0046",
+            "HSK1_0293",
+            "HSK1_0495",
+            "HSK1_0120",
+            "HSK1_0017",
+            "HSK1_0420",
+            "HSK1_0455",
+            "SUP_0035",
+            "HSK1_0241",
+            "HSK1_0162"
+          ],
+          "lines": [
+            {
+              "line_id": "l13_t2_1",
+              "speaker_id": "FUWUYUAN",
+              "zh": "女士，请坐！您喝什么？",
+              "pinyin": "Nǚshì, qǐng zuò! Nín hē shénme?",
+              "vi": "Mời chị ngồi! Chị dùng đồ uống gì ạ?",
+              "en": "Madam, have a seat, please! What would you like to drink?",
+              "tokens": [
+                {
+                  "text": "女士",
+                  "ref_id": "SUP_0046"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "请",
+                  "ref_id": "HSK1_0293"
+                },
+                {
+                  "text": "坐",
+                  "ref_id": "HSK1_0495"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "喝",
+                  "ref_id": "HSK1_0143"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t2_2",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我看一下。请给我一杯牛奶。",
+              "pinyin": "Wǒ kàn yíxià. Qǐng gěi wǒ yì bēi niúnǎi.",
+              "vi": "Để tôi xem chút. Cho tôi một cốc sữa nhé.",
+              "en": "Let me have a look. I'll have a glass of milk, please.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "看",
+                  "ref_id": "HSK1_0190"
+                },
+                {
+                  "text": "一下",
+                  "ref_id": "SUP_0044"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "请",
+                  "ref_id": "HSK1_0293"
+                },
+                {
+                  "text": "给",
+                  "ref_id": "HSK1_0120"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "杯",
+                  "ref_id": "HSK1_0017"
+                },
+                {
+                  "text": "牛奶",
+                  "ref_id": "HSK1_0272"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t2_3",
+              "speaker_id": "FUWUYUAN",
+              "zh": "好的。您还要什么？",
+              "pinyin": "Hǎo de. Nín hái yào shénme?",
+              "vi": "Vâng ạ. Chị còn dùng thêm gì không?",
+              "en": "Alright. Would you like anything else?",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "要",
+                  "ref_id": "HSK1_0420"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t2_4",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我还没吃早饭，再要这个面包和鸡蛋吧。",
+              "pinyin": "Wǒ hái méi chī zǎofàn, zài yào zhège miànbāo hé jīdàn ba.",
+              "vi": "Tôi chưa ăn sáng, cho thêm bánh mì và trứng gà này nữa nhé.",
+              "en": "I haven't had breakfast yet, so I'll have a fried egg on bread.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "吃",
+                  "ref_id": "HSK1_0046"
+                },
+                {
+                  "text": "早饭",
+                  "ref_id": "HSK1_0455"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "再",
+                  "ref_id": "HSK1_0450"
+                },
+                {
+                  "text": "要",
+                  "ref_id": "HSK1_0420"
+                },
+                {
+                  "text": "这个",
+                  "ref_id": "SUP_0035"
+                },
+                {
+                  "text": "面包",
+                  "ref_id": "HSK1_0241"
+                },
+                {
+                  "text": "和",
+                  "ref_id": "HSK1_0144"
+                },
+                {
+                  "text": "鸡蛋",
+                  "ref_id": "HSK1_0162"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "请给我一杯牛奶。",
+                "vi": "Xin cho tôi một cốc sữa.",
+                "en": "Please give me a glass of milk."
+              },
+              {
+                "zh": "再要这个面包和鸡蛋吧。",
+                "vi": "Cho thêm bánh mì và trứng gà này nhé.",
+                "en": "Let's also get this bread and these eggs."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g36",
+              "title_zh": "双宾语句（1）",
+              "title_vi": "Câu hai tân ngữ (1)",
+              "title_en": "Double-Object Sentences (1)",
+              "explanation_vi": "Động từ (给, 问) mang cùng lúc 2 tân ngữ: Tân ngữ gián tiếp (người) + Tân ngữ trực tiếp (vật/vấn đề): 请给我一杯牛奶。 / 我问老师两个问题。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "白家月给安妮一个苹果。 / 我问老师两个问题。",
+                  "pinyin": "Bái Jiāyuè gěi Ānnī yí gè píngguǒ. / Wǒ wèn lǎoshī liǎng gè wèntí.",
+                  "vi": "Bạch Gia Nguyệt đưa Annie một quả táo. / Tôi hỏi cô giáo hai câu hỏi.",
+                  "audio": null,
+                  "en": "Bai Jiayue gives Annie an apple. / I ask the teacher two questions."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Verbs like 给 and 问 take two objects: Indirect Object (person) + Direct Object (thing): 请给我一杯牛奶."
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在餐馆里，刘明在点餐。",
+            "vi": "Trong nhà hàng, Lưu Minh đang gọi món.",
+            "en": "In the restaurant, Liu Ming was ordering food."
+          },
+          "pre_listening": [
+            {
+              "id": "l13_pl3_1",
+              "question_zh": "刘明想吃（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "米饭"
+                },
+                {
+                  "key": "B",
+                  "zh": "饺子"
+                },
+                {
+                  "key": "C",
+                  "zh": "米饭和饺子"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l13_pl3_2",
+              "question_zh": "刘明想喝（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "水"
+                },
+                {
+                  "key": "B",
+                  "zh": "茶"
+                },
+                {
+                  "key": "C",
+                  "zh": "牛奶"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/13-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/13-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0395",
+            "HSK1_0428",
+            "HSK1_0036"
+          ],
+          "lines": [
+            {
+              "line_id": "l13_t3_1",
+              "speaker_id": "FUWUYUAN",
+              "zh": "先生，请坐！您要什么？",
+              "pinyin": "Xiānsheng, qǐng zuò! Nín yào shénme?",
+              "vi": "Mời anh ngồi! Anh gọi món gì ạ?",
+              "en": "Sir, have a seat, please! What would you like to order?",
+              "tokens": [
+                {
+                  "text": "先生",
+                  "ref_id": "HSK1_0395"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "请",
+                  "ref_id": "HSK1_0293"
+                },
+                {
+                  "text": "坐",
+                  "ref_id": "HSK1_0495"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "要",
+                  "ref_id": "HSK1_0420"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t3_2",
+              "speaker_id": "LIU_MING",
+              "zh": "我要一斤饺子。",
+              "pinyin": "Wǒ yào yì jīn jiǎozi.",
+              "vi": "Cho tôi một cân sủi cảo.",
+              "en": "I'd like one jin of jiaozi.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "要",
+                  "ref_id": "HSK1_0420"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "斤",
+                  "ref_id": "HSK2_0292"
+                },
+                {
+                  "text": "饺子",
+                  "ref_id": "HSK2_0274"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t3_3",
+              "speaker_id": "FUWUYUAN",
+              "zh": "好的。一斤饺子40个。",
+              "pinyin": "Hǎo de. Yì jīn jiǎozi sìshí gè.",
+              "vi": "Vâng ạ. Một cân sủi cảo có 40 cái.",
+              "en": "Alright. One jin of jiaozi has forty pieces.",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "斤",
+                  "ref_id": "HSK2_0292"
+                },
+                {
+                  "text": "饺子",
+                  "ref_id": "HSK2_0274"
+                },
+                {
+                  "text": "40",
+                  "ref_id": null
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t3_4",
+              "speaker_id": "LIU_MING",
+              "zh": "40个太多了，我要一半吧。",
+              "pinyin": "Sìshí gè tài duō le, wǒ yào yíbàn ba.",
+              "vi": "40 cái nhiều quá, cho tôi một nửa thôi nhé.",
+              "en": "Forty is too many. I'll have half of that.",
+              "tokens": [
+                {
+                  "text": "40",
+                  "ref_id": null
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "太",
+                  "ref_id": "HSK1_0355"
+                },
+                {
+                  "text": "多",
+                  "ref_id": "HSK1_0093"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "要",
+                  "ref_id": "HSK1_0420"
+                },
+                {
+                  "text": "一半",
+                  "ref_id": "HSK1_0428"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t3_5",
+              "speaker_id": "FUWUYUAN",
+              "zh": "半斤20个。您想喝什么？",
+              "pinyin": "Bàn jīn èrshí gè. Nín xiǎng hē shénme?",
+              "vi": "Nửa cân 20 cái. Anh muốn uống gì ạ?",
+              "en": "Half is twenty. What would you like to drink?",
+              "tokens": [
+                {
+                  "text": "半",
+                  "ref_id": "HSK1_0010"
+                },
+                {
+                  "text": "斤",
+                  "ref_id": "HSK2_0292"
+                },
+                {
+                  "text": "20",
+                  "ref_id": null
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "喝",
+                  "ref_id": "HSK1_0143"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l13_t3_6",
+              "speaker_id": "LIU_MING",
+              "zh": "请给我一杯茶吧。",
+              "pinyin": "Qǐng gěi wǒ yì bēi chá ba.",
+              "vi": "Xin cho tôi một tách trà nhé.",
+              "en": "I'll have a cup of tea, please.",
+              "tokens": [
+                {
+                  "text": "请",
+                  "ref_id": "HSK1_0293"
+                },
+                {
+                  "text": "给",
+                  "ref_id": "HSK1_0120"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "杯",
+                  "ref_id": "HSK1_0017"
+                },
+                {
+                  "text": "茶",
+                  "ref_id": "HSK1_0036"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "40个太多了，我要一半吧。",
+                "vi": "40 cái nhiều quá, cho tôi một nửa thôi.",
+                "en": "Forty is too many. I'll have half of that."
+              },
+              {
+                "zh": "请给我一杯茶吧。",
+                "vi": "Xin cho tôi một tách trà nhé.",
+                "en": "I'll have a cup of tea, please."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l13_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "一下"
+              },
+              {
+                "key": "B",
+                "zh": "可以"
+              },
+              {
+                "key": "C",
+                "zh": "给"
+              },
+              {
+                "key": "D",
+                "zh": "问题"
+              },
+              {
+                "key": "E",
+                "zh": "要"
+              }
+            ],
+            "items": [
+              {
+                "id": "l13_c1",
+                "prompt_zh": "请____我一杯热水。",
+                "answer": "C"
+              },
+              {
+                "id": "l13_c2",
+                "prompt_zh": "我们____一斤饺子。",
+                "answer": "E"
+              },
+              {
+                "id": "l13_c3",
+                "prompt_zh": "A: 我____坐这儿吗？ B: 没____，请坐。",
+                "answer": [
+                  "B",
+                  "D"
+                ]
+              },
+              {
+                "id": "l13_c4",
+                "prompt_zh": "A: 这个商店卖不卖手机？ B: 你可以去问____。",
+                "answer": "A"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l13_dp1",
+              "image_url": null,
+              "fallback_en": "Pouring hot water into a cup: I want to drink hot water, please give me a cup.",
+              "template_zh": "我____热水，请____我____。",
+              "sample_answer_zh": "我想喝热水，请给我一杯热水。"
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "我可以再问您一个问题吗？",
+              "pinyin": "Wǒ kěyǐ zài wèn nín yí gè wèntí ma?",
+              "vi": "Em hỏi thêm cô một câu nữa được không ạ?",
+              "en": "May I ask you one more question?"
+            },
+            {
+              "zh": "请给我一杯牛奶。",
+              "pinyin": "Qǐng gěi wǒ yì bēi niúnǎi.",
+              "vi": "Xin cho tôi một cốc sữa.",
+              "en": "Please give me a glass of milk."
+            },
+            {
+              "zh": "请给我一杯茶吧。",
+              "pinyin": "Qǐng gěi wǒ yì bēi chá ba.",
+              "vi": "Xin cho tôi một tách trà nhé.",
+              "en": "I'll have a cup of tea, please."
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Góc văn hóa · Trà Trung Quốc",
+          "bonus_content": {
+            "id": "13-1",
+            "title_zh": "中国茶",
+            "title_vi": "Văn hóa trà Trung Quốc",
+            "note_vi": "Trà là thức uống truyền thống hàng nghìn năm của Trung Quốc (trà xanh, trà ô long, hồng trà, phổ nhĩ...). Mời khách một tách trà nóng là phép lịch sự cơ bản.",
+            "title_en": "Chinese Tea Culture",
+            "note_en": "Tea has been China’s traditional drink for thousands of years (green tea, oolong, black tea, pu-erh). Offering a guest hot tea is a foundational gesture of hospitality."
+          },
+          "classroom_activity_guide": {
+            "vi": "Đóng vai phục vụ và khách hàng gọi đồ ăn sáng / đồ uống tại quán cà phê.",
+            "ai_roleplay_prompt": "Role-play as a waiter in a Chinese café taking the user's breakfast and drink order using HSK 1 Lesson 13.",
+            "en": "Role-play server and customer ordering breakfast and drinks at a café."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l13_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Phân biệt thanh điệu & Ghép từ",
+          "audio": "audio/hsk1/wb/13-1.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0162",
+                "C_0673",
+                "C_0715",
+                "C_0772"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l13_p4_workbook_strokes",
+          "type": "workbook_char_lesson",
+          "label_vi": "Cấu trúc chữ Hán (VI): Độc thể & Hợp thể",
+          "structures": [
+            {
+              "type_zh": "独体字",
+              "vi": "Chữ độc thể (không tách được)",
+              "examples": [
+                "口",
+                "上",
+                "下"
+              ],
+              "en": "Single-component character"
+            },
+            {
+              "type_zh": "左右结构",
+              "vi": "Cấu trúc Trái-Phải",
+              "examples": [
+                "和"
+              ],
+              "en": "Left–Right structure"
+            },
+            {
+              "type_zh": "左中右结构",
+              "vi": "Cấu trúc Trái-Giữa-Phải",
+              "examples": [
+                "做"
+              ],
+              "en": "Left–Center–Right structure"
+            }
+          ],
+          "copy_words": [
+            "女儿",
+            "弟弟",
+            "汉语",
+            "谢谢"
+          ]
+        },
+        {
+          "page_id": "l13_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0010",
+            "R_0057",
+            "R_0324",
+            "R_0085",
+            "R_0029",
+            "R_0149",
+            "R_0445",
+            "R_0030",
+            "R_0115",
+            "R_0009"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0010",
+              "char_ids": [
+                "C_0094"
+              ]
+            },
+            {
+              "component_id": "R_0057",
+              "char_ids": [
+                "C_0356"
+              ]
+            },
+            {
+              "component_id": "R_0324",
+              "char_ids": [
+                "C_0356"
+              ]
+            },
+            {
+              "component_id": "R_0085",
+              "char_ids": [
+                "C_0528"
+              ]
+            },
+            {
+              "component_id": "R_0029",
+              "char_ids": [
+                "C_0528"
+              ]
+            },
+            {
+              "component_id": "R_0149",
+              "char_ids": [
+                "C_0778"
+              ]
+            },
+            {
+              "component_id": "R_0445",
+              "char_ids": [
+                "C_0778"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0214"
+              ]
+            },
+            {
+              "component_id": "R_0115",
+              "char_ids": [
+                "C_0214"
+              ]
+            },
+            {
+              "component_id": "R_0009",
+              "char_ids": [
+                "C_0090"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0094",
+            "C_0356",
+            "C_0528",
+            "C_0778",
+            "C_0214",
+            "C_0090"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0094",
+              "vocab_ids": [
+                "HSK1_0096",
+                "HSK1_0250",
+                "HSK1_0255"
+              ]
+            },
+            {
+              "char_id": "C_0356",
+              "vocab_ids": [
+                "HSK1_0074"
+              ]
+            },
+            {
+              "char_id": "C_0528",
+              "vocab_ids": [
+                "HSK1_0135",
+                "HSK1_0136"
+              ]
+            },
+            {
+              "char_id": "C_0778",
+              "vocab_ids": [
+                "HSK1_0407",
+                "HSK2_0178"
+              ]
+            },
+            {
+              "char_id": "C_0214",
+              "vocab_ids": [
+                "HSK1_0144",
+                "HSK3_0291",
+                "HSK3_0520"
+              ]
+            },
+            {
+              "char_id": "C_0090",
+              "vocab_ids": [
+                "HSK1_0497",
+                "HSK2_0769",
+                "HSK2_0770"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK2_0321",
+            "HSK2_0577",
+            "HSK1_0058",
+            "HSK1_0241",
+            "HSK1_0162"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Xin cho tôi một tách trà.",
+              "en": "Please give me a cup of tea.",
+              "answer_zh": "请给我一杯茶。"
+            },
+            {
+              "vi": "Bạn có thể gọi điện hỏi thử một chút.",
+              "en": "You can call to ask.",
+              "answer_zh": "你可以打电话问一下。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l13_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/13-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1
+                },
+                {
+                  "q": 2
+                },
+                {
+                  "q": 3
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "给你"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "吃早饭"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "要一杯茶"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "学习"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "不对"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "没问题"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "问问题"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "找人玩"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "看医生"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "饭店"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "学校"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "朋友家"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "她太小了，这个苹果给她一半吧。"
+                },
+                {
+                  "q": 12,
+                  "zh": "请给我一杯牛奶，谢谢。"
+                },
+                {
+                  "q": 13,
+                  "zh": "我打电话问一下吧。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "不客气。"
+                },
+                {
+                  "key": "B",
+                  "zh": "一个面包。"
+                },
+                {
+                  "key": "C",
+                  "zh": "不知道。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "那里卖不卖手机？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "我会写了，谢谢老师。",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "你要什么？",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "给"
+                },
+                {
+                  "key": "B",
+                  "zh": "一下"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "你看（ ），你要什么？",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：请坐，您要什么？ 女：请（ ）我一杯茶。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc hiểu.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "明天星期天，我们可以去饭店吃饺子吗？",
+                  "question_zh": "明天是：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "星期五"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "星期六"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "星期日"
+                    }
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "爸爸今天在家里工作，我们不要去他的房间。",
+                  "question_zh": "爸爸今天：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "在家里工作"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "做了面条儿"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "不能去公司"
+                    }
+                  ],
+                  "answer": "A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l13_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "请给我一杯茶吧。",
+              "tokens": [
+                "请",
+                "给",
+                "我",
+                "一",
+                "杯",
+                "茶",
+                "吧",
+                "。"
+              ]
+            },
+            {
+              "zh": "我可以再问您一个问题吗？",
+              "tokens": [
+                "我",
+                "可以",
+                "再",
+                "问",
+                "您",
+                "一",
+                "个",
+                "问题",
+                "吗",
+                "？"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "lesson_id": "hsk2_l08",
+  "hsk_level": 2,
+  "lesson_no": 8,
+  "title": {
+    "zh": "虽然你忘了，但是我记得",
+    "pinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde",
+    "vi": "Tuy em quên rồi, nhưng anh nhớ",
+    "en": "Even though you forgot, I remembered"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l08_v01",
+      "zh": "手表",
+      "pinyin": "shǒubiǎo",
+      "pos": "danh từ",
+      "en": "(wrist) watch",
+      "vi": "đồng hồ đeo tay"
+    },
+    {
+      "id": "hsk2_l08_v02",
+      "zh": "左边",
+      "pinyin": "zuǒbian",
+      "pos": "danh từ",
+      "en": "left; left side",
+      "vi": "bên trái"
+    },
+    {
+      "id": "hsk2_l08_v03",
+      "zh": "左",
+      "pinyin": "zuǒ",
+      "pos": "danh từ",
+      "en": "left",
+      "vi": "trái"
+    },
+    {
+      "id": "hsk2_l08_v04",
+      "zh": "比",
+      "pinyin": "bǐ",
+      "pos": "giới từ / động từ",
+      "en": "than; compare",
+      "vi": "so với"
+    },
+    {
+      "id": "hsk2_l08_v05",
+      "zh": "右边",
+      "pinyin": "yòubian",
+      "pos": "danh từ",
+      "en": "right; right side",
+      "vi": "bên phải"
+    },
+    {
+      "id": "hsk2_l08_v06",
+      "zh": "右",
+      "pinyin": "yòu",
+      "pos": "danh từ",
+      "en": "right",
+      "vi": "phải"
+    },
+    {
+      "id": "hsk2_l08_v07",
+      "zh": "记得",
+      "pinyin": "jìde",
+      "pos": "động từ",
+      "en": "remember",
+      "vi": "nhớ"
+    },
+    {
+      "id": "hsk2_l08_v08",
+      "zh": "爱情片",
+      "pinyin": "àiqíngpiàn",
+      "pos": "danh từ",
+      "en": "romantic movie",
+      "vi": "phim tình cảm"
+    },
+    {
+      "id": "hsk2_l08_v09",
+      "zh": "有意思",
+      "pinyin": "yǒu yìsi",
+      "pos": "cụm từ",
+      "en": "interesting",
+      "vi": "thú vị"
+    },
+    {
+      "id": "hsk2_l08_v10",
+      "zh": "点",
+      "pinyin": "diǎn",
+      "pos": "động từ",
+      "en": "select; order (food)",
+      "vi": "gọi (món)"
+    },
+    {
+      "id": "hsk2_l08_v11",
+      "zh": "虽然",
+      "pinyin": "suīrán",
+      "pos": "liên từ",
+      "en": "though; although",
+      "vi": "tuy rằng"
+    },
+    {
+      "id": "hsk2_l08_v12",
+      "zh": "但是",
+      "pinyin": "dànshì",
+      "pos": "liên từ",
+      "en": "but; yet",
+      "vi": "nhưng mà"
+    },
+    {
+      "id": "hsk2_l08_v13",
+      "zh": "花",
+      "pinyin": "huā",
+      "pos": "động từ",
+      "en": "spend (money/time)",
+      "vi": "tiêu (tiền); tốn (thời gian)"
+    },
+    {
+      "id": "hsk2_l08_v14",
+      "zh": "妻子",
+      "pinyin": "qīzi",
+      "pos": "danh từ",
+      "en": "wife",
+      "vi": "vợ"
+    },
+    {
+      "id": "hsk2_l08_v15",
+      "zh": "丈夫",
+      "pinyin": "zhàngfu",
+      "pos": "danh từ",
+      "en": "husband",
+      "vi": "chồng"
+    },
+    {
+      "id": "hsk2_l08_v16",
+      "zh": "饭馆",
+      "pinyin": "fànguǎn",
+      "pos": "danh từ",
+      "en": "restaurant",
+      "vi": "quán ăn; nhà hàng"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l08_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并谈论生日的庆祝活动。",
+              "en": "Be able to understand and talk about birthday celebrations.",
+              "vi": "Nghe hiểu và trò chuyện được về việc tổ chức sinh nhật."
+            },
+            {
+              "zh": "能听懂并使用“比”描述事物之间的差别。",
+              "en": "Be able to use 比 to compare differences.",
+              "vi": "Biết sử dụng câu chữ “比” để so sánh sự khác biệt."
+            },
+            {
+              "zh": "掌握转折复句“虽然……，但是……”的用法。",
+              "en": "Master the adversative complex sentence 虽然……，但是…….",
+              "vi": "Nắm vững câu phức chuyển ngoặt “虽然……，但是……”."
+            },
+            {
+              "zh": "了解中国人对一些数字的喜好。",
+              "en": "Understand Chinese preferences for certain numbers.",
+              "vi": "Hiểu về sở thích đối với các con số của người Trung Quốc."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "左边",
+                "pinyin": "zuǒbian"
+              },
+              {
+                "label": "B",
+                "zh": "右边",
+                "pinyin": "yòubian"
+              },
+              {
+                "label": "C",
+                "zh": "妻子",
+                "pinyin": "qīzi"
+              },
+              {
+                "label": "D",
+                "zh": "丈夫",
+                "pinyin": "zhàngfu"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l08_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Xem đồng hồ ở trung tâm thương mại",
+          "scene": {
+            "zh": "在商场，王一雪和刘明在购物。",
+            "en": "In the mall, Wang Yixue and Liu Ming were shopping.",
+            "vi": "Trong trung tâm thương mại, Vương Nhất Tuyết và Lưu Minh đang đi mua sắm."
+          },
+          "audio_dialogue": "audio/hsk2/tb/8-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/8-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l08_v01",
+            "hsk2_l08_v02",
+            "hsk2_l08_v03",
+            "hsk2_l08_v04",
+            "hsk2_l08_v05",
+            "hsk2_l08_v06"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘明在看什么？",
+              "options": [
+                "A 钱",
+                "B 手表",
+                "C 裤子"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪和刘明看的东西多少钱？",
+              "options": [
+                "A 5800元",
+                "B 6800元",
+                "C 8800元"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "你看，这两块手表怎么样？",
+              "pinyin": "Nǐ kàn, zhè liǎng kuài shǒubiǎo zěnmeyàng?",
+              "en": "Look, what do you think of these two watches?",
+              "vi": "Anh xem, hai chiếc đồng hồ này thế nào?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "都不错！",
+              "pinyin": "Dōu búcuò!",
+              "en": "They're nice!",
+              "vi": "Đều đẹp cả!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我喜欢左边这个。",
+              "pinyin": "Wǒ xǐhuan zuǒbian zhège.",
+              "en": "I prefer the one on the left.",
+              "vi": "Em thích chiếc bên trái này hơn."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我也觉得左边的比右边的好看。",
+              "pinyin": "Wǒ yě juéde zuǒbian de bǐ yòubian de hǎokàn.",
+              "en": "I think the one on the left looks better than the one on the right, too.",
+              "vi": "Anh cũng thấy chiếc bên trái đẹp hơn chiếc bên phải."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你看看要多少钱！",
+              "pinyin": "Nǐ kànkan yào duōshao qián!",
+              "en": "Check the price!",
+              "vi": "Anh xem giá bao nhiêu đi!"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "真不便宜！八千八！",
+              "pinyin": "Zhēn bù piányi! Bā qiān bā!",
+              "en": "It's not cheap! 8,800 yuan!",
+              "vi": "Đắt thật đấy! 8.800 tệ cơ à!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(1) · Comparative Sentences (1)",
+              "explanation": "A 比 B + Adjective / Adjectival Phrase.",
+              "examples": [
+                "我也觉得左边的比右边的好看。",
+                "今天比昨天冷。",
+                "他觉得踢足球比打篮球有意思。"
+              ],
+              "explanation_vi": "A 比 B + Tính từ / Cụm tính từ (A hơn B về mặt nào đó).",
+              "title_vi": "Câu so sánh (1)",
+              "title_zh": "比较句(1)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l08_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Ngoài rạp chiếu phim",
+          "scene": {
+            "zh": "在电影院外面，王一雪和刘明在聊天儿。",
+            "en": "Outside the cinema, Wang Yixue and Liu Ming were chatting.",
+            "vi": "Bên ngoài rạp chiếu phim, Vương Nhất Tuyết và Lưu Minh đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/8-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/8-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l08_v07",
+            "hsk2_l08_v08",
+            "hsk2_l08_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和刘明要去做什么？",
+              "options": [
+                "A 去吃饭",
+                "B 看电影",
+                "C 买东西"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪要在哪儿买票？",
+              "options": [
+                "A 网上",
+                "B 电影院",
+                "C 商场里"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "今天有不少电影，我们看个电影吧。",
+              "pinyin": "Jīntiān yǒu bù shǎo diànyǐng, wǒmen kàn gè diànyǐng ba.",
+              "en": "There are quite a few movies showing today. Let's watch one.",
+              "vi": "Hôm nay có khá nhiều phim, chúng ta xem một bộ đi."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好啊！我们看哪个？",
+              "pinyin": "Hǎo a! Wǒmen kàn nǎge?",
+              "en": "Great! Which one should we watch?",
+              "vi": "Được đấy! Chúng ta xem phim nào?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "我记得你喜欢看爱情片，我们看那个爱情片，怎么样？",
+              "pinyin": "Wǒ jìde nǐ xǐhuan kàn àiqíngpiàn, wǒmen kàn nàge àiqíngpiàn, zěnmeyàng?",
+              "en": "I remember you like romantic movies. How about that romantic one?",
+              "vi": "Anh nhớ em thích xem phim tình cảm, mình xem bộ phim tình cảm kia nhé?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "还是看这个吧，我看网上说这个电影比那个爱情片更有意思。",
+              "pinyin": "Háishi kàn zhège ba, wǒ kàn wǎngshang shuō zhège diànyǐng bǐ nàge àiqíngpiàn gèng yǒu yìsi.",
+              "en": "Let's watch this one instead. I read online that it's more interesting than that romantic one.",
+              "vi": "Hay là xem phim này đi, em thấy trên mạng nói phim này hay hơn bộ phim tình cảm kia nhiều."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好。我去买票。",
+              "pinyin": "Hǎo. Wǒ qù mǎi piào.",
+              "en": "Okay. I'll go buy the tickets.",
+              "vi": "Được, để anh đi mua vé."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "到网上买吧，网上买比在这里买便宜。",
+              "pinyin": "Dào wǎngshang mǎi ba, wǎngshang mǎi bǐ zài zhèlǐ mǎi piányi.",
+              "en": "Buy them online. It's cheaper to buy tickets online than here.",
+              "vi": "Mua trên mạng đi anh, mua trên mạng rẻ hơn mua ở đây."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(2) · Comparative Sentences (2)",
+              "explanation": "Do NOT use 很/非常 before the adjective in a 比 sentence; use 更 or 还 to intensify.",
+              "examples": [
+                "这个电影比那个爱情片更有意思。",
+                "今天比昨天更热。",
+                "我觉得奶茶比牛奶还好喝。"
+              ],
+              "explanation_vi": "KHÔNG dùng “很 / 非常” trước tính từ trong câu chữ “比”; hãy dùng “更” hoặc “还” để nhấn mạnh mức độ hơn.",
+              "title_vi": "Câu so sánh (2)",
+              "title_zh": "比较句(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l08_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Gọi món ở nhà hàng",
+          "scene": {
+            "zh": "在饭馆，王一雪和刘明在点菜。",
+            "en": "At the restaurant, Wang Yixue and Liu Ming were ordering food.",
+            "vi": "Tại nhà hàng, Vương Nhất Tuyết và Lưu Minh đang gọi món."
+          },
+          "audio_dialogue": "audio/hsk2/tb/8-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/8-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l08_v10",
+            "hsk2_l08_v11",
+            "hsk2_l08_v12",
+            "hsk2_l08_v13"
+          ],
+          "pre_listening": [
+            {
+              "q": "今天是几月几号？",
+              "options": [
+                "A 1月21号",
+                "B 1月27号",
+                "C 8月27号"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "刘明给王一雪买了什么礼物？",
+              "options": [
+                "A 手表",
+                "B 电影票",
+                "C 好吃的"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘明",
+              "zh": "您好！就要这几个菜吧，谢谢！",
+              "pinyin": "Nín hǎo! Jiù yào zhè jǐ gè cài ba, xièxie!",
+              "en": "Hello! We'll have these dishes, thank you!",
+              "vi": "Chào em! Cho anh chị mấy món này nhé, cảm ơn!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "怎么点这么多菜？",
+              "pinyin": "Zěnme diǎn zhème duō cài?",
+              "en": "Why did you order so much?",
+              "vi": "Sao anh gọi nhiều món thế?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "你想想，今天是几月几号？",
+              "pinyin": "Nǐ xiǎngxiang, jīntiān shì jǐ yuè jǐ hào?",
+              "en": "Think about it—what's the date today?",
+              "vi": "Em nghĩ thử xem, hôm nay là ngày mấy tháng mấy?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "8月27号。啊！我的生日！",
+              "pinyin": "Bā yuè èrshíqī hào. À! Wǒ de shēngrì!",
+              "en": "August 27th. Ah! My birthday!",
+              "vi": "Ngày 27 tháng 8. Ôi! Sinh nhật em!"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "生日快乐！虽然你忘了，但是我记得。看看这是什么？",
+              "pinyin": "Shēngrì kuàilè! Suīrán nǐ wàng le, dànshì wǒ jìde. Kànkan zhè shì shénme?",
+              "en": "Happy birthday! Even though you forgot, I remembered. Look, what's this?",
+              "vi": "Chúc mừng sinh nhật em! Tuy em quên nhưng anh vẫn nhớ. Xem đây là gì nào?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "手表！吃饭、看电影、买手表，今天花了不少钱吧？",
+              "pinyin": "Shǒubiǎo! Chī fàn, kàn diànyǐng, mǎi shǒubiǎo, jīntiān huāle bù shǎo qián ba?",
+              "en": "The watch! Having dinner, watching a movie, and buying the watch. You must have spent quite a lot today, right?",
+              "vi": "Chiếc đồng hồ! Ăn cơm, xem phim, lại còn mua đồng hồ nữa, hôm nay anh tiêu tốn không ít tiền rồi đúng không?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "虽然花了一些钱，但是我们过了一个快乐的生日。",
+              "pinyin": "Suīrán huāle yìxiē qián, dànshì wǒmen guòle yí gè kuàilè de shēngrì.",
+              "en": "Although we spent some money, we celebrated a happy birthday.",
+              "vi": "Tuy tốn chút tiền nhưng chúng ta đã có một ngày sinh nhật thật vui vẻ."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "转折复句“虽然……，但是……” · Adversative Complex Sentence",
+              "explanation": "Expresses contrast ('although..., but...'). Can be used together or singly.",
+              "examples": [
+                "虽然你忘了，但是我记得。",
+                "外边下雪了，但是不太冷。",
+                "虽然觉得有点儿累，我还是走回家了。"
+              ],
+              "explanation_vi": "Diễn đạt quan hệ tương phản (“tuy rằng…, nhưng mà…”). Có thể dùng kết hợp cả hai hoặc dùng riêng một vế.",
+              "title_vi": "Câu phức chuyển ngoặt “虽然……，但是……”",
+              "title_zh": "转折复句“虽然……，但是……”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l08_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Tiểu Ngữ kể chuyện",
+          "scene": {
+            "zh": "小语在讲述王一雪和刘明的一天。",
+            "en": "Xiaoyu was telling the story of Wang Yixue and Liu Ming's day.",
+            "vi": "Tiểu Ngữ đang kể lại câu chuyện một ngày của Vương Nhất Tuyết và Lưu Minh."
+          },
+          "audio_dialogue": "audio/hsk2/tb/8-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/8-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l08_v14",
+            "hsk2_l08_v15",
+            "hsk2_l08_v16"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "丈夫忘了妻子的生日。",
+              "answer": false
+            },
+            {
+              "statement": "妻子给丈夫买了一块手表。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "虽然妻子忘了今天是自己的生日，但是丈夫记得。丈夫请妻子去饭馆吃饭、去电影院看电影，还给妻子买了一块非常漂亮的手表。妻子觉得今天很快乐。",
+            "pinyin": "Suīrán qīzi wàngle jīntiān shì zìjǐ de shēngrì, dànshì zhàngfu jìde. Zhàngfu qǐng qīzi qù fànguǎn chī fàn, qù diànyǐngyuàn kàn diànyǐng, hái gěi qīzi mǎile yí kuài fēicháng piàoliang de shǒubiǎo. Qīzi juéde jīntiān hěn kuàilè.",
+            "en": "Although the wife forgot that today was her birthday, the husband still remembered. He took her to a restaurant, watched a movie, and even bought her a beautiful watch. She felt truly happy today.",
+            "vi": "Tuy người vợ quên mất hôm nay là sinh nhật mình, nhưng người chồng vẫn nhớ. Anh ấy đưa cô ấy đi nhà hàng ăn tối, xem phim và còn mua tặng một chiếc đồng hồ rất đẹp. Hôm nay cô ấy cảm thấy vô cùng hạnh phúc."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "妻子忘了什么？",
+              "options": [
+                "A 自己的生日",
+                "B 丈夫的生日",
+                "C 孩子的生日"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "丈夫没请妻子做什么？",
+              "options": [
+                "A 去吃饭",
+                "B 看电影",
+                "C 去唱歌"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l08_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "左边",
+              "B": "记得",
+              "C": "手表",
+              "D": "有意思",
+              "E": "花"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "我的___在哪儿？你看见了吗？",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "我___那个超市卖画笔，我们过去看看。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "我们在商场买了很多东西，___了很多钱。",
+                "answer": "E"
+              },
+              {
+                "no": 4,
+                "sentence": "A：我昨天看的那个电影很___。 B：有时间我也去看看。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "A：___这个人是你妹妹吗？ B：是我姐姐，她比我大。",
+                "answer": "A"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l08_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国人对数字的喜好",
+            "title_en": "Chinese People's Preference for Numbers",
+            "video_id": "8-1",
+            "title_vi": "Sở thích về các con số của người Trung Quốc",
+            "note_en": "8 (八 bā, sounds like prosperity 发) and 6 (六 liù, smooth sailing) are favorite lucky numbers, while 4 (四 sì) is often avoided."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l08_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "夫妻",
+              "pinyin": "fūqī",
+              "from": [
+                "丈夫",
+                "妻子"
+              ],
+              "en": "husband and wife; couple",
+              "vi": "vợ chồng"
+            },
+            {
+              "zh": "桌椅",
+              "pinyin": "zhuōyǐ",
+              "from": [
+                "桌子",
+                "椅子"
+              ],
+              "en": "tables and chairs",
+              "vi": "bàn ghế"
+            },
+            {
+              "zh": "茶馆",
+              "pinyin": "cháguǎn",
+              "from": [
+                "茶",
+                "饭馆"
+              ],
+              "en": "teahouse",
+              "vi": "quán trà"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "今天下午我们去（ ）喝茶吧。",
+              "answer": "茶馆"
+            },
+            {
+              "no": 2,
+              "sentence": "教室里的（ ）都很新，也很舒服。",
+              "answer": "桌椅"
+            },
+            {
+              "no": 3,
+              "sentence": "他们（ ）两个每星期都会来这家饭馆吃饭。",
+              "answer": "夫妻"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l08_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "食字旁",
+              "name_py": "shízìpáng",
+              "radical": "饣",
+              "examples": [
+                "饭",
+                "饺"
+              ]
+            },
+            {
+              "name_zh": "火字底",
+              "name_py": "huǒzìdǐ",
+              "radical": "灬",
+              "examples": [
+                "点",
+                "热"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "饭",
+              "word": "饭馆",
+              "sentence": "这家饭馆的菜很好吃。"
+            },
+            {
+              "char": "饺",
+              "word": "饺子",
+              "sentence": "我觉得饺子比包子好吃。"
+            },
+            {
+              "char": "点",
+              "word": "点菜",
+              "sentence": "我点了几个菜。"
+            },
+            {
+              "char": "热",
+              "word": "很热",
+              "sentence": "房间里边很热，比外边还热。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l08_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "灬",
+              "B": "艹",
+              "C": "饣",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "suī rán",
+                "given": "虽 肰",
+                "target_char": "然",
+                "answer": "A"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "huā qián",
+                "given": "化 钱",
+                "target_char": "花",
+                "answer": "B"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "fàn guǎn",
+                "given": "反 馆",
+                "target_char": "饭",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "小王坐在小红的左（bian）。",
+              "target_pinyin": "bian",
+              "answer": "边"
+            },
+            {
+              "q_no": 29,
+              "sentence": "今天他们（diǎn）了很多菜。",
+              "target_pinyin": "diǎn",
+              "answer": "点"
+            },
+            {
+              "q_no": 30,
+              "sentence": "红色的衣服（bǐ）黑色的贵。",
+              "target_pinyin": "bǐ",
+              "answer": "比"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 8",
+      "pages": [
+        {
+          "page_id": "hsk2_l08_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/8-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "点",
+              "B": "手表",
+              "C": "右边",
+              "D": "饭馆",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "丈夫跟妻子看完电影就去（ ）吃饭了。",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "sentence": "你看看，我（ ）这个人是不是你的中学同学？",
+                "answer": "C"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：我（ ）了一条鱼。 男：好，我看看再要点儿什么。",
+                "answer": "A"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：你们今天做什么了？ 女：我们去新开的商场买了一块（ ）。",
+                "answer": "B"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "我觉得比昨天冷。",
+              "B": "是啊，网上的东西比超市的便宜。",
+              "C": "没事，你来了我们再点菜。",
+              "D": "我准备给她唱个歌，歌的名字叫《爱你一万年》。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "这些都是在网上买的吗？",
+                "answer": "B"
+              },
+              {
+                "q_no": 19,
+                "prompt": "今天天气怎么样？",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "prompt": "不好意思，我一会儿就到。",
+                "answer": "C"
+              },
+              {
+                "q_no": 21,
+                "prompt": "今天是我妻子的生日。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "这几天天气都很冷，今天比昨天更冷。但是爸爸还是早早地叫我起床，让我跟他一起去跑步。",
+              "question": "爸爸早早叫他起床去做什么？",
+              "options": [
+                "A 看病",
+                "B 跑步",
+                "C 吃早饭"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公交车贵。",
+              "question": "他觉得坐出租车怎么样？",
+              "options": [
+                "A 很贵",
+                "B 没意思",
+                "C 不太快"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "我喜欢请朋友们来家里吃饭，但是我不会做菜，所以每次我都在网上点好菜，让他们送家里来。鱼啊肉啊什么的都可以点，比自己做的还好吃。",
+              "question": "朋友来家里吃饭，他会：",
+              "options": [
+                "A 自己做",
+                "B 去饭馆买",
+                "C 在网上点"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

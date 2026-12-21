@@ -1,0 +1,1033 @@
+{
+  "lesson_id": "hsk3_l05",
+  "hsk_level": 3,
+  "lesson_no": 5,
+  "title": {
+    "zh": "这样的照片才好看",
+    "pinyin": "Zhèyàng de zhàopiàn cái hǎokàn",
+    "vi": "Ảnh như thế này mới đẹp",
+    "en": "Photos like these are the best"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l05_v01",
+      "zh": "总是",
+      "pinyin": "zǒngshì",
+      "pos": "adv.",
+      "en": "always",
+      "vi": "luôn luôn"
+    },
+    {
+      "id": "hsk3_l05_v02",
+      "zh": "终于",
+      "pinyin": "zhōngyú",
+      "pos": "adv.",
+      "en": "finally",
+      "vi": "cuối cùng"
+    },
+    {
+      "id": "hsk3_l05_v03",
+      "zh": "爬",
+      "pinyin": "pá",
+      "pos": "v.",
+      "en": "climb",
+      "vi": "leo; trèo"
+    },
+    {
+      "id": "hsk3_l05_v04",
+      "zh": "山",
+      "pinyin": "shān",
+      "pos": "n.",
+      "en": "mountain; hill",
+      "vi": "núi"
+    },
+    {
+      "id": "hsk3_l05_v05",
+      "zh": "锻炼",
+      "pinyin": "duànliàn",
+      "pos": "v.",
+      "en": "take exercise",
+      "vi": "rèn luyện"
+    },
+    {
+      "id": "hsk3_l05_v06",
+      "zh": "照",
+      "pinyin": "zhào",
+      "pos": "v.",
+      "en": "take a picture",
+      "vi": "chụp (ảnh)"
+    },
+    {
+      "id": "hsk3_l05_v07",
+      "zh": "鞋",
+      "pinyin": "xié",
+      "pos": "n.",
+      "en": "shoe",
+      "vi": "giày"
+    },
+    {
+      "id": "hsk3_l05_v08",
+      "zh": "大衣",
+      "pinyin": "dàyī",
+      "pos": "n.",
+      "en": "overcoat",
+      "vi": "áo khoác dài"
+    },
+    {
+      "id": "hsk3_l05_v09",
+      "zh": "拍照",
+      "pinyin": "pāizhào",
+      "pos": "v.",
+      "en": "take a picture",
+      "vi": "chụp ảnh"
+    },
+    {
+      "id": "hsk3_l05_v10",
+      "zh": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "pos": "phr.",
+      "en": "be interested in",
+      "vi": "có hứng thú"
+    },
+    {
+      "id": "hsk3_l05_v11",
+      "zh": "照相",
+      "pinyin": "zhàoxiàng",
+      "pos": "v.",
+      "en": "take a picture",
+      "vi": "chụp ảnh"
+    },
+    {
+      "id": "hsk3_l05_v12",
+      "zh": "难看",
+      "pinyin": "nánkàn",
+      "pos": "adj.",
+      "en": "bad-looking; ugly",
+      "vi": "xấu xí"
+    },
+    {
+      "id": "hsk3_l05_v13",
+      "zh": "比较",
+      "pinyin": "bǐjiào",
+      "pos": "v./adv.",
+      "en": "compare; relatively",
+      "vi": "so sánh; khá"
+    },
+    {
+      "id": "hsk3_l05_v14",
+      "zh": "水平",
+      "pinyin": "shuǐpíng",
+      "pos": "n.",
+      "en": "level; standard",
+      "vi": "trình độ"
+    },
+    {
+      "id": "hsk3_l05_v15",
+      "zh": "太阳",
+      "pinyin": "tàiyáng",
+      "pos": "n.",
+      "en": "sun",
+      "vi": "mặt trời"
+    },
+    {
+      "id": "hsk3_l05_v16",
+      "zh": "树",
+      "pinyin": "shù",
+      "pos": "n.",
+      "en": "tree",
+      "vi": "cây"
+    },
+    {
+      "id": "hsk3_l05_v17",
+      "zh": "干",
+      "pinyin": "gàn",
+      "pos": "v.",
+      "en": "do",
+      "vi": "làm"
+    },
+    {
+      "id": "hsk3_l05_v18",
+      "zh": "电",
+      "pinyin": "diàn",
+      "pos": "n.",
+      "en": "electricity; battery",
+      "vi": "điện; pin"
+    },
+    {
+      "id": "hsk3_l05_v19",
+      "zh": "收到",
+      "pinyin": "shōudào",
+      "pos": "v.",
+      "en": "receive",
+      "vi": "nhận được"
+    },
+    {
+      "id": "hsk3_l05_v20",
+      "zh": "封",
+      "pinyin": "fēng",
+      "pos": "m.",
+      "en": "measure word for letters/emails",
+      "vi": "bức (thư, email)"
+    },
+    {
+      "id": "hsk3_l05_v21",
+      "zh": "邮件",
+      "pinyin": "yóujiàn",
+      "pos": "n.",
+      "en": "email",
+      "vi": "thư điện tử"
+    },
+    {
+      "id": "hsk3_l05_v22",
+      "zh": "难过",
+      "pinyin": "nánguò",
+      "pos": "adj.",
+      "en": "sad",
+      "vi": "buồn"
+    },
+    {
+      "id": "hsk3_l05_v23",
+      "zh": "哈哈",
+      "pinyin": "hāhā",
+      "pos": "onom.",
+      "en": "haha",
+      "vi": "haha"
+    },
+    {
+      "id": "hsk3_l05_v24",
+      "zh": "音乐",
+      "pinyin": "yīnyuè",
+      "pos": "n.",
+      "en": "music",
+      "vi": "âm nhạc"
+    },
+    {
+      "id": "hsk3_l05_v25",
+      "zh": "兴趣",
+      "pinyin": "xìngqù",
+      "pos": "n.",
+      "en": "interest",
+      "vi": "hứng thú"
+    },
+    {
+      "id": "hsk3_l05_v26",
+      "zh": "会",
+      "pinyin": "huì",
+      "pos": "n.",
+      "en": "gathering; party; concert",
+      "vi": "buổi họp; buổi hòa nhạc"
+    },
+    {
+      "id": "hsk3_l05_v27",
+      "zh": "结束",
+      "pinyin": "jiéshù",
+      "pos": "v.",
+      "en": "finish; end",
+      "vi": "kết thúc"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l05_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍自己喜爱的休闲生活。",
+              "en": "Be able to understand and talk about favorite leisure activities.",
+              "vi": "Nghe hiểu và trò chuyện được về các hoạt động giải trí yêu thích."
+            },
+            {
+              "zh": "能听懂并表达两个动作行为接连发生。",
+              "en": "Be able to describe two consecutive actions (……了……就……).",
+              "vi": "Biết miêu tả hai hành động diễn ra liên tiếp (……了……就……)."
+            },
+            {
+              "zh": "掌握存现句(3)的用法，能表达人或事物的出现或消失。",
+              "en": "Master existential sentences (3) for appearance or disappearance.",
+              "vi": "Nắm vững câu tồn hiện (3) diễn tả sự xuất hiện hoặc biến mất."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "太阳",
+                "pinyin": "tàiyáng"
+              },
+              {
+                "label": "B",
+                "zh": "爬山",
+                "pinyin": "pá shān"
+              },
+              {
+                "label": "C",
+                "zh": "鞋",
+                "pinyin": "xié"
+              },
+              {
+                "label": "D",
+                "zh": "拍照",
+                "pinyin": "pāizhào"
+              },
+              {
+                "label": "E",
+                "zh": "音乐",
+                "pinyin": "yīnyuè"
+              },
+              {
+                "label": "F",
+                "zh": "树",
+                "pinyin": "shù"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l05_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Rủ nhau đi leo núi",
+          "scene": {
+            "zh": "在街上，白家月和李文边散步边聊天儿。",
+            "en": "On the street, Bai Jiayue and Li Wen were chatting while walking.",
+            "vi": "Trên đường phố, Bạch Gia Nguyệt và Lý Văn vừa đi vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/5-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/5-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l05_v01",
+            "hsk3_l05_v02",
+            "hsk3_l05_v03",
+            "hsk3_l05_v04",
+            "hsk3_l05_v05",
+            "hsk3_l05_v06",
+            "hsk3_l05_v07",
+            "hsk3_l05_v08"
+          ],
+          "pre_listening": [
+            {
+              "q": "今天天气怎么样？",
+              "options": [
+                "A 阴天",
+                "B 很热",
+                "C 晴天"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月为什么要给王一雪打电话？",
+              "options": [
+                "A 找她吃饭",
+                "B 问她天气",
+                "C 找她爬山"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "这个星期总是阴天，今天终于晴了。",
+              "en": "It's been cloudy all week, but it's sunny today."
+            },
+            {
+              "speaker": "李文",
+              "zh": "现在天气好得很！我们去爬山怎么样？",
+              "en": "The weather is perfect now! How about going hiking?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好啊！又能锻炼身体，又能照好看的照片。",
+              "en": "Great idea! We can get some exercise and take some nice photos."
+            },
+            {
+              "speaker": "李文",
+              "zh": "那我带点儿水和吃的，咱们现在就去？",
+              "en": "I'll bring some water and snacks. Shall we go now?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我回去穿上运动鞋，拿上大衣。要不要叫一雪姐一起去？",
+              "en": "I'll go back to change into my sneakers and grab my overcoat. Should we invite Yixue to join us?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "好主意。给她打个电话吧。",
+              "en": "Good idea. Let's give her a call."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "程度补语(2) · Complement of Degree (2): 得很",
+              "explanation": "Adjective + 得很 indicates a high degree (colloquial).",
+              "examples": [
+                "现在天气好得很。",
+                "房间里面热得很。",
+                "我觉得爬山累得很。"
+              ],
+              "title_zh": "程度补语(2)",
+              "title_vi": "Bổ ngữ mức độ (2): “得很”",
+              "explanation_vi": "Tính từ + 得很 dùng trong khẩu ngữ để nhấn mạnh mức độ rất cao."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l05_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Xem ảnh trên xe taxi",
+          "scene": {
+            "zh": "在出租车上，王一雪和白家月在聊天儿。",
+            "en": "In the taxi, Wang Yixue and Bai Jiayue were chatting.",
+            "vi": "Trên xe taxi, Vương Nhất Tuyết và Bạch Gia Nguyệt đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/5-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/5-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l05_v09",
+            "hsk3_l05_v10",
+            "hsk3_l05_v11",
+            "hsk3_l05_v12",
+            "hsk3_l05_v13",
+            "hsk3_l05_v14"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和白家月在做什么？",
+              "options": [
+                "A 拍照",
+                "B 买相机",
+                "C 看照片"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月和王一飞都喜欢做什么？",
+              "options": [
+                "A 拍照",
+                "B 爬山",
+                "C 比较拍照水平"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "这些照片是谁给您照的？张张都非常好看。",
+              "en": "Who took these photos for you? Every one of them looks great."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "一飞。她对拍照一直很感兴趣，经常给我照相。",
+              "en": "Yifei. She's always been interested in photography and often takes pictures of me."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我喜欢您大笑的这张，看起来很漂亮。",
+              "en": "I really like this one where you're laughing—you look so pretty."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我觉得这张有点儿难看，那时候我不知道她在给我照相。",
+              "en": "I think this one is a bit unflattering. I didn't realize she was taking a picture of me at the time."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "这样的照片才好看。我也喜欢拍照，爬山的时候我给您照几张照片吧。",
+              "en": "That's exactly what makes it so great! I like taking photos too. How about I take some pictures of you when we go hiking?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好，我可以比较一下你们两个谁的水平高。",
+              "en": "Great! Then I can compare which of you two has the better photography skills."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "量词重叠 · Reduplication of Measure Words",
+              "explanation": "Reduplicated MW + 都 emphasizes 'every single one'.",
+              "examples": [
+                "这些照片张张都非常好看。",
+                "这些苹果个个都很大。",
+                "我想出去拍照，但是天天下雨。"
+              ],
+              "title_zh": "量词重叠",
+              "title_vi": "Lặp lại lượng từ",
+              "explanation_vi": "Lượng từ lặp lại (như 个个, 天天) + 都 dùng để nhấn mạnh “mỗi một / tất thảy đều…”."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l05_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Chụp ảnh trên núi",
+          "scene": {
+            "zh": "在山上，王一雪和白家月边走边聊。",
+            "en": "On the hill, Wang Yixue and Bai Jiayue were chatting while walking.",
+            "vi": "Trên đồi, Vương Nhất Tuyết và Bạch Gia Nguyệt vừa đi bộ vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/5-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/5-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l05_v15",
+            "hsk3_l05_v16",
+            "hsk3_l05_v17",
+            "hsk3_l05_v18"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月和王一雪在做什么？",
+              "options": [
+                "A 拍照",
+                "B 看鸟",
+                "C 找手机"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "拍照的时候，白家月让王一雪干什么？",
+              "options": [
+                "A 看着她",
+                "B 看着鸟",
+                "C 想干什么就干什么"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "家月，这里挺漂亮的，咱们在这里拍照吧。",
+              "en": "Jiayue, it's really beautiful here. Let's take some pictures at this spot."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "这边没有太阳，咱们去那边吧。",
+              "en": "There's no sunlight here. Let's go over there instead."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好。你觉得我站在这些树中间怎么样？",
+              "en": "Alright. What do you think of me standing among these trees?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "挺好的。等一下，后边走过去两个人。",
+              "en": "That looks good. Wait a moment—two people are walking behind you."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我准备好了，你照的时候告诉我。",
+              "en": "I'm ready. Tell me when you're going to take the photo."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "你不用看着我，想干什么都可以。",
+              "en": "You don't have to look at me. Just do whatever feels natural."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "树上飞来了几只鸟，我就看它们吧。",
+              "en": "Some birds just flew onto the tree. I'll watch them then."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "啊，手机没电了。",
+              "en": "Oh no, the phone's out of battery."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "存现句(3) · Existential Sentences (3)",
+              "explanation": "Location + Verb + Complement + (Aspect Particle) + Numeral-MW + Person/Thing (appearance/disappearance).",
+              "examples": [
+                "后边走过去两个人。",
+                "前面开过来很多车。",
+                "楼上下来了几个人。"
+              ],
+              "title_zh": "存现句(3)",
+              "title_vi": "Câu tồn hiện (3)",
+              "explanation_vi": "Nơi chốn + Động từ + Bổ ngữ + (Trợ từ động thái) + Số lượng từ + Người/Vật, diễn tả sự xuất hiện hoặc biến mất tại một vị trí."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l05_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Tin nhắn của Vương Nhất Tuyết",
+          "scene": {
+            "zh": "在咖啡厅里，王一雪给白家月发短信。",
+            "en": "In the café, Wang Yixue sent a text to Bai Jiayue.",
+            "vi": "Trong quán cà phê, Vương Nhất Tuyết nhắn tin cho Bạch Gia Nguyệt."
+          },
+          "audio_dialogue": "audio/hsk3/tb/5-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/5-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l05_v19",
+            "hsk3_l05_v20",
+            "hsk3_l05_v21",
+            "hsk3_l05_v22",
+            "hsk3_l05_v23",
+            "hsk3_l05_v24",
+            "hsk3_l05_v25",
+            "hsk3_l05_v26",
+            "hsk3_l05_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪觉得照片怎么样？",
+              "options": [
+                "A 她还没看到",
+                "B 每张都很漂亮",
+                "C 没有一飞照得好"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪送给白家月什么了？",
+              "options": [
+                "A 一些照片",
+                "B 一张门票",
+                "C 她做的中国菜"
+              ],
+              "answer": "B"
+            }
+          ],
+          "paragraph": {
+            "zh": "家月，我收到了你的那封邮件，也看到了你给我照的照片，张张都很漂亮。我已经告诉了一飞，你的拍照水平比她高，她难过得很，哈哈。不知道你对中国的音乐有没有兴趣？我送你一张明天下午音乐会的门票。音乐会七点多结束，你听完了音乐会就来我家吃饭，尝尝我做的中国菜。你觉得怎么样？",
+            "en": "Jiayue, I received your email and saw the photos you took of me—every single one is beautiful. I've already told Yifei that your photography skills are better than hers, and she's quite upset about it. Haha. I'm wondering if you're interested in Chinese music. I have a ticket for tomorrow afternoon's concert for you. The concert will finish a little after 7 p.m. Once it's over, come to my place for dinner and try some of my homemade Chinese dishes. What do you think?"
+          },
+          "grammar_points": [
+            {
+              "title": "紧缩复句“……了……就……” · Consecutive Actions",
+              "explanation": "Verb1 + 了……就 + Verb2 indicates two actions occurring in immediate succession.",
+              "examples": [
+                "你听完了音乐会就来我家吃饭。",
+                "我吃了早饭就去学校了。",
+                "昨天我们下了课就回家了。"
+              ],
+              "title_zh": "紧缩复句“……了……就……”",
+              "title_vi": "Câu phức rút gọn “……了……就……”",
+              "explanation_vi": "Động từ 1 + 了……就 + Động từ 2 biểu thị hai hành động xảy ra nối tiếp nhau ngay lập tức."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l05_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "照",
+              "B": "干",
+              "C": "水平",
+              "D": "难看",
+              "E": "收到"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "他的拍照___比我高多了。",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "我___了一封学校的邮件。",
+                "answer": "E"
+              },
+              {
+                "no": 3,
+                "sentence": "明天又是星期天，我不知道应该___什么。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "我还没准备好呢，我看着你的时候你再___。",
+                "answer": "A"
+              },
+              {
+                "no": 5,
+                "sentence": "我觉得前两张照片好看，第三张有点儿___，你选前两张吧。",
+                "answer": "D"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "结束",
+              "B": "总是",
+              "C": "终于",
+              "D": "感兴趣",
+              "E": "比较"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：他们的飞机到了吗？ B：___到了，晚点了五个多小时。",
+                "answer": "C"
+              },
+              {
+                "no": 7,
+                "sentence": "A：为什么我照的照片___不好看？ B：我姐姐会拍照，我让她教教你。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：喂，你在哪儿？怎么没接电话？ B：我在看电影呢，还有十分钟就___了。",
+                "answer": "A"
+              },
+              {
+                "no": 9,
+                "sentence": "A：假期我想去北京，也想去上海，不知道怎么选。 B：我帮你___一下。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：我有两张音乐会的票，咱们一起去吧。 B：我对音乐不___。家月喜欢，你问问她。",
+                "answer": "D"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l05_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "大银幕上的中国故事",
+            "title_en": "Chinese Stories on the Big Screen",
+            "video_id": "5-1",
+            "title_vi": "Những câu chuyện Trung Quốc trên màn ảnh rộng",
+            "note_en": "Contemporary Chinese cinema spans sci-fi blockbusters, animated folklore, and heartfelt stories of everyday life."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l05_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "休闲生活 (Leisure Life)",
+              "words": [
+                "爬",
+                "山",
+                "锻炼",
+                "运动",
+                "音乐",
+                "音乐会",
+                "电视",
+                "电影",
+                "照",
+                "照片",
+                "拍照",
+                "照相",
+                "相机"
+              ]
+            },
+            {
+              "theme": "沟通联系 (Communication and Connection)",
+              "words": [
+                "信",
+                "邮件",
+                "电话",
+                "写",
+                "收到",
+                "打",
+                "封"
+              ]
+            }
+          ],
+          "collocations": [
+            "爬山",
+            "锻炼身体",
+            "做运动",
+            "听音乐会",
+            "看电影",
+            "照得很好",
+            "拍张照",
+            "两张照片",
+            "一封邮件",
+            "收到邮件",
+            "写邮件",
+            "打电话"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "（ ）没电了，只能用手机拍照了。",
+              "answer": "相机"
+            },
+            {
+              "no": 2,
+              "sentence": "今天天气好，我们一起去（ ）山吧。",
+              "answer": "爬"
+            },
+            {
+              "no": 3,
+              "sentence": "外面出太阳了，我出去（ ）几张照片。",
+              "answer": "照/拍"
+            },
+            {
+              "no": 4,
+              "sentence": "你喜欢听音乐吗？我有两张（ ）的票。",
+              "answer": "音乐会"
+            },
+            {
+              "no": 5,
+              "sentence": "我收到了两（ ）邮件——公司的和银行的。",
+              "answer": "封"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l05_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "晴",
+              "情"
+            ],
+            "examples": [
+              {
+                "char": "晴",
+                "words": [
+                  "晴天"
+                ],
+                "sentence": "今天是一个大晴天。"
+              },
+              {
+                "char": "情",
+                "words": [
+                  "热情"
+                ],
+                "sentence": "这个服务员很热情。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "乐",
+            "readings": [
+              {
+                "word": "快乐",
+                "pinyin": "kuàilè",
+                "sentence": "她看起来快乐得很。"
+              },
+              {
+                "word": "音乐",
+                "pinyin": "yīnyuè",
+                "sentence": "我下了课就去听音乐会了。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l05_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "你看，太（yáng）出来了，天气很好，咱们出去走走吧。",
+              "target_pinyin": "yáng",
+              "answer": "阳"
+            },
+            {
+              "q_no": 26,
+              "sentence": "在这里，你可以爬（shān），也可以去海里游泳，想干什么就干什么。",
+              "target_pinyin": "shān",
+              "answer": "山"
+            },
+            {
+              "q_no": 27,
+              "sentence": "今天我（shōu）到了姐姐的邮件，她告诉了我很多大学里的事情。",
+              "target_pinyin": "shōu",
+              "answer": "收"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "锻炼",
+              "sample": "他每天早上都去锻炼身体。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "结束",
+              "sample": "音乐会终于结束了。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "拍照",
+              "sample": "她正在用手机拍照。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 5",
+      "pages": [
+        {
+          "page_id": "hsk3_l05_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/5-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "不好意思，我的没电了。",
+              "B": "我要去旅游，你呢？",
+              "C": "这里不好看，我们去那边吧。",
+              "D": "不好意思，我在听音乐，没听见。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "除了爬山以外，别的我都不喜欢。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你对什么运动感兴趣？",
+                "answer": "F"
+              },
+              {
+                "q_no": 12,
+                "prompt": "你站在树前面，我给你拍张照。",
+                "answer": "C"
+              },
+              {
+                "q_no": 13,
+                "prompt": "我能用你的手机打个电话吗？",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "终于考完了，你假期要做什么？",
+                "answer": "B"
+              },
+              {
+                "q_no": 15,
+                "prompt": "你在房间里干什么呢？我叫你好几次了。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "总是",
+              "B": "兴趣",
+              "C": "锻炼",
+              "D": "照相",
+              "E": "鞋",
+              "F": "难过"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "假期我们要去海边玩，你有没有（ ）一起去？",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "很久没有（ ）身体了，今天我要出去运动运动。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "前面走过来几个人，我去问问他们能不能帮我们（ ）。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你怎么了？看起来有点儿（ ）。 B：今天的考试我考得不太好。",
+                "answer": "F"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：你怎么（ ）吃外卖？ B：我这几天忙得很，没有时间自己做饭。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "这些大衣件件都非常好看，我都想买，但一看多少钱，就一件也不想买了。",
+              "question": "他为什么不想买大衣？",
+              "options": [
+                "A 很难看",
+                "B 太贵了",
+                "C 不需要"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 22,
+              "passage": "我送给小白一张音乐会的票，她收到票特别高兴。她告诉我，她对音乐非常感兴趣，明年读大学时要学音乐。",
+              "question": "关于小白，可以知道什么？",
+              "options": [
+                "A 喜欢音乐",
+                "B 正在学习音乐",
+                "C 买了音乐会的票"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 23,
+              "passage": "上个星期六，我和姐姐一起去爬山，还照了很多照片，有站在树下的，还有坐在地上的。我们想比较一下拍照水平，所以回到家就让妈妈在电脑上看我们的照片，妈妈觉得我照的照片比姐姐的好看，姐姐听了有点儿难过。",
+              "question": "他和姐姐没有做什么？",
+              "options": [
+                "A 爬山",
+                "B 拍照",
+                "C 玩电脑"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "妈妈：",
+              "options": [
+                "A 也去爬山了",
+                "B 照了很多照片",
+                "C 觉得他照的照片好"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

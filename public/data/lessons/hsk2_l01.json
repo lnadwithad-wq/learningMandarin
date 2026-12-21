@@ -1,0 +1,1001 @@
+{
+  "lesson_id": "hsk2_l01",
+  "hsk_level": 2,
+  "lesson_no": 1,
+  "title": {
+    "zh": "她请我们吃了北京烤鸭",
+    "pinyin": "Tā qǐng wǒmen chīle Běijīng Kǎoyā",
+    "vi": "Chị ấy đã mời chúng tôi ăn vịt quay Bắc Kinh",
+    "en": "She treated us to Peking Duck"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l01_v01",
+      "zh": "就",
+      "pinyin": "jiù",
+      "pos": "phó từ",
+      "en": "exactly; precisely",
+      "vi": "chính là; liền"
+    },
+    {
+      "id": "hsk2_l01_v02",
+      "zh": "给",
+      "pinyin": "gěi",
+      "pos": "giới từ",
+      "en": "to; for",
+      "vi": "cho"
+    },
+    {
+      "id": "hsk2_l01_v03",
+      "zh": "让",
+      "pinyin": "ràng",
+      "pos": "động từ",
+      "en": "let; allow; ask sb to",
+      "vi": "bảo; để; khiến"
+    },
+    {
+      "id": "hsk2_l01_v04",
+      "zh": "接",
+      "pinyin": "jiē",
+      "pos": "động từ",
+      "en": "meet; welcome; pick up",
+      "vi": "đón; nghe (điện thoại)"
+    },
+    {
+      "id": "hsk2_l01_v05",
+      "zh": "次",
+      "pinyin": "cì",
+      "pos": "lượng từ",
+      "en": "time; occurrence",
+      "vi": "lần"
+    },
+    {
+      "id": "hsk2_l01_v06",
+      "zh": "旅游",
+      "pinyin": "lǚyóu",
+      "pos": "động từ",
+      "en": "travel; make a tour",
+      "vi": "du lịch"
+    },
+    {
+      "id": "hsk2_l01_v07",
+      "zh": "帮忙",
+      "pinyin": "bāngmáng",
+      "pos": "động từ",
+      "en": "help",
+      "vi": "giúp đỡ"
+    },
+    {
+      "id": "hsk2_l01_v08",
+      "zh": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "pos": "cụm từ",
+      "en": "sorry; excuse me; embarrassed",
+      "vi": "ngại quá; xin lỗi"
+    },
+    {
+      "id": "hsk2_l01_v09",
+      "zh": "已经",
+      "pinyin": "yǐjīng",
+      "pos": "phó từ",
+      "en": "already",
+      "vi": "đã"
+    },
+    {
+      "id": "hsk2_l01_v10",
+      "zh": "那",
+      "pinyin": "nà",
+      "pos": "liên từ",
+      "en": "then; in that case",
+      "vi": "vậy thì"
+    },
+    {
+      "id": "hsk2_l01_v11",
+      "zh": "介绍",
+      "pinyin": "jièshào",
+      "pos": "động từ",
+      "en": "introduce",
+      "vi": "giới thiệu"
+    },
+    {
+      "id": "hsk2_l01_v12",
+      "zh": "有时",
+      "pinyin": "yǒushí",
+      "pos": "phó từ",
+      "en": "sometimes",
+      "vi": "đôi khi; có lúc"
+    },
+    {
+      "id": "hsk2_l01_v13",
+      "zh": "懂",
+      "pinyin": "dǒng",
+      "pos": "động từ",
+      "en": "understand; know",
+      "vi": "hiểu"
+    },
+    {
+      "id": "hsk2_l01_v14",
+      "zh": "意思",
+      "pinyin": "yìsi",
+      "pos": "danh từ",
+      "en": "meaning; idea",
+      "vi": "ý nghĩa; ý tứ"
+    },
+    {
+      "id": "hsk2_l01_pn01",
+      "zh": "北京烤鸭",
+      "pinyin": "Běijīng Kǎoyā",
+      "pos": "danh từ riêng",
+      "en": "Peking Duck",
+      "vi": "Vịt quay Bắc Kinh"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l01_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并使用“请”“让”“叫”表达请求。",
+              "en": "Be able to understand and use 请, 让, and 叫 to express requests.",
+              "vi": "Nghe hiểu và sử dụng được “请”, “让”, “叫” để diễn đạt lời yêu cầu, đề nghị."
+            },
+            {
+              "zh": "掌握语气助词“吧”(2)的用法，能表达揣测、估计的语气。",
+              "en": "Master the modal particle 吧 (2) to express speculation or estimation.",
+              "vi": "Nắm vững trợ từ ngữ khí “吧” (2) để biểu đạt sự suy đoán hoặc ước lượng."
+            },
+            {
+              "zh": "掌握“是……的”句，能以此强调事情发生的时间、地点、方式等信息。",
+              "en": "Master the 是……的 sentence to emphasize time, place, and manner.",
+              "vi": "Nắm vững câu “是……的” để nhấn mạnh thời gian, địa điểm và cách thức."
+            },
+            {
+              "zh": "了解北京名菜烤鸭及其吃法。",
+              "en": "Learn about Peking Duck and the proper way to enjoy it.",
+              "vi": "Tìm hiểu về món vịt quay Bắc Kinh và cách thưởng thức đúng điệu."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "不好意思",
+                "pinyin": "bù hǎoyìsi"
+              },
+              {
+                "label": "B",
+                "zh": "旅游",
+                "pinyin": "lǚyóu"
+              },
+              {
+                "label": "C",
+                "zh": "介绍",
+                "pinyin": "jièshào"
+              },
+              {
+                "label": "D",
+                "zh": "帮忙",
+                "pinyin": "bāngmáng"
+              }
+            ],
+            "survey_prompts": [
+              {
+                "item": "出发时间 (Departure Time)",
+                "prompt_zh": "什么时候去的？"
+              },
+              {
+                "item": "同伴 (Companions)",
+                "prompt_zh": "和谁去的？"
+              },
+              {
+                "item": "旅行方式 (Travel Method)",
+                "prompt_zh": "怎么去的？"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l01_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Đón ở sân bay",
+          "scene": {
+            "zh": "在机场，王一雪接到了白家月和安妮。",
+            "en": "At the airport, Wang Yixue picked up Bai Jiayue and Annie.",
+            "vi": "Tại sân bay, Vương Nhất Tuyết đón Bạch Gia Nguyệt và An Ni."
+          },
+          "audio_dialogue": "audio/hsk2/tb/1-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/1-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l01_v01",
+            "hsk2_l01_v02",
+            "hsk2_l01_v03",
+            "hsk2_l01_v04"
+          ],
+          "pre_listening": [
+            {
+              "q": "谁来接白家月了？",
+              "options": [
+                "A 王一飞",
+                "B 王一雪",
+                "C 她的姐姐"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一飞给谁打电话了？",
+              "options": [
+                "A 安妮",
+                "B 白家月",
+                "C 王一雪"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "请问，您是王一飞老师的姐姐吗？",
+              "pinyin": "Qǐngwèn, nín shì Wáng Yīfēi lǎoshī de jiějie ma?",
+              "en": "Excuse me, are you Ms. Wang Yifei's cousin?",
+              "vi": "Xin hỏi, chị là chị họ của cô Vương Nhất Phi phải không ạ?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "是的，你们就是她的学生吧？",
+              "pinyin": "Shì de, nǐmen jiù shì tā de xuéshēng ba?",
+              "en": "Yes, I am. You two must be her students, right?",
+              "vi": "Đúng rồi, hai em chắc là học sinh của cô ấy phải không?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "对。我是白家月，她是安妮。",
+              "pinyin": "Duì. Wǒ shì Bái Jiāyuè, tā shì Ānnī.",
+              "en": "Exactly. I'm Bai Jiayue, and this is Annie.",
+              "vi": "Vâng ạ. Em là Bạch Gia Nguyệt, còn bạn này là An Ni."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你们好，我叫王一雪。一飞给我打电话了，让我来接你们。",
+              "pinyin": "Nǐmen hǎo, wǒ jiào Wáng Yīxuě. Yīfēi gěi wǒ dǎ diànhuà le, ràng wǒ lái jiē nǐmen.",
+              "en": "Hello, I'm Wang Yixue. Yifei called me and asked me to pick you up.",
+              "vi": "Chào hai em, chị là Vương Nhất Tuyết. Nhất Phi đã gọi điện nhờ chị ra đón hai em."
+            },
+            {
+              "speaker": "白家月、安妮",
+              "zh": "谢谢您。",
+              "pinyin": "Xièxie nín.",
+              "en": "Thank you very much.",
+              "vi": "Cảm ơn chị nhiều ạ."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "不客气。",
+              "pinyin": "Bú kèqi.",
+              "en": "You're welcome.",
+              "vi": "Không có gì đâu."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "语气助词“吧”(2) · Modal Particle 吧 (2)",
+              "explanation": "Used at the end of an interrogative sentence to express speculation or estimation.",
+              "examples": [
+                "你们就是她的学生吧？",
+                "她唱歌很好听吧？",
+                "陈天中是泰国人吧？"
+              ],
+              "practice": [
+                {
+                  "a": "这是___？",
+                  "b": "对，是我的手机，谢谢你！",
+                  "sample": "你的手机吧"
+                },
+                {
+                  "a": "你___？认识你很高兴。",
+                  "b": "是。认识你，我也很高兴。",
+                  "sample": "是安妮吧"
+                },
+                {
+                  "a": "很晚了，老师___？",
+                  "b": "那我们明天再去学校找她。",
+                  "sample": "回家了吧"
+                }
+              ],
+              "explanation_vi": "Đặt ở cuối câu nghi vấn để diễn đạt sự suy đoán hoặc ước lượng.",
+              "title_vi": "Trợ từ ngữ khí “吧” (2)",
+              "title_zh": "语气助词“吧”(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l01_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Trên xe Vương Nhất Tuyết",
+          "scene": {
+            "zh": "在王一雪的车里，白家月、安妮和王一雪在聊天儿。",
+            "en": "In Wang Yixue's car, Bai Jiayue, Annie, and Wang Yixue were chatting.",
+            "vi": "Trên xe của Vương Nhất Tuyết, Bạch Gia Nguyệt, An Ni và Vương Nhất Tuyết đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/1-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/1-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l01_v05",
+            "hsk2_l01_v06"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月是第几次来北京？",
+              "options": [
+                "A 第一次",
+                "B 第四次",
+                "C 第七次"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "白家月和安妮是来北京做什么的？",
+              "options": [
+                "A 旅游",
+                "B 学中文",
+                "C 找王一雪"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "你们是第一次来北京吗？",
+              "pinyin": "Nǐmen shì dì-yī cì lái Běijīng ma?",
+              "en": "Is this your first visit to Beijing?",
+              "vi": "Đây là lần đầu tiên hai em đến Bắc Kinh phải không?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "是的，我们都是第一次来。",
+              "pinyin": "Shì de, wǒmen dōu shì dì-yī cì lái.",
+              "en": "Yes, it's the first time for both of us.",
+              "vi": "Vâng, cả hai bọn em đều là lần đầu tiên đến đây ạ."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你们是来学中文的吗？",
+              "pinyin": "Nǐmen shì lái xué Zhōngwén de ma?",
+              "en": "Are you here to learn Chinese?",
+              "vi": "Hai em đến đây để học tiếng Trung à?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "不是，我们是来旅游的。",
+              "pinyin": "Bú shì, wǒmen shì lái lǚyóu de.",
+              "en": "No, we're here for sightseeing.",
+              "vi": "Không ạ, bọn em đến để du lịch."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我这几天都不忙，你们有事就找我。",
+              "pinyin": "Wǒ zhè jǐ tiān dōu bù máng, nǐmen yǒu shì jiù zhǎo wǒ.",
+              "en": "I'm not busy these days. If you need anything, just let me know.",
+              "vi": "Mấy hôm nay chị đều không bận, hai em có việc gì thì cứ tìm chị nhé."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好的，谢谢您。",
+              "pinyin": "Hǎo de, xièxie nín.",
+              "en": "Okay, thank you.",
+              "vi": "Vâng ạ, cảm ơn chị."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“是……的”句 · 是……的 Sentence",
+              "explanation": "Emphasizes time, place, manner, agent, or purpose of a past event. 是 can be omitted in affirmative/interrogative sentences, but NOT in negative ones.",
+              "examples": [
+                "我们是来旅游的。",
+                "苹果在哪儿买的？",
+                "我们不是坐出租车去的。"
+              ],
+              "practice": [
+                {
+                  "a": "你是坐车来学校的吗？",
+                  "b": "___。",
+                  "sample": "是的，我是坐车来的 / 不是，我是走路来的"
+                },
+                {
+                  "a": "你今天是几点到学校的？",
+                  "b": "___。",
+                  "sample": "我是八点到的"
+                },
+                {
+                  "a": "___？",
+                  "b": "我是在书店看见安妮的。",
+                  "sample": "你是在哪儿看见安妮的"
+                }
+              ],
+              "explanation_vi": "Dùng để nhấn mạnh thời gian, địa điểm, cách thức, chủ thể hoặc mục đích của sự việc đã xảy ra. Có thể lược bỏ “是” trong câu khẳng định và nghi vấn, nhưng KHÔNG được lược bỏ trong câu phủ định.",
+              "title_vi": "Câu nhấn mạnh “是……的”",
+              "title_zh": "“是……的”句"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l01_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Cuộc gọi từ Trần Thiên Trung",
+          "scene": {
+            "zh": "在王一雪的车上，白家月接了个电话。",
+            "en": "In Wang Yixue's car, Bai Jiayue received a phone call.",
+            "vi": "Trên xe của Vương Nhất Tuyết, Bạch Gia Nguyệt nhận được một cuộc điện thoại."
+          },
+          "audio_dialogue": "audio/hsk2/tb/1-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/1-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l01_v07",
+            "hsk2_l01_v08",
+            "hsk2_l01_v09",
+            "hsk2_l01_v10"
+          ],
+          "pre_listening": [
+            {
+              "q": "陈天中为什么给白家月打电话？",
+              "options": [
+                "A 找她帮忙",
+                "B 请她吃饭",
+                "C 让她接个朋友"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "白家月是什么时候到北京的？",
+              "options": [
+                "A 昨天中午",
+                "B 昨天晚上",
+                "C 今天早上"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "陈天中",
+              "zh": "喂，家月，你明天有时间吗？我想请你帮个忙。",
+              "pinyin": "Wèi, Jiāyuè, nǐ míngtiān yǒu shíjiān ma? Wǒ xiǎng qǐng nǐ bāng gè máng.",
+              "en": "Hello, Jiayue. Do you have time tomorrow? I'd like to ask you for a favor.",
+              "vi": "Alo, Gia Nguyệt à, ngày mai cậu có thời gian không? Mình muốn nhờ cậu giúp một việc."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "不好意思，天中，我已经到北京了。",
+              "pinyin": "Bù hǎoyìsi, Tiānzhōng, wǒ yǐjīng dào Běijīng le.",
+              "en": "Sorry, Tianzhong. I'm already in Beijing.",
+              "vi": "Ngại quá Thiên Trung ơi, mình đã đến Bắc Kinh rồi."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "你是什么时候到的？",
+              "pinyin": "Nǐ shì shénme shíhou dào de?",
+              "en": "When did you get there?",
+              "vi": "Cậu đến đó từ lúc nào thế?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。",
+              "pinyin": "Wǒ shì jīntiān zǎoshang dào de. Nǐ yǒu shì kěyǐ jiào Lǐ Wén bāngmáng, tā hái zài xuéxiào ne.",
+              "en": "I arrived this morning. If you need anything, you can ask Li Wen for help—he's still at school.",
+              "vi": "Mình đến từ sáng nay. Nếu có việc gì cậu có thể nhờ Lý Văn giúp, cậu ấy vẫn đang ở trường đấy."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "好的，那我给他打个电话。",
+              "pinyin": "Hǎo de, nà wǒ gěi tā dǎ gè diànhuà.",
+              "en": "Okay. Then I'll give him a call.",
+              "vi": "Được rồi, vậy để mình gọi điện cho cậu ấy."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "好，再见！",
+              "pinyin": "Hǎo, zàijiàn!",
+              "en": "All right. Goodbye!",
+              "vi": "Ừ, tạm biệt nhé!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "兼语句 · Pivotal Sentences",
+              "explanation": "Subject + 请/让/叫 + Object (→Subject) + Verb/Verbal Phrase. Indicates asking or having someone do something.",
+              "examples": [
+                "我想请你帮个忙。",
+                "王老师让我们说中文。",
+                "妈妈叫孩子们回家。"
+              ],
+              "practice": [
+                {
+                  "a": "明天我想请___来___。",
+                  "b": "好的，我下班后去买点儿菜。",
+                  "sample": "朋友 / 家里吃饭"
+                },
+                {
+                  "a": "家月，王老师让___。",
+                  "b": "好的，我现在就去找她。",
+                  "sample": "你去教室找她"
+                },
+                {
+                  "a": "小雪，你去哪儿？",
+                  "b": "我去超市。妈妈叫___。",
+                  "sample": "我买点儿水果"
+                }
+              ],
+              "explanation_vi": "Chủ ngữ + 请/让/叫 + Tân ngữ (đồng thời là chủ ngữ vế sau) + Động từ / Cụm động từ. Dùng để diễn đạt việc mời, nhờ hoặc bảo ai đó làm gì.",
+              "title_vi": "Câu kiêm ngữ",
+              "title_zh": "兼语句"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l01_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Tin nhắn gửi cô Vương",
+          "scene": {
+            "zh": "在酒店，白家月给王一飞发信息。",
+            "en": "At the hotel, Bai Jiayue was sending a message to Wang Yifei.",
+            "vi": "Tại khách sạn, Bạch Gia Nguyệt đang nhắn tin cho cô Vương Nhất Phi."
+          },
+          "audio_dialogue": "audio/hsk2/tb/1-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/1-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l01_v11",
+            "hsk2_l01_v12",
+            "hsk2_l01_v13",
+            "hsk2_l01_v14",
+            "hsk2_l01_pn01"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "王老师到北京了，是她姐姐来接的她。",
+              "answer": false
+            },
+            {
+              "statement": "白家月现在要去饭店吃北京烤鸭。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "王老师，我们已经到北京了，是您姐姐来接的我们。她请我们吃了北京烤鸭，还给我们介绍了很多东西。我们的中文不太好，有时不太懂她的意思。",
+            "pinyin": "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le, shì nín jiějie lái jiē de wǒmen. Tā qǐng wǒmen chīle Běijīng Kǎoyā, hái gěi wǒmen jièshàole hěn duō dōngxi. Wǒmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng tā de yìsi.",
+            "en": "Ms. Wang, we've already arrived in Beijing. Your cousin came to pick us up, treated us to Peking Duck, and told us about many things. Our Chinese isn't very good, so sometimes we don't quite understand her.",
+            "vi": "Cô Vương ơi, chúng em đã đến Bắc Kinh rồi ạ. Chị họ của cô đã ra đón chúng em, mời chúng em ăn vịt quay Bắc Kinh và kể cho chúng em nghe rất nhiều chuyện. Tiếng Trung của chúng em chưa tốt lắm nên đôi khi vẫn chưa hiểu hết lời chị ấy nói."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "王老师的姐姐请白家月吃什么了？",
+              "options": [
+                "A 面包",
+                "B 饺子",
+                "C 北京烤鸭"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月为什么不懂王老师姐姐的意思？",
+              "options": [
+                "A 她不会中文",
+                "B 她的中文不太好",
+                "C 没有王老师帮忙"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l01_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "帮忙",
+              "B": "已经",
+              "C": "意思",
+              "D": "介绍",
+              "E": "有时"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "___我去电影院看个电影。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "上课要多听、多说，你懂我的___吗？",
+                "answer": "C"
+              },
+              {
+                "no": 3,
+                "sentence": "我很喜欢北京，这___是我第三次来北京了。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "A：安妮，我给你___一下，这是我的中国朋友李文。 B：你好，李文。认识你很高兴。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "A：今天的工作太多了！ B：那你找个人来___吧。",
+                "answer": "A"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "prompt": "他们是开车___。",
+              "sample": "去旅游的"
+            },
+            {
+              "prompt": "妈妈___孩子们___。",
+              "sample": "叫 / 吃饭"
+            },
+            {
+              "prompt": "他们___去的。",
+              "sample": "是坐飞机"
+            },
+            {
+              "prompt": "她___7点___。",
+              "sample": "是 / 起床的"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l01_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "北京烤鸭的吃法",
+            "title_en": "The Proper Way to Enjoy Peking Duck",
+            "video_id": "1-1",
+            "title_vi": "Cách thưởng thức vịt quay Bắc Kinh đúng điệu",
+            "note_en": "Wrap crispy duck slices with sweet bean sauce, scallions, and cucumber strips inside a thin steamed pancake."
+          },
+          "classroom_activity_guide": {
+            "type": "Role-Play",
+            "desc_en": "Pick up a friend at the train station and ask about the purpose of their visit and destination.",
+            "example": [
+              "A：你是第一次来北京吗？",
+              "B：不是，已经是第二次来北京了。"
+            ],
+            "vi": "Đón bạn ở ga tàu hỏa và hỏi thăm mục đích chuyến đi cũng như điểm đến của họ."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l01_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "source_words": [
+            {
+              "zh": "好吃",
+              "pinyin": "hǎochī"
+            },
+            {
+              "zh": "喝",
+              "pinyin": "hē"
+            },
+            {
+              "zh": "茶",
+              "pinyin": "chá"
+            },
+            {
+              "zh": "杯子",
+              "pinyin": "bēizi"
+            },
+            {
+              "zh": "雨",
+              "pinyin": "yǔ"
+            },
+            {
+              "zh": "衣服",
+              "pinyin": "yīfu"
+            }
+          ],
+          "new_compounds": [
+            {
+              "zh": "好喝",
+              "pinyin": "hǎohē",
+              "from": [
+                "好吃",
+                "喝"
+              ],
+              "en": "delicious (to drink)",
+              "vi": "ngon (đồ uống)"
+            },
+            {
+              "zh": "茶杯",
+              "pinyin": "chábēi",
+              "from": [
+                "茶",
+                "杯子"
+              ],
+              "en": "teacup",
+              "vi": "tách trà, cốc trà"
+            },
+            {
+              "zh": "雨衣",
+              "pinyin": "yǔyī",
+              "from": [
+                "雨",
+                "衣服"
+              ],
+              "en": "raincoat",
+              "vi": "áo mưa"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "他喜欢喝茶，我就给他买了个（ ）。",
+              "pinyin": "Tā xǐhuan hē chá, wǒ jiù gěi tā mǎile gè ( ).",
+              "answer": "茶杯"
+            },
+            {
+              "no": 2,
+              "sentence": "下雨了，她穿了一件（ ）。",
+              "pinyin": "Xià yǔ le, tā chuānle yí jiàn ( ).",
+              "answer": "雨衣"
+            },
+            {
+              "no": 3,
+              "sentence": "牛奶很（ ），你是在哪儿买的？",
+              "pinyin": "Niúnǎi hěn ( ), nǐ shì zài nǎr mǎi de?",
+              "answer": "好喝"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l01_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "提手旁",
+              "name_py": "tíshǒupáng",
+              "radical": "扌",
+              "examples": [
+                "打",
+                "接"
+              ]
+            },
+            {
+              "name_zh": "两点水",
+              "name_py": "liǎngdiǎnshuǐ",
+              "radical": "冫",
+              "examples": [
+                "冷",
+                "次"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "打",
+              "word": "打电话",
+              "sentence": "请你给她打个电话。"
+            },
+            {
+              "char": "接",
+              "word": "接人",
+              "sentence": "他让我去接一个人。"
+            },
+            {
+              "char": "冷",
+              "word": "很冷",
+              "sentence": "北京现在很冷吧？"
+            },
+            {
+              "char": "次",
+              "word": "这次",
+              "sentence": "我这次是一个人来的。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l01_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "纟",
+              "B": "冫",
+              "C": "忄",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "bù dǒng",
+                "given": "不 董",
+                "target_char": "懂",
+                "answer": "C"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "gěi tā",
+                "given": "合 他",
+                "target_char": "给",
+                "answer": "A"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "liǎng cì",
+                "given": "两 欠",
+                "target_char": "次",
+                "answer": "B"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "他（yǒu）时候不吃晚饭。",
+              "target_pinyin": "yǒu",
+              "answer": "有"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我现在（yǐ）经到北京了。",
+              "target_pinyin": "yǐ",
+              "answer": "已"
+            },
+            {
+              "q_no": 30,
+              "sentence": "这个不太贵，（nà）我们买这个吧。",
+              "target_pinyin": "nà",
+              "answer": "那"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 1",
+      "pages": [
+        {
+          "page_id": "hsk2_l01_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/1-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "次",
+              "B": "懂",
+              "C": "给",
+              "D": "不好意思",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "我是昨天（ ）妈妈打的电话。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "sentence": "这已经是我第三（ ）来西安旅游了。",
+                "answer": "A"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：这几个字的意思我都不（ ）。 男：我们去找老师问一下吧。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：（ ），我家里有点儿事，今天不能去了。 女：好的，那你就明天再来吧。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "不是，我是来上学的。",
+              "B": "不客气，有事就给我打电话。",
+              "C": "王老师，她说这儿的饺子非常好吃。",
+              "D": "我爸爸，他是中国人。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "你是来旅游的吧？",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "prompt": "是谁给你介绍的这家饭店？",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "prompt": "谢谢你这几天都来帮忙。",
+                "answer": "B"
+              },
+              {
+                "q_no": 21,
+                "prompt": "是谁让你学中文的？",
+                "answer": "D"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "到了西安，朋友来接我们，还给我们介绍了一家饭店。我们开车去了那里，菜都很好吃。",
+              "question": "朋友介绍了什么？",
+              "options": [
+                "A 车",
+                "B 饭店",
+                "C 西安"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "我在北京旅游的时候，一雪姐请我吃了烤鸭，还给我介绍了很多东西。现在，我们已经是好朋友了。",
+              "question": "他在北京旅游时，一雪：",
+              "options": [
+                "A 请他吃饭",
+                "B 开车接他",
+                "C 不在北京"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "我家在北京，我爸爸现在在上海工作，他让我和妈妈这个星期六坐火车去上海看他。爸爸说，他会接我们。",
+              "question": "爸爸现在在哪儿工作？",
+              "options": [
+                "A 北京",
+                "B 上海",
+                "C 西安"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "test_id": "hsk2_mock_test",
+  "hsk_level": 2,
+  "title": {
+    "zh": "HSK（二级）模拟试卷",
+    "en": "HSK Mock Test (Level 2)",
+    "vi": "Đề thi thử HSK (Cấp 2)"
+  },
+  "meta": {
+    "total_questions": 60,
+    "duration_minutes": 60,
+    "audio": "audio/hsk2/wb/mock_listening.mp3",
+    "sections": [
+      {
+        "name": "Listening",
+        "zh": "听力",
+        "questions": 25,
+        "minutes": 17
+      },
+      {
+        "name": "Reading",
+        "zh": "阅读",
+        "questions": 25,
+        "minutes": 25
+      },
+      {
+        "name": "Writing",
+        "zh": "书写",
+        "questions": 10,
+        "minutes": 10
+      }
+    ]
+  },
+  "listening": {
+    "audio": "audio/hsk2/wb/mock_listening.mp3",
+    "part1_image_choice": {
+      "range": "1-5",
+      "instruction": "听一句话，选择正确图片。每题听两次。(Listen to each sentence and choose the correct picture.)",
+      "items": [
+        {
+          "q_no": 1,
+          "options": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "q_no": 2,
+          "options": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "q_no": 3,
+          "options": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "q_no": 4,
+          "options": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "q_no": 5,
+          "options": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "instruction_vi": "Nghe mỗi câu và chọn hình ảnh đúng (mỗi câu nghe 2 lần)."
+    },
+    "part2_dialogue_image": {
+      "range": "6-15",
+      "instruction": "听对话，选择最匹配的图片。每题听两次。(Listen to each dialogue and choose the matching picture.)",
+      "set1_6_10": [
+        {
+          "q_no": 6,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        {
+          "q_no": 7,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        {
+          "q_no": 8,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        {
+          "q_no": 9,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        {
+          "q_no": 10,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        }
+      ],
+      "set2_11_15": [
+        {
+          "q_no": 11,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "q_no": 12,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "q_no": 13,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "q_no": 14,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "q_no": 15,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        }
+      ],
+      "instruction_vi": "Nghe hội thoại và chọn hình ảnh tương ứng (mỗi câu nghe 2 lần)."
+    },
+    "part3_dialogue_mcq": {
+      "range": "16-25",
+      "instruction": "听对话，选择正确答案。每题听两次。(Listen to each dialogue and choose the correct answer.)",
+      "items": [
+        {
+          "q_no": 16,
+          "options": [
+            "A 家里 (jiā li)",
+            "B 饭馆 (fànguǎn)",
+            "C 电影院 (diànyǐngyuàn)"
+          ]
+        },
+        {
+          "q_no": 17,
+          "options": [
+            "A 上课 (shàngkè)",
+            "B 游泳 (yóuyǒng)",
+            "C 踢球 (tī qiú)"
+          ]
+        },
+        {
+          "q_no": 18,
+          "options": [
+            "A 药店 (yàodiàn)",
+            "B 学校 (xuéxiào)",
+            "C 咖啡店 (kāfēidiàn)"
+          ]
+        },
+        {
+          "q_no": 19,
+          "options": [
+            "A 走路 (zǒulù)",
+            "B 做菜 (zuò cài)",
+            "C 吃饭 (chī fàn)"
+          ]
+        },
+        {
+          "q_no": 20,
+          "options": [
+            "A 东西贵 (dōngxi guì)",
+            "B 不太近 (bú tài jìn)",
+            "C 东西不好 (dōngxi bù hǎo)"
+          ]
+        },
+        {
+          "q_no": 21,
+          "options": [
+            "A 打车 (dǎchē)",
+            "B 坐地铁 (zuò dìtiě)",
+            "C 坐公交车 (zuò gōngjiāochē)"
+          ]
+        },
+        {
+          "q_no": 22,
+          "options": [
+            "A 休息 (xiūxi)",
+            "B 去跑步 (qù pǎobù)",
+            "C 洗衣服 (xǐ yīfu)"
+          ]
+        },
+        {
+          "q_no": 23,
+          "options": [
+            "A 今天 (jīntiān)",
+            "B 星期六 (Xīngqīliù)",
+            "C 星期天 (Xīngqītiān)"
+          ]
+        },
+        {
+          "q_no": 24,
+          "options": [
+            "A 火车站 (huǒchēzhàn)",
+            "B 火车上 (huǒchē shang)",
+            "C 出租车上 (chūzūchē shang)"
+          ]
+        },
+        {
+          "q_no": 25,
+          "options": [
+            "A 商店 (shāngdiàn)",
+            "B 超市 (chāoshì)",
+            "C 水果店 (shuǐguǒdiàn)"
+          ]
+        }
+      ],
+      "instruction_vi": "Nghe hội thoại và chọn đáp án đúng (mỗi câu nghe 2 lần)."
+    }
+  },
+  "reading": {
+    "part1_sentence_image": {
+      "range": "26-30",
+      "instruction": "选择与句子最匹配的图片。(Choose the picture that best matches each sentence.)",
+      "items": [
+        {
+          "q_no": 26,
+          "zh": "这家饭馆的鱼做得真不错！",
+          "pinyin": "Zhè jiā fànguǎn de yú zuò de zhēn búcuò!"
+        },
+        {
+          "q_no": 27,
+          "zh": "这间教室里没有人，我们进去学习吧。",
+          "pinyin": "Zhè jiān jiàoshì li méiyǒu rén, wǒmen jìnqù xuéxí ba."
+        },
+        {
+          "q_no": 28,
+          "zh": "我坐地铁过去，这样能快一些。",
+          "pinyin": "Wǒ zuò dìtiě guòqù, zhèyàng néng kuài yìxiē."
+        },
+        {
+          "q_no": 29,
+          "zh": "这是我新买的手表，你觉得怎么样？",
+          "pinyin": "Zhè shì wǒ xīn mǎi de shǒubiǎo, nǐ juéde zěnmeyàng?"
+        },
+        {
+          "q_no": 30,
+          "zh": "我身体不舒服，今天没去学校。",
+          "pinyin": "Wǒ shēntǐ bù shūfu, jīntiān méi qù xuéxiào."
+        }
+      ],
+      "instruction_vi": "Chọn hình ảnh khớp nhất với mỗi câu."
+    },
+    "part2_cloze": {
+      "range": "31-35",
+      "options": {
+        "A": "长",
+        "B": "拿",
+        "C": "丈夫",
+        "D": "高中",
+        "E": "完",
+        "F": "告诉"
+      },
+      "items": [
+        {
+          "q_no": 31,
+          "sentence": "你手里（ ）的是什么？",
+          "answer": "B"
+        },
+        {
+          "q_no": 32,
+          "sentence": "我弟弟今年16岁，正在上（ ）。",
+          "answer": "D"
+        },
+        {
+          "q_no": 33,
+          "sentence": "请（ ）我这个字是什么意思。",
+          "answer": "F"
+        },
+        {
+          "q_no": 34,
+          "sentence": "女：这些题你做了多（ ）时间？ 男：我做了半个多小时。",
+          "answer": "A"
+        },
+        {
+          "q_no": 35,
+          "sentence": "男：昨天来找你的那个人是你（ ）吗？ 女：不是，那是我弟弟。",
+          "answer": "C"
+        }
+      ]
+    },
+    "part3_match": {
+      "range": "36-45",
+      "set1_36_40": {
+        "options": {
+          "A": "回来，我就回去过个年。",
+          "B": "您出门往左走，很快就能看到。",
+          "C": "我也做错了，我们一起去问老师吧。",
+          "D": "这几天没有好看的电影，还是别去了吧。",
+          "E": "他出去了，一会儿就回来。",
+          "F": "昨天是我的生日，这是朋友送给我的。"
+        },
+        "items": [
+          {
+            "q_no": 36,
+            "prompt": "请问，洗手间在哪儿？",
+            "answer": "B"
+          },
+          {
+            "q_no": 37,
+            "prompt": "我们晚上去看电影吧。",
+            "answer": "D"
+          },
+          {
+            "q_no": 38,
+            "prompt": "你帮我看看这个题怎么做。",
+            "answer": "C"
+          },
+          {
+            "q_no": 39,
+            "prompt": "这是你新买的包？真漂亮。",
+            "answer": "F"
+          },
+          {
+            "q_no": 40,
+            "prompt": "小李说你要回国了，还回来吗？",
+            "answer": "A"
+          }
+        ]
+      },
+      "set2_41_45": {
+        "options": {
+          "A": "还有一个多星期。",
+          "B": "女孩儿比男孩儿多一些。",
+          "C": "因为这是我最喜欢的颜色。",
+          "D": "爷爷去买菜了，奶奶在准备晚饭。",
+          "E": "还不错，但我记得家里有一件这样的衣服。"
+        },
+        "items": [
+          {
+            "q_no": 41,
+            "prompt": "你爷爷、奶奶呢？",
+            "answer": "D"
+          },
+          {
+            "q_no": 42,
+            "prompt": "你们什么时候开学？",
+            "answer": "A"
+          },
+          {
+            "q_no": 43,
+            "prompt": "你怎么买了个绿色的？",
+            "answer": "C"
+          },
+          {
+            "q_no": 44,
+            "prompt": "你觉得这件衣服怎么样？",
+            "answer": "E"
+          },
+          {
+            "q_no": 45,
+            "prompt": "你们班男孩儿多还是女孩儿多？",
+            "answer": "B"
+          }
+        ]
+      }
+    },
+    "part4_mcq": {
+      "range": "46-50",
+      "items": [
+        {
+          "q_no": 46,
+          "passage": "虽然左边的花比右边的贵一些，但是颜色很好看，还是买左边的吧。",
+          "question": "为什么买左边的花？",
+          "options": [
+            "A 很便宜",
+            "B 颜色多",
+            "C 很好看"
+          ],
+          "answer": "C"
+        },
+        {
+          "q_no": 47,
+          "passage": "我从小就喜欢踢足球，踢球时我不觉得累，每次踢完球都很高兴。",
+          "question": "踢球让他觉得：",
+          "options": [
+            "A 很累",
+            "B 很快乐",
+            "C 没意思"
+          ],
+          "answer": "B"
+        },
+        {
+          "q_no": 48,
+          "passage": "小李的桌子下面放着她的书包，桌子上放着一杯奶茶，那是她最喜欢喝的。",
+          "question": "奶茶在哪儿？",
+          "options": [
+            "A 桌子上",
+            "B 桌子下",
+            "C 书包里"
+          ],
+          "answer": "A"
+        },
+        {
+          "q_no": 49,
+          "passage": "我这几周工作很忙，经常头疼，眼睛也不舒服，就去医院看了看。医生说问题不大，让我多休息。",
+          "question": "医生让他做什么？",
+          "options": [
+            "A 工作",
+            "B 休息",
+            "C 去医院"
+          ],
+          "answer": "B"
+        },
+        {
+          "q_no": 50,
+          "passage": "就要过年了，我和丈夫去超市买了一些肉、菜和水果回来。但是，今天去的时候鱼卖完了，所以我们明天还要再去一次。",
+          "question": "他们明天去买什么？",
+          "options": [
+            "A 鱼",
+            "B 菜",
+            "C 水果"
+          ],
+          "answer": "A"
+        }
+      ]
+    }
+  },
+  "writing": {
+    "part1_radical_assembly": {
+      "range": "51-55",
+      "options": {
+        "A": "忄",
+        "B": "纟",
+        "C": "亻",
+        "D": "巾",
+        "E": "十",
+        "F": "灬"
+      },
+      "items": [
+        {
+          "q_no": 51,
+          "pinyin": "bāng máng",
+          "given": "邦 忙",
+          "target_char": "帮",
+          "answer": "D"
+        },
+        {
+          "q_no": 52,
+          "pinyin": "hóng sè",
+          "given": "工 色",
+          "target_char": "红",
+          "answer": "B"
+        },
+        {
+          "q_no": 53,
+          "pinyin": "dàn shì",
+          "given": "旦 是",
+          "target_char": "但",
+          "answer": "C"
+        },
+        {
+          "q_no": 54,
+          "pinyin": "bù dǒng",
+          "given": "不 董",
+          "target_char": "懂",
+          "answer": "A"
+        },
+        {
+          "q_no": 55,
+          "pinyin": "diǎn cài",
+          "given": "占 菜",
+          "target_char": "点",
+          "answer": "F"
+        }
+      ]
+    },
+    "part2_pinyin_to_hanzi": {
+      "range": "56-60",
+      "items": [
+        {
+          "q_no": 56,
+          "sentence": "我到（xué）校门口了，你呢？",
+          "target_pinyin": "xué",
+          "answer": "学"
+        },
+        {
+          "q_no": 57,
+          "sentence": "这次考试他考了第一（míng）。",
+          "target_pinyin": "míng",
+          "answer": "名"
+        },
+        {
+          "q_no": 58,
+          "sentence": "电影院（hòu）面开了一家大超市。",
+          "target_pinyin": "hòu",
+          "answer": "后"
+        },
+        {
+          "q_no": 59,
+          "sentence": "我是新来的，所以您（kě）能没见过我。",
+          "target_pinyin": "kě",
+          "answer": "可"
+        },
+        {
+          "q_no": 60,
+          "sentence": "都十点了，你（wèi）什么还不去机场？",
+          "target_pinyin": "wèi",
+          "answer": "为"
+        }
+      ]
+    }
+  }
+}

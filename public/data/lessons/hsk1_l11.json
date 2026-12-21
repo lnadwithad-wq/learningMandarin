@@ -1,0 +1,1793 @@
+{
+  "lesson_id": "hsk1_l11",
+  "hsk_level": 1,
+  "lesson_no": 11,
+  "title": {
+    "zh": "我读大学呢",
+    "pinyin": "Wǒ dú dàxué ne",
+    "vi": "Tôi đang học đại học",
+    "en": "I'm studying at university"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0330",
+    "HSK1_0099",
+    "HSK1_0471",
+    "HSK1_0470",
+    "HSK1_0459",
+    "HSK1_0187",
+    "HSK1_0042",
+    "HSK1_0452",
+    "HSK1_0089",
+    "HSK1_0062",
+    "HSK1_0063",
+    "HSK1_0415",
+    "SUP_0040",
+    "HSK1_0074",
+    "HSK1_0285",
+    "HSK1_0345",
+    "HSK1_0344",
+    "HSK1_0254",
+    "HSK1_0249",
+    "HSK1_0492",
+    "HSK1_0376",
+    "HSK2_0145",
+    "HSK1_0346",
+    "HSK1_0420",
+    "HSK1_0401"
+  ],
+  "char_ids": [
+    "C_0452",
+    "C_0086",
+    "C_0881",
+    "C_0347",
+    "C_0613",
+    "C_0825",
+    "C_0512",
+    "C_0245",
+    "C_0405",
+    "C_0353",
+    "C_0798",
+    "C_0773",
+    "C_0267",
+    "C_0292",
+    "C_0588",
+    "C_0154",
+    "C_0356",
+    "C_0789",
+    "C_0344",
+    "C_0612",
+    "C_0743",
+    "C_0826",
+    "C_0833",
+    "C_0221",
+    "C_0457",
+    "C_0268",
+    "C_0844",
+    "C_0308",
+    "C_0771",
+    "C_0738",
+    "C_0312",
+    "C_0471",
+    "C_0177"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l11_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Dùng 3 cấu trúc diễn tả hành động đang diễn ra (在/正在 + V; 在/正在 + V + 呢; V + 呢).",
+              "en": "Be able to understand and use three structures to express actions in progress."
+            },
+            {
+              "vi": "Nắm vững câu hỏi chính phản (X + 不/没 + X).",
+              "en": "Be able to understand and form questions using the affirmative-negative question pattern."
+            },
+            {
+              "vi": "Nắm vững động từ năng nguyện “要” diễn tả dự định, mong muốn.",
+              "en": "Master the use of the modal verb “要” to express the desire or intention to do something."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "开车",
+                "pinyin": "kāichē",
+                "vi": "Lái xe",
+                "emoji": "🚗🛣️",
+                "image_url": null,
+                "en": "to drive (a car)"
+              },
+              {
+                "key": "B",
+                "zh": "睡觉",
+                "pinyin": "shuì jiào",
+                "vi": "Đi ngủ",
+                "emoji": "😴🛏️",
+                "image_url": null,
+                "en": "to sleep; to go to bed"
+              },
+              {
+                "key": "C",
+                "zh": "问",
+                "pinyin": "wèn",
+                "vi": "Hỏi",
+                "emoji": "❓💬",
+                "image_url": null,
+                "en": "to ask"
+              },
+              {
+                "key": "D",
+                "zh": "饭店",
+                "pinyin": "fàndiàn",
+                "vi": "Nhà hàng",
+                "emoji": "🍽️🏠",
+                "image_url": null,
+                "en": "restaurant; hotel"
+              },
+              {
+                "key": "E",
+                "zh": "找",
+                "pinyin": "zhǎo",
+                "vi": "Tìm kiếm",
+                "emoji": "🔍",
+                "image_url": null,
+                "en": "to look for; to find; to give change"
+              },
+              {
+                "key": "F",
+                "zh": "大学生",
+                "pinyin": "dàxuéshēng",
+                "vi": "Sinh viên đại học",
+                "emoji": "🧑‍🎓🎓",
+                "image_url": null,
+                "en": "university student"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l11_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在路上，李文在找饭店，王一飞给他打电话。",
+            "vi": "Trên đường, Lý Văn đang tìm nhà hàng thì Vương Nhất Phi gọi điện cho cậu ấy.",
+            "en": "On the road, while Li Wen was looking for the restaurant, Wang Yifei called him."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/11-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/11-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0330",
+            "HSK1_0099",
+            "HSK1_0471",
+            "HSK1_0470",
+            "HSK1_0459",
+            "HSK1_0187",
+            "HSK1_0042"
+          ],
+          "lines": [
+            {
+              "line_id": "l11_t1_1",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "喂，李文，你什么时候能到饭店？",
+              "pinyin": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
+              "vi": "Alo, Lý Văn, khi nào em đến được nhà hàng?",
+              "en": "Hello, Li Wen. When will you arrive at the restaurant?",
+              "tokens": [
+                {
+                  "text": "喂",
+                  "ref_id": "HSK2_0573"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "李文",
+                  "ref_id": "SUP_0010"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "时候",
+                  "ref_id": "HSK1_0330"
+                },
+                {
+                  "text": "能",
+                  "ref_id": "HSK1_0267"
+                },
+                {
+                  "text": "到",
+                  "ref_id": "HSK1_0064"
+                },
+                {
+                  "text": "饭店",
+                  "ref_id": "HSK1_0099"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t1_2",
+              "speaker_id": "LI_WEN",
+              "zh": "还不知道，正在找呢。它是不是在超市后边？",
+              "pinyin": "Hái bù zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?",
+              "vi": "Em vẫn chưa biết nữa, đang tìm đây. Có phải nó ở sau siêu thị không ạ?",
+              "en": "Not sure yet. I'm looking for it now. Is it behind the supermarket?",
+              "tokens": [
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "知道",
+                  "ref_id": "HSK1_0471"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "正在",
+                  "ref_id": "HSK1_0470"
+                },
+                {
+                  "text": "找",
+                  "ref_id": "HSK1_0459"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "它",
+                  "ref_id": "HSK2_0514"
+                },
+                {
+                  "text": "是不是",
+                  "ref_id": "HSK1_0335"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "超市",
+                  "ref_id": "HSK2_0060"
+                },
+                {
+                  "text": "后边",
+                  "ref_id": "SUP_0041"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t1_3",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "是的。你开车没开车？",
+              "pinyin": "Shì de. Nǐ kāichē méi kāichē?",
+              "vi": "Đúng rồi. Em có lái xe không?",
+              "en": "Yes, it is. Are you driving or not?",
+              "tokens": [
+                {
+                  "text": "是的",
+                  "ref_id": "SUP_0017"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "开车",
+                  "ref_id": "HSK1_0187"
+                },
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "开车",
+                  "ref_id": "HSK1_0187"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t1_4",
+              "speaker_id": "LI_WEN",
+              "zh": "我没开车，坐车呢。",
+              "pinyin": "Wǒ méi kāichē, zuò chē ne.",
+              "vi": "Em không lái xe, em đang đi xe (taxi) ạ.",
+              "en": "No, I'm not driving. I'm taking a taxi.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "开车",
+                  "ref_id": "HSK1_0187"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "坐",
+                  "ref_id": "HSK1_0495"
+                },
+                {
+                  "text": "车",
+                  "ref_id": "HSK1_0042"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "你什么时候能到饭店？",
+                "vi": "Khi nào em đến được nhà hàng?",
+                "en": "When can you arrive at the restaurant?"
+              },
+              {
+                "zh": "还不知道，正在找呢。",
+                "vi": "Vẫn chưa biết nữa, đang tìm đây.",
+                "en": "I don't know yet, I'm still looking for it."
+              },
+              {
+                "zh": "我没开车，坐车呢。",
+                "vi": "Em không lái xe, đang đi xe ạ.",
+                "en": "No, I'm not driving. I'm taking a taxi."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g28",
+              "title_zh": "正反问",
+              "title_vi": "Câu hỏi chính phản (X + 不/没 + X)",
+              "title_en": "Affirmative-Negative Questions",
+              "explanation_vi": "Lặp lại động từ hoặc tính từ theo mẫu X + 不/没 + X để hỏi Có/Không (không dùng chung với 吗): 它是不是在超市后边？ / 你去没去学校？ / 这件衣服贵不贵？",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "它是不是在超市后边？",
+                  "pinyin": "Tā shì bu shì zài chāoshì hòubian?",
+                  "vi": "Nó có phải ở sau siêu thị không?",
+                  "audio": null,
+                  "en": "Is it behind the supermarket?"
+                },
+                {
+                  "zh": "这件衣服好看不好看？",
+                  "pinyin": "Zhè jiàn yīfu hǎokàn bù hǎokàn?",
+                  "vi": "Chiếc áo này có đẹp không?",
+                  "audio": null,
+                  "en": "Does this piece of clothing look nice?"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Repeat the verb or adjective as X + 不/没 + X for Yes/No questions (never combine with 吗): 这件衣服贵不贵？"
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在饭店里，王一飞和李文见面后聊天儿。",
+            "vi": "Trong nhà hàng, Vương Nhất Phi và Lý Văn gặp nhau trò chuyện.",
+            "en": "After meeting at the restaurant, Wang Yifei and Li Wen were chatting."
+          },
+          "pre_listening": [
+            {
+              "id": "l11_pl2_1",
+              "question_zh": "李文（ ）读大学。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "不"
+                },
+                {
+                  "key": "B",
+                  "zh": "没"
+                },
+                {
+                  "key": "C",
+                  "zh": "在"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l11_pl2_2",
+              "question_zh": "李文很忙，有很多（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "课"
+                },
+                {
+                  "key": "B",
+                  "zh": "书"
+                },
+                {
+                  "key": "C",
+                  "zh": "椅子"
+                }
+              ],
+              "answer": "A"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/11-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/11-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0452",
+            "HSK1_0089",
+            "HSK1_0062",
+            "HSK1_0063",
+            "HSK1_0415",
+            "SUP_0040"
+          ],
+          "lines": [
+            {
+              "line_id": "l11_t2_1",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "你还在读大学吗？",
+              "pinyin": "Nǐ hái zài dú dàxué ma?",
+              "vi": "Em vẫn đang học đại học à?",
+              "en": "Are you still studying at university?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "读",
+                  "ref_id": "HSK1_0089"
+                },
+                {
+                  "text": "大学",
+                  "ref_id": "HSK1_0062"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t2_2",
+              "speaker_id": "LI_WEN",
+              "zh": "对，我读大学呢，还是大学生。",
+              "pinyin": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.",
+              "vi": "Vâng, em đang học đại học, vẫn là sinh viên.",
+              "en": "Yes. I'm studying at university, and I'm still an undergraduate.",
+              "tokens": [
+                {
+                  "text": "对",
+                  "ref_id": "HSK1_0091"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "读",
+                  "ref_id": "HSK1_0089"
+                },
+                {
+                  "text": "大学",
+                  "ref_id": "HSK1_0062"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "大学生",
+                  "ref_id": "HSK1_0063"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t2_3",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "你们学习忙不忙？",
+              "pinyin": "Nǐmen xuéxí máng bu máng?",
+              "vi": "Việc học của các em có bận không?",
+              "en": "Are you busy with your studies?",
+              "tokens": [
+                {
+                  "text": "你们",
+                  "ref_id": "HSK1_0269"
+                },
+                {
+                  "text": "学习",
+                  "ref_id": "HSK1_0417"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t2_4",
+              "speaker_id": "LI_WEN",
+              "zh": "非常忙，我学医，我们的课很多。",
+              "pinyin": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.",
+              "vi": "Bận lắm ạ, em học y nên lịch học dày đặc.",
+              "en": "Very busy. I major in medicine, and we have a lot of classes.",
+              "tokens": [
+                {
+                  "text": "非常",
+                  "ref_id": "HSK1_0107"
+                },
+                {
+                  "text": "忙",
+                  "ref_id": "HSK1_0228"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "学",
+                  "ref_id": "HSK1_0415"
+                },
+                {
+                  "text": "医",
+                  "ref_id": "SUP_0040"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我们",
+                  "ref_id": "HSK1_0378"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "课",
+                  "ref_id": "HSK1_0197"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "多",
+                  "ref_id": "HSK1_0093"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "你还在读大学吗？",
+                "vi": "Em vẫn đang học đại học à?",
+                "en": "Are you still studying at university?"
+              },
+              {
+                "zh": "你们学习忙不忙？",
+                "vi": "Việc học của các em có bận không?",
+                "en": "Are you busy with your studies?"
+              },
+              {
+                "zh": "我学医，我们的课很多。",
+                "vi": "Em học y nên bọn em có rất nhiều tiết học.",
+                "en": "I study medicine, so we have many classes."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g29",
+              "title_zh": "时间副词“在/正在”",
+              "title_vi": "Phó từ chỉ tiếp diễn “在/正在”",
+              "title_en": "Temporal Adverbs “在/正在”",
+              "explanation_vi": "Ba cách diễn tả hành động đang diễn ra: (1) 在/正在 + V; (2) 在/正在 + V + 呢; (3) V + 呢. Phủ định dùng 没(有): 我没买菜，买水果呢。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "学生们正在上课呢。",
+                  "pinyin": "Xuéshēngmen zhèngzài shàngkè ne.",
+                  "vi": "Các học sinh đang lên lớp.",
+                  "audio": null,
+                  "en": "The students are having class right now."
+                },
+                {
+                  "zh": "你在做什么呢？我正在看电视。",
+                  "pinyin": "Nǐ zài zuò shénme ne? Wǒ zhèngzài kàn diànshì.",
+                  "vi": "Bạn đang làm gì thế? Tôi đang xem tivi.",
+                  "audio": null,
+                  "en": "What are you doing? I am watching TV."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Three ways to express ongoing action: (1) 在/正在 + V; (2) 在/正在 + V + 呢; (3) V + 呢. Negate with 没(有)."
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "星期六早上，刘明要去医院加班，出门前和女儿对话。",
+            "vi": "Sáng thứ Bảy, Lưu Minh phải đến bệnh viện làm thêm, trước khi ra cửa nói chuyện với con gái.",
+            "en": "On Saturday morning, Liu Ming was going to the hospital to work overtime. Before leaving, he talked with his daughter."
+          },
+          "pre_listening": [
+            {
+              "id": "l11_pl3_1",
+              "question_zh": "弟弟正在（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "玩"
+                },
+                {
+                  "key": "B",
+                  "zh": "起床"
+                },
+                {
+                  "key": "C",
+                  "zh": "睡觉"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l11_pl3_2",
+              "question_zh": "爸爸问姐姐，弟弟（ ）超市。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "在"
+                },
+                {
+                  "key": "B",
+                  "zh": "去"
+                },
+                {
+                  "key": "C",
+                  "zh": "去不去"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/11-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/11-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0074",
+            "HSK1_0285",
+            "HSK1_0345",
+            "HSK1_0344",
+            "HSK1_0254",
+            "HSK1_0249",
+            "HSK1_0492",
+            "HSK1_0376",
+            "HSK2_0145",
+            "HSK1_0346",
+            "HSK1_0420",
+            "HSK1_0401"
+          ],
+          "lines": [
+            {
+              "line_id": "l11_t3_1",
+              "speaker_id": "LIU_MING",
+              "zh": "弟弟起床没起床呢？",
+              "pinyin": "Dìdi qǐchuáng méi qǐchuáng ne?",
+              "vi": "Em trai con đã dậy chưa?",
+              "en": "Has your younger brother gotten up yet?",
+              "tokens": [
+                {
+                  "text": "弟弟",
+                  "ref_id": "HSK1_0074"
+                },
+                {
+                  "text": "起床",
+                  "ref_id": "HSK1_0285"
+                },
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "起床",
+                  "ref_id": "HSK1_0285"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t3_2",
+              "speaker_id": "LIU_XIAOXUE",
+              "zh": "没起床呢，还在睡觉。",
+              "pinyin": "Méi qǐchuáng ne, hái zài shuì jiào.",
+              "vi": "Vẫn chưa dậy ạ, em ấy còn đang ngủ.",
+              "en": "No, he hasn't gotten up yet. He's still sleeping.",
+              "tokens": [
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "起床",
+                  "ref_id": "HSK1_0285"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "睡觉",
+                  "ref_id": "HSK1_0345"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t3_3",
+              "speaker_id": "LIU_MING",
+              "zh": "还睡呢？他今天去不去那里？",
+              "pinyin": "Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?",
+              "vi": "Vẫn ngủ à? Hôm nay nó có đi chỗ đó không?",
+              "en": "Still sleeping? Is he going there today?",
+              "tokens": [
+                {
+                  "text": "还",
+                  "ref_id": "HSK1_0131"
+                },
+                {
+                  "text": "睡",
+                  "ref_id": "HSK1_0344"
+                },
+                {
+                  "text": "呢",
+                  "ref_id": "HSK1_0266"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                },
+                {
+                  "text": "他",
+                  "ref_id": "HSK1_0351"
+                },
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "那里",
+                  "ref_id": "HSK1_0254"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t3_4",
+              "speaker_id": "LIU_XIAOXUE",
+              "zh": "去哪里？",
+              "pinyin": "Qù nǎlǐ?",
+              "vi": "Đi đâu cơ ạ?",
+              "en": "Where?",
+              "tokens": [
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "哪里",
+                  "ref_id": "HSK1_0249"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t3_5",
+              "speaker_id": "LIU_MING",
+              "zh": "去超市。",
+              "pinyin": "Qù chāoshì.",
+              "vi": "Đi siêu thị ấy.",
+              "en": "To the supermarket.",
+              "tokens": [
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "超市",
+                  "ref_id": "HSK2_0060"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l11_t3_6",
+              "speaker_id": "LIU_XIAOXUE",
+              "zh": "我昨天问他，他对我说，他不去，他今天要和小朋友玩。",
+              "pinyin": "Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán.",
+              "vi": "Hôm qua con hỏi em ấy, em ấy nói với con là không đi, hôm nay em ấy định chơi với các bạn nhỏ.",
+              "en": "I asked him yesterday. He told me he wasn't going. He's going to play with his friends today.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "昨天",
+                  "ref_id": "HSK1_0492"
+                },
+                {
+                  "text": "问",
+                  "ref_id": "HSK1_0376"
+                },
+                {
+                  "text": "他",
+                  "ref_id": "HSK1_0351"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "他",
+                  "ref_id": "HSK1_0351"
+                },
+                {
+                  "text": "对",
+                  "ref_id": "HSK2_0145"
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "说",
+                  "ref_id": "HSK1_0346"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "他",
+                  "ref_id": "HSK1_0351"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "他",
+                  "ref_id": "HSK1_0351"
+                },
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "要",
+                  "ref_id": "HSK1_0420"
+                },
+                {
+                  "text": "和",
+                  "ref_id": "HSK1_0144"
+                },
+                {
+                  "text": "小朋友",
+                  "ref_id": "HSK1_0401"
+                },
+                {
+                  "text": "玩",
+                  "ref_id": "SUP_0030"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "没起床呢，还在睡觉。",
+                "vi": "Chưa dậy đâu ạ, vẫn đang ngủ.",
+                "en": "No, he hasn't gotten up yet. He's still sleeping."
+              },
+              {
+                "zh": "他今天要和小朋友玩。",
+                "vi": "Hôm nay em ấy định chơi với các bạn nhỏ.",
+                "en": "He is going to play with the kids today."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g30",
+              "title_zh": "能愿动词“要”",
+              "title_vi": "Động từ năng nguyện “要”",
+              "title_en": "Modal Verb “要”",
+              "explanation_vi": "“要” đứng trước động từ biểu thị mong muốn, dự định rõ ràng (muốn, định, sẽ): 妈妈要去超市。 / 白家月要在家里学中文。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "他今天要和小朋友玩。",
+                  "pinyin": "Tā jīntiān yào hé xiǎopéngyǒu wán.",
+                  "vi": "Hôm nay bé định chơi với các bạn nhỏ.",
+                  "audio": null,
+                  "en": "He is going to play with the kids today."
+                },
+                {
+                  "zh": "妈妈要去超市。",
+                  "pinyin": "Māma yào qù chāoshì.",
+                  "vi": "Mẹ định đi siêu thị.",
+                  "audio": null,
+                  "en": "Mom is going to the supermarket."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Placed before a verb to indicate clear intention or plan (“want to / going to”): 妈妈要去超市."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l11_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "那里"
+              },
+              {
+                "key": "B",
+                "zh": "睡觉"
+              },
+              {
+                "key": "C",
+                "zh": "去不去"
+              },
+              {
+                "key": "D",
+                "zh": "要"
+              },
+              {
+                "key": "E",
+                "zh": "正在"
+              }
+            ],
+            "items": [
+              {
+                "id": "l11_c1",
+                "prompt_zh": "你____超市？",
+                "answer": "C"
+              },
+              {
+                "id": "l11_c2",
+                "prompt_zh": "她没在看电视，____学习呢。",
+                "answer": "E"
+              },
+              {
+                "id": "l11_c3",
+                "prompt_zh": "弟弟：姐姐，我们去____玩吧，好不好？ 姐姐：我不去，我____读书。",
+                "answer": [
+                  "A",
+                  "D"
+                ]
+              },
+              {
+                "id": "l11_c4",
+                "prompt_zh": "妈妈：爸爸在做什么？ 孩子：他在____呢。",
+                "answer": "B"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l11_dp1",
+              "image_url": null,
+              "fallback_en": "Books on a desk: Are there books on the desk?",
+              "template_zh": "桌子上____书？",
+              "sample_answer_zh": "桌子上有没有书？"
+            },
+            {
+              "id": "l11_dp2",
+              "image_url": null,
+              "fallback_en": "A boy studying: Younger brother is not sleeping, he is studying.",
+              "template_zh": "弟弟____睡觉，在学习呢。",
+              "sample_answer_zh": "弟弟没在睡觉，在学习呢。"
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "还不知道，正在找呢。",
+              "pinyin": "Hái bù zhīdào, zhèngzài zhǎo ne.",
+              "vi": "Vẫn chưa biết nữa, đang tìm đây.",
+              "en": "I don't know yet, I'm still looking for it."
+            },
+            {
+              "zh": "它是不是在超市后边？",
+              "pinyin": "Tā shì bu shì zài chāoshì hòubian?",
+              "vi": "Có phải nó ở sau siêu thị không?",
+              "en": "Is it behind the supermarket?"
+            },
+            {
+              "zh": "你们学习忙不忙？",
+              "pinyin": "Nǐmen xuéxí máng bu máng?",
+              "vi": "Việc học của các em có bận không?",
+              "en": "Are you busy with your studies?"
+            },
+            {
+              "zh": "没起床呢，还在睡觉。",
+              "pinyin": "Méi qǐchuáng ne, hái zài shuì jiào.",
+              "vi": "Chưa dậy đâu, vẫn đang ngủ.",
+              "en": "No, he hasn't gotten up yet. He's still sleeping."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l11_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Đánh dấu & Phân biệt thanh điệu",
+          "audio": "audio/hsk1/wb/11-1.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0405",
+                "C_0773",
+                "C_0612",
+                "C_0844"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l11_p4_workbook_strokes",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bút họa & Quy tắc bút thuận (IV)",
+          "strokes": [
+            {
+              "name_zh": "横钩",
+              "pinyin": "héng gōu",
+              "vi": "Nét ngang móc (乛)",
+              "en": "Horizontal hook (乛)"
+            },
+            {
+              "name_zh": "竖钩",
+              "pinyin": "shù gōu",
+              "vi": "Nét sổ móc (亅)",
+              "en": "Vertical hook (亅)"
+            },
+            {
+              "name_zh": "斜钩",
+              "pinyin": "xié gōu",
+              "vi": "Nét xiên móc (㇂)",
+              "en": "Slanted hook (㇂)"
+            },
+            {
+              "name_zh": "弯钩",
+              "pinyin": "wān gōu",
+              "vi": "Nét cong móc (㇁)",
+              "en": "Curved hook (㇁)"
+            },
+            {
+              "name_zh": "卧钩",
+              "pinyin": "wò gōu",
+              "vi": "Nét nằm móc (㇃)",
+              "en": "Lying hook (㇃)"
+            }
+          ],
+          "stroke_order_rules": [
+            {
+              "rule_zh": "先外后里，再封口",
+              "rule_vi": "Ngoài trước trong sau, rồi đóng khung",
+              "example_char": "日",
+              "rule_en": "Outside, then inside, then close the frame"
+            }
+          ],
+          "copy_words": [
+            "买卖",
+            "小学",
+            "飞机",
+            "小狗",
+            "怎么样",
+            "中国"
+          ]
+        },
+        {
+          "page_id": "l11_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0005",
+            "R_0313",
+            "R_0042",
+            "R_0183",
+            "R_0094",
+            "R_0306",
+            "R_0061",
+            "R_0248",
+            "R_0031",
+            "R_0096"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0005",
+              "char_ids": [
+                "C_0030"
+              ]
+            },
+            {
+              "component_id": "R_0313",
+              "char_ids": [
+                "C_0030"
+              ]
+            },
+            {
+              "component_id": "R_0042",
+              "char_ids": [
+                "C_0312"
+              ]
+            },
+            {
+              "component_id": "R_0183",
+              "char_ids": [
+                "C_0878"
+              ]
+            },
+            {
+              "component_id": "R_0094",
+              "char_ids": [
+                "C_0577"
+              ]
+            },
+            {
+              "component_id": "R_0306",
+              "char_ids": [
+                "C_0577"
+              ]
+            },
+            {
+              "component_id": "R_0061",
+              "char_ids": [
+                "C_0377"
+              ]
+            },
+            {
+              "component_id": "R_0248",
+              "char_ids": [
+                "C_0377"
+              ]
+            },
+            {
+              "component_id": "R_0031",
+              "char_ids": [
+                "C_0242"
+              ]
+            },
+            {
+              "component_id": "R_0096",
+              "char_ids": [
+                "C_0242"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0030",
+            "C_0312",
+            "C_0878",
+            "C_0577",
+            "C_0377",
+            "C_0242"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0030",
+              "vocab_ids": [
+                "HSK1_0226"
+              ]
+            },
+            {
+              "char_id": "C_0312",
+              "vocab_ids": [
+                "HSK1_0401"
+              ]
+            },
+            {
+              "char_id": "C_0878",
+              "vocab_ids": [
+                "HSK1_0105",
+                "HSK1_0106",
+                "SUP_0013"
+              ]
+            },
+            {
+              "char_id": "C_0577",
+              "vocab_ids": [
+                "HSK2_0195"
+              ]
+            },
+            {
+              "char_id": "C_0377",
+              "vocab_ids": [
+                "HSK1_0457",
+                "HSK2_0710",
+                "HSK2_0708"
+              ]
+            },
+            {
+              "char_id": "C_0242",
+              "vocab_ids": [
+                "HSK1_0127",
+                "HSK1_0128",
+                "HSK1_0129"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0330",
+            "HSK1_0471",
+            "HSK1_0470",
+            "HSK1_0063",
+            "HSK1_0345"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Tôi đang học đại học.",
+              "en": "I'm studying at university.",
+              "answer_zh": "我读大学呢。"
+            },
+            {
+              "vi": "Em trai vẫn chưa dậy, còn đang ngủ.",
+              "en": "Younger brother hasn't gotten up yet, still sleeping.",
+              "answer_zh": "弟弟没起床呢，还在睡觉。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l11_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/11-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1
+                },
+                {
+                  "q": 2
+                },
+                {
+                  "q": 3
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "不吃午饭"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "在外边玩"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "水果便宜"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "能到"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "想去呢"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "没到呢"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "超市"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "外边"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "房间里"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "学校后边"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "超市前边"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "超市后边"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "妈妈正在做饭呢。"
+                },
+                {
+                  "q": 12,
+                  "zh": "你今天不想去学校吗？"
+                },
+                {
+                  "q": 13,
+                  "zh": "我和朋友们在外边玩呢。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "不，我坐出租车。"
+                },
+                {
+                  "key": "B",
+                  "zh": "非常忙。"
+                },
+                {
+                  "key": "C",
+                  "zh": "没有，我在开车呢。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "你开车去吗？",
+                  "answer": "A"
+                },
+                {
+                  "q": 15,
+                  "zh": "你们学习忙不忙？",
+                  "answer": "B"
+                },
+                {
+                  "q": 16,
+                  "zh": "你在吃午饭吗？",
+                  "answer": "C"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "找"
+                },
+                {
+                  "key": "B",
+                  "zh": "睡觉"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "弟弟没起床，还在（ ）呢。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：喂，你到没到饭店呢？ 女：没到呢，我正在（ ）饭店在哪里呢。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc hiểu.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我姐姐今年20岁，正在读大学呢，她学医。",
+                  "question_zh": "说话人的姐姐是：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "老师"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "医生"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "大学生"
+                    }
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "我明天有事，要去学校找老师，不知道老师在不在。",
+                  "question_zh": "说话人明天要去学校见：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "朋友"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "学生"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "老师"
+                    }
+                  ],
+                  "answer": "C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l11_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "还不知道，正在找呢。",
+              "tokens": [
+                "还",
+                "不",
+                "知道",
+                "，",
+                "正在",
+                "找",
+                "呢",
+                "。"
+              ]
+            },
+            {
+              "zh": "你还在读大学吗？",
+              "tokens": [
+                "你",
+                "还",
+                "在",
+                "读",
+                "大学",
+                "吗",
+                "？"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

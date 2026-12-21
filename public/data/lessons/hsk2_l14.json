@@ -1,0 +1,837 @@
+{
+  "lesson_id": "hsk2_l14",
+  "hsk_level": 2,
+  "lesson_no": 14,
+  "title": {
+    "zh": "一个人过年多没意思啊",
+    "pinyin": "Yí gè rén guònián duō méi yìsi a",
+    "vi": "Đón Tết một mình chán biết bao",
+    "en": "It's boring to celebrate the Spring Festival alone"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l14_v01",
+      "zh": "站",
+      "pinyin": "zhàn",
+      "pos": "động từ",
+      "en": "stand",
+      "vi": "đứng"
+    },
+    {
+      "id": "hsk2_l14_v02",
+      "zh": "包",
+      "pinyin": "bāo",
+      "pos": "danh từ / động từ / lượng từ",
+      "en": "bag; wrap; bundle",
+      "vi": "túi; gói"
+    },
+    {
+      "id": "hsk2_l14_v03",
+      "zh": "过年",
+      "pinyin": "guònián",
+      "pos": "động từ",
+      "en": "celebrate the Spring Festival",
+      "vi": "đón Tết"
+    },
+    {
+      "id": "hsk2_l14_v04",
+      "zh": "没意思",
+      "pinyin": "méi yìsi",
+      "pos": "cụm từ",
+      "en": "boring",
+      "vi": "chán; vô vị"
+    },
+    {
+      "id": "hsk2_l14_v05",
+      "zh": "位",
+      "pinyin": "wèi",
+      "pos": "lượng từ",
+      "en": "measure word for people (polite)",
+      "vi": "vị (lượng từ kính trọng cho người)"
+    },
+    {
+      "id": "hsk2_l14_v06",
+      "zh": "前面",
+      "pinyin": "qiánmiàn",
+      "pos": "danh từ",
+      "en": "front",
+      "vi": "phía trước"
+    },
+    {
+      "id": "hsk2_l14_v07",
+      "zh": "房子",
+      "pinyin": "fángzi",
+      "pos": "danh từ",
+      "en": "house; apartment",
+      "vi": "nhà; căn hộ"
+    },
+    {
+      "id": "hsk2_l14_v08",
+      "zh": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "pos": "danh từ",
+      "en": "child; kid",
+      "vi": "trẻ con"
+    },
+    {
+      "id": "hsk2_l14_v09",
+      "zh": "女孩儿",
+      "pinyin": "nǚháir",
+      "pos": "danh từ",
+      "en": "girl",
+      "vi": "bé gái; cô gái"
+    },
+    {
+      "id": "hsk2_l14_v10",
+      "zh": "姓",
+      "pinyin": "xìng",
+      "pos": "động từ",
+      "en": "be surnamed",
+      "vi": "họ (tên họ)"
+    },
+    {
+      "id": "hsk2_l14_v11",
+      "zh": "眼睛",
+      "pinyin": "yǎnjing",
+      "pos": "danh từ",
+      "en": "eye",
+      "vi": "mắt"
+    },
+    {
+      "id": "hsk2_l14_v12",
+      "zh": "跳舞",
+      "pinyin": "tiàowǔ",
+      "pos": "động từ",
+      "en": "dance",
+      "vi": "nhảy múa; khiêu vũ"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l14_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并描述某处存在某人或某物。",
+              "en": "Be able to use existential sentences with 着.",
+              "vi": "Biết sử dụng câu tồn hiện với “着”."
+            },
+            {
+              "zh": "能听懂并使用复合趋向补语表达动作的方向。",
+              "en": "Be able to use compound complements of direction.",
+              "vi": "Biết sử dụng bổ ngữ xu hướng kép."
+            },
+            {
+              "zh": "掌握程度副词“多”的用法。",
+              "en": "Master the exclamatory adverb of degree 多.",
+              "vi": "Nắm vững phó từ chỉ mức độ “多” trong câu cảm thán."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "包",
+                "pinyin": "bāo"
+              },
+              {
+                "label": "B",
+                "zh": "女孩儿",
+                "pinyin": "nǚháir"
+              },
+              {
+                "label": "C",
+                "zh": "跳舞",
+                "pinyin": "tiàowǔ"
+              },
+              {
+                "label": "D",
+                "zh": "眼睛",
+                "pinyin": "yǎnjing"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l14_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Có người đứng dưới lầu",
+          "scene": {
+            "zh": "在回家路上，李文和王一飞边走边聊。",
+            "en": "On their way home, Li Wen and Wang Yifei were walking and chatting.",
+            "vi": "Trên đường về nhà, Lý Văn và cô Vương Nhất Phi vừa đi vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk2/tb/14-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/14-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l14_v01",
+            "hsk2_l14_v02"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文看见哪儿有一个人？",
+              "options": [
+                "A 教室外面",
+                "B 王一飞家里",
+                "C 王一飞家楼下"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "那个人手里拿着什么？",
+              "options": [
+                "A 黑色的包",
+                "B 黑色的裤子",
+                "C 黑色的本子"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "王老师，你家楼下站着一个人。",
+              "pinyin": "Wáng lǎoshī, nǐ jiā lóu xià zhànzhe yí gè rén.",
+              "en": "Ms. Wang, there's someone standing downstairs at your building.",
+              "vi": "Cô Vương ơi, dưới nhà cô có ai đang đứng kìa."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我家楼下？我看看。",
+              "pinyin": "Wǒ jiā lóu xià? Wǒ kànkan.",
+              "en": "Downstairs at my building? Let me take a look.",
+              "vi": "Dưới nhà cô á? Để cô xem nào."
+            },
+            {
+              "speaker": "李文",
+              "zh": "那个人穿着黑色的裤子，手里还拿着一个黑色的包。",
+              "pinyin": "Nàge rén chuānzhe hēisè de kùzi, shǒuli hái názhe yí gè hēisè de bāo.",
+              "en": "That person is wearing black pants and holding a black bag.",
+              "vi": "Người đó mặc quần màu đen, tay còn cầm một chiếc túi màu đen nữa."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "我看见那个人了，他是我男朋友。",
+              "pinyin": "Wǒ kànjiàn nàge rén le, tā shì wǒ nánpéngyou.",
+              "en": "I see him. He is my boyfriend.",
+              "vi": "Cô thấy người đó rồi, anh ấy là bạn trai của cô đấy."
+            },
+            {
+              "speaker": "李文",
+              "zh": "那我们快过去吧。",
+              "pinyin": "Nà wǒmen kuài guòqù ba.",
+              "en": "Let's go over quickly then.",
+              "vi": "Vậy chúng ta mau qua đó đi ạ."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "存现句(2) · Existential Sentences (2)",
+              "explanation": "Location + Verb + 着 + Unspecified Person/Thing.",
+              "examples": [
+                "你家楼下站着一个人。",
+                "爸爸手里拿着一杯咖啡。",
+                "那间教室里坐着不少学生。"
+              ],
+              "explanation_vi": "Nơi chốn + Động từ + 着 + Người / Vật không xác định.",
+              "title_vi": "Câu tồn hiện (2)",
+              "title_zh": "存现句(2)"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l14_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Gặp Dương Đồng Lạc dưới lầu",
+          "scene": {
+            "zh": "在楼下，王一飞见到杨同乐。",
+            "en": "Downstairs, Wang Yifei met Yang Tongle.",
+            "vi": "Ở dưới tầng, Vương Nhất Phi gặp Dương Đồng Lạc."
+          },
+          "audio_dialogue": "audio/hsk2/tb/14-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/14-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l14_v03",
+            "hsk2_l14_v04",
+            "hsk2_l14_v05",
+            "hsk2_l14_v06"
+          ],
+          "pre_listening": [
+            {
+              "q": "杨同乐为什么来找王一飞？",
+              "options": [
+                "A 跟她一起过年",
+                "B 来见她的朋友",
+                "C 送给她新年礼物"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "李文住在哪儿？",
+              "options": [
+                "A 这个楼",
+                "B 前面那个楼",
+                "C 旁边那个楼"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一飞",
+              "zh": "同乐，真是你啊！上次打电话，你说有时间过来看我，没想到这么快就来了！",
+              "pinyin": "Tónglè, zhēn shì nǐ a! Shàng cì dǎ diànhuà, nǐ shuō yǒu shíjiān guòlái kàn wǒ, méi xiǎngdào zhème kuài jiù lái le!",
+              "en": "Tongle, it really is you! Last time we talked on the phone, you said you'd visit me when you had time. I didn't expect you to come so soon!",
+              "vi": "Đồng Lạc, đúng là anh thật này! Lần trước gọi điện anh bảo lúc nào rảnh sẽ qua thăm em, không ngờ anh lại đến nhanh thế!"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了。",
+              "pinyin": "Jiù yào guònián le, nǐ yí gè rén zài zhèr duō méi yìsi a, suǒyǐ wǒ jiù zǎozǎo guòlái le.",
+              "en": "The Spring Festival is almost here. It's no fun for you to be here all alone, so I came here as soon as possible.",
+              "vi": "Sắp Tết rồi, em ở đây một mình buồn chán lắm, nên anh thu xếp qua sớm luôn."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "你能来，我太高兴了！",
+              "pinyin": "Nǐ néng lái, wǒ tài gāoxìng le!",
+              "en": "I'm so happy you could come!",
+              "vi": "Anh đến được em vui quá!"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "一飞，你旁边这位是？",
+              "pinyin": "Yīfēi, nǐ pángbiān zhè wèi shì?",
+              "en": "Yifei, who's this next to you?",
+              "vi": "Nhất Phi, vị bên cạnh em là ai thế?"
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "同乐，这是李文，他在我们学校学医。李文，这是我男朋友杨同乐。",
+              "pinyin": "Tónglè, zhè shì Lǐ Wén, tā zài wǒmen xuéxiào xué yī. Lǐ Wén, zhè shì wǒ nánpéngyou Yáng Tónglè.",
+              "en": "Tongle, this is Li Wen. He's studying medicine at our school. Li Wen, this is my boyfriend, Yang Tongle.",
+              "vi": "Đồng Lạc, đây là Lý Văn, em ấy học ngành y ở trường em. Lý Văn, đây là bạn trai cô, Dương Đồng Lạc."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "李文，很高兴认识你！",
+              "pinyin": "Lǐ Wén, hěn gāoxìng rènshi nǐ!",
+              "en": "Li Wen, nice to meet you!",
+              "vi": "Lý Văn, rất vui được làm quen với em!"
+            },
+            {
+              "speaker": "李文",
+              "zh": "认识你我也很高兴！我家就在前面那个楼，有时间来玩。",
+              "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng! Wǒ jiā jiù zài qiánmiàn nàge lóu, yǒu shíjiān lái wán.",
+              "en": "Nice to meet you too! My home is just in that building up ahead. Feel free to come over when you have time.",
+              "vi": "Em cũng rất vui được làm quen với anh! Nhà em ngay tòa nhà phía trước thôi, khi nào rảnh anh chị sang chơi nhé."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "程度副词“多” · Adverb of Degree 多",
+              "explanation": "Used in exclamatory sentences to express a high degree ('how...').",
+              "examples": [
+                "你一个人在这儿多没意思啊！",
+                "我们一起去多好啊！",
+                "多好看啊！买这件吧。"
+              ],
+              "explanation_vi": "Dùng trong câu cảm thán để nhấn mạnh mức độ cao (“biết bao nhiêu”, “lắm”).",
+              "title_vi": "Phó từ chỉ mức độ “多”",
+              "title_zh": "程度副词“多”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l14_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Trò chuyện ở nhà Vương Nhất Phi",
+          "scene": {
+            "zh": "在王一飞家里，王一飞和杨同乐在客厅聊天儿。",
+            "en": "At Wang Yifei's home, Wang Yifei and Yang Tongle were chatting in the living room.",
+            "vi": "Tại nhà Vương Nhất Phi, Vương Nhất Phi và Dương Đồng Lạc đang trò chuyện trong phòng khách."
+          },
+          "audio_dialogue": "audio/hsk2/tb/14-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/14-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l14_v07",
+            "hsk2_l14_v08",
+            "hsk2_l14_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一飞的房子怎么样？",
+              "options": [
+                "A 很不错",
+                "B 不太大",
+                "C 离学校不近"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "王一飞教楼下的小孩儿做什么？",
+              "options": [
+                "A 打篮球",
+                "B 学中文",
+                "C 做中国菜"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "杨同乐",
+              "zh": "一飞，你住的房子真不错，很大，离学校也不远。",
+              "pinyin": "Yīfēi, nǐ zhù de fángzi zhēn búcuò, hěn dà, lí xuéxiào yě bù yuǎn.",
+              "en": "Yifei, your house is really nice, very big, and not far from school.",
+              "vi": "Nhất Phi, căn nhà em ở đẹp thật đấy, rất rộng lại cách trường không xa."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "是啊！我楼下还住着一家中国人，他们人很好。",
+              "pinyin": "Shì a! Wǒ lóu xià hái zhùzhe yì jiā Zhōngguó rén, tāmen rén hěn hǎo.",
+              "en": "Yes! There's a Chinese family living downstairs, and they are very nice.",
+              "vi": "Đúng vậy! Dưới tầng nhà em còn có một gia đình người Trung Quốc, họ tốt bụng lắm."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "这样你有事情就可以找他们帮忙。",
+              "pinyin": "Zhèyàng nǐ yǒu shìqing jiù kěyǐ zhǎo tāmen bāngmáng.",
+              "en": "Then you can ask them for help if you ever need anything.",
+              "vi": "Vậy có việc gì em có thể nhờ họ giúp đỡ."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "对，我也帮他们家的小孩儿学中文。",
+              "pinyin": "Duì, wǒ yě bāng tāmen jiā de xiǎoháir xué Zhōngwén.",
+              "en": "Yes, I also help their child learn Chinese.",
+              "vi": "Vâng, em cũng giúp con của họ học tiếng Trung nữa."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "我记得你跟我说过，是个女孩儿，学得也很好。",
+              "pinyin": "Wǒ jìde nǐ gēn wǒ shuōguo, shì gè nǚháir, xué de yě hěn hǎo.",
+              "en": "I remember you told me that child was a girl, and she learned so well.",
+              "vi": "Anh nhớ em từng kể với anh đó là một bé gái, học cũng rất giỏi."
+            },
+            {
+              "speaker": "王一飞",
+              "zh": "没错，她经常跑上来找我玩。",
+              "pinyin": "Méi cuò, tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+              "en": "Exactly, she often comes upstairs to play with me.",
+              "vi": "Đúng rồi, bé hay chạy lên tầng tìm em chơi lắm."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "你问问他们什么时候有时间，我请他们吃个饭。",
+              "pinyin": "Nǐ wènwen tāmen shénme shíhou yǒu shíjiān, wǒ qǐng tāmen chī gè fàn.",
+              "en": "You can ask them when they're free, and I'll treat them to a meal.",
+              "vi": "Em hỏi xem khi nào họ có thời gian, anh mời họ đi ăn một bữa nhé."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "复合趋向补语 · Compound Complement of Direction",
+              "explanation": "Verb + 上/下/进/出/回/过 + 来/去 (or 起来). Location object goes BEFORE 来/去 (走出教室去); thing object can go before or after 来/去.",
+              "examples": [
+                "她经常跑上来找我玩。",
+                "同学们都走出教室去了。",
+                "白家月从书包里找出来一个漂亮的本子。"
+              ],
+              "explanation_vi": "Động từ + 上/下/进/出/回/过 + 来/去 (hoặc 起来). Tân ngữ chỉ nơi chốn đặt TRƯỚC 来/去 (走出教室去); tân ngữ chỉ sự vật đặt trước hay sau 来/去 đều được.",
+              "title_vi": "Bổ ngữ xu hướng kép",
+              "title_zh": "复合趋向补语"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l14_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Vương Nhất Phi",
+          "scene": {
+            "zh": "在房间，王一飞在写日记。",
+            "en": "In the room, Wang Yifei was writing in her diary.",
+            "vi": "Trong phòng, Vương Nhất Phi đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk2/tb/14-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/14-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l14_v10",
+            "hsk2_l14_v11",
+            "hsk2_l14_v12"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "王一飞很喜欢唱歌跳舞。",
+              "answer": false
+            },
+            {
+              "statement": "王一飞认识杨同乐的姐姐。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "我男朋友姓杨，叫杨同乐。他高个子、大眼睛，唱歌唱得很好，跳舞跳得也不错。他和我姐姐一起工作，是姐姐介绍我们认识的。他告诉我，从见到我的第一天开始，他就喜欢上我了。",
+            "pinyin": "Wǒ nánpéngyou xìng Yáng, jiào Yáng Tónglè. Tā gāo gèzi, dà yǎnjing, chànggē chàng de hěn hǎo, tiàowǔ tiào de yě búcuò. Tā hé wǒ jiějie yìqǐ gōngzuò, shì jiějie jièshào wǒmen rènshi de. Tā gàosu wǒ, cóng jiàndào wǒ de dì-yī tiān kāishǐ, tā jiù xǐhuan shàng wǒ le.",
+            "en": "My boyfriend's last name is Yang, and his full name is Yang Tongle. He is tall, has big eyes, sings very well, and is also good at dancing. He and my cousin work together, and it was my cousin who introduced us. He told me that he liked me from the very first day he met me.",
+            "vi": "Bạn trai tôi họ Dương, tên đầy đủ là Dương Đồng Lạc. Anh ấy cao ráo, mắt to, hát rất hay và nhảy cũng rất giỏi. Anh ấy làm cùng chỗ với chị họ tôi, và chính chị họ đã giới thiệu chúng tôi với nhau. Anh ấy bảo rằng đã thích tôi ngay từ ngày đầu tiên gặp mặt."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "杨同乐跟谁一起工作？",
+              "options": [
+                "A 王一飞",
+                "B 王一飞的姐姐",
+                "C 王一飞的朋友"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "是谁介绍王一飞和杨同乐认识的？",
+              "options": [
+                "A 他们的朋友",
+                "B 王一飞的姐姐",
+                "C 杨同乐的姐姐"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l14_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "位",
+              "B": "过年",
+              "C": "跳舞",
+              "D": "姓",
+              "E": "眼睛"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "他儿子的___大大的，很漂亮。",
+                "answer": "E"
+              },
+              {
+                "no": 2,
+                "sentence": "他已经几年没回国了，今年想回国___。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "我从小就跟老师学___，学了十多年了。",
+                "answer": "C"
+              },
+              {
+                "no": 4,
+                "sentence": "A：请你介绍一下自己。 B：我___李，叫李明，是从上海来的。",
+                "answer": "D"
+              },
+              {
+                "no": 5,
+                "sentence": "A：您好！请问，就您一___吗？ B：还有个朋友，他一来我们就点菜。",
+                "answer": "A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l14_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "女生",
+              "pinyin": "nǚshēng",
+              "from": [
+                "女孩儿",
+                "学生"
+              ],
+              "en": "female student; girl",
+              "vi": "nữ sinh, bạn nữ"
+            },
+            {
+              "zh": "楼前",
+              "pinyin": "lóu qián",
+              "from": [
+                "楼",
+                "前面"
+              ],
+              "en": "in front of the building",
+              "vi": "trước tòa nhà"
+            },
+            {
+              "zh": "钱包",
+              "pinyin": "qiánbāo",
+              "from": [
+                "钱",
+                "包"
+              ],
+              "en": "wallet",
+              "vi": "ví tiền"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "你们班有多少个（ ）？",
+              "answer": "女生"
+            },
+            {
+              "no": 2,
+              "sentence": "你看见我的（ ）了吗？",
+              "answer": "钱包"
+            },
+            {
+              "no": 3,
+              "sentence": "你看，（ ）站着一个人，手里还拿着花。是来找你的吗？",
+              "answer": "楼前"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l14_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "目字旁",
+              "name_py": "mùzìpáng",
+              "radical": "目",
+              "examples": [
+                "眼",
+                "睡"
+              ]
+            },
+            {
+              "name_zh": "立字旁",
+              "name_py": "lìzìpáng",
+              "radical": "立",
+              "examples": [
+                "站"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "眼",
+              "word": "眼睛",
+              "sentence": "你看，那个女孩儿的眼睛多大啊！"
+            },
+            {
+              "char": "睡",
+              "word": "睡觉",
+              "sentence": "她睡觉睡得很晚。"
+            },
+            {
+              "char": "站",
+              "word": "站着 / 火车站",
+              "sentence": "门口站着一个人。/ 火车站里有很多人。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l14_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "⻊",
+              "B": "亻",
+              "C": "目",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "yí wèi",
+                "given": "一 立",
+                "target_char": "位",
+                "answer": "B"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "yǎn jing",
+                "given": "眼 青",
+                "target_char": "睛",
+                "answer": "C"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "tiào wǔ",
+                "given": "兆 舞",
+                "target_char": "跳",
+                "answer": "A"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "我（xìng）王，叫王一飞。",
+              "target_pinyin": "xìng",
+              "answer": "姓"
+            },
+            {
+              "q_no": 29,
+              "sentence": "我们班男孩儿比（nǚ）孩儿少。",
+              "target_pinyin": "nǚ",
+              "answer": "女"
+            },
+            {
+              "q_no": 30,
+              "sentence": "这本书（méi）意思，我不想看了。",
+              "target_pinyin": "méi",
+              "answer": "没"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 14",
+      "pages": [
+        {
+          "page_id": "hsk2_l14_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/14-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "包",
+              "B": "小孩儿",
+              "C": "前面",
+              "D": "没意思",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "他家（ ）今年七岁，已经上小学了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 15,
+                "sentence": "你个子没有他高，就站在他（ ）吧。",
+                "answer": "C"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：你（ ）里有吃的？快拿出来吧。 男：好，这些都是给你准备的。",
+                "answer": "A"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：这个电影你看过了吧？觉得怎么样？ 女：你别看了，这个电影（ ）。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "是啊，一看就知道她是从小学的。",
+              "B": "太好了，我们多准备点儿他们爱吃的东西。",
+              "C": "电视前面那个是你的吗？",
+              "D": "从这儿走过去，十分钟就到了。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "那个女孩儿跳舞跳得真好！",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "prompt": "我的手表呢？你看见了吗？",
+                "answer": "C"
+              },
+              {
+                "q_no": 20,
+                "prompt": "今年过年，女儿和儿子都会回来。",
+                "answer": "B"
+              },
+              {
+                "q_no": 21,
+                "prompt": "你的新房子真不错，离公司很近。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "弟弟经常很晚睡觉，还喜欢玩手机。他经常说眼睛很累，很不舒服。",
+              "question": "弟弟：",
+              "options": [
+                "A 睡得很早",
+                "B 眼睛不舒服",
+                "C 不爱玩手机"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "中国人过年的时候，孩子们都会回到爸妈家里。爸妈会做很多好吃的，在家等孩子们回来。孩子们会送给爸妈礼物。大家在一起高高兴兴地过个年。",
+              "question": "过年时，爸妈会做什么？",
+              "options": [
+                "A 准备礼物",
+                "B 准备好吃的",
+                "C 跟孩子一起回家"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "家月有一个好看的新包，上面还写着她的名字。她告诉我，这个包是在网上买的，那家店还卖本子和咖啡杯什么的，上面可以写些自己喜欢的字。",
+              "question": "家月的包上面有什么？",
+              "options": [
+                "A 漂亮的花",
+                "B 好看的画",
+                "C 她的名字"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

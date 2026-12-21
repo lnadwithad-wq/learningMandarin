@@ -1,0 +1,919 @@
+{
+  "lesson_id": "hsk2_l02",
+  "hsk_level": 2,
+  "lesson_no": 2,
+  "title": {
+    "zh": "还是打车去北大吧",
+    "pinyin": "Háishi dǎchē qù Běidà ba",
+    "vi": "Hay là bắt taxi đi Đại học Bắc Kinh đi",
+    "en": "Let's take a taxi to Peking University instead"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk2/tb/",
+    "audio_base_wb": "audio/hsk2/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk2_l02_v01",
+      "zh": "公交车",
+      "pinyin": "gōngjiāochē",
+      "pos": "danh từ",
+      "en": "bus",
+      "vi": "xe buýt"
+    },
+    {
+      "id": "hsk2_l02_v02",
+      "zh": "但",
+      "pinyin": "dàn",
+      "pos": "liên từ",
+      "en": "but; yet",
+      "vi": "nhưng"
+    },
+    {
+      "id": "hsk2_l02_v03",
+      "zh": "车站",
+      "pinyin": "chēzhàn",
+      "pos": "danh từ",
+      "en": "stop; station",
+      "vi": "bến xe; trạm xe"
+    },
+    {
+      "id": "hsk2_l02_v04",
+      "zh": "远",
+      "pinyin": "yuǎn",
+      "pos": "tính từ",
+      "en": "far away",
+      "vi": "xa"
+    },
+    {
+      "id": "hsk2_l02_v05",
+      "zh": "打车",
+      "pinyin": "dǎchē",
+      "pos": "động từ",
+      "en": "take/hail a taxi",
+      "vi": "bắt taxi"
+    },
+    {
+      "id": "hsk2_l02_v06",
+      "zh": "还是",
+      "pinyin": "háishi",
+      "pos": "phó từ",
+      "en": "had better",
+      "vi": "vẫn là; hay là"
+    },
+    {
+      "id": "hsk2_l02_v07",
+      "zh": "啊",
+      "pinyin": "a",
+      "pos": "trợ từ",
+      "en": "modal particle (appreciation/agreement)",
+      "vi": "à; nhé; đấy"
+    },
+    {
+      "id": "hsk2_l02_v08",
+      "zh": "万",
+      "pinyin": "wàn",
+      "pos": "số từ",
+      "en": "ten thousand",
+      "vi": "vạn (mười nghìn)"
+    },
+    {
+      "id": "hsk2_l02_v09",
+      "zh": "名",
+      "pinyin": "míng",
+      "pos": "lượng từ / danh từ",
+      "en": "measure word for people; rank; name",
+      "vi": "người (lượng từ); hạng"
+    },
+    {
+      "id": "hsk2_l02_v10",
+      "zh": "网上",
+      "pinyin": "wǎngshang",
+      "pos": "danh từ",
+      "en": "online; on the internet",
+      "vi": "trên mạng"
+    },
+    {
+      "id": "hsk2_l02_v11",
+      "zh": "外国",
+      "pinyin": "wàiguó",
+      "pos": "danh từ",
+      "en": "foreign country",
+      "vi": "nước ngoài"
+    },
+    {
+      "id": "hsk2_l02_v12",
+      "zh": "间",
+      "pinyin": "jiān",
+      "pos": "lượng từ",
+      "en": "measure word for rooms",
+      "vi": "gian; phòng (lượng từ)"
+    },
+    {
+      "id": "hsk2_l02_v13",
+      "zh": "教室",
+      "pinyin": "jiàoshì",
+      "pos": "danh từ",
+      "en": "classroom",
+      "vi": "phòng học"
+    },
+    {
+      "id": "hsk2_l02_v14",
+      "zh": "票",
+      "pinyin": "piào",
+      "pos": "danh từ",
+      "en": "ticket",
+      "vi": "vé"
+    },
+    {
+      "id": "hsk2_l02_v15",
+      "zh": "别",
+      "pinyin": "bié",
+      "pos": "phó từ",
+      "en": "don't; had better not",
+      "vi": "đừng"
+    },
+    {
+      "id": "hsk2_l02_v16",
+      "zh": "过来",
+      "pinyin": "guòlái",
+      "pos": "động từ",
+      "en": "come here; come over",
+      "vi": "qua đây"
+    },
+    {
+      "id": "hsk2_l02_pn01",
+      "zh": "北京大学",
+      "pinyin": "Běijīng Dàxué",
+      "pos": "danh từ riêng",
+      "en": "Peking University",
+      "vi": "Đại học Bắc Kinh"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk2_l02_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍学校的基本情况。",
+              "en": "Be able to understand and talk about basic information about a school.",
+              "vi": "Nghe hiểu và nói được những thông tin cơ bản về một ngôi trường."
+            },
+            {
+              "zh": "能听懂并使用“多”表达大概的数量。",
+              "en": "Be able to understand and use 多 to express approximate quantities.",
+              "vi": "Hiểu và sử dụng được “多” để diễn đạt số lượng ước chừng."
+            },
+            {
+              "zh": "掌握固定格式“还是……吧”的用法，能表达选择。",
+              "en": "Master the fixed pattern 还是……吧 to express preferential choices.",
+              "vi": "Nắm vững cấu trúc cố định “还是……吧” để đưa ra lựa chọn ưu tiên."
+            },
+            {
+              "zh": "了解中国著名学府——北京大学。",
+              "en": "Learn about Peking University.",
+              "vi": "Tìm hiểu về Đại học Bắc Kinh."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "票",
+                "pinyin": "piào"
+              },
+              {
+                "label": "B",
+                "zh": "教室",
+                "pinyin": "jiàoshì"
+              },
+              {
+                "label": "C",
+                "zh": "打车",
+                "pinyin": "dǎchē"
+              },
+              {
+                "label": "D",
+                "zh": "公交车",
+                "pinyin": "gōngjiāochē"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk2_l02_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Ở quầy lễ tân khách sạn",
+          "scene": {
+            "zh": "在宾馆前台，白家月和安妮向服务员咨询。",
+            "en": "At the hotel reception, Bai Jiayue and Annie asked the receptionist for information.",
+            "vi": "Tại quầy lễ tân khách sạn, Bạch Gia Nguyệt và An Ni hỏi nhân viên lễ tân thông tin."
+          },
+          "audio_dialogue": "audio/hsk2/tb/2-1.mp3",
+          "audio_vocab": "audio/hsk2/tb/2-2.mp3",
+          "new_vocab_ids": [
+            "hsk2_l02_v01",
+            "hsk2_l02_v02",
+            "hsk2_l02_v03",
+            "hsk2_l02_v04",
+            "hsk2_l02_v05",
+            "hsk2_l02_v06",
+            "hsk2_l02_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "白家月和安妮想去哪儿？",
+              "options": [
+                "A 饭店",
+                "B 车站",
+                "C 北京大学"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "白家月和安妮怎么去那儿？",
+              "options": [
+                "A 开车",
+                "B 坐出租车",
+                "C 坐公交车"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "请问，这儿有到北京大学的公交车吗？",
+              "pinyin": "Qǐngwèn, zhèr yǒu dào Běijīng Dàxué de gōngjiāochē ma?",
+              "en": "Excuse me, is there a bus from here to Peking University?",
+              "vi": "Xin hỏi, ở đây có xe buýt đi đến Đại học Bắc Kinh không ạ?"
+            },
+            {
+              "speaker": "服务员",
+              "zh": "有，但车站有点儿远。",
+              "pinyin": "Yǒu, dàn chēzhàn yǒudiǎnr yuǎn.",
+              "en": "Yes, but the bus stop is a bit far.",
+              "vi": "Có, nhưng trạm xe buýt hơi xa một chút."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "这儿好打车吗？",
+              "pinyin": "Zhèr hǎo dǎchē ma?",
+              "en": "Is it easy to get a taxi around here?",
+              "vi": "Ở đây có dễ bắt taxi không ạ?"
+            },
+            {
+              "speaker": "服务员",
+              "zh": "好打车。",
+              "pinyin": "Hǎo dǎchē.",
+              "en": "Yes, it is.",
+              "vi": "Dễ bắt lắm."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "谢谢。安妮，我们还是打车去吧。",
+              "pinyin": "Xièxie. Ānnī, wǒmen háishi dǎchē qù ba.",
+              "en": "Thank you. Annie, let's take a taxi instead.",
+              "vi": "Cảm ơn anh/chị. An Ni ơi, chúng ta vẫn nên đi taxi thì hơn."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "好，没问题。",
+              "pinyin": "Hǎo, méi wèntí.",
+              "en": "Okay, no problem.",
+              "vi": "Được, không vấn đề gì."
+            }
+          ],
+          "tips": [
+            "这里“好”的意思是“容易”。(Here, 好 means 'easy'.)"
+          ],
+          "grammar_points": [
+            {
+              "title": "固定格式“还是……吧” · Fixed Pattern 还是……吧",
+              "explanation": "Expresses a preferential choice, meaning 'this way is better'.",
+              "examples": [
+                "我们还是打车去吧。",
+                "那件衣服很好看，还是买那件吧。",
+                "你第一次去北京，还是找个人接你吧。"
+              ],
+              "explanation_vi": "Biểu đạt sự lựa chọn ưu tiên sau khi cân nhắc, mang nghĩa “vẫn nên… thì hơn”.",
+              "title_vi": "Cấu trúc cố định “还是……吧”",
+              "title_zh": "固定格式“还是……吧”"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l02_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Tham quan Đại học Bắc Kinh",
+          "scene": {
+            "zh": "在北京大学，白家月和安妮在参观校园。",
+            "en": "At Peking University, Bai Jiayue and Annie were touring the campus.",
+            "vi": "Tại Đại học Bắc Kinh, Bạch Gia Nguyệt và An Ni đang tham quan khuôn viên trường."
+          },
+          "audio_dialogue": "audio/hsk2/tb/2-3.mp3",
+          "audio_vocab": "audio/hsk2/tb/2-4.mp3",
+          "new_vocab_ids": [
+            "hsk2_l02_v07",
+            "hsk2_l02_v08",
+            "hsk2_l02_v09",
+            "hsk2_l02_v10",
+            "hsk2_l02_v11",
+            "hsk2_l02_v12",
+            "hsk2_l02_v13"
+          ],
+          "pre_listening": [
+            {
+              "q": "北京大学有多少学生？",
+              "options": [
+                "A 三千多",
+                "B 四万多",
+                "C 十万多"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "白家月想在北京大学做什么？",
+              "options": [
+                "A 玩",
+                "B 学习",
+                "C 找教室"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "学校里人真多啊！",
+              "pinyin": "Xuéxiào li rén zhēn duō a!",
+              "en": "It's so crowded on campus!",
+              "vi": "Trong trường đông người thật đấy!"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "是啊，北京大学有四万多名学生呢！",
+              "pinyin": "Shì a, Běijīng Dàxué yǒu sìwàn duō míng xuéshēng ne!",
+              "en": "Yeah! Peking University has over 40,000 students.",
+              "vi": "Đúng vậy, Đại học Bắc Kinh có hơn 40.000 sinh viên cơ mà!"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "你是怎么知道的？",
+              "pinyin": "Nǐ shì zěnme zhīdào de?",
+              "en": "How do you know?",
+              "vi": "Sao cậu biết hay vậy?"
+            },
+            {
+              "speaker": "安妮",
+              "zh": "是网上说的，网上还说北京大学有三千多名外国学生。",
+              "pinyin": "Shì wǎngshang shuō de, wǎngshang hái shuō Běijīng Dàxué yǒu sānqiān duō míng wàiguó xuéshēng.",
+              "en": "I read it online. It also says there are more than 3,000 international students at Peking University.",
+              "vi": "Trên mạng nói thế đấy, trên mạng còn nói Đại học Bắc Kinh có hơn 3.000 lưu học sinh nước ngoài nữa."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "我也想来这儿学习。",
+              "pinyin": "Wǒ yě xiǎng lái zhèr xuéxí.",
+              "en": "I'd love to study here too.",
+              "vi": "Mình cũng muốn đến đây học quá."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "那边就有一间教室，我们去看一下吧。",
+              "pinyin": "Nàbiān jiù yǒu yì jiān jiàoshì, wǒmen qù kàn yíxià ba.",
+              "en": "There's a classroom right over there. Let's go and have a look.",
+              "vi": "Bên kia có một phòng học kìa, chúng ta qua xem thử đi."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "用“多”表达概数 · Expressing Approximate Numbers with 多",
+              "explanation": "Multiples of 10: Numeral + 多 + MW (二十多个学生). Non-multiples of 10: Numeral + MW + 多 (五块多钱).",
+              "examples": [
+                "北京大学有四万多名学生呢！",
+                "教室里有二十多个学生。",
+                "这两个苹果五块多钱。"
+              ],
+              "explanation_vi": "Số tròn chục: Số từ + 多 + Lượng từ (二十多个学生 - hơn 20 học sinh). Số không tròn chục: Số từ + Lượng từ + 多 (五块多钱 - hơn 5 tệ).",
+              "title_vi": "Dùng “多” diễn đạt số ước lượng",
+              "title_zh": "用“多”表达概数"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l02_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Rạp chiếu phim trong trường",
+          "scene": {
+            "zh": "在北京大学，白家月和安妮在参观校园。",
+            "en": "At Peking University, Bai Jiayue and Annie were touring the campus.",
+            "vi": "Tại Đại học Bắc Kinh, Bạch Gia Nguyệt và An Ni đang tham quan khuôn viên trường."
+          },
+          "audio_dialogue": "audio/hsk2/tb/2-5.mp3",
+          "audio_vocab": "audio/hsk2/tb/2-6.mp3",
+          "new_vocab_ids": [
+            "hsk2_l02_v14",
+            "hsk2_l02_v15"
+          ],
+          "pre_listening": [
+            {
+              "q": "安妮说北京大学里有什么？",
+              "options": [
+                "A 银行",
+                "B 电影院",
+                "C 公交车站"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "有的电影票还不到多少钱？",
+              "options": [
+                "A 十块钱",
+                "B 二十块钱",
+                "C 三十块钱"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "安妮",
+              "zh": "家月，你看，学校里有家电影院！",
+              "pinyin": "Jiāyuè, nǐ kàn, xuéxiào li yǒu jiā diànyǐngyuàn!",
+              "en": "Jiayue, look! There is a cinema on campus!",
+              "vi": "Gia Nguyệt nhìn kìa, trong trường có cả rạp chiếu phim nữa!"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "是啊，电影院还不小。",
+              "pinyin": "Shì a, diànyǐngyuàn hái bù xiǎo.",
+              "en": "Yeah, and it's pretty big.",
+              "vi": "Ừ, rạp chiếu phim cũng không nhỏ đâu."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "他们卖的电影票也很便宜。",
+              "pinyin": "Tāmen mài de diànyǐngpiào yě hěn piányi.",
+              "en": "The movie tickets they sell are also very affordable.",
+              "vi": "Vé xem phim họ bán cũng rất rẻ nữa."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "天啊！有的还不到二十块钱。",
+              "pinyin": "Tiān a! Yǒude hái bú dào èrshí kuài qián.",
+              "en": "Goodness! Some are less than 20 yuan.",
+              "vi": "Trời ơi! Có vé còn chưa đến 20 tệ."
+            },
+            {
+              "speaker": "安妮",
+              "zh": "那你想不想去看个电影？",
+              "pinyin": "Nà nǐ xiǎng bu xiǎng qù kàn gè diànyǐng?",
+              "en": "So, do you want to watch a movie?",
+              "vi": "Thế cậu có muốn đi xem phim không?"
+            },
+            {
+              "speaker": "白家月",
+              "zh": "还是别看电影了，北京大学就很好看！",
+              "pinyin": "Háishi bié kàn diànyǐng le, Běijīng Dàxué jiù hěn hǎokàn!",
+              "en": "Let's not watch a movie now. Peking University itself is already fascinating!",
+              "vi": "Thôi đừng xem phim nữa, bản thân Đại học Bắc Kinh đã rất đẹp rồi!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "动词或动词性短语、主谓短语作定语 · Verbs/Verbal/S-P Phrases as Attributives",
+              "explanation": "Placed before a noun with 的 to describe characteristics or state of the noun.",
+              "examples": [
+                "他们卖的电影票也很便宜。",
+                "现在学中文的学生很多。",
+                "这是朋友给我的杯子。"
+              ],
+              "explanation_vi": "Đặt trước danh từ kèm trợ từ “的” để miêu tả đặc điểm, trạng thái hoặc tính chất của danh từ đó.",
+              "title_vi": "Động từ / Cụm động từ / Cụm chủ vị làm định ngữ",
+              "title_zh": "动词或动词性短语、主谓短语作定语"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l02_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Tin nhắn gửi Trần Thiên Trung",
+          "scene": {
+            "zh": "在北京大学门口，白家月给陈天中发信息。",
+            "en": "At the gate of Peking University, Bai Jiayue sent a message to Chen Tianzhong.",
+            "vi": "Tại cổng Đại học Bắc Kinh, Bạch Gia Nguyệt gửi tin nhắn cho Trần Thiên Trung."
+          },
+          "audio_dialogue": "audio/hsk2/tb/2-7.mp3",
+          "audio_vocab": "audio/hsk2/tb/2-8.mp3",
+          "new_vocab_ids": [
+            "hsk2_l02_v16"
+          ],
+          "pre_listening_tf": [
+            {
+              "statement": "北京大学有四万多名外国学生。",
+              "answer": false
+            },
+            {
+              "statement": "白家月和安妮现在要在北京大学看电影。",
+              "answer": false
+            }
+          ],
+          "paragraph": {
+            "zh": "北京大学很大，有四万多名学生。学校很漂亮，里边还有家电影院，电影票也不贵，我们有时间还想再过来看个电影。",
+            "pinyin": "Běijīng Dàxué hěn dà, yǒu sìwàn duō míng xuéshēng. Xuéxiào hěn piàoliang, lǐbian hái yǒu jiā diànyǐngyuàn, diànyǐngpiào yě bú guì, wǒmen yǒu shíjiān hái xiǎng zài guòlái kàn gè diànyǐng.",
+            "en": "Peking University is large, with a student population of over 40,000. The campus is beautiful, and there is a cinema on campus. Movie tickets are quite affordable, and when we have time, we'd like to come back to watch a movie.",
+            "vi": "Đại học Bắc Kinh rất lớn, có hơn 40.000 sinh viên. Khuôn viên trường rất đẹp và bên trong còn có cả rạp chiếu phim. Vé xem phim khá rẻ, khi nào có thời gian chúng mình muốn quay lại xem một bộ phim."
+          },
+          "post_reading_mcq": [
+            {
+              "q": "北京大学怎么样？",
+              "options": [
+                "A 人不多",
+                "B 很漂亮",
+                "C 东西很贵"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "白家月和安妮有时间还想再来北京大学做什么？",
+              "options": [
+                "A 看学生",
+                "B 学中文",
+                "C 看电影"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk2_l02_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": {
+              "A": "但",
+              "B": "间",
+              "C": "车站",
+              "D": "打车",
+              "E": "过来"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你家太远了，我们是___过来的。",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "那是一___大教室，我们明天要去那儿上课。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "李文让我去接他的朋友，___我太忙了，没时间。",
+                "answer": "A"
+              },
+              {
+                "no": 4,
+                "sentence": "A：请问，去北京大学的___在哪儿？ B：就在前边，不远。",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "A：家月，我想请你___帮个忙，你有时间吗？ B：不好意思，我在外边旅游呢。",
+                "answer": "E"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "prompt": "今天不忙，你___在家吃早饭吧。",
+              "sample": "还是"
+            },
+            {
+              "prompt": "这件衣服___。",
+              "sample": "两百多块钱"
+            },
+            {
+              "prompt": "他在学习，我们___去找他玩了。",
+              "sample": "还是别"
+            },
+            {
+              "prompt": "新来的这个老师___岁。",
+              "sample": "二十多"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l02_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国著名学府——北京大学",
+            "title_en": "Peking University—A Prestigious University in China",
+            "video_id": "2-1",
+            "title_vi": "Đại học Bắc Kinh — Ngôi trường danh tiếng tại Trung Quốc",
+            "note_en": "Founded in 1898, Peking University is renowned for its humanities, sciences, and scenic Weiming Lake campus."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_expansion",
+      "part_no": 3,
+      "label_vi": "Mở rộng từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk2_l02_p3_expansion",
+          "type": "word_expansion",
+          "label_vi": "Ghép từ mới (字词拓展)",
+          "new_compounds": [
+            {
+              "zh": "公交站",
+              "pinyin": "gōngjiāozhàn",
+              "from": [
+                "公交车",
+                "车站"
+              ],
+              "en": "bus stop",
+              "vi": "trạm xe buýt"
+            },
+            {
+              "zh": "火车站",
+              "pinyin": "huǒchēzhàn",
+              "from": [
+                "火车",
+                "车站"
+              ],
+              "en": "train station",
+              "vi": "ga tàu hỏa"
+            },
+            {
+              "zh": "下次",
+              "pinyin": "xià cì",
+              "from": [
+                "下",
+                "次"
+              ],
+              "en": "next time",
+              "vi": "lần sau"
+            }
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我们还是（ ）再去饭店吃饭吧。",
+              "answer": "下次"
+            },
+            {
+              "no": 2,
+              "sentence": "前边有个（ ），我们去看一下有没有到学校的车。",
+              "answer": "公交站"
+            },
+            {
+              "no": 3,
+              "sentence": "我们的火车是十点的，现在九点多了，打车去（ ）吧。",
+              "answer": "火车站"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Bộ thủ",
+      "pages": [
+        {
+          "page_id": "hsk2_l02_p4_radicals",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bộ thủ & Tập viết",
+          "radicals": [
+            {
+              "name_zh": "门字框",
+              "name_py": "ménzìkuàng",
+              "radical": "门",
+              "examples": [
+                "间",
+                "问"
+              ]
+            },
+            {
+              "name_zh": "走之旁",
+              "name_py": "zǒuzhīpáng",
+              "radical": "辶",
+              "examples": [
+                "过",
+                "远"
+              ]
+            }
+          ],
+          "trace_items": [
+            {
+              "char": "间",
+              "word": "二十间",
+              "sentence": "这儿有二十多间教室。"
+            },
+            {
+              "char": "问",
+              "word": "问一下",
+              "sentence": "你还是问一下老师吧。"
+            },
+            {
+              "char": "过",
+              "word": "过来",
+              "sentence": "你还是过来吧。"
+            },
+            {
+              "char": "远",
+              "word": "不远",
+              "sentence": "不远，十多分钟就到了。"
+            }
+          ]
+        },
+        {
+          "page_id": "hsk2_l02_p4_writing_exam",
+          "type": "hsk2_writing_practice",
+          "label_vi": "Viết HSK 2 (Q25–30)",
+          "radical_assembly": {
+            "options": {
+              "A": "攵",
+              "B": "辶",
+              "C": "刂",
+              "D": "十"
+            },
+            "items": [
+              {
+                "q_no": 25,
+                "pinyin": "hěn yuǎn",
+                "given": "很 元",
+                "target_char": "远",
+                "answer": "B"
+              },
+              {
+                "q_no": 26,
+                "pinyin": "jiàoshì",
+                "given": "孝 室",
+                "target_char": "教",
+                "answer": "A"
+              },
+              {
+                "q_no": 27,
+                "pinyin": "bié qù",
+                "given": "另 去",
+                "target_char": "别",
+                "answer": "C"
+              }
+            ]
+          },
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 28,
+              "sentence": "我是在（wǎng）上买的电影票。",
+              "target_pinyin": "wǎng",
+              "answer": "网"
+            },
+            {
+              "q_no": 29,
+              "sentence": "王老师在那（jiān）教室上课。",
+              "target_pinyin": "jiān",
+              "answer": "间"
+            },
+            {
+              "q_no": 30,
+              "sentence": "我们下次再过（lái）看电影吧。",
+              "target_pinyin": "lái",
+              "answer": "来"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 2 · Bài 2",
+      "pages": [
+        {
+          "page_id": "hsk2_l02_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk2/wb/2-1.mp3",
+          "part2_cloze": {
+            "options": {
+              "A": "万",
+              "B": "远",
+              "C": "教室",
+              "D": "车站",
+              "E": "完"
+            },
+            "items": [
+              {
+                "q_no": 14,
+                "sentence": "下课了，但外边下雨了，我还是在（ ）里看书吧。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "sentence": "那个（ ）没有到北京大学的公交车。",
+                "answer": "D"
+              },
+              {
+                "q_no": 16,
+                "sentence": "女：我让一雪来接我们吧。 男：一雪家有点儿（ ），别让她来接我们了。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "男：你们学校有多少学生？ 女：有一（ ）多名中国学生，还有两千多名外国学生。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_match": {
+            "options": {
+              "A": "我去找几个人过来帮忙。",
+              "B": "他五岁多了。",
+              "C": "天气不好，我们还是在家看电视吧。",
+              "D": "我没事，你别过来了。",
+              "E": "他出去了，一会儿就回来。"
+            },
+            "items": [
+              {
+                "q_no": 18,
+                "prompt": "小王说你生病了，我下班后就去看你。",
+                "answer": "D"
+              },
+              {
+                "q_no": 19,
+                "prompt": "王老师，你儿子几岁了？",
+                "answer": "B"
+              },
+              {
+                "q_no": 20,
+                "prompt": "今天星期天，我们去看电影吧。",
+                "answer": "C"
+              },
+              {
+                "q_no": 21,
+                "prompt": "今天工作太多了。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part4_mcq": [
+            {
+              "q_no": 22,
+              "passage": "我今年要去外国上大学，我妈有个朋友在那儿工作，她让我有事就给她的朋友打电话。",
+              "question": "他要到外国做什么？",
+              "options": [
+                "A 找朋友",
+                "B 上大学",
+                "C 打电话"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "我在网上认识了一个外国朋友。他九月要来北京学中文，他说到时候来西安找我玩。",
+              "question": "外国朋友来北京做什么？",
+              "options": [
+                "A 旅游",
+                "B 找朋友",
+                "C 学中文"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "下雪天不好打车，但坐公交车太冷。爸爸说：“你还是学开车吧，开车上下班就不会冷了。”",
+              "question": "爸爸让他：",
+              "options": [
+                "A 开车上班",
+                "B 打车上学",
+                "C 坐公交车上班"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

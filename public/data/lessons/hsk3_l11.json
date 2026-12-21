@@ -1,0 +1,1053 @@
+{
+  "lesson_id": "hsk3_l11",
+  "hsk_level": 3,
+  "lesson_no": 11,
+  "title": {
+    "zh": "看来我没办法解决这个问题",
+    "pinyin": "Kànlái wǒ méi bànfǎ jiějué zhège wèntí",
+    "vi": "Xem ra tôi không có cách nào giải quyết vấn đề này",
+    "en": "It seems I can't solve this problem"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l11_v01",
+      "zh": "会议",
+      "pinyin": "huìyì",
+      "pos": "n.",
+      "en": "meeting; conference",
+      "vi": "cuộc họp; hội nghị"
+    },
+    {
+      "id": "hsk3_l11_v02",
+      "zh": "经理",
+      "pinyin": "jīnglǐ",
+      "pos": "n.",
+      "en": "manager",
+      "vi": "giám đốc; quản lý"
+    },
+    {
+      "id": "hsk3_l11_v03",
+      "zh": "开会",
+      "pinyin": "kāihuì",
+      "pos": "v.",
+      "en": "have a meeting",
+      "vi": "họp"
+    },
+    {
+      "id": "hsk3_l11_v04",
+      "zh": "后天",
+      "pinyin": "hòutiān",
+      "pos": "n.",
+      "en": "the day after tomorrow",
+      "vi": "ngày kia"
+    },
+    {
+      "id": "hsk3_l11_v05",
+      "zh": "地点",
+      "pinyin": "dìdiǎn",
+      "pos": "n.",
+      "en": "place; venue",
+      "vi": "địa điểm"
+    },
+    {
+      "id": "hsk3_l11_v06",
+      "zh": "室",
+      "pinyin": "shì",
+      "pos": "n.",
+      "en": "room",
+      "vi": "phòng"
+    },
+    {
+      "id": "hsk3_l11_v07",
+      "zh": "发",
+      "pinyin": "fā",
+      "pos": "v.",
+      "en": "send",
+      "vi": "gửi"
+    },
+    {
+      "id": "hsk3_l11_v08",
+      "zh": "笔记本(电脑)",
+      "pinyin": "bǐjìběn (diànnǎo)",
+      "pos": "n.",
+      "en": "laptop",
+      "vi": "máy tính xách tay"
+    },
+    {
+      "id": "hsk3_l11_v09",
+      "zh": "或者",
+      "pinyin": "huòzhě",
+      "pos": "conj.",
+      "en": "or",
+      "vi": "hoặc là"
+    },
+    {
+      "id": "hsk3_l11_v10",
+      "zh": "声音",
+      "pinyin": "shēngyīn",
+      "pos": "n.",
+      "en": "sound; voice",
+      "vi": "âm thanh; giọng nói"
+    },
+    {
+      "id": "hsk3_l11_v11",
+      "zh": "看来",
+      "pinyin": "kànlái",
+      "pos": "v.",
+      "en": "it seems",
+      "vi": "xem ra"
+    },
+    {
+      "id": "hsk3_l11_v12",
+      "zh": "办法",
+      "pinyin": "bànfǎ",
+      "pos": "n.",
+      "en": "way; approach; solution",
+      "vi": "cách; biện pháp"
+    },
+    {
+      "id": "hsk3_l11_v13",
+      "zh": "解决",
+      "pinyin": "jiějué",
+      "pos": "v.",
+      "en": "solve",
+      "vi": "giải quyết"
+    },
+    {
+      "id": "hsk3_l11_v14",
+      "zh": "只能",
+      "pinyin": "zhǐ néng",
+      "pos": "phr.",
+      "en": "can only",
+      "vi": "chỉ có thể"
+    },
+    {
+      "id": "hsk3_l11_v15",
+      "zh": "别人",
+      "pinyin": "biérén",
+      "pos": "pron.",
+      "en": "someone else; other people",
+      "vi": "người khác"
+    },
+    {
+      "id": "hsk3_l11_v16",
+      "zh": "请假",
+      "pinyin": "qǐngjià",
+      "pos": "v.",
+      "en": "ask for leave",
+      "vi": "xin nghỉ phép"
+    },
+    {
+      "id": "hsk3_l11_v17",
+      "zh": "同事",
+      "pinyin": "tóngshì",
+      "pos": "n.",
+      "en": "colleague",
+      "vi": "đồng nghiệp"
+    },
+    {
+      "id": "hsk3_l11_v18",
+      "zh": "休假",
+      "pinyin": "xiūjià",
+      "pos": "v.",
+      "en": "take a vacation",
+      "vi": "nghỉ phép"
+    },
+    {
+      "id": "hsk3_l11_v19",
+      "zh": "怕",
+      "pinyin": "pà",
+      "pos": "v.",
+      "en": "be afraid of; fear",
+      "vi": "sợ; e rằng"
+    },
+    {
+      "id": "hsk3_l11_v20",
+      "zh": "邮箱",
+      "pinyin": "yóuxiāng",
+      "pos": "n.",
+      "en": "email address; mailbox",
+      "vi": "hộp thư điện tử"
+    },
+    {
+      "id": "hsk3_l11_v21",
+      "zh": "愿意",
+      "pinyin": "yuànyì",
+      "pos": "mod.",
+      "en": "be willing",
+      "vi": "bằng lòng; muốn"
+    },
+    {
+      "id": "hsk3_l11_v22",
+      "zh": "城市",
+      "pinyin": "chéngshì",
+      "pos": "n.",
+      "en": "city",
+      "vi": "thành phố"
+    },
+    {
+      "id": "hsk3_l11_v23",
+      "zh": "离开",
+      "pinyin": "líkāi",
+      "pos": "v.",
+      "en": "leave",
+      "vi": "rời khỏi"
+    },
+    {
+      "id": "hsk3_l11_v24",
+      "zh": "机会",
+      "pinyin": "jīhuì",
+      "pos": "n.",
+      "en": "opportunity",
+      "vi": "cơ hội"
+    },
+    {
+      "id": "hsk3_l11_v25",
+      "zh": "生活",
+      "pinyin": "shēnghuó",
+      "pos": "n./v.",
+      "en": "life; live",
+      "vi": "cuộc sống; sống"
+    },
+    {
+      "id": "hsk3_l11_v26",
+      "zh": "为",
+      "pinyin": "wèi",
+      "pos": "prep.",
+      "en": "for",
+      "vi": "vì"
+    },
+    {
+      "id": "hsk3_l11_v27",
+      "zh": "或",
+      "pinyin": "huò",
+      "pos": "conj.",
+      "en": "or",
+      "vi": "hoặc"
+    },
+    {
+      "id": "hsk3_l11_pn01",
+      "zh": "老张",
+      "pinyin": "Lǎo Zhāng",
+      "pos": "pn.",
+      "en": "Lao Zhang",
+      "vi": "Lão Trương"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l11_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并交流工作情况。",
+              "en": "Be able to understand and communicate about work situations.",
+              "vi": "Nghe hiểu và giao tiếp được về các tình huống công việc."
+            },
+            {
+              "zh": "能听懂并谈论职业选择和工作感受。",
+              "en": "Be able to discuss career choices and feelings about work.",
+              "vi": "Thảo luận được về lựa chọn nghề nghiệp và cảm nhận trong công việc."
+            },
+            {
+              "zh": "掌握“看来”的用法，能对事件进行推测和分析。",
+              "en": "Master the use of 看来 to make inferences.",
+              "vi": "Nắm vững cách dùng 看来 để đưa ra suy luận, nhận định."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "会议室",
+                "pinyin": "huìyìshì"
+              },
+              {
+                "label": "B",
+                "zh": "开会",
+                "pinyin": "kāihuì"
+              },
+              {
+                "label": "C",
+                "zh": "休假",
+                "pinyin": "xiūjià"
+              },
+              {
+                "label": "D",
+                "zh": "笔记本电脑",
+                "pinyin": "bǐjìběn diànnǎo"
+              },
+              {
+                "label": "E",
+                "zh": "发邮件",
+                "pinyin": "fā yóujiàn"
+              },
+              {
+                "label": "F",
+                "zh": "经理",
+                "pinyin": "jīnglǐ"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l11_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Đổi lịch họp ở văn phòng",
+          "scene": {
+            "zh": "在办公室里，王一雪跟杨同乐在讨论工作。",
+            "en": "In the office, Wang Yixue and Yang Tongle were discussing work.",
+            "vi": "Trong văn phòng, Vương Nhất Tuyết và Dương Đồng Lạc đang thảo luận công việc."
+          },
+          "audio_dialogue": "audio/hsk3/tb/11-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/11-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l11_v01",
+            "hsk3_l11_v02",
+            "hsk3_l11_v03",
+            "hsk3_l11_v04",
+            "hsk3_l11_v05",
+            "hsk3_l11_v06",
+            "hsk3_l11_v07",
+            "hsk3_l11_v08",
+            "hsk3_l11_v09"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪和杨同乐在说什么？",
+              "options": [
+                "A 下午的会议",
+                "B 经理在哪儿",
+                "C 怎么发邮件"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "杨同乐为什么要给大家发邮件？",
+              "options": [
+                "A 找大家来开会",
+                "B 告诉大家带笔记本电脑",
+                "C 告诉大家会议时间和地点"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "会议下午几点开始？",
+              "en": "What time does the meeting start this afternoon?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "今天下午经理不在，不开会了。",
+              "en": "The manager isn't available this afternoon, so the meeting has been canceled."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那什么时候开会？",
+              "en": "Then when will it be held?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "后天上午十点，会议地点换到第一会议室。我正要给大家发邮件。",
+              "en": "At 10 a.m. the day after tomorrow. The location has been changed to Meeting Room 1. I'm about to send everyone an email."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "开会的时候，我们用会议室的电脑还是自己的笔记本电脑？",
+              "en": "For the meeting, should we use the room's computer or bring our own?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "会议室的电脑或者自己的电脑都可以。",
+              "en": "Either works."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那到时候咱们早点儿过去，你帮我把电脑接好吧。",
+              "en": "Let's go a bit earlier then—can you help me set up the computer?"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“还是”和“或者” · Comparison of 还是 and 或者",
+              "explanation": "还是 is used in questions; 或者 is used in declarative statements.",
+              "examples": [
+                "我们用会议室的电脑还是自己的笔记本电脑？",
+                "会议室的电脑或者自己的电脑都可以。",
+                "你可以坐地铁或者打车去学校。"
+              ],
+              "title_zh": "“还是”和“或者”",
+              "title_vi": "So sánh “还是” và “或者”",
+              "explanation_vi": "还是 dùng trong câu hỏi lựa chọn; 或者 dùng trong câu trần thuật (“hoặc”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l11_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Chuẩn bị máy tính trước cuộc họp",
+          "scene": {
+            "zh": "在会议室，王一雪跟杨同乐在做会前准备。",
+            "en": "In the meeting room, Wang Yixue and Yang Tongle were preparing for the meeting.",
+            "vi": "Trong phòng họp, Vương Nhất Tuyết và Dương Đồng Lạc đang chuẩn bị cho cuộc họp."
+          },
+          "audio_dialogue": "audio/hsk3/tb/11-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/11-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l11_v10",
+            "hsk3_l11_v11",
+            "hsk3_l11_v12",
+            "hsk3_l11_v13",
+            "hsk3_l11_v14",
+            "hsk3_l11_v15"
+          ],
+          "pre_listening": [
+            {
+              "q": "杨同乐在帮助王一雪做什么？",
+              "options": [
+                "A 发邮件",
+                "B 看邮件",
+                "C 解决电脑的问题"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "杨同乐解决这个问题了吗？",
+              "options": [
+                "A 解决了",
+                "B 没有，要上网查一下",
+                "C 没有，要找别人来帮忙"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "电脑接好了吗？",
+              "en": "Is the computer set up?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "已经接好了，您开机看看有没有问题。",
+              "en": "It's already set up. Go ahead and turn it on to see if there's any issue."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "现在什么都看不见。",
+              "en": "I can't see anything at the moment."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "我检查一下哪里出问题了……您再试一下。",
+              "en": "Let me check what's wrong... Try again."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "看见了，但是听不见声音。",
+              "en": "Now I can see, but there's no sound."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "现在呢？",
+              "en": "How about now?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "听得见声音，但是声音有点儿小，听不清楚。",
+              "en": "I can hear it now, but it's still too quiet to hear clearly."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "看来我没办法解决这个问题，只能找别人来帮帮忙了。",
+              "en": "Looks like I can't fix this problem. We'll have to ask someone else for help."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "固定短语“看来” · Set Phrase 看来",
+              "explanation": "Introduces an analysis or inference based on observation ('it seems / looks like').",
+              "examples": [
+                "看来我没办法解决这个问题。",
+                "这么晚了，看来他今天不会来了。",
+                "电梯坏了，看来咱们只能走下去了。"
+              ],
+              "title_zh": "固定短语“看来”",
+              "title_vi": "Cụm từ cố định “看来”",
+              "explanation_vi": "Mở đầu cho một phân tích hoặc suy đoán dựa trên tình hình thực tế (“xem ra / có vẻ như”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l11_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Đồng nghiệp nghỉ phép",
+          "scene": {
+            "zh": "在办公室里，王一雪跟杨同乐在聊天儿。",
+            "en": "In the office, Wang Yixue and Yang Tongle were chatting.",
+            "vi": "Trong văn phòng, Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/11-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/11-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l11_v16",
+            "hsk3_l11_v17",
+            "hsk3_l11_v18",
+            "hsk3_l11_v19",
+            "hsk3_l11_v20",
+            "hsk3_l11_pn01"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪这几天为什么特别忙？",
+              "options": [
+                "A 经理不在",
+                "B 每天开会",
+                "C 好几个同事没来"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "杨同乐吃完饭要做什么？",
+              "options": [
+                "A 帮同事请假",
+                "B 给公司发邮件",
+                "C 帮王一雪把工作做完"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "同乐，你看见老张了吗？",
+              "en": "Tongle, have you seen Lao Zhang?"
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "老张没来。他说家里有点儿事，所以请假了。",
+              "en": "He didn't come in today. He said he had some family matters to take care of, so he took the day off."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "好几个同事都休假了，开会前这么多工作我怕干不完。",
+              "en": "Quite a few colleagues are on leave—I'm worried I won't be able to finish all this work before the meeting."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "十二点多了，咱们先去吃饭吧。吃完饭，我跟您一起把这些工作做完。",
+              "en": "It's already past twelve. Let's grab some lunch first. After we eat, I'll help you finish these tasks."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "你先去吃，我想再干一会儿。明天开会前要发到公司的邮箱里。",
+              "en": "You go ahead—I'll keep working for a bit longer. I need to send this to the company's email address before tomorrow's meeting."
+            },
+            {
+              "speaker": "杨同乐",
+              "zh": "您没看到邮件吗？经理还没回来呢，下周才能开会。",
+              "en": "Didn't you see the email? The manager isn't back yet, so the meeting's been postponed to next week."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那不着急了。走，吃饭去。",
+              "en": "That's a relief! Let's go eat."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "“把”字句(3) · 把 Sentence (3)",
+              "explanation": "Subject + 把 + Object + Verb + Complement of Result.",
+              "examples": [
+                "我跟您一起把这些工作做完。",
+                "妈妈把衣服洗干净了。",
+                "他还没把笔记本电脑接好呢。"
+              ],
+              "title_zh": "“把”字句(3)",
+              "title_vi": "Câu chữ “把” (3)",
+              "explanation_vi": "Chủ ngữ + 把 + Tân ngữ + Động từ + Bổ ngữ kết quả (biểu thị tác động làm thay đổi kết quả của đối tượng)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l11_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Vương Nhất Tuyết",
+          "scene": {
+            "zh": "在家里，王一雪在写日记。",
+            "en": "At home, Wang Yixue was writing in her diary.",
+            "vi": "Ở nhà, Vương Nhất Tuyết đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/11-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/11-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l11_v21",
+            "hsk3_l11_v22",
+            "hsk3_l11_v23",
+            "hsk3_l11_v24",
+            "hsk3_l11_v25",
+            "hsk3_l11_v26",
+            "hsk3_l11_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪最近在想什么问题？",
+              "options": [
+                "A 上海的机会多不多",
+                "B 喜欢不喜欢现在的工作",
+                "C 愿意不愿意去别的城市工作"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "王一雪为什么不想去上海工作？",
+              "options": [
+                "A 上海没有什么机会",
+                "B 她不愿意离开家人",
+                "C 她不认识上海的同事"
+              ],
+              "answer": "B"
+            }
+          ],
+          "paragraph": {
+            "zh": "前几天，上海的同事来北京了。一起吃饭时，他们跟我说最近有不少同事去上海工作了，问我愿意不愿意也去上海。我是这样想的：现在丈夫和孩子都在北京，刘明的工作很忙，小雪和小明也还小，我去别的城市工作就要离开他们。虽然去上海可能会有更好的机会，但是对我来说，生活也很重要，我不愿意为工作或学习离开家人。",
+            "en": "A few days ago, some colleagues from Shanghai visited Beijing. During dinner, they told me that many coworkers had recently moved to Shanghai for work and asked if I'd be willing to go there too. Here's how I feel about it: Right now, my husband and children are in Beijing. Liu Ming's job is very demanding, and Xiaoxue and Xiaoming are still young. If I were to work in another city, I'd have to leave them behind. While Shanghai might offer better career opportunities, life itself is just as important to me. I'm not willing to leave my family behind for work or study."
+          },
+          "grammar_points": [
+            {
+              "title": "固定格式“对……来说” · Fixed Pattern 对……来说",
+              "explanation": "Indicates the person or group to whom a viewpoint applies ('for... / as far as... is concerned').",
+              "examples": [
+                "对我来说，生活也很重要。",
+                "对她来说，学习汉语很有意思。",
+                "对孩子来说，玩也是一种学习。"
+              ],
+              "title_zh": "固定格式“对……来说”",
+              "title_vi": "Mẫu câu cố định “对……来说”",
+              "explanation_vi": "Chỉ đối tượng hoặc góc nhìn của một quan điểm (“đối với… mà nói”)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l11_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "发",
+              "B": "怕",
+              "C": "为",
+              "D": "或者",
+              "E": "机会"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "这是同事们___你准备的礼物。",
+                "answer": "C"
+              },
+              {
+                "no": 2,
+                "sentence": "下班以前我得把这封邮件___给大家。",
+                "answer": "A"
+              },
+              {
+                "no": 3,
+                "sentence": "今天好几个人请假了，我们明天___后天再开会吧。",
+                "answer": "D"
+              },
+              {
+                "no": 4,
+                "sentence": "每次开会我都不说话，因为我总是___说错话。",
+                "answer": "B"
+              },
+              {
+                "no": 5,
+                "sentence": "这次去上海开会是个好___，你可以多认识一些新同事。",
+                "answer": "E"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "办法",
+              "B": "解决",
+              "C": "只能",
+              "D": "离开",
+              "E": "愿意"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：你为什么要___现在的公司？ B：对我来说，多跟家人在一起比工作更重要。",
+                "answer": "D"
+              },
+              {
+                "no": 7,
+                "sentence": "A：工作中遇到不能___的问题，你怎么办？ B：请同事帮忙，多跟他们学习。",
+                "answer": "B"
+              },
+              {
+                "no": 8,
+                "sentence": "A：每次遇到问题，他都会帮我们一起想___。 B：所以大家都喜欢和他做朋友。",
+                "answer": "A"
+              },
+              {
+                "no": 9,
+                "sentence": "A：你___去别的城市工作吗？ B：经理已经问过我了，我还没想好呢。",
+                "answer": "E"
+              },
+              {
+                "no": 10,
+                "sentence": "A：这么多工作今天做不完了，___明天再说。 B：行，明天我和你一起把这些做完。",
+                "answer": "C"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l11_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "日常办公 (Daily Work)",
+              "words": [
+                "公司",
+                "工作",
+                "会议",
+                "开会",
+                "会",
+                "办公室",
+                "室",
+                "笔记本",
+                "电脑",
+                "声音",
+                "邮箱",
+                "邮件",
+                "本子",
+                "纸",
+                "笔",
+                "铅笔",
+                "包",
+                "解决",
+                "请假",
+                "休假",
+                "上班",
+                "下班"
+              ]
+            },
+            {
+              "theme": "职业选择 (Career Options)",
+              "words": [
+                "经理",
+                "医生",
+                "老师",
+                "服务员",
+                "司机",
+                "运动员",
+                "同事",
+                "城市",
+                "市",
+                "机会"
+              ]
+            }
+          ],
+          "collocations": [
+            "会议室",
+            "笔记本电脑",
+            "写一封邮件",
+            "发邮件",
+            "解决问题",
+            "请病假",
+            "请事假",
+            "休两天假",
+            "上下班",
+            "公司同事",
+            "一名经理",
+            "一个机会"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "你说什么？我怎么听不到（ ）了。",
+              "answer": "声音"
+            },
+            {
+              "no": 2,
+              "sentence": "经理不在（ ）里，他去洗手间了。",
+              "answer": "办公室"
+            },
+            {
+              "no": 3,
+              "sentence": "这个问题太难了，公司里谁都没办法（ ）。",
+              "answer": "解决"
+            },
+            {
+              "no": 4,
+              "sentence": "我下个星期（ ），打算去北京旅游。",
+              "answer": "休假"
+            },
+            {
+              "no": 5,
+              "sentence": "请大家到第一会议室，我们十点（ ）。",
+              "answer": "开会"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l11_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "轻",
+              "经"
+            ],
+            "examples": [
+              {
+                "char": "轻",
+                "words": [
+                  "年轻"
+                ],
+                "sentence": "我妈妈看起来非常年轻。"
+              },
+              {
+                "char": "经",
+                "words": [
+                  "经常",
+                  "经理"
+                ],
+                "sentence": "你最近怎么经常请假？"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "地",
+            "readings": [
+              {
+                "word": "地点",
+                "pinyin": "dìdiǎn",
+                "sentence": "房间里一个人都没有，看来我记错地点了。"
+              },
+              {
+                "word": "高兴地说",
+                "pinyin": "gāoxìng de shuō",
+                "sentence": "她高兴地说：“我把工作做完了，可以下班了！”"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l11_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "你说话（shēng）音大一点儿好吗？我听不清楚。",
+              "target_pinyin": "shēng",
+              "answer": "声"
+            },
+            {
+              "q_no": 26,
+              "sentence": "不好意思，我不太舒服，想请（jià）回去休息一下。",
+              "target_pinyin": "jià",
+              "answer": "假"
+            },
+            {
+              "q_no": 27,
+              "sentence": "张经理，我（pà）您不在市里，给您打个电话，问一下您在哪儿。",
+              "target_pinyin": "pà",
+              "answer": "怕"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "城市",
+              "sample": "上海是一个非常漂亮的大城市。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "声音",
+              "sample": "你把声音开大一点儿吧。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "笔记本(电脑)",
+              "sample": "会议室的桌子上放着笔记本电脑。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 11",
+      "pages": [
+        {
+          "page_id": "hsk3_l11_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/11-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "对我来说，开心最重要。",
+              "B": "我想我会把他们接到我这儿。",
+              "C": "啊，不好意思，那应该在哪儿开会？",
+              "D": "是的，生活很方便，环境也不错，我很满意。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "901室或902室都行，现在里面都有我的同事。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "小王，你把会议地点写错了。",
+                "answer": "C"
+              },
+              {
+                "q_no": 12,
+                "prompt": "看来你很喜欢这个小区。",
+                "answer": "D"
+              },
+              {
+                "q_no": 13,
+                "prompt": "请问，我把笔记本送到哪儿？",
+                "answer": "F"
+              },
+              {
+                "q_no": 14,
+                "prompt": "你找工作的时候，最关心什么？",
+                "answer": "A"
+              },
+              {
+                "q_no": 15,
+                "prompt": "你会为家人离开这里，回到他们住的城市吗？",
+                "answer": "B"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "城市",
+              "B": "邮箱",
+              "C": "机会",
+              "D": "办法",
+              "E": "鞋",
+              "F": "后天"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "我今天得到了一个去上海工作的（ ），特别开心。",
+                "answer": "C"
+              },
+              {
+                "q_no": 17,
+                "sentence": "我（ ）就休假了，这两天做不完这个工作，您还是让别人做吧。",
+                "answer": "F"
+              },
+              {
+                "q_no": 18,
+                "sentence": "他们都收到公司发的邮件了，我的（ ）里怎么没有？",
+                "answer": "B"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你去过哪些（ ）？ B：我才来中国三个星期，除了北京，哪儿都没去过。",
+                "answer": "A"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：会议室的电脑坏了，你有什么（ ）吗？ B：我去拿办公室的笔记本电脑吧，看看能不能接上。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "我最愿意教小学生，因为孩子的世界很简单，跟他们在一起，我觉得自己年轻了很多。",
+              "question": "他为什么喜欢教小孩子？",
+              "options": [
+                "A 他现在很年轻",
+                "B 教的东西很简单",
+                "C 孩子的世界很简单"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "今天会议上经理说的那两个办法，虽然同事们都觉得第一个好，但我觉得第二个更好，因为它能更快地解决问题。",
+              "question": "关于第二个办法，可以知道什么？",
+              "options": [
+                "A 同事们觉得好",
+                "B 不能解决问题",
+                "C 能更快解决问题"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "请大家安静一下，听我说。我们明天早上七点在宾馆门口见，一起坐汽车去高铁站。大家今晚就把行李准备好，明早离开前一定要再认真检查一下，别忘了自己的东西。我会为大家准备好早饭，明天六点带过来。大家可以在宾馆里吃，或者到了高铁站再吃，但是不能在汽车上吃。",
+              "question": "大家应该什么时候把行李准备好？",
+              "options": [
+                "A 今天晚上",
+                "B 明早6:00",
+                "C 明早7:00"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "大家不能在哪儿吃早饭？",
+              "options": [
+                "A 宾馆里",
+                "B 汽车上",
+                "C 高铁站里"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

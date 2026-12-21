@@ -1,0 +1,1662 @@
+{
+  "lesson_id": "hsk1_l12",
+  "hsk_level": 1,
+  "lesson_no": 12,
+  "title": {
+    "zh": "昨天下雪了",
+    "pinyin": "Zuótiān xià xuě le",
+    "vi": "Hôm qua trời có tuyết rơi",
+    "en": "It snowed yesterday"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0357",
+    "HSK1_0463",
+    "HSK1_0356",
+    "HSK1_0393",
+    "HSK1_0208",
+    "HSK1_0446",
+    "SUP_0042",
+    "HSK1_0185",
+    "HSK1_0210",
+    "HSK1_0386",
+    "HSK2_0631",
+    "HSK1_0203",
+    "HSK2_0193",
+    "HSK1_0326",
+    "HSK1_0191",
+    "HSK1_0028",
+    "HSK1_0434",
+    "HSK2_0638",
+    "HSK1_0152",
+    "HSK1_0450",
+    "HSK1_0143",
+    "HSK1_0301",
+    "HSK1_0342"
+  ],
+  "char_ids": [
+    "C_0268",
+    "C_0523",
+    "C_0811",
+    "C_0833",
+    "C_0006",
+    "C_0857",
+    "C_0032",
+    "C_0470",
+    "C_0558",
+    "C_0094",
+    "C_0743",
+    "C_0367",
+    "C_0120",
+    "C_0858",
+    "C_0487",
+    "C_0103",
+    "C_0194",
+    "C_0588",
+    "C_0597",
+    "C_0607",
+    "C_0717",
+    "C_0236",
+    "C_0113",
+    "C_0232",
+    "C_0562",
+    "C_0524"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l12_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu và mô tả tình hình thời tiết (下雨, 下雪, 冷, 热).",
+              "en": "Be able to understand and describe weather conditions."
+            },
+            {
+              "vi": "Nghe hiểu và mô tả ngắn gọn tình trạng sức khỏe, đi khám bệnh.",
+              "en": "Be able to understand and briefly describe the medical condition."
+            },
+            {
+              "vi": "Nắm vững trợ từ ngữ khí “了(1)” biểu thị sự thay đổi hoặc tình huống mới.",
+              "en": "Master the use of the modal particle “了(1)”."
+            },
+            {
+              "vi": "Nắm vững cấu trúc cảm thán “太……了”.",
+              "en": "Master the use of the “太……了” pattern."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "下雨",
+                "pinyin": "xià yǔ",
+                "vi": "Trời mưa",
+                "emoji": "🌧️☔",
+                "image_url": null,
+                "en": "to rain"
+              },
+              {
+                "key": "B",
+                "zh": "冷",
+                "pinyin": "lěng",
+                "vi": "Lạnh",
+                "emoji": "🥶❄️",
+                "image_url": null,
+                "en": "cold"
+              },
+              {
+                "key": "C",
+                "zh": "生病",
+                "pinyin": "shēngbìng",
+                "vi": "Bị ốm",
+                "emoji": "🤒🛏️",
+                "image_url": null,
+                "en": "to get ill"
+              },
+              {
+                "key": "D",
+                "zh": "看病",
+                "pinyin": "kànbìng",
+                "vi": "Đi khám bệnh",
+                "emoji": "🩺👩‍⚕️",
+                "image_url": null,
+                "en": "to see a doctor; (of a doctor) to see a patient"
+              },
+              {
+                "key": "E",
+                "zh": "雪",
+                "pinyin": "xuě",
+                "vi": "Tuyết",
+                "emoji": "🌨️⛄",
+                "image_url": null,
+                "en": "snow"
+              },
+              {
+                "key": "F",
+                "zh": "水",
+                "pinyin": "shuǐ",
+                "vi": "Nước",
+                "emoji": "💧🥛",
+                "image_url": null,
+                "en": "water"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l12_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "王一雪给王一飞打电话，询问王一飞那边的情况。",
+            "vi": "Vương Nhất Tuyết gọi điện cho Vương Nhất Phi hỏi thăm tình hình bên đó.",
+            "en": "Wang Yixue was calling Wang Yifei to ask about the situation on her end."
+          },
+          "pre_listening": [
+            {
+              "id": "l12_pl1_1",
+              "question_zh": "王一飞那儿的天气（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "很好"
+                },
+                {
+                  "key": "B",
+                  "zh": "很不好"
+                },
+                {
+                  "key": "C",
+                  "zh": "不太好"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": "l12_pl1_2",
+              "question_zh": "王一飞觉得（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "不冷"
+                },
+                {
+                  "key": "B",
+                  "zh": "很冷"
+                },
+                {
+                  "key": "C",
+                  "zh": "有点儿冷"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/12-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/12-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0357",
+            "HSK1_0463",
+            "HSK1_0356",
+            "HSK1_0393",
+            "HSK1_0208",
+            "HSK1_0446",
+            "SUP_0042",
+            "HSK1_0185",
+            "HSK1_0210"
+          ],
+          "lines": [
+            {
+              "line_id": "l12_t1_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "今天天气怎么样？",
+              "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+              "vi": "Hôm nay thời tiết thế nào?",
+              "en": "How's the weather today?",
+              "tokens": [
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "天气",
+                  "ref_id": "HSK1_0357"
+                },
+                {
+                  "text": "怎么样",
+                  "ref_id": "HSK2_0709"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t1_2",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "这里的天不太好，下雨了。",
+              "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+              "vi": "Trời ở đây không đẹp lắm, mưa rồi.",
+              "en": "It's not great here. It's raining.",
+              "tokens": [
+                {
+                  "text": "这里",
+                  "ref_id": "HSK1_0463"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "天",
+                  "ref_id": "HSK1_0356"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "太",
+                  "ref_id": "HSK1_0355"
+                },
+                {
+                  "text": "好",
+                  "ref_id": "HSK1_0137"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "下雨",
+                  "ref_id": "HSK1_0393"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t1_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "雨大吗？",
+              "pinyin": "Yǔ dà ma?",
+              "vi": "Mưa có to không?",
+              "en": "Is it raining heavily?",
+              "tokens": [
+                {
+                  "text": "雨",
+                  "ref_id": "HSK1_0446"
+                },
+                {
+                  "text": "大",
+                  "ref_id": "HSK1_0061"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t1_4",
+              "speaker_id": "WANG_YIFEI",
+              "zh": "有点儿大，我觉得很冷。",
+              "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+              "vi": "Hơi to chị ạ, em thấy rất lạnh.",
+              "en": "A bit, and I feel really cold.",
+              "tokens": [
+                {
+                  "text": "有点儿",
+                  "ref_id": "SUP_0042"
+                },
+                {
+                  "text": "大",
+                  "ref_id": "HSK1_0061"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "觉得",
+                  "ref_id": "HSK1_0185"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "冷",
+                  "ref_id": "HSK1_0210"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "今天天气怎么样？",
+                "vi": "Hôm nay thời tiết thế nào?",
+                "en": "How's the weather today?"
+              },
+              {
+                "zh": "这里的天不太好，下雨了。",
+                "vi": "Trời ở đây không đẹp lắm, mưa rồi.",
+                "en": "It's not great here. It's raining."
+              },
+              {
+                "zh": "有点儿大，我觉得很冷。",
+                "vi": "Hơi to, em thấy rất lạnh.",
+                "en": "A bit, and I feel really cold."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g31",
+              "title_zh": "非主谓句",
+              "title_vi": "Câu không chủ vị",
+              "title_en": "Non-Subject-Predicate Sentences",
+              "explanation_vi": "Câu ngắn không tách chủ-vị, rất hay dùng trong khẩu ngữ: 下雨了。 / 下雪了。 / 上课了。 / 真漂亮！",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "下雨了。 / 下雪了。 / 上课了。",
+                  "pinyin": "Xià yǔ le. / Xià xuě le. / Shàngkè le.",
+                  "vi": "Mưa rồi. / Tuyết rơi rồi. / Vào học rồi.",
+                  "audio": null,
+                  "en": "It's raining. / It's snowing. / Class has started."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Short sentences without a separate subject-predicate split, common in everyday speech: 下雨了。 / 真漂亮！"
+            },
+            {
+              "grammar_id": "hsk1_g32",
+              "title_zh": "语气助词“了(1)”",
+              "title_vi": "Trợ từ ngữ khí “了(1)”",
+              "title_en": "Modal Particle “了(1)”",
+              "explanation_vi": "Đặt ở cuối câu biểu thị sự thay đổi hoặc xuất hiện tình huống mới. Khi phủ định dùng “没” và KHÔNG dùng “了”: 弟弟起床了吗？— 没起床呢。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "十二点了，吃午饭吧。",
+                  "pinyin": "Shí'èr diǎn le, chī wǔfàn ba.",
+                  "vi": "12 giờ rồi, ăn trưa thôi.",
+                  "audio": null,
+                  "en": "It's 12 o'clock, let's eat lunch."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Sentence-final “了” signals a change of state or new situation. Negate with “没” and drop “了”."
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在公司电梯里，王一雪和杨同乐在聊天儿。",
+            "vi": "Trong thang máy công ty, Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện.",
+            "en": "In the company elevator, Wang Yixue and Yang Tongle were chatting."
+          },
+          "pre_listening": [
+            {
+              "id": "l12_pl2_1",
+              "question_zh": "杨同乐昨天（ ）了。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "生病"
+                },
+                {
+                  "key": "B",
+                  "zh": "上班"
+                },
+                {
+                  "key": "C",
+                  "zh": "去公司"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": "l12_pl2_2",
+              "question_zh": "杨同乐今天（ ）了。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "在家里"
+                },
+                {
+                  "key": "B",
+                  "zh": "去医院"
+                },
+                {
+                  "key": "C",
+                  "zh": "来公司"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/12-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/12-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0386",
+            "HSK2_0631",
+            "HSK1_0203",
+            "HSK2_0193",
+            "HSK1_0326",
+            "HSK1_0191"
+          ],
+          "lines": [
+            {
+              "line_id": "l12_t2_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "昨天下雪了。",
+              "pinyin": "Zuótiān xià xuě le.",
+              "vi": "Hôm qua tuyết rơi đấy.",
+              "en": "It snowed yesterday.",
+              "tokens": [
+                {
+                  "text": "昨天",
+                  "ref_id": "HSK1_0492"
+                },
+                {
+                  "text": "下",
+                  "ref_id": "HSK1_0386"
+                },
+                {
+                  "text": "雪",
+                  "ref_id": "HSK2_0631"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t2_2",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "是的，太冷了。",
+              "pinyin": "Shì de, tài lěng le.",
+              "vi": "Đúng vậy, lạnh quá trời luôn.",
+              "en": "Yes, it was so cold.",
+              "tokens": [
+                {
+                  "text": "是的",
+                  "ref_id": "SUP_0017"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "太",
+                  "ref_id": "HSK1_0355"
+                },
+                {
+                  "text": "冷",
+                  "ref_id": "HSK1_0210"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t2_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "你昨天没来公司，生病了？",
+              "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+              "vi": "Hôm qua anh không đến công ty, bị ốm à?",
+              "en": "You didn't come to the company yesterday. Were you feeling unwell?",
+              "tokens": [
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "昨天",
+                  "ref_id": "HSK1_0492"
+                },
+                {
+                  "text": "没",
+                  "ref_id": "HSK1_0230"
+                },
+                {
+                  "text": "来",
+                  "ref_id": "HSK1_0203"
+                },
+                {
+                  "text": "公司",
+                  "ref_id": "HSK2_0193"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "生病",
+                  "ref_id": "HSK1_0326"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t2_4",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "对，我昨天去医院看病了。",
+              "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+              "vi": "Vâng, hôm qua tôi đi bệnh viện khám bệnh.",
+              "en": "Yes, I went to the hospital to see a doctor.",
+              "tokens": [
+                {
+                  "text": "对",
+                  "ref_id": "HSK1_0091"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "昨天",
+                  "ref_id": "HSK1_0492"
+                },
+                {
+                  "text": "去",
+                  "ref_id": "HSK1_0299"
+                },
+                {
+                  "text": "医院",
+                  "ref_id": "HSK1_0427"
+                },
+                {
+                  "text": "看病",
+                  "ref_id": "HSK1_0191"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "昨天下雪了。",
+                "vi": "Hôm qua tuyết rơi đấy.",
+                "en": "It snowed yesterday."
+              },
+              {
+                "zh": "我昨天去医院看病了。",
+                "vi": "Hôm qua tôi đi bệnh viện khám bệnh.",
+                "en": "I went to the hospital to see a doctor yesterday."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g33",
+              "title_zh": "“太……了”格式",
+              "title_vi": "Cấu trúc cảm thán “太……了”",
+              "title_en": "“太……了” Pattern",
+              "explanation_vi": "Dùng để cảm thán mức độ rất cao (quá... rồi!): 太冷了！ / 这个杯子太小了。 / 我们今天太高兴了！",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "太冷了！ / 我们今天太高兴了！",
+                  "pinyin": "Tài lěng le! / Wǒmen jīntiān tài gāoxìng le!",
+                  "vi": "Lạnh quá! / Hôm nay chúng ta vui quá!",
+                  "audio": null,
+                  "en": "It's so cold! / We are so happy today!"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Exclamatory pattern expressing high degree (“so…! / too…!”): 太冷了！ / 太高兴了！"
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "昨天在医院，医生给杨同乐看病。",
+            "vi": "Hôm qua ở bệnh viện, bác sĩ Hồ khám bệnh cho Dương Đồng Lạc.",
+            "en": "Yesterday at the hospital, the doctor examined Yang Tongle."
+          },
+          "pre_listening": [
+            {
+              "id": "l12_pl3_1",
+              "question_zh": "杨同乐觉得（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "很热"
+                },
+                {
+                  "key": "B",
+                  "zh": "很冷"
+                },
+                {
+                  "key": "C",
+                  "zh": "有点儿冷"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l12_pl3_2",
+              "question_zh": "医生对杨同乐说：“今天（ ）吧。”",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "上班"
+                },
+                {
+                  "key": "B",
+                  "zh": "下班"
+                },
+                {
+                  "key": "C",
+                  "zh": "休息半天"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/12-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/12-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0028",
+            "HSK1_0434",
+            "HSK2_0638",
+            "HSK1_0152",
+            "HSK1_0450",
+            "HSK1_0143",
+            "HSK1_0301",
+            "HSK1_0342"
+          ],
+          "lines": [
+            {
+              "line_id": "l12_t3_1",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "医生，我病了。",
+              "pinyin": "Yīshēng, wǒ bìng le.",
+              "vi": "Bác sĩ ơi, tôi bị ốm rồi.",
+              "en": "Doctor, I'm not feeling well.",
+              "tokens": [
+                {
+                  "text": "医生",
+                  "ref_id": "HSK1_0426"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "病",
+                  "ref_id": "HSK1_0028"
+                },
+                {
+                  "text": "了",
+                  "ref_id": "HSK1_0208"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t3_2",
+              "speaker_id": "HU_YISHENG",
+              "zh": "我看看。你觉得怎么样？",
+              "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?",
+              "vi": "Để tôi khám xem. Anh thấy trong người thế nào?",
+              "en": "Let me take a look. How are you feeling?",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "看看",
+                  "ref_id": "SUP_0043"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "你",
+                  "ref_id": "HSK1_0268"
+                },
+                {
+                  "text": "觉得",
+                  "ref_id": "HSK1_0185"
+                },
+                {
+                  "text": "怎么样",
+                  "ref_id": "HSK2_0709"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t3_3",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "我很冷。",
+              "pinyin": "Wǒ hěn lěng.",
+              "vi": "Tôi thấy rất lạnh.",
+              "en": "I feel very cold.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "很",
+                  "ref_id": "HSK1_0145"
+                },
+                {
+                  "text": "冷",
+                  "ref_id": "HSK1_0210"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t3_4",
+              "speaker_id": "HU_YISHENG",
+              "zh": "好的，吃一点儿药，今天休息半天吧。",
+              "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàn tiān ba.",
+              "vi": "Được rồi, uống chút thuốc, hôm nay nghỉ nửa ngày đi nhé.",
+              "en": "Alright. Take some medicine and rest for half a day today.",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "吃",
+                  "ref_id": "HSK1_0046"
+                },
+                {
+                  "text": "一点儿",
+                  "ref_id": "HSK1_0434"
+                },
+                {
+                  "text": "药",
+                  "ref_id": "HSK2_0638"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "今天",
+                  "ref_id": "HSK1_0179"
+                },
+                {
+                  "text": "休息",
+                  "ref_id": "HSK1_0414"
+                },
+                {
+                  "text": "半天",
+                  "ref_id": "HSK1_0012"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t3_5",
+              "speaker_id": "YANG_TONGLE",
+              "zh": "好的。",
+              "pinyin": "Hǎo de.",
+              "vi": "Vâng ạ.",
+              "en": "OK.",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l12_t3_6",
+              "speaker_id": "HU_YISHENG",
+              "zh": "回家后再喝些热水。",
+              "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.",
+              "vi": "Về nhà rồi nhớ uống thêm ít nước ấm nhé.",
+              "en": "Make sure to drink some warm water after you get home.",
+              "tokens": [
+                {
+                  "text": "回家",
+                  "ref_id": "HSK1_0155"
+                },
+                {
+                  "text": "后",
+                  "ref_id": "HSK1_0146"
+                },
+                {
+                  "text": "再",
+                  "ref_id": "HSK1_0450"
+                },
+                {
+                  "text": "喝",
+                  "ref_id": "HSK1_0143"
+                },
+                {
+                  "text": "些",
+                  "ref_id": "SUP_0022"
+                },
+                {
+                  "text": "热",
+                  "ref_id": "HSK1_0301"
+                },
+                {
+                  "text": "水",
+                  "ref_id": "HSK1_0342"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [
+            {
+              "title": "小语助力 · 看看 & 喝热水",
+              "zh": "“看看”表示动作时间短；中国人认为喝热水更健康。",
+              "vi": "“看看” là dạng lặp lại biểu thị hành động nhanh; người Trung Quốc rất coi trọng việc uống nước ấm khi ốm.",
+              "title_en": "Xiaoyu Tip: 看看 & Drinking Warm Water",
+              "en": "“看看” softens the action to “take a quick look”; drinking warm water is classic Chinese care when unwell."
+            }
+          ],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "医生，我病了。",
+                "vi": "Bác sĩ ơi, tôi bị ốm rồi.",
+                "en": "Doctor, I'm not feeling well."
+              },
+              {
+                "zh": "吃一点儿药，今天休息半天吧。",
+                "vi": "Uống chút thuốc, hôm nay nghỉ nửa ngày nhé.",
+                "en": "Take some medicine and rest for half a day today."
+              },
+              {
+                "zh": "回家后再喝些热水。",
+                "vi": "Về nhà rồi uống thêm ít nước ấm nhé.",
+                "en": "Drink some warm water after getting home."
+              }
+            ]
+          },
+          "grammar_points": []
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l12_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "怎么样"
+              },
+              {
+                "key": "B",
+                "zh": "雪"
+              },
+              {
+                "key": "C",
+                "zh": "了"
+              },
+              {
+                "key": "D",
+                "zh": "看"
+              },
+              {
+                "key": "E",
+                "zh": "太"
+              }
+            ],
+            "items": [
+              {
+                "id": "l12_c1",
+                "prompt_zh": "外边正在下____，____冷了！",
+                "answer": [
+                  "B",
+                  "E"
+                ]
+              },
+              {
+                "id": "l12_c2",
+                "prompt_zh": "他去公司工作____。",
+                "answer": "C"
+              },
+              {
+                "id": "l12_c3",
+                "prompt_zh": "医生：你觉得____？ 杨同乐：我很冷。",
+                "answer": "A"
+              },
+              {
+                "id": "l12_c4",
+                "prompt_zh": "王一雪：你昨天去医院____病了吗？ 杨同乐：没有，我今天去。",
+                "answer": "D"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l12_dp1",
+              "image_url": null,
+              "fallback_en": "Rain yesterday, sunny today: It rained yesterday, today the weather is very good.",
+              "template_zh": "昨天下雨了，今天____。",
+              "sample_answer_zh": "昨天下雨了，今天天气很好。"
+            },
+            {
+              "id": "l12_dp2",
+              "image_url": null,
+              "fallback_en": "Yang Tongle sick in bed: Yang Tongle fell ill, he went to the hospital yesterday, and came to the company today.",
+              "template_zh": "杨同乐____了，他昨天去____，今天来____。",
+              "sample_answer_zh": "杨同乐生病了，他昨天去医院看病了，今天来公司上班了。"
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "今天天气怎么样？下雨了。",
+              "pinyin": "Jīntiān tiānqì zěnmeyàng? Xià yǔ le.",
+              "vi": "Hôm nay thời tiết thế nào? Mưa rồi.",
+              "en": "How's the weather today? It's raining."
+            },
+            {
+              "zh": "昨天下雪了，太冷了。",
+              "pinyin": "Zuótiān xià xuě le, tài lěng le.",
+              "vi": "Hôm qua tuyết rơi, lạnh quá.",
+              "en": "It snowed yesterday; it was so cold."
+            },
+            {
+              "zh": "吃一点儿药，回家后再喝些热水。",
+              "pinyin": "Chī yìdiǎnr yào, huí jiā hòu zài hē xiē rè shuǐ.",
+              "vi": "Uống chút thuốc, về nhà rồi uống thêm ít nước ấm.",
+              "en": "Take some medicine, and drink some hot water after you get home."
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p2_summary",
+          "type": "guide_bonus",
+          "label_vi": "Tổng kết Bài 10–12",
+          "learning_summary": {
+            "range": "Lessons 10–12",
+            "checklist_vi": [
+              "Hỏi giá & số tiền: 苹果多少钱？ / 三块二，六块零两分",
+              "Câu vị ngữ tính từ & 怎么样: 这个苹果很好吃。 / 这件衣服怎么样？",
+              "Câu hỏi chính phản: 好不好？ / 去不去？",
+              "Tiếp diễn 在/正在 & 能愿动词 要: 他在休息呢。 / 我要睡觉。",
+              "Câu không chủ vị, 了(1) & 太……了: 下雨了。 / 我去上课了。 / 太冷了！"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l12_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Phân biệt thanh điệu",
+          "audio": "audio/hsk1/wb/12-1.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0120",
+                "C_0858",
+                "C_0717",
+                "C_0232"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l12_p4_workbook_strokes",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bút họa & Quy tắc bút thuận (V)",
+          "strokes": [
+            {
+              "name_zh": "横折钩",
+              "pinyin": "héng zhé gōu",
+              "vi": "Nét ngang gập móc (𠃌)",
+              "en": "Horizontal turning hook (𠃌)"
+            },
+            {
+              "name_zh": "竖弯钩",
+              "pinyin": "shù wān gōu",
+              "vi": "Nét sổ cong móc (乚)",
+              "en": "Vertical curved hook (乚)"
+            },
+            {
+              "name_zh": "横折弯钩",
+              "pinyin": "héng zhé wān gōu",
+              "vi": "Nét ngang gập cong móc (⺄)",
+              "en": "Horizontal turning curved hook (⺄)"
+            },
+            {
+              "name_zh": "竖折折钩",
+              "pinyin": "shù zhé zhé gōu",
+              "vi": "Nét sổ gập gập móc (㇉)",
+              "en": "Vertical double-turning hook (㇉)"
+            }
+          ],
+          "stroke_order_rules": [
+            {
+              "rule_zh": "先中间后两边",
+              "rule_vi": "Giữa trước hai bên sau",
+              "example_char": "水",
+              "rule_en": "Center before both sides"
+            }
+          ],
+          "copy_words": [
+            "读书",
+            "几岁",
+            "吃饭",
+            "妈妈",
+            "多少"
+          ]
+        },
+        {
+          "page_id": "l12_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0037",
+            "R_0001",
+            "R_0173",
+            "R_0015",
+            "R_0254",
+            "R_0058",
+            "R_0031",
+            "R_0030",
+            "R_0085"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0037",
+              "char_ids": [
+                "C_0268"
+              ]
+            },
+            {
+              "component_id": "R_0001",
+              "char_ids": [
+                "C_0268"
+              ]
+            },
+            {
+              "component_id": "R_0173",
+              "char_ids": [
+                "C_0857",
+                "C_0858"
+              ]
+            },
+            {
+              "component_id": "R_0015",
+              "char_ids": [
+                "C_0120"
+              ]
+            },
+            {
+              "component_id": "R_0254",
+              "char_ids": [
+                "C_0120"
+              ]
+            },
+            {
+              "component_id": "R_0058",
+              "char_ids": [
+                "C_0858"
+              ]
+            },
+            {
+              "component_id": "R_0031",
+              "char_ids": [
+                "C_0236"
+              ]
+            },
+            {
+              "component_id": "R_0030",
+              "char_ids": [
+                "C_0236"
+              ]
+            },
+            {
+              "component_id": "R_0085",
+              "char_ids": [
+                "C_0524"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0268",
+            "C_0857",
+            "C_0120",
+            "C_0858",
+            "C_0236",
+            "C_0524"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0268",
+              "vocab_ids": [
+                "HSK1_0357",
+                "HSK1_0356"
+              ]
+            },
+            {
+              "char_id": "C_0857",
+              "vocab_ids": [
+                "HSK1_0393",
+                "HSK1_0446"
+              ]
+            },
+            {
+              "char_id": "C_0120",
+              "vocab_ids": [
+                "HSK1_0210"
+              ]
+            },
+            {
+              "char_id": "C_0858",
+              "vocab_ids": [
+                "HSK2_0631"
+              ]
+            },
+            {
+              "char_id": "C_0236",
+              "vocab_ids": [
+                "HSK1_0152"
+              ]
+            },
+            {
+              "char_id": "C_0524",
+              "vocab_ids": [
+                "HSK1_0342"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0357",
+            "HSK1_0393",
+            "HSK1_0326",
+            "HSK1_0191",
+            "HSK1_0155"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Hôm qua tuyết rơi, lạnh quá!",
+              "en": "It snowed yesterday, it was so cold!",
+              "answer_zh": "昨天下雪了，太冷了！"
+            },
+            {
+              "vi": "Về nhà rồi uống thêm ít nước ấm.",
+              "en": "Drink some warm water after getting home.",
+              "answer_zh": "回家后再喝些热水。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l12_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/12-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1
+                },
+                {
+                  "q": 2
+                },
+                {
+                  "q": 3
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "在吃药"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "有点儿"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "不太好"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "下雪了"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "太热了"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "不喝水"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "看医生"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "看朋友"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "看病人"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "工作"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "休息"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "读书"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "我女儿生病了。"
+                },
+                {
+                  "q": 12,
+                  "zh": "今天天不太好，下雪了。"
+                },
+                {
+                  "q": 13,
+                  "zh": "12:00了，你们怎么还在看电视？"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "热水。"
+                },
+                {
+                  "key": "B",
+                  "zh": "我病了。"
+                },
+                {
+                  "key": "C",
+                  "zh": "对。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "你怎么了？",
+                  "answer": "B"
+                },
+                {
+                  "q": 15,
+                  "zh": "你想喝点儿什么？",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "你开车了？",
+                  "answer": "C"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "冷"
+                },
+                {
+                  "key": "B",
+                  "zh": "生病"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "他（ ）了，没来上班。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：外边雨大吗？ 女：很大，我觉得有点儿（ ）。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc câu và chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "昨天的天气很好，我和朋友们去外边玩了。",
+                  "question_zh": "说话人觉得昨天：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "天气好"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "雨不大"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "有点儿冷"
+                    }
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "老张去看病，医生说他要吃三天药。",
+                  "question_zh": "医生说老张：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "要吃药"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "要多睡觉"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "要多喝水"
+                    }
+                  ],
+                  "answer": "A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l12_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "这里的天不太好，下雨了。",
+              "tokens": [
+                "这里",
+                "的",
+                "天",
+                "不",
+                "太",
+                "好",
+                "，",
+                "下雨",
+                "了",
+                "。"
+              ]
+            },
+            {
+              "zh": "回家后再喝些热水。",
+              "tokens": [
+                "回家",
+                "后",
+                "再",
+                "喝",
+                "些",
+                "热",
+                "水",
+                "。"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}

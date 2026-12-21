@@ -1,0 +1,1039 @@
+{
+  "lesson_id": "hsk3_l17",
+  "hsk_level": 3,
+  "lesson_no": 17,
+  "title": {
+    "zh": "我要多向认真的人学习",
+    "pinyin": "Wǒ yào duō xiàng rènzhēn de rén xuéxí",
+    "vi": "Mình phải học hỏi nhiều hơn từ những người nghiêm túc",
+    "en": "I will learn from people who are careful"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l17_v01",
+      "zh": "向",
+      "pinyin": "xiàng",
+      "pos": "prep.",
+      "en": "to; toward; from",
+      "vi": "hướng về; từ"
+    },
+    {
+      "id": "hsk3_l17_v02",
+      "zh": "楼梯",
+      "pinyin": "lóutī",
+      "pos": "n.",
+      "en": "stairs",
+      "vi": "cầu thang"
+    },
+    {
+      "id": "hsk3_l17_v03",
+      "zh": "害怕",
+      "pinyin": "hàipà",
+      "pos": "v.",
+      "en": "fear; be afraid",
+      "vi": "sợ hãi"
+    },
+    {
+      "id": "hsk3_l17_v04",
+      "zh": "生气",
+      "pinyin": "shēngqì",
+      "pos": "v.",
+      "en": "get angry",
+      "vi": "tức giận"
+    },
+    {
+      "id": "hsk3_l17_v05",
+      "zh": "常见",
+      "pinyin": "cháng jiàn",
+      "pos": "adj.",
+      "en": "common",
+      "vi": "thường gặp"
+    },
+    {
+      "id": "hsk3_l17_v06",
+      "zh": "聪明",
+      "pinyin": "cōngmíng",
+      "pos": "adj.",
+      "en": "smart; clever",
+      "vi": "thông minh"
+    },
+    {
+      "id": "hsk3_l17_v07",
+      "zh": "错",
+      "pinyin": "cuò",
+      "pos": "n.",
+      "en": "mistake",
+      "vi": "lỗi sai"
+    },
+    {
+      "id": "hsk3_l17_v08",
+      "zh": "认为",
+      "pinyin": "rènwéi",
+      "pos": "v.",
+      "en": "think; consider",
+      "vi": "cho rằng"
+    },
+    {
+      "id": "hsk3_l17_v09",
+      "zh": "到处",
+      "pinyin": "dàochù",
+      "pos": "adv.",
+      "en": "everywhere",
+      "vi": "khắp nơi"
+    },
+    {
+      "id": "hsk3_l17_v10",
+      "zh": "继续",
+      "pinyin": "jìxù",
+      "pos": "v.",
+      "en": "go on; continue",
+      "vi": "tiếp tục"
+    },
+    {
+      "id": "hsk3_l17_v11",
+      "zh": "同意",
+      "pinyin": "tóngyì",
+      "pos": "v.",
+      "en": "agree (with/to)",
+      "vi": "đồng ý"
+    },
+    {
+      "id": "hsk3_l17_v12",
+      "zh": "可",
+      "pinyin": "kě",
+      "pos": "conj.",
+      "en": "but",
+      "vi": "nhưng"
+    },
+    {
+      "id": "hsk3_l17_v13",
+      "zh": "屋子",
+      "pinyin": "wūzi",
+      "pos": "n.",
+      "en": "room",
+      "vi": "căn phòng"
+    },
+    {
+      "id": "hsk3_l17_v14",
+      "zh": "有关",
+      "pinyin": "yǒuguān",
+      "pos": "v./prep.",
+      "en": "have something to do with; about",
+      "vi": "có liên quan"
+    },
+    {
+      "id": "hsk3_l17_v15",
+      "zh": "关机",
+      "pinyin": "guānjī",
+      "pos": "v.",
+      "en": "turn off a mobile phone",
+      "vi": "tắt máy"
+    },
+    {
+      "id": "hsk3_l17_v16",
+      "zh": "前天",
+      "pinyin": "qiántiān",
+      "pos": "n.",
+      "en": "the day before yesterday",
+      "vi": "hôm kia"
+    },
+    {
+      "id": "hsk3_l17_v17",
+      "zh": "留学",
+      "pinyin": "liúxué",
+      "pos": "v.",
+      "en": "study abroad",
+      "vi": "du học"
+    },
+    {
+      "id": "hsk3_l17_v18",
+      "zh": "国家",
+      "pinyin": "guójiā",
+      "pos": "n.",
+      "en": "country",
+      "vi": "quốc gia"
+    },
+    {
+      "id": "hsk3_l17_v19",
+      "zh": "比如",
+      "pinyin": "bǐrú",
+      "pos": "v.",
+      "en": "for example; such as",
+      "vi": "ví dụ như"
+    },
+    {
+      "id": "hsk3_l17_v20",
+      "zh": "查",
+      "pinyin": "chá",
+      "pos": "v.",
+      "en": "look up; consult",
+      "vi": "tra cứu"
+    },
+    {
+      "id": "hsk3_l17_v21",
+      "zh": "有用",
+      "pinyin": "yǒuyòng",
+      "pos": "adj.",
+      "en": "useful",
+      "vi": "hữu ích"
+    },
+    {
+      "id": "hsk3_l17_v22",
+      "zh": "容易",
+      "pinyin": "róngyì",
+      "pos": "adj.",
+      "en": "easy",
+      "vi": "dễ dàng"
+    },
+    {
+      "id": "hsk3_l17_v23",
+      "zh": "回答",
+      "pinyin": "huídá",
+      "pos": "v.",
+      "en": "answer",
+      "vi": "trả lời"
+    },
+    {
+      "id": "hsk3_l17_v24",
+      "zh": "方向",
+      "pinyin": "fāngxiàng",
+      "pos": "n.",
+      "en": "direction",
+      "vi": "phương hướng"
+    },
+    {
+      "id": "hsk3_l17_v25",
+      "zh": "只有",
+      "pinyin": "zhǐyǒu",
+      "pos": "conj.",
+      "en": "only",
+      "vi": "chỉ có"
+    },
+    {
+      "id": "hsk3_l17_v26",
+      "zh": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": "adv.",
+      "en": "really; indeed; truly",
+      "vi": "thật sự"
+    },
+    {
+      "id": "hsk3_l17_v27",
+      "zh": "难题",
+      "pinyin": "nántí",
+      "pos": "n.",
+      "en": "difficult problem",
+      "vi": "bài toán khó; vấn đề nan giải"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l17_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并表达内心难过、困惑、不满等情绪。",
+              "en": "Be able to express emotions such as sadness, confusion, and dissatisfaction.",
+              "vi": "Biết diễn đạt các cảm xúc như buồn bã, bối rối và không hài lòng."
+            },
+            {
+              "zh": "能听懂并使用反问句“不是……吗？”表达情感和语气。",
+              "en": "Be able to use the rhetorical question 不是……吗？.",
+              "vi": "Sử dụng được câu phản vấn 不是……吗？."
+            },
+            {
+              "zh": "掌握“只有”的用法，能表达唯一条件和结果。",
+              "en": "Master 只有……，才…… for the sole condition.",
+              "vi": "Nắm vững cấu trúc 只有……，才…… diễn tả điều kiện duy nhất."
+            }
+          ],
+          "warm_up": {
+            "word_match": [
+              {
+                "label": "A",
+                "zh": "生气",
+                "pinyin": "shēngqì"
+              },
+              {
+                "label": "B",
+                "zh": "害怕",
+                "pinyin": "hàipà"
+              },
+              {
+                "label": "C",
+                "zh": "开心",
+                "pinyin": "kāixīn"
+              },
+              {
+                "label": "D",
+                "zh": "紧张",
+                "pinyin": "jǐnzhāng"
+              },
+              {
+                "label": "E",
+                "zh": "容易",
+                "pinyin": "róngyì"
+              },
+              {
+                "label": "F",
+                "zh": "选择",
+                "pinyin": "xuǎnzé"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l17_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Sợ gặp cô Lý",
+          "scene": {
+            "zh": "在教学楼里，刘小雪和同学边走边聊。",
+            "en": "In the teaching building, Liu Xiaoxue and her classmate were chatting while walking.",
+            "vi": "Trong tòa nhà giảng đường, Lưu Tiểu Tuyết và bạn cùng lớp vừa đi vừa trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/17-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/17-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l17_v01",
+            "hsk3_l17_v02",
+            "hsk3_l17_v03",
+            "hsk3_l17_v04",
+            "hsk3_l17_v05",
+            "hsk3_l17_v06",
+            "hsk3_l17_v07",
+            "hsk3_l17_v08"
+          ],
+          "pre_listening": [
+            {
+              "q": "小雪的同学为什么到了李老师办公室后还向前走？",
+              "options": [
+                "A 走错了",
+                "B 想去楼梯那儿",
+                "C 害怕见李老师"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "小雪的同学认为自己是一个什么样的人？",
+              "options": [
+                "A 简单的",
+                "B 不认真的",
+                "C 不聪明的"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "刘小雪",
+              "zh": "别再向前走了，李老师的办公室已经到了。",
+              "en": "Let's stop here. We've already reached Ms. Li's office."
+            },
+            {
+              "speaker": "同学",
+              "zh": "你进去吧，我在楼梯那儿等你。我害怕见李老师。",
+              "en": "You go in. I'll wait for you by the stairs. I'm scared to see Ms. Li."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "怎么回事？",
+              "en": "What's the matter?"
+            },
+            {
+              "speaker": "同学",
+              "zh": "最近我做错了好几件事，我怕李老师生气。",
+              "en": "I've made quite a few mistakes recently, and I'm afraid Ms. Li will be upset."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "你想多了，做错事情是很常见的。",
+              "en": "You're overthinking it. Everyone makes mistakes."
+            },
+            {
+              "speaker": "同学",
+              "zh": "我把简单的事情做错了，李老师一定觉得我不认真。",
+              "en": "But I got some simple things wrong. Ms. Li must think I'm not careful."
+            },
+            {
+              "speaker": "刘小雪",
+              "zh": "有的人虽然很聪明，但是会在简单的事情中出错，因为他们认为事情简单，就不会认真去做了。",
+              "en": "Some people, even though they're very smart, still make mistakes on simple tasks because they think the tasks are easy and don't take them seriously."
+            },
+            {
+              "speaker": "同学",
+              "zh": "你说的就是我，以后我要多向认真的人学习。",
+              "en": "That sounds just like me. From now on, I'll learn from people who are careful."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "介词“向” · Preposition 向",
+              "explanation": "向 + Pronoun/Noun indicates direction or target of an action.",
+              "examples": [
+                "别再向前走了。",
+                "以后我要多向认真的人学习。",
+                "孩子一看见妈妈，就向她跑过去了。"
+              ],
+              "title_zh": "介词“向”",
+              "title_vi": "Giới từ “向”",
+              "explanation_vi": "向 + Đại từ / Danh từ chỉ phương hướng hoặc đối tượng của hành động (“về phía / hướng tới / đối với”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l17_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Gặp Trần Thiên Trung ở thư viện",
+          "scene": {
+            "zh": "在阅览室门口，白家月碰到了陈天中。",
+            "en": "At the entrance of the reading room, Bai Jiayue ran into Chen Tianzhong.",
+            "vi": "Trước cửa phòng đọc sách, Bạch Gia Nguyệt tình cờ gặp Trần Thiên Trung."
+          },
+          "audio_dialogue": "audio/hsk3/tb/17-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/17-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l17_v09",
+            "hsk3_l17_v10",
+            "hsk3_l17_v11",
+            "hsk3_l17_v12",
+            "hsk3_l17_v13",
+            "hsk3_l17_v14"
+          ],
+          "pre_listening": [
+            {
+              "q": "同学们最近都在做什么？",
+              "options": [
+                "A 玩电脑",
+                "B 找工作",
+                "C 去图书馆学习"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "陈天中的爸妈希望他做什么？",
+              "options": [
+                "A 工作",
+                "B 继续学习",
+                "C 多去图书馆"
+              ],
+              "answer": "B"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "白家月",
+              "zh": "太阳从西边出来了？这几天怎么总是在图书馆看见你？",
+              "en": "Has the sun risen in the west? I have been seeing you in the library almost every day lately."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "这有什么奇怪的？我是来学习的。",
+              "en": "What's so strange about that? I come here to study."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "你怎么还来图书馆学习？同学们都在到处找工作呢。",
+              "en": "Why are you still studying in the library? Everyone else is busy looking for jobs!"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我不想现在就工作，还想继续学习，我爸妈也同意。可我还没想好学什么，所以来图书馆看看。",
+              "en": "I'm not ready to start working yet—I want to keep studying, and my parents agree with me. But I haven't decided what to study, so I'm coming here to see what's available."
+            },
+            {
+              "speaker": "白家月",
+              "zh": "你不是喜欢玩电脑吗？你可以去看看跟电脑有关系的书。",
+              "en": "Don't you like computers? You could check out some books about them."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "你说得对，我记得那个屋子里有些跟电脑有关的书，我去找找。",
+              "en": "Good idea. I remember seeing some computer books in that room—I'll go and have a look."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "反问句“不是……吗？” · Rhetorical Question 不是……吗？",
+              "explanation": "Expresses confusion, dissatisfaction, reminder, or confirmation (negative form, affirmative meaning).",
+              "examples": [
+                "你不是喜欢玩电脑吗？",
+                "你不是说今天有事吗？为什么来了？"
+              ],
+              "title_zh": "反问句“不是……吗？”",
+              "title_vi": "Câu phản vấn “不是……吗？”",
+              "explanation_vi": "Biểu thị sự ngạc nhiên, bất mãn, nhắc nhở hoặc xác nhận (hình thức phủ định nhưng mang nghĩa khẳng định: “chẳng phải… sao?”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l17_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Bàn về chuyện du học",
+          "scene": {
+            "zh": "在校园里，李文和陈天中在聊天儿。",
+            "en": "On campus, Li Wen and Chen Tianzhong were chatting.",
+            "vi": "Trong khuôn viên trường, Lý Văn và Trần Thiên Trung đang trò chuyện."
+          },
+          "audio_dialogue": "audio/hsk3/tb/17-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/17-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l17_v15",
+            "hsk3_l17_v16",
+            "hsk3_l17_v17",
+            "hsk3_l17_v18",
+            "hsk3_l17_v19",
+            "hsk3_l17_v20",
+            "hsk3_l17_v21"
+          ],
+          "pre_listening": [
+            {
+              "q": "李文找陈天中有什么事？",
+              "options": [
+                "A 给他出一些主意",
+                "B 告诉他手机没电了",
+                "C 告诉他家月也要留学"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": "陈天中想好学什么了吗？",
+              "options": [
+                "A 他想学中文",
+                "B 他想学历史",
+                "C 他还没想好"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "李文",
+              "zh": "天中，你的手机怎么关机了？",
+              "en": "Tianzhong, why is your phone off?"
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "我的手机没电了。你找我有事吗？",
+              "en": "My phone ran out of battery. Is something wrong?"
+            },
+            {
+              "speaker": "李文",
+              "zh": "前天我看见家月了，她告诉我你打算继续留学？",
+              "en": "I saw Jiayue the day before yesterday, and she told me you're planning to continue your studies abroad."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "是，可是我还没想好学什么，更没想好去哪个国家。",
+              "en": "Yes, but I haven't decided what to study yet, let alone which country to go to."
+            },
+            {
+              "speaker": "李文",
+              "zh": "你可以去中国学中文啊。比如可以去北京、上海这样的大城市，那里有很多好大学，也有很多留学生。",
+              "en": "Why not go to China to study Chinese? Big cities like Beijing and Shanghai have many excellent universities and lots of international students."
+            },
+            {
+              "speaker": "陈天中",
+              "zh": "好，那我上网查一查。",
+              "en": "Sounds good. I'll check it out online."
+            },
+            {
+              "speaker": "李文",
+              "zh": "我给你介绍几个有用的网站。",
+              "en": "I can recommend a few useful websites to you."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "递进复句“……，更……” · Progressive Complex Sentence",
+              "explanation": "Second clause expresses a deeper degree ('..., even more / let alone...').",
+              "examples": [
+                "我还没想好学什么，更没想好去哪个国家。",
+                "想提高中文水平要多听多看，更要多说多练。"
+              ],
+              "title_zh": "递进复句“……，更……”",
+              "title_vi": "Câu phức tăng tiến “……，更……”",
+              "explanation_vi": "Vế sau đẩy mức độ lên cao hơn (“…, huống chi / càng… hơn nữa”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l17_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Nhật ký của Trần Thiên Trung",
+          "scene": {
+            "zh": "在家里，陈天中在写日记。",
+            "en": "At home, Chen Tianzhong was writing in his diary.",
+            "vi": "Ở nhà, Trần Thiên Trung đang viết nhật ký."
+          },
+          "audio_dialogue": "audio/hsk3/tb/17-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/17-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l17_v22",
+            "hsk3_l17_v23",
+            "hsk3_l17_v24",
+            "hsk3_l17_v25",
+            "hsk3_l17_v26",
+            "hsk3_l17_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "陈天中最近在想什么？",
+              "options": [
+                "A 怎么找工作",
+                "B 真正喜欢的同学",
+                "C 大学结束后做什么"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "陈天中觉得怎么才能做出最合适的选择？",
+              "options": [
+                "A 听老师的话",
+                "B 看别人怎么做",
+                "C 想清楚自己真正喜欢什么"
+              ],
+              "answer": "C"
+            }
+          ],
+          "paragraph": {
+            "zh": "大学生活马上就要结束了，我最近经常被问到一个问题——“你以后想做什么”，这个问题真不容易回答。我也问了几个同学，大家选择的方向都不同。有的想继续在学校学习，有的打算出国留学，还有的决定先找工作。我认为只有想清楚自己真正喜欢什么，才能做出最合适的选择。对我来说，想清楚“真正喜欢什么”是个难题。",
+            "en": "My university life is about to end, and I've often been asked recently, 'What do you want to do after graduation?'—a question that's truly not easy to answer. I've asked several classmates too, and each has chosen a different path. Some want to pursue graduate studies, some plan to study abroad, and others have decided to look for a job first. I believe only by figuring out what you truly enjoy can you make the best decision. For me, however, finding the answer to 'what I truly enjoy' remains a tough question."
+          },
+          "grammar_points": [
+            {
+              "title": "条件复句“只有……，才……” · Sole Condition",
+              "explanation": "只有 presents the sole necessary condition; 才 introduces the result.",
+              "examples": [
+                "只有想清楚自己真正喜欢什么，才能做出最合适的选择。",
+                "只有每天锻炼身体，才会越来越健康。"
+              ],
+              "title_zh": "条件复句“只有……，才……”",
+              "title_vi": "Câu phức điều kiện duy nhất “只有……，才……”",
+              "explanation_vi": "只有 nêu điều kiện cần duy nhất; 才 dẫn ra kết quả (“chỉ có… thì mới…”)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l17_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "常见",
+              "B": "方向",
+              "C": "回答",
+              "D": "难题",
+              "E": "同意"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "在生活中，因为不认真做错事情是很___的。",
+                "answer": "A"
+              },
+              {
+                "no": 2,
+                "sentence": "我认为大学的时候就应该选好以后工作的___。",
+                "answer": "B"
+              },
+              {
+                "no": 3,
+                "sentence": "他说的话我一句也不___，你也不要受他的影响。",
+                "answer": "E"
+              },
+              {
+                "no": 4,
+                "sentence": "这个问题我还没想清楚怎么___他。",
+                "answer": "C"
+              },
+              {
+                "no": 5,
+                "sentence": "对我来说，怎么让父母同意我的选择是一个___。",
+                "answer": "D"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "到处",
+              "B": "比如",
+              "C": "继续",
+              "D": "有关",
+              "E": "认为"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：已经下课了，同学们都走了吗？ B：没有，还有几个人在___问李老师问题。",
+                "answer": "C"
+              },
+              {
+                "no": 7,
+                "sentence": "A：你为什么___找我？有什么急事？ B：我要告诉你一件很重要的事。",
+                "answer": "A"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你觉得中文难学吗？ B：我___汉字有点儿难，但是也非常有意思。",
+                "answer": "E"
+              },
+              {
+                "no": 9,
+                "sentence": "A：今天下午的会议跟留学生___吗？ B：没有，留学生都不用参加。",
+                "answer": "D"
+              },
+              {
+                "no": 10,
+                "sentence": "A：中国的很多城市历史都很长，___北京、南京、西安。 B：谢谢，我打算夏天先去西安看一看。",
+                "answer": "B"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l17_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "情绪与行为 (Emotions and Behaviors)",
+              "words": [
+                "害怕",
+                "生气",
+                "难过",
+                "高兴",
+                "快乐",
+                "开心",
+                "不好意思",
+                "着急",
+                "急",
+                "担心",
+                "满意",
+                "紧张",
+                "放心",
+                "哭",
+                "笑"
+              ]
+            },
+            {
+              "theme": "问题与建议 (Problems and Suggestions)",
+              "words": [
+                "难题",
+                "有关",
+                "认为",
+                "以为",
+                "同意",
+                "比如",
+                "查",
+                "回答",
+                "方向",
+                "方法",
+                "办法",
+                "怎么办",
+                "解决",
+                "常见",
+                "聪明",
+                "有用",
+                "容易",
+                "简单",
+                "难",
+                "最好"
+              ]
+            }
+          ],
+          "collocations": [
+            "感到害怕",
+            "觉得生气",
+            "高兴地笑了",
+            "哭起来了",
+            "遇到难题",
+            "解决难题",
+            "回答问题",
+            "两种方法",
+            "跟历史有关",
+            "不同意",
+            "容易解决",
+            "非常有用"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "因为姐姐（ ）狗，所以我们家没有养狗。",
+              "answer": "害怕"
+            },
+            {
+              "no": 2,
+              "sentence": "她打了妹妹几下，妹妹就（ ）起来了。",
+              "answer": "哭"
+            },
+            {
+              "no": 3,
+              "sentence": "我遇到了一个（ ），你能帮我解决一下吗？",
+              "answer": "难题"
+            },
+            {
+              "no": 4,
+              "sentence": "这些题不难，但是（ ）做错，大家最好认真一些。",
+              "answer": "容易"
+            },
+            {
+              "no": 5,
+              "sentence": "他把我的词典拿走了，也没有告诉我一声，真让人（ ）。",
+              "answer": "生气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l17_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "外",
+              "处"
+            ],
+            "examples": [
+              {
+                "char": "外",
+                "words": [
+                  "外卖",
+                  "外地"
+                ],
+                "sentence": "我只有忙的时候才点外卖。"
+              },
+              {
+                "char": "处",
+                "words": [
+                  "到处"
+                ],
+                "sentence": "同学们正到处找工作呢。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "为",
+            "readings": [
+              {
+                "word": "为了",
+                "pinyin": "wèile",
+                "sentence": "为了学好中文，更为了了解中国，她决定去中国留学。"
+              },
+              {
+                "word": "认为",
+                "pinyin": "rènwéi",
+                "sentence": "你不是认为这个题很容易吗？怎么做错了？"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l17_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "你先慢慢（xiàng）前走，我买好票就去找你。",
+              "target_pinyin": "xiàng",
+              "answer": "向"
+            },
+            {
+              "q_no": 26,
+              "sentence": "年轻的时候，我一有机会就到（chù）旅游。",
+              "target_pinyin": "chù",
+              "answer": "处"
+            },
+            {
+              "q_no": 27,
+              "sentence": "这句话是什么意思？哪位同学来回（dá）一下？",
+              "target_pinyin": "dá",
+              "answer": "答"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "生气",
+              "sample": "她看起来很生气。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "容易",
+              "sample": "这道题很容易。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "留学",
+              "sample": "他们都是来中国留学的学生。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 17",
+      "pages": [
+        {
+          "page_id": "hsk3_l17_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/17-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "是的，大家都很喜欢她。",
+              "B": "公司遇到的难题终于被我解决了。",
+              "C": "对，前面过马路，马路西边就是。",
+              "D": "不好意思，我查对了，可写错了。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "我同意。只有这样，才能把事情做好。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你今天怎么这么高兴？",
+                "answer": "B"
+              },
+              {
+                "q_no": 12,
+                "prompt": "张先生做事很认真，我认为我们要向他学习。",
+                "answer": "F"
+              },
+              {
+                "q_no": 13,
+                "prompt": "那个小女孩儿真是又聪明又可爱！",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "你不是查词典了吗？怎么还写错了？",
+                "answer": "D"
+              },
+              {
+                "q_no": 15,
+                "prompt": "您好，请问去动物园是往这个方向走吗？",
+                "answer": "C"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "前天",
+              "B": "有关",
+              "C": "常见",
+              "D": "国家",
+              "E": "鞋",
+              "F": "可"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "这件衬衫大小合适，（ ）颜色我不喜欢。",
+                "answer": "F"
+              },
+              {
+                "q_no": 17,
+                "sentence": "虽然这些花很（ ），但是我不知道它们的名字。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "现在很多人不常做饭了，这可能和人们工作越来越忙（ ）。",
+                "answer": "B"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：你是来自哪个（ ）的留学生？ B：我是法国人，很高兴能来中国留学。",
+                "answer": "D"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：不好意思，（ ）借了你的伞，昨天忘记还给你了。 B：没关系，你把伞放在我桌子上就行了。",
+                "answer": "A"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "我认为，一个人做事的时候，虽然聪明和认真都很重要，但是只有相信自己，才能真正把事情做好。",
+              "question": "他认为要想把事情做好，什么最重要？",
+              "options": [
+                "A 聪明",
+                "B 认真",
+                "C 相信自己"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 22,
+              "passage": "王老师告诉我一个学习汉语、了解中国的好办法，就是读中文报纸，这样能学到有用的句子，更能知道很多中国的新闻。",
+              "question": "王老师介绍的方法是什么？",
+              "options": [
+                "A 去中国旅游",
+                "B 读中文报纸",
+                "C 多写课本上的句子"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 23,
+              "passage": "妈妈让我和弟弟学游泳。弟弟一个星期就能自己游了，可我一个月还没学会。我觉得很奇怪，妈妈告诉我：弟弟总是在水里玩，所以学得快；我因为害怕，只在旁边听别人讲、看别人游，那是学不会的。只有到水里多练习，才能真正学会游泳。",
+              "question": "谁学会游泳了？",
+              "options": [
+                "A 我",
+                "B 妈妈",
+                "C 弟弟"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "妈妈认为学游泳什么最重要？",
+              "options": [
+                "A 多练习",
+                "B 认真听别人讲",
+                "C 多看别人怎么游"
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

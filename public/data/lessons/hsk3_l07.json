@@ -1,0 +1,1053 @@
+{
+  "lesson_id": "hsk3_l07",
+  "hsk_level": 3,
+  "lesson_no": 7,
+  "title": {
+    "zh": "那条裙子比短裤更好看",
+    "pinyin": "Nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn",
+    "vi": "Chiếc váy đó đẹp hơn quần đùi",
+    "en": "That skirt looks better than the shorts"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk3/tb/",
+    "audio_base_wb": "audio/hsk3/wb/"
+  },
+  "vocab_list": [
+    {
+      "id": "hsk3_l07_v01",
+      "zh": "辆",
+      "pinyin": "liàng",
+      "pos": "m.",
+      "en": "measure word for vehicles",
+      "vi": "chiếc (xe)"
+    },
+    {
+      "id": "hsk3_l07_v02",
+      "zh": "自行车",
+      "pinyin": "zìxíngchē",
+      "pos": "n.",
+      "en": "bicycle; bike",
+      "vi": "xe đạp"
+    },
+    {
+      "id": "hsk3_l07_v03",
+      "zh": "旧",
+      "pinyin": "jiù",
+      "pos": "adj.",
+      "en": "old; used",
+      "vi": "cũ"
+    },
+    {
+      "id": "hsk3_l07_v04",
+      "zh": "矮",
+      "pinyin": "ǎi",
+      "pos": "adj.",
+      "en": "low; short (in stature)",
+      "vi": "thấp; lùn"
+    },
+    {
+      "id": "hsk3_l07_v05",
+      "zh": "试",
+      "pinyin": "shì",
+      "pos": "v.",
+      "en": "try",
+      "vi": "thử"
+    },
+    {
+      "id": "hsk3_l07_v06",
+      "zh": "黄色",
+      "pinyin": "huángsè",
+      "pos": "n.",
+      "en": "yellow",
+      "vi": "màu vàng"
+    },
+    {
+      "id": "hsk3_l07_v07",
+      "zh": "短裤",
+      "pinyin": "duǎnkù",
+      "pos": "n.",
+      "en": "shorts",
+      "vi": "quần đùi; quần short"
+    },
+    {
+      "id": "hsk3_l07_v08",
+      "zh": "大小",
+      "pinyin": "dàxiǎo",
+      "pos": "n.",
+      "en": "size",
+      "vi": "kích cỡ"
+    },
+    {
+      "id": "hsk3_l07_v09",
+      "zh": "合适",
+      "pinyin": "héshì",
+      "pos": "adj.",
+      "en": "suitable; fitting",
+      "vi": "phù hợp; vừa vặn"
+    },
+    {
+      "id": "hsk3_l07_v10",
+      "zh": "裙子",
+      "pinyin": "qúnzi",
+      "pos": "n.",
+      "en": "skirt",
+      "vi": "váy"
+    },
+    {
+      "id": "hsk3_l07_v11",
+      "zh": "更",
+      "pinyin": "gèng",
+      "pos": "adv.",
+      "en": "more; even more",
+      "vi": "càng"
+    },
+    {
+      "id": "hsk3_l07_v12",
+      "zh": "决定",
+      "pinyin": "juédìng",
+      "pos": "v./n.",
+      "en": "decide; decision",
+      "vi": "quyết định"
+    },
+    {
+      "id": "hsk3_l07_v13",
+      "zh": "西瓜",
+      "pinyin": "xīguā",
+      "pos": "n.",
+      "en": "watermelon",
+      "vi": "dưa hấu"
+    },
+    {
+      "id": "hsk3_l07_v14",
+      "zh": "新鲜",
+      "pinyin": "xīnxiān",
+      "pos": "adj.",
+      "en": "fresh",
+      "vi": "tươi mới"
+    },
+    {
+      "id": "hsk3_l07_v15",
+      "zh": "甜",
+      "pinyin": "tián",
+      "pos": "adj.",
+      "en": "sweet",
+      "vi": "ngọt"
+    },
+    {
+      "id": "hsk3_l07_v16",
+      "zh": "公斤",
+      "pinyin": "gōngjīn",
+      "pos": "m.",
+      "en": "kilogram",
+      "vi": "ki-lô-gam"
+    },
+    {
+      "id": "hsk3_l07_v17",
+      "zh": "冰",
+      "pinyin": "bīng",
+      "pos": "v./n.",
+      "en": "freeze; ice; chilled",
+      "vi": "đá; ướp lạnh"
+    },
+    {
+      "id": "hsk3_l07_v18",
+      "zh": "极",
+      "pinyin": "jí",
+      "pos": "adv.",
+      "en": "extremely",
+      "vi": "cực kỳ"
+    },
+    {
+      "id": "hsk3_l07_v19",
+      "zh": "斤",
+      "pinyin": "jīn",
+      "pos": "m.",
+      "en": "jin (500g)",
+      "vi": "cân Trung Quốc (500g)"
+    },
+    {
+      "id": "hsk3_l07_v20",
+      "zh": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "pos": "n.",
+      "en": "banana",
+      "vi": "chuối"
+    },
+    {
+      "id": "hsk3_l07_v21",
+      "zh": "一共",
+      "pinyin": "yígòng",
+      "pos": "adv.",
+      "en": "in all; altogether",
+      "vi": "tổng cộng"
+    },
+    {
+      "id": "hsk3_l07_v22",
+      "zh": "毛",
+      "pinyin": "máo",
+      "pos": "m.",
+      "en": "mao (0.1 yuan)",
+      "vi": "hào (đơn vị tiền)"
+    },
+    {
+      "id": "hsk3_l07_v23",
+      "zh": "结婚",
+      "pinyin": "jiéhūn",
+      "pos": "v.",
+      "en": "marry",
+      "vi": "kết hôn"
+    },
+    {
+      "id": "hsk3_l07_v24",
+      "zh": "不但",
+      "pinyin": "búdàn",
+      "pos": "conj.",
+      "en": "not only",
+      "vi": "không những"
+    },
+    {
+      "id": "hsk3_l07_v25",
+      "zh": "而且",
+      "pinyin": "érqiě",
+      "pos": "conj.",
+      "en": "and; but also",
+      "vi": "mà còn"
+    },
+    {
+      "id": "hsk3_l07_v26",
+      "zh": "声",
+      "pinyin": "shēng",
+      "pos": "m./n.",
+      "en": "sound; measure word for sounds",
+      "vi": "tiếng; âm thanh"
+    },
+    {
+      "id": "hsk3_l07_v27",
+      "zh": "开机",
+      "pinyin": "kāijī",
+      "pos": "v.",
+      "en": "start; power on",
+      "vi": "mở máy"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại & Bài đọc",
+      "pages": [
+        {
+          "page_id": "hsk3_l07_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "zh": "能听懂并介绍购物的经历。",
+              "en": "Be able to understand and talk about shopping experiences.",
+              "vi": "Nghe hiểu và trao đổi được về trải nghiệm mua sắm."
+            },
+            {
+              "zh": "能听懂并评价商品的特点。",
+              "en": "Be able to understand and evaluate product characteristics.",
+              "vi": "Nghe hiểu và nhận xét, đánh giá được đặc điểm sản phẩm."
+            },
+            {
+              "zh": "掌握比较句(10)的用法，能对商品进行比较。",
+              "en": "Master comparative sentences (10): A不比B+Adj.",
+              "vi": "Nắm vững câu so sánh (10): A不比B+Tính từ."
+            },
+            {
+              "zh": "了解中国人的购物方式。",
+              "en": "Understand Chinese shopping habits.",
+              "vi": "Tìm hiểu thói quen mua sắm của người Trung Quốc."
+            }
+          ],
+          "warm_up": {
+            "measure_word_fill": [
+              {
+                "label": "A",
+                "zh": "一（ ）西瓜",
+                "answer": "个"
+              },
+              {
+                "label": "B",
+                "zh": "两（ ）香蕉",
+                "answer": "公斤/斤"
+              },
+              {
+                "label": "C",
+                "zh": "一（ ）自行车",
+                "answer": "辆"
+              },
+              {
+                "label": "D",
+                "zh": "一（ ）裙子",
+                "answer": "条"
+              },
+              {
+                "label": "E",
+                "zh": "五（ ）钱",
+                "answer": "块/毛"
+              },
+              {
+                "label": "F",
+                "zh": "一（ ）短裤",
+                "answer": "条"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l07_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 1 · Mua xe đạp mới cho Tiểu Tuyết",
+          "scene": {
+            "zh": "在家里，王一雪和刘明商量去买东西。",
+            "en": "At home, Wang Yixue and Liu Ming were talking about going shopping.",
+            "vi": "Ở nhà, Vương Nhất Tuyết và Lưu Minh đang bàn chuyện đi mua sắm."
+          },
+          "audio_dialogue": "audio/hsk3/tb/7-1.mp3",
+          "audio_vocab": "audio/hsk3/tb/7-2.mp3",
+          "new_vocab_ids": [
+            "hsk3_l07_v01",
+            "hsk3_l07_v02",
+            "hsk3_l07_v03",
+            "hsk3_l07_v04",
+            "hsk3_l07_v05"
+          ],
+          "pre_listening": [
+            {
+              "q": "小雪的自行车是什么时候买的？",
+              "options": [
+                "A 昨天买的",
+                "B 今天买的",
+                "C 她八岁的时候买的"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "他们怎么去商场？",
+              "options": [
+                "A 走路",
+                "B 打车",
+                "C 骑自行车"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "这辆自行车是小雪八岁的时候买的，看起来有点儿旧了。",
+              "en": "We bought this bicycle when Xiaoxue was eight years old. It's starting to look a bit old now."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "是啊，她现在长高了，这辆车已经太矮了。",
+              "en": "Yeah, she's grown taller, and the bike is too small for her now."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "商场里开了一家自行车店，咱们给她买辆新的吧。",
+              "en": "A new bicycle shop just opened in the mall. Let's get her a new one."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "好，咱们带小雪一起去，让她试一下。",
+              "en": "Sure. Let's take Xiaoxue with us so she can try it out."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "那今天就去吧！我也想再看看衣服。咱们怎么去？",
+              "en": "Let's go today, then! I also want to check out some clothes. How should we get there?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "商场不远，咱们可以走着去。",
+              "en": "The mall isn't far—we can walk there."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "连动句(2) · Serial Verb Sentences (2)",
+              "explanation": "Verb1 + 着 + (Object1) + Verb2 + (Object2) indicates the state or manner of the second action.",
+              "examples": [
+                "咱们可以走着去。",
+                "弟弟吃着苹果写作业。",
+                "他们坐着看电视。"
+              ],
+              "title_zh": "连动句(2)",
+              "title_vi": "Câu liên động (2)",
+              "explanation_vi": "Động từ 1 + 着 + (Tân ngữ 1) + Động từ 2 + (Tân ngữ 2) biểu thị trạng thái hoặc cách thức thực hiện hành động thứ hai."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l07_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 2 · Chọn váy hay quần đùi",
+          "scene": {
+            "zh": "在商场，刘明和王一雪买完自行车，又来挑选衣服。",
+            "en": "At the mall, after buying a bicycle, Liu Ming and Wang Yixue came to choose some clothes.",
+            "vi": "Tại trung tâm thương mại, sau khi mua xe đạp, Lưu Minh và Vương Nhất Tuyết sang chọn quần áo."
+          },
+          "audio_dialogue": "audio/hsk3/tb/7-3.mp3",
+          "audio_vocab": "audio/hsk3/tb/7-4.mp3",
+          "new_vocab_ids": [
+            "hsk3_l07_v06",
+            "hsk3_l07_v07",
+            "hsk3_l07_v08",
+            "hsk3_l07_v09",
+            "hsk3_l07_v10",
+            "hsk3_l07_v11",
+            "hsk3_l07_v12"
+          ],
+          "pre_listening": [
+            {
+              "q": "课文里说，下面哪个更贵？",
+              "options": [
+                "A 短裤",
+                "B 裙子",
+                "C 运动鞋"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": "王一雪后来是怎么决定的？",
+              "options": [
+                "A 买裙子",
+                "B 买裤子",
+                "C 看看再说"
+              ],
+              "answer": "C"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "王一雪",
+              "zh": "你看我穿这条黄色的短裤好看吗？",
+              "en": "Do you think these yellow shorts look good on me?"
+            },
+            {
+              "speaker": "刘明",
+              "zh": "大小合适，但我觉得那条裙子比短裤更好看。",
+              "en": "The size fits well, but I think that skirt looks better than the shorts."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "裙子比短裤贵一点儿。",
+              "en": "The skirt is a bit more expensive than the shorts."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "贵多少？",
+              "en": "How much more expensive?"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "裙子480，短裤400。",
+              "en": "The skirt is 480 yuan, and the shorts are 400 yuan."
+            },
+            {
+              "speaker": "刘明",
+              "zh": "裙子不比短裤贵多少，还是买裙子吧，你穿裙子更好看。",
+              "en": "The skirt isn't much more expensive than the shorts. Let's get the skirt—you look better in skirts."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我多看看再决定。你看，那边有买二送一！",
+              "en": "I'll look around a bit more before deciding. Look, there's a 'Buy Two, Get One Free' offer over there!"
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "比较句(10) · Comparative Sentences (10): A不比B+Adj",
+              "explanation": "A 不比 B + Adjective means A and B are about the same, or refutes a prior claim.",
+              "examples": [
+                "裙子不比短裤贵多少。",
+                "他的中文不比你好。",
+                "他跑得不比我快多少。"
+              ],
+              "title_zh": "比较句(10)",
+              "title_vi": "Câu so sánh (10): A不比B+Tính từ",
+              "explanation_vi": "A 不比 B + Tính từ nghĩa là A và B gần ngang nhau, hoặc dùng để phản bác nhận định trước đó (“không… hơn B”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l07_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Bài khóa 3 · Mua hoa quả",
+          "scene": {
+            "zh": "在商店，王一雪在买东西。",
+            "en": "At the store, Wang Yixue was buying things.",
+            "vi": "Tại cửa hàng, Vương Nhất Tuyết đang mua đồ."
+          },
+          "audio_dialogue": "audio/hsk3/tb/7-5.mp3",
+          "audio_vocab": "audio/hsk3/tb/7-6.mp3",
+          "new_vocab_ids": [
+            "hsk3_l07_v13",
+            "hsk3_l07_v14",
+            "hsk3_l07_v15",
+            "hsk3_l07_v16",
+            "hsk3_l07_v17",
+            "hsk3_l07_v18",
+            "hsk3_l07_v19",
+            "hsk3_l07_v20",
+            "hsk3_l07_v21",
+            "hsk3_l07_v22"
+          ],
+          "pre_listening": [
+            {
+              "q": "王一雪在买什么？",
+              "options": [
+                "A 苹果",
+                "B 牛奶",
+                "C 西瓜和香蕉"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "这些水果一共花了多少钱？",
+              "options": [
+                "A 五十五块",
+                "B 五十八块",
+                "C 五十八块五毛"
+              ],
+              "answer": "A"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "店员",
+              "zh": "西瓜又大又新鲜，不甜不要钱！",
+              "en": "These watermelons are big and fresh. Free if they aren't sweet!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "西瓜看起来不错，怎么卖？",
+              "en": "The watermelons look great. How much are they?"
+            },
+            {
+              "speaker": "店员",
+              "zh": "五块钱一公斤。来，您先尝尝这块冰西瓜，甜极了！",
+              "en": "Five yuan per kilo. Here, try this piece of chilled watermelon—it's super sweet!"
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "是挺甜的！帮我选个大点儿的，再来两斤香蕉。",
+              "en": "It really is sweet! Please help me pick a bigger one, and I'll take two jin of bananas as well."
+            },
+            {
+              "speaker": "店员",
+              "zh": "一共五十八块五毛。",
+              "en": "That's 58.5 yuan in total."
+            },
+            {
+              "speaker": "王一雪",
+              "zh": "我买了这么多，便宜点儿吧。",
+              "en": "I'm buying so much. Can you give me a discount?"
+            },
+            {
+              "speaker": "店员",
+              "zh": "您给我五十五吧，不能再便宜了。",
+              "en": "Make it 55 yuan. That's the best I can do."
+            }
+          ],
+          "grammar_points": [
+            {
+              "title": "程度补语(3) · Complement of Degree (3): 极了",
+              "explanation": "Adjective / Psychological Verb + 极了 indicates an extremely high degree.",
+              "examples": [
+                "这块冰西瓜甜极了。",
+                "今年夏天热极了。",
+                "这本书我喜欢极了。"
+              ],
+              "title_zh": "程度补语(3)",
+              "title_vi": "Bổ ngữ mức độ (3): “极了”",
+              "explanation_vi": "Tính từ / Động từ tâm lý + 极了 biểu thị mức độ cực kỳ cao (“cực kỳ / vô cùng”)."
+            }
+          ]
+        },
+        {
+          "page_id": "hsk3_l07_p1_text4",
+          "type": "narrative_lesson",
+          "label_vi": "Bài khóa 4 · Chọn TV mới",
+          "scene": {
+            "zh": "在家里，刘明在看电视。",
+            "en": "At home, Liu Ming was watching TV.",
+            "vi": "Ở nhà, Lưu Minh đang xem tivi."
+          },
+          "audio_dialogue": "audio/hsk3/tb/7-7.mp3",
+          "audio_vocab": "audio/hsk3/tb/7-8.mp3",
+          "new_vocab_ids": [
+            "hsk3_l07_v23",
+            "hsk3_l07_v24",
+            "hsk3_l07_v25",
+            "hsk3_l07_v26",
+            "hsk3_l07_v27"
+          ],
+          "pre_listening": [
+            {
+              "q": "刘明发现了什么新问题？",
+              "options": [
+                "A 电视太旧了",
+                "B 房子太大了",
+                "C 电视有点儿小"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": "刘明选电视的时候发现了什么？",
+              "options": [
+                "A 新电视很方便",
+                "B 新电视不便宜",
+                "C 不能在网上选电视"
+              ],
+              "answer": "A"
+            }
+          ],
+          "paragraph": {
+            "zh": "这几天我们在新家坐着看电视的时候，又发现了新问题。房子大了，电视看起来就有点儿小。这个电视是我们结婚时买的，是时候换个新电视了。今天我一直在网上选电视，没想到，现在的电视不但便宜，而且用着非常方便，有的电视叫它一声就能开机。我看了好几个，都很满意，晚上让一雪来决定吧。",
+            "en": "These past few days, while watching TV in our new home, we discovered another problem. Now that the house is bigger, the TV looks a bit too small. We bought it when we got married, so I think it's time for an upgrade. I've been shopping for TVs online all day, and to my surprise, they're not only more affordable but also much smarter—some even turn on when you talk to them. I found several I really like, but I'll let Yixue make the final call tonight."
+          },
+          "grammar_points": [
+            {
+              "title": "递进复句“不但……，而且……” · Progressive Complex Sentence",
+              "explanation": "Same subject: Subject + 不但……，而且……. Different subjects: 不但 + Subj1……，而且 + Subj2…….",
+              "examples": [
+                "现在的电视不但便宜，而且用着非常方便。",
+                "家月不但喜欢唱歌，而且唱得很好听。",
+                "不但家月会说汉语，而且天中也会说汉语。"
+              ],
+              "title_zh": "递进复句“不但……，而且……”",
+              "title_vi": "Câu phức tăng tiến “不但……，而且……”",
+              "explanation_vi": "Cùng chủ ngữ: Chủ ngữ + 不但……，而且……. Khác chủ ngữ: 不但 + Chủ ngữ 1……，而且 + Chủ ngữ 2…… (“không những… mà còn…”)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "hsk3_l07_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp (10 câu)",
+          "cloze_bank_1": {
+            "options": {
+              "A": "试",
+              "B": "更",
+              "C": "矮",
+              "D": "旧",
+              "E": "声"
+            },
+            "items": [
+              {
+                "no": 1,
+                "sentence": "你的手机很___，买个新的吧。",
+                "answer": "D"
+              },
+              {
+                "no": 2,
+                "sentence": "她比我大两岁，但是比我还___一点儿。",
+                "answer": "C"
+              },
+              {
+                "no": 3,
+                "sentence": "这条短裤比那条___合适，买这条吧。",
+                "answer": "B"
+              },
+              {
+                "no": 4,
+                "sentence": "我们都听见了他在教室外面的笑___。",
+                "answer": "E"
+              },
+              {
+                "no": 5,
+                "sentence": "上网买东西很方便，你应该___一下。",
+                "answer": "A"
+              }
+            ]
+          },
+          "cloze_bank_2": {
+            "options": {
+              "A": "一共",
+              "B": "合适",
+              "C": "决定",
+              "D": "结婚",
+              "E": "开机"
+            },
+            "items": [
+              {
+                "no": 6,
+                "sentence": "A：假期的时候你们去哪儿旅游？ B：我想去看海，不知道这个时间是不是___。",
+                "answer": "B"
+              },
+              {
+                "no": 7,
+                "sentence": "A：你们两个准备什么时候___？ B：可能今年10月，到时候一定告诉你。",
+                "answer": "D"
+              },
+              {
+                "no": 8,
+                "sentence": "A：你帮我看看，我的手机为什么不能___？ B：让小李帮你看，你新买的这个手机跟他的一样。",
+                "answer": "E"
+              },
+              {
+                "no": 9,
+                "sentence": "A：网上的房子太多了，我还没有___去看哪一个。 B：你可以先在网上看房，我教你。",
+                "answer": "C"
+              },
+              {
+                "no": 10,
+                "sentence": "A：请问，这些水果多少钱？ B：苹果两斤，八块；香蕉四斤，十二块。___二十块。",
+                "answer": "A"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l07_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Văn hóa",
+          "bonus_content": {
+            "title_zh": "中国人购物方式的转变",
+            "title_en": "The Transformation of Chinese Shopping Habits",
+            "video_id": "7-1",
+            "title_vi": "Sự thay đổi trong thói quen mua sắm của người Trung Quốc",
+            "note_en": "Mobile payments, live-stream commerce, and next-day express delivery have transformed daily shopping across China."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_word_bank",
+      "part_no": 3,
+      "label_vi": "Kho từ vựng · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "hsk3_l07_p3_wordbank",
+          "type": "word_bank",
+          "label_vi": "Từ vựng theo chủ đề (词语汇聚)",
+          "themes": [
+            {
+              "theme": "挑选物品 (Choosing Items)",
+              "words": [
+                "大衣",
+                "上衣",
+                "衬衫",
+                "短裤",
+                "裙子",
+                "鞋",
+                "自行车",
+                "电视",
+                "西瓜",
+                "香蕉",
+                "辆",
+                "旧",
+                "矮",
+                "黄色",
+                "大小",
+                "合适",
+                "新鲜",
+                "甜",
+                "冰",
+                "贵",
+                "便宜"
+              ]
+            },
+            {
+              "theme": "购买物品 (Purchasing Items)",
+              "words": [
+                "试",
+                "买",
+                "卖",
+                "决定",
+                "一共",
+                "元",
+                "块",
+                "角",
+                "毛",
+                "分",
+                "斤",
+                "公斤"
+              ]
+            }
+          ],
+          "collocations": [
+            "试穿大衣",
+            "一件衬衫",
+            "一条裙子",
+            "大小合适",
+            "冰西瓜",
+            "两斤香蕉",
+            "便宜点儿",
+            "一共十二块五毛",
+            "买二送一",
+            "一辆自行车",
+            "旧电视",
+            "看看再决定"
+          ],
+          "cloze": [
+            {
+              "no": 1,
+              "sentence": "我还没（ ）买哪个。",
+              "answer": "决定"
+            },
+            {
+              "no": 2,
+              "sentence": "请问，一（ ）苹果多少钱？",
+              "answer": "斤/公斤"
+            },
+            {
+              "no": 3,
+              "sentence": "这些水果很（ ），你要不要买一点儿？",
+              "answer": "新鲜"
+            },
+            {
+              "no": 4,
+              "sentence": "我觉得这件衣服不太（ ），你再看看别的吧。",
+              "answer": "合适"
+            },
+            {
+              "no": 5,
+              "sentence": "这些（ ）书你还要吗？我想送给旁边学校的孩子。",
+              "answer": "旧"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Chữ Hán & Luyện viết",
+      "pages": [
+        {
+          "page_id": "hsk3_l07_p4_chars",
+          "type": "workbook_char_lesson",
+          "label_vi": "Chữ gần giống & Đa âm",
+          "similar_chars": {
+            "pair": [
+              "我",
+              "找"
+            ],
+            "examples": [
+              {
+                "char": "我",
+                "words": [
+                  "我们",
+                  "我的"
+                ],
+                "sentence": "我们多看看再决定吧。"
+              },
+              {
+                "char": "找",
+                "words": [
+                  "找人",
+                  "找东西"
+                ],
+                "sentence": "请你帮我找一条黄色的裙子。"
+              }
+            ]
+          },
+          "polyphonic_char": {
+            "char": "干",
+            "readings": [
+              {
+                "word": "干什么",
+                "pinyin": "gàn shénme",
+                "sentence": "你想干什么就干什么，不用看相机。"
+              },
+              {
+                "word": "干净",
+                "pinyin": "gānjìng",
+                "sentence": "新房子打扫得干净极了。"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "hsk3_l07_p4_writing_exam",
+          "type": "hsk3_writing_practice",
+          "label_vi": "Viết HSK 3 (Q25–30)",
+          "pinyin_to_hanzi": [
+            {
+              "q_no": 25,
+              "sentence": "香蕉十块钱一公（jīn）。",
+              "target_pinyin": "jīn",
+              "answer": "斤"
+            },
+            {
+              "q_no": 26,
+              "sentence": "我想买这个电视，不但更大，（ér）且更便宜。",
+              "target_pinyin": "ér",
+              "answer": "而"
+            },
+            {
+              "q_no": 27,
+              "sentence": "今天一（gòng）要来15个学生，我们多准备点儿饮料。",
+              "target_pinyin": "gòng",
+              "answer": "共"
+            }
+          ],
+          "sentence_making": [
+            {
+              "q_no": 28,
+              "prompt_word": "更",
+              "sample": "姐姐比妹妹更高。"
+            },
+            {
+              "q_no": 29,
+              "prompt_word": "结婚",
+              "sample": "他们昨天结婚了。"
+            },
+            {
+              "q_no": 30,
+              "prompt_word": "合适",
+              "sample": "这件黄色的衬衫大小很合适。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK 3 · Bài 7",
+      "pages": [
+        {
+          "page_id": "hsk3_l07_p5_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đọc hiểu (Q11–24)",
+          "audio_listening": "audio/hsk3/wb/7-1.mp3",
+          "part1_match": {
+            "options": {
+              "A": "咱们下午去看看吧。",
+              "B": "没问题，我先写完这些题。",
+              "C": "看起来不错，西瓜怎么卖？",
+              "D": "对，他要准备很多东西，忙极了。",
+              "E": "当然。我们先坐公交车，然后换地铁。",
+              "F": "你应该试试，有时候看起来不合适，穿上才好看。"
+            },
+            "items": [
+              {
+                "q_no": 11,
+                "prompt": "你走的时候叫我一声。",
+                "answer": "B"
+              },
+              {
+                "q_no": 12,
+                "prompt": "这些衣服我都不喜欢。",
+                "answer": "F"
+              },
+              {
+                "q_no": 13,
+                "prompt": "商场里新开了一家书店。",
+                "answer": "A"
+              },
+              {
+                "q_no": 14,
+                "prompt": "尝一尝，看一看，不甜不要钱。",
+                "answer": "C"
+              },
+              {
+                "q_no": 15,
+                "prompt": "听说你哥哥下个月就要结婚了。",
+                "answer": "D"
+              }
+            ]
+          },
+          "part2_cloze": {
+            "options": {
+              "A": "决定",
+              "B": "新鲜",
+              "C": "更",
+              "D": "合适",
+              "E": "鞋",
+              "F": "不但"
+            },
+            "items": [
+              {
+                "q_no": 16,
+                "sentence": "别买香蕉了，看起来都不太（ ）。",
+                "answer": "B"
+              },
+              {
+                "q_no": 17,
+                "sentence": "我觉得那件衬衫比这件（ ）漂亮。",
+                "answer": "C"
+              },
+              {
+                "q_no": 18,
+                "sentence": "这两个都很好吃，又甜又新鲜，我还不能（ ）买哪个。",
+                "answer": "A"
+              },
+              {
+                "q_no": 19,
+                "sentence": "A：妈妈，这张床大小（ ）吗？ B：有点儿小。前面那个大一些，我们去看看。",
+                "answer": "D"
+              },
+              {
+                "q_no": 20,
+                "sentence": "A：这是最新的手机。我给你开机了，你看看好用不好用。 B：好极了！（ ）好看，而且大小合适，拿着也方便。",
+                "answer": "F"
+              }
+            ]
+          },
+          "part3_mcq": [
+            {
+              "q_no": 21,
+              "passage": "这些是您选的水果吗？两斤苹果、一个西瓜，一共二十一块五毛，您给我二十吧。",
+              "question": "买这些水果要花多少钱？",
+              "options": [
+                "A 二十块",
+                "B 二十一块",
+                "C 二十块五毛"
+              ],
+              "answer": "A"
+            },
+            {
+              "q_no": 22,
+              "passage": "用洗衣机洗衣服比用手洗衣服好，不但一点儿也不累，而且洗得更干净，用的水也更少。",
+              "question": "他觉得用洗衣机洗衣服：",
+              "options": [
+                "A 洗得不干净",
+                "B 需要用更多水",
+                "C 一点儿也不累"
+              ],
+              "answer": "C"
+            },
+            {
+              "q_no": 23,
+              "passage": "我家的旧冰箱已经用了十几年了，我想换一个大一点儿的。我在网上看了很久，觉得现在卖的冰箱不但更漂亮，而且更好用。我打算去商店看一看再决定买哪个。",
+              "question": "他现在的冰箱：",
+              "options": [
+                "A 太大了",
+                "B 太旧了",
+                "C 特别漂亮"
+              ],
+              "answer": "B"
+            },
+            {
+              "q_no": 24,
+              "passage": "（同上）",
+              "question": "关于现在卖的冰箱，可以知道什么？",
+              "options": [
+                "A 很贵",
+                "B 很好用",
+                "C 不能在网上买"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

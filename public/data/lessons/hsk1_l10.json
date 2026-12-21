@@ -1,0 +1,1916 @@
+{
+  "lesson_id": "hsk1_l10",
+  "hsk_level": 1,
+  "lesson_no": 10,
+  "title": {
+    "zh": "这儿的苹果真便宜！",
+    "pinyin": "Zhèr de píngguǒ zhēn piányi!",
+    "vi": "Táo ở đây rẻ thật!",
+    "en": "The apples here are really affordable!"
+  },
+  "default_settings": {
+    "show_pinyin": false,
+    "audio_base_tb": "audio/hsk1/tb/",
+    "audio_base_wb": "audio/hsk1/wb/"
+  },
+  "vocab_ids": [
+    "HSK1_0018",
+    "SUP_0034",
+    "HSK1_0462",
+    "HSK1_0291",
+    "HSK1_0465",
+    "HSK1_0202",
+    "HSK1_0256",
+    "HSK1_0464",
+    "HSK1_0343",
+    "HSK1_0321",
+    "HSK2_0292",
+    "HSK3_0539",
+    "HSK2_0413",
+    "HSK1_0311",
+    "HSK1_0425",
+    "SUP_0036",
+    "HSK1_0447",
+    "HSK2_0709",
+    "HSK1_0126",
+    "HSK1_0051",
+    "HSK1_0273",
+    "HSK1_0258",
+    "HSK1_0255"
+  ],
+  "char_ids": [
+    "C_0488",
+    "C_0289",
+    "C_0804",
+    "C_0838",
+    "C_0040",
+    "C_0250",
+    "C_0826",
+    "C_0811",
+    "C_0094",
+    "C_0524",
+    "C_0491",
+    "C_0313",
+    "C_0442",
+    "C_0713",
+    "C_0081",
+    "C_0298",
+    "C_0224",
+    "C_0347",
+    "C_0728",
+    "C_0472",
+    "C_0059",
+    "C_0095",
+    "C_0377",
+    "C_0022",
+    "C_0498",
+    "C_0782",
+    "C_0637",
+    "C_0275",
+    "C_0592"
+  ],
+  "parts": [
+    {
+      "part_id": "part_1_textbook",
+      "part_no": 1,
+      "label_vi": "Giáo trình · Hội thoại",
+      "pages": [
+        {
+          "page_id": "l10_p1_intro",
+          "type": "objectives_warmup",
+          "label_vi": "Mục tiêu & Khởi động",
+          "objectives": [
+            {
+              "vi": "Nghe hiểu, đọc và hỏi đáp đơn giản về giá cả hàng hóa.",
+              "en": "Be able to comprehend and recognize product prices, and talk about them simply."
+            },
+            {
+              "vi": "Nắm vững câu vị ngữ tính từ (形容词谓语句).",
+              "en": "Master the use of adjectival-predicate sentences."
+            },
+            {
+              "vi": "Nắm vững đại từ nghi vấn “怎么样” hỏi ý kiến, nhận xét.",
+              "en": "Master the use of the interrogative pronoun “怎么样”."
+            },
+            {
+              "vi": "Nhận biết tiền Nhân dân tệ (RMB: 元/块, 角/毛, 分).",
+              "en": "Recognize Renminbi (RMB)."
+            }
+          ],
+          "warm_up": {
+            "exType": "R05_WARMUP",
+            "label_vi": "Khởi động · Ghép từ với nghĩa / hình ảnh",
+            "pairs": [
+              {
+                "key": "A",
+                "zh": "衣服",
+                "pinyin": "yīfu",
+                "vi": "Quần áo",
+                "emoji": "👕👗",
+                "image_url": null,
+                "en": "clothes"
+              },
+              {
+                "key": "B",
+                "zh": "便宜",
+                "pinyin": "piányi",
+                "vi": "Rẻ",
+                "emoji": "🏷️💸",
+                "image_url": null,
+                "en": "cheap"
+              },
+              {
+                "key": "C",
+                "zh": "苹果",
+                "pinyin": "píngguǒ",
+                "vi": "Quả táo",
+                "emoji": "🍎",
+                "image_url": null,
+                "en": "apple"
+              },
+              {
+                "key": "D",
+                "zh": "穿",
+                "pinyin": "chuān",
+                "vi": "Mặc",
+                "emoji": "🧥",
+                "image_url": null,
+                "en": "to wear; to put on (clothes, shoes)"
+              },
+              {
+                "key": "E",
+                "zh": "杯子",
+                "pinyin": "bēizi",
+                "vi": "Cái cốc / ly",
+                "emoji": "🥤",
+                "image_url": null,
+                "en": "cup; glass"
+              },
+              {
+                "key": "F",
+                "zh": "商店",
+                "pinyin": "shāngdiàn",
+                "vi": "Cửa hàng",
+                "emoji": "🏪🛍️",
+                "image_url": null,
+                "en": "shop; store"
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "l10_p1_text1",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 1",
+          "scene": {
+            "zh": "在一家小店，王一雪在买杯子。",
+            "vi": "Trong một cửa tiệm nhỏ, Vương Nhất Tuyết đang mua cốc.",
+            "en": "In a small shop, Wang Yixue was buying a cup."
+          },
+          "pre_listening": null,
+          "audio_dialogue": "audio/hsk1/tb/10-1.mp3",
+          "audio_vocab": "audio/hsk1/tb/10-2.mp3",
+          "new_vocab_ids": [
+            "HSK1_0018",
+            "SUP_0034",
+            "HSK1_0462",
+            "HSK1_0291",
+            "HSK1_0465",
+            "HSK1_0202",
+            "HSK1_0256"
+          ],
+          "lines": [
+            {
+              "line_id": "l10_t1_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "请问，有杯子吗？",
+              "pinyin": "Qǐngwèn, yǒu bēizi ma?",
+              "vi": "Xin hỏi, ở đây có bán cốc không?",
+              "en": "Excuse me, do you have any cups?",
+              "tokens": [
+                {
+                  "text": "请问",
+                  "ref_id": "HSK1_0296"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "杯子",
+                  "ref_id": "HSK1_0018"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t1_2",
+              "speaker_id": "SHOUHUOYUAN",
+              "zh": "有，杯子在这边。",
+              "pinyin": "Yǒu, bēizi zài zhèbiān.",
+              "vi": "Có ạ, cốc ở bên này.",
+              "en": "Yes, the cups are over here.",
+              "tokens": [
+                {
+                  "text": "有",
+                  "ref_id": "HSK1_0438"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "杯子",
+                  "ref_id": "HSK1_0018"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "这边",
+                  "ref_id": "HSK1_0462"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t1_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "多少钱一个？",
+              "pinyin": "Duōshao qián yí gè?",
+              "vi": "Bao nhiêu tiền một cái?",
+              "en": "How much is one?",
+              "tokens": [
+                {
+                  "text": "多少",
+                  "ref_id": "HSK1_0094"
+                },
+                {
+                  "text": "钱",
+                  "ref_id": "HSK1_0291"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t1_4",
+              "speaker_id": "SHOUHUOYUAN",
+              "zh": "这些五块钱一个，那些十块钱一个。",
+              "pinyin": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè.",
+              "vi": "Mấy cái này 5 tệ một cái, mấy cái kia 10 tệ một cái.",
+              "en": "These are five yuan each, and those are ten yuan each.",
+              "tokens": [
+                {
+                  "text": "这些",
+                  "ref_id": "HSK1_0465"
+                },
+                {
+                  "text": "五",
+                  "ref_id": "HSK1_0379"
+                },
+                {
+                  "text": "块",
+                  "ref_id": "HSK1_0202"
+                },
+                {
+                  "text": "钱",
+                  "ref_id": "HSK1_0291"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "那些",
+                  "ref_id": "HSK1_0256"
+                },
+                {
+                  "text": "十",
+                  "ref_id": "HSK1_0329"
+                },
+                {
+                  "text": "块",
+                  "ref_id": "HSK1_0202"
+                },
+                {
+                  "text": "钱",
+                  "ref_id": "HSK1_0291"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "个",
+                  "ref_id": "HSK1_0119"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t1_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我买这个吧。",
+              "pinyin": "Wǒ mǎi zhège ba.",
+              "vi": "Tôi mua cái này nhé.",
+              "en": "I'll take this one, please.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "这个",
+                  "ref_id": "SUP_0035"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "多少钱一个？",
+                "vi": "Bao nhiêu tiền một cái?",
+                "en": "How much is one?"
+              },
+              {
+                "zh": "这些五块钱一个，那些十块钱一个。",
+                "vi": "Mấy cái này 5 tệ một cái, mấy cái kia 10 tệ một cái.",
+                "en": "These are five yuan each, and those are ten yuan each."
+              },
+              {
+                "zh": "我买这个吧。",
+                "vi": "Tôi mua cái này nhé.",
+                "en": "I'll take this one, please."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g25",
+              "title_zh": "钱数的表达",
+              "title_vi": "Cách đọc số tiền (Nhân dân tệ)",
+              "title_en": "Expression of Amount of Money",
+              "explanation_vi": "Đơn vị Nhân dân tệ từ lớn đến nhỏ: 元 (văn viết) / 块 (khẩu ngữ) → 角 / 毛 → 分. Ví dụ: 3.2元 = 三块二; 6.02元 = 六块零两分; 202.2元 = 二百零二块两毛.",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "三块二 / 六块零两分",
+                  "pinyin": "sān kuài èr / liù kuài líng liǎng fēn",
+                  "vi": "3,2 tệ / 6,02 tệ",
+                  "audio": null,
+                  "en": "3.2 yuan / 6.02 yuan"
+                },
+                {
+                  "zh": "二百零二块两毛",
+                  "pinyin": "èrbǎi líng èr kuài liǎng máo",
+                  "vi": "202,2 tệ",
+                  "audio": null,
+                  "en": "202.2 yuan"
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "RMB units from large to small: 元 (formal) / 块 (spoken) → 角 / 毛 → 分. Example: 3.2元 = 三块二."
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p1_text2",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 2",
+          "scene": {
+            "zh": "在菜市场，王一雪在买水果。",
+            "vi": "Ở chợ, Vương Nhất Tuyết đang mua trái cây.",
+            "en": "At the market, Wang Yixue was buying fruit."
+          },
+          "pre_listening": [
+            {
+              "id": "l10_pl2_1",
+              "question_zh": "这儿的水果（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "很少"
+                },
+                {
+                  "key": "B",
+                  "zh": "真不少"
+                },
+                {
+                  "key": "C",
+                  "zh": "真不多"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l10_pl2_2",
+              "question_zh": "苹果（ ）一斤。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "三块"
+                },
+                {
+                  "key": "B",
+                  "zh": "三块五"
+                },
+                {
+                  "key": "C",
+                  "zh": "七块二"
+                }
+              ],
+              "answer": "B"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/10-3.mp3",
+          "audio_vocab": "audio/hsk1/tb/10-4.mp3",
+          "new_vocab_ids": [
+            "HSK1_0464",
+            "HSK1_0343",
+            "HSK1_0321",
+            "HSK2_0292",
+            "HSK3_0539",
+            "HSK2_0413"
+          ],
+          "lines": [
+            {
+              "line_id": "l10_t2_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "这儿的水果真不少！",
+              "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+              "vi": "Trái cây ở đây nhiều thật đấy!",
+              "en": "There's so much fruit here!",
+              "tokens": [
+                {
+                  "text": "这儿",
+                  "ref_id": "HSK1_0464"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "水果",
+                  "ref_id": "HSK1_0343"
+                },
+                {
+                  "text": "真",
+                  "ref_id": "HSK1_0467"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "少",
+                  "ref_id": "HSK1_0321"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t2_2",
+              "speaker_id": "SHOUHUOYUAN",
+              "zh": "您想买什么？",
+              "pinyin": "Nín xiǎng mǎi shénme?",
+              "vi": "Chị muốn mua gì ạ?",
+              "en": "What would you like to buy?",
+              "tokens": [
+                {
+                  "text": "您",
+                  "ref_id": "HSK1_0271"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "什么",
+                  "ref_id": "HSK1_0325"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t2_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "我想买两斤苹果。",
+              "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+              "vi": "Tôi muốn mua hai cân (1 kg) táo.",
+              "en": "I'd like two jin of apples, please.",
+              "tokens": [
+                {
+                  "text": "我",
+                  "ref_id": "HSK1_0377"
+                },
+                {
+                  "text": "想",
+                  "ref_id": "HSK1_0397"
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "两",
+                  "ref_id": "HSK1_0213"
+                },
+                {
+                  "text": "斤",
+                  "ref_id": "HSK2_0292"
+                },
+                {
+                  "text": "苹果",
+                  "ref_id": "HSK3_0539"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t2_4",
+              "speaker_id": "SHOUHUOYUAN",
+              "zh": "苹果三块五一斤。这些七块二，七块钱吧。",
+              "pinyin": "Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba.",
+              "vi": "Táo 3 tệ rưỡi một cân. Chỗ này 7 tệ 2, lấy chị 7 tệ thôi nhé.",
+              "en": "The apples are 3.5 yuan per jin. That's 7.2 yuan in total—let's round it down to 7 yuan.",
+              "tokens": [
+                {
+                  "text": "苹果",
+                  "ref_id": "HSK3_0539"
+                },
+                {
+                  "text": "三",
+                  "ref_id": "HSK1_0308"
+                },
+                {
+                  "text": "块",
+                  "ref_id": "HSK1_0202"
+                },
+                {
+                  "text": "五",
+                  "ref_id": "HSK1_0379"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "斤",
+                  "ref_id": "HSK2_0292"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "这些",
+                  "ref_id": "HSK1_0465"
+                },
+                {
+                  "text": "七",
+                  "ref_id": "HSK1_0283"
+                },
+                {
+                  "text": "块",
+                  "ref_id": "HSK1_0202"
+                },
+                {
+                  "text": "二",
+                  "ref_id": "HSK1_0097"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "七",
+                  "ref_id": "HSK1_0283"
+                },
+                {
+                  "text": "块",
+                  "ref_id": "HSK1_0202"
+                },
+                {
+                  "text": "钱",
+                  "ref_id": "HSK1_0291"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t2_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "好的，这儿的苹果真便宜！",
+              "pinyin": "Hǎo de, zhèr de píngguǒ zhēn piányi!",
+              "vi": "Được ạ, táo ở đây rẻ thật!",
+              "en": "Great! The apples here are really affordable!",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "这儿",
+                  "ref_id": "HSK1_0464"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "苹果",
+                  "ref_id": "HSK3_0539"
+                },
+                {
+                  "text": "真",
+                  "ref_id": "HSK1_0467"
+                },
+                {
+                  "text": "便宜",
+                  "ref_id": "HSK2_0413"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "我想买两斤苹果。",
+                "vi": "Tôi muốn mua hai cân táo.",
+                "en": "I'd like two jin of apples, please."
+              },
+              {
+                "zh": "苹果三块五一斤。",
+                "vi": "Táo 3 tệ rưỡi một cân.",
+                "en": "Apples are 3.5 yuan per half-kilogram."
+              },
+              {
+                "zh": "这儿的苹果真便宜！",
+                "vi": "Táo ở đây rẻ thật!",
+                "en": "The apples here are really cheap!"
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g26",
+              "title_zh": "形容词谓语句",
+              "title_vi": "Câu vị ngữ tính từ",
+              "title_en": "Adjectival-Predicate Sentences",
+              "explanation_vi": "Tính từ có thể làm trực tiếp vị ngữ (không dùng 是), phía trước thường có phó từ mức độ (很, 真, 非常) hoặc phó từ phủ định (不): 这儿的水果真不少！ / 我的房间不大。",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "这儿的水果真不少！",
+                  "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+                  "vi": "Trái cây ở đây nhiều thật!",
+                  "audio": null,
+                  "en": "There's so much fruit here!"
+                },
+                {
+                  "zh": "我的房间不大。",
+                  "pinyin": "Wǒ de fángjiān bú dà.",
+                  "vi": "Phòng của tôi không lớn.",
+                  "audio": null,
+                  "en": "My room is not big."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Adjectives act directly as predicates without 是, usually preceded by a degree adverb (很, 真, 非常) or 不: 我的房间不大."
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p1_text3",
+          "type": "dialogue_lesson",
+          "label_vi": "Hội thoại 3",
+          "scene": {
+            "zh": "在商场里，刘明和王一雪在给孩子买衣服。",
+            "vi": "Trong trung tâm thương mại, Lưu Minh và Vương Nhất Tuyết đang mua quần áo cho con.",
+            "en": "In the shopping mall, Liu Ming and Wang Yixue were shopping for clothes for their children."
+          },
+          "pre_listening": [
+            {
+              "id": "l10_pl3_1",
+              "question_zh": "这件衣服（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "二十元"
+                },
+                {
+                  "key": "B",
+                  "zh": "一百元"
+                },
+                {
+                  "key": "C",
+                  "zh": "一百一十元"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": "l10_pl3_2",
+              "question_zh": "这件衣服（ ）。",
+              "options": [
+                {
+                  "key": "A",
+                  "zh": "太贵"
+                },
+                {
+                  "key": "B",
+                  "zh": "很贵"
+                },
+                {
+                  "key": "C",
+                  "zh": "不贵"
+                }
+              ],
+              "answer": "C"
+            }
+          ],
+          "audio_dialogue": "audio/hsk1/tb/10-5.mp3",
+          "audio_vocab": "audio/hsk1/tb/10-6.mp3",
+          "new_vocab_ids": [
+            "HSK1_0311",
+            "HSK1_0425",
+            "SUP_0036",
+            "HSK1_0447",
+            "HSK2_0709",
+            "HSK1_0126",
+            "HSK1_0051",
+            "HSK1_0273",
+            "HSK1_0258",
+            "HSK1_0255"
+          ],
+          "lines": [
+            {
+              "line_id": "l10_t3_1",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "这家商店衣服真多！这件一百元，怎么样？",
+              "pinyin": "Zhè jiā shāngdiàn yīfu zhēn duō! Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+              "vi": "Cửa hàng này nhiều quần áo thật! Chiếc này 100 tệ, anh thấy sao?",
+              "en": "There are so many clothes in this store! This one is 100 yuan. What do you think?",
+              "tokens": [
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "家",
+                  "ref_id": "HSK1_0167"
+                },
+                {
+                  "text": "商店",
+                  "ref_id": "HSK1_0311"
+                },
+                {
+                  "text": "衣服",
+                  "ref_id": "HSK1_0425"
+                },
+                {
+                  "text": "真",
+                  "ref_id": "HSK1_0467"
+                },
+                {
+                  "text": "多",
+                  "ref_id": "HSK1_0093"
+                },
+                {
+                  "text": "！",
+                  "ref_id": null
+                },
+                {
+                  "text": "这",
+                  "ref_id": "HSK1_0461"
+                },
+                {
+                  "text": "件",
+                  "ref_id": "SUP_0036"
+                },
+                {
+                  "text": "一百",
+                  "ref_id": "SUP_0037"
+                },
+                {
+                  "text": "元",
+                  "ref_id": "HSK1_0447"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "怎么样",
+                  "ref_id": "HSK2_0709"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t3_2",
+              "speaker_id": "LIU_MING",
+              "zh": "好看，也不贵。",
+              "pinyin": "Hǎokàn, yě bú guì.",
+              "vi": "Đẹp đấy, lại không đắt.",
+              "en": "It looks great, and it's not expensive.",
+              "tokens": [
+                {
+                  "text": "好看",
+                  "ref_id": "HSK1_0139"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "也",
+                  "ref_id": "HSK1_0422"
+                },
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "贵",
+                  "ref_id": "HSK1_0126"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t3_3",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "小雪能穿，买一件吧。",
+              "pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+              "vi": "Tiểu Tuyết mặc vừa đấy, mua một chiếc nhé.",
+              "en": "Xiaoxue can wear it. Let's get one.",
+              "tokens": [
+                {
+                  "text": "小雪",
+                  "ref_id": "SUP_0038"
+                },
+                {
+                  "text": "能",
+                  "ref_id": "HSK1_0267"
+                },
+                {
+                  "text": "穿",
+                  "ref_id": "HSK1_0051"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "买",
+                  "ref_id": "HSK1_0226"
+                },
+                {
+                  "text": "一",
+                  "ref_id": "HSK1_0424"
+                },
+                {
+                  "text": "件",
+                  "ref_id": "SUP_0036"
+                },
+                {
+                  "text": "吧",
+                  "ref_id": "HSK1_0005"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t3_4",
+              "speaker_id": "LIU_MING",
+              "zh": "好的。小明能穿吗？",
+              "pinyin": "Hǎo de. Xiǎomíng néng chuān ma?",
+              "vi": "Được. Tiểu Minh có mặc được không?",
+              "en": "Okay. Do you think Xiaoming can wear it too?",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "小明",
+                  "ref_id": "SUP_0039"
+                },
+                {
+                  "text": "能",
+                  "ref_id": "HSK1_0267"
+                },
+                {
+                  "text": "穿",
+                  "ref_id": "HSK1_0051"
+                },
+                {
+                  "text": "吗",
+                  "ref_id": "HSK1_0225"
+                },
+                {
+                  "text": "？",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t3_5",
+              "speaker_id": "WANG_YIXUE",
+              "zh": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。",
+              "pinyin": "Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.",
+              "vi": "Không được đâu. Mấy cái này là đồ bé gái mặc, quần áo bé trai ở đằng kia kìa.",
+              "en": "No. These are girls' clothes. The boys' section is over there.",
+              "tokens": [
+                {
+                  "text": "不",
+                  "ref_id": "HSK1_0034"
+                },
+                {
+                  "text": "能",
+                  "ref_id": "HSK1_0267"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                },
+                {
+                  "text": "这些",
+                  "ref_id": "HSK1_0465"
+                },
+                {
+                  "text": "是",
+                  "ref_id": "HSK1_0334"
+                },
+                {
+                  "text": "女",
+                  "ref_id": "HSK1_0273"
+                },
+                {
+                  "text": "孩子",
+                  "ref_id": "HSK1_0134"
+                },
+                {
+                  "text": "穿",
+                  "ref_id": "HSK1_0051"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "衣服",
+                  "ref_id": "HSK1_0425"
+                },
+                {
+                  "text": "，",
+                  "ref_id": null
+                },
+                {
+                  "text": "男",
+                  "ref_id": "HSK1_0258"
+                },
+                {
+                  "text": "孩子",
+                  "ref_id": "HSK1_0134"
+                },
+                {
+                  "text": "的",
+                  "ref_id": "HSK1_0067"
+                },
+                {
+                  "text": "衣服",
+                  "ref_id": "HSK1_0425"
+                },
+                {
+                  "text": "在",
+                  "ref_id": "HSK1_0452"
+                },
+                {
+                  "text": "那儿",
+                  "ref_id": "HSK1_0255"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            },
+            {
+              "line_id": "l10_t3_6",
+              "speaker_id": "LIU_MING",
+              "zh": "好的。",
+              "pinyin": "Hǎo de.",
+              "vi": "Được rồi.",
+              "en": "Alright.",
+              "tokens": [
+                {
+                  "text": "好的",
+                  "ref_id": "SUP_0021"
+                },
+                {
+                  "text": "。",
+                  "ref_id": null
+                }
+              ]
+            }
+          ],
+          "tips": [],
+          "sentence_match": {
+            "exType": "R05_SENTENCE",
+            "pairs": [
+              {
+                "zh": "这件一百元，怎么样？",
+                "vi": "Chiếc này 100 tệ, anh thấy sao?",
+                "en": "This one is 100 yuan, how about it?"
+              },
+              {
+                "zh": "好看，也不贵。",
+                "vi": "Đẹp đấy, lại không đắt.",
+                "en": "It looks great, and it's not expensive."
+              },
+              {
+                "zh": "男孩子的衣服在那儿。",
+                "vi": "Quần áo bé trai ở đằng kia.",
+                "en": "The boys' clothes are over there."
+              }
+            ]
+          },
+          "grammar_points": [
+            {
+              "grammar_id": "hsk1_g27",
+              "title_zh": "疑问代词“怎么样”",
+              "title_vi": "Đại từ nghi vấn “怎么样”",
+              "title_en": "Interrogative Pronoun “怎么样”",
+              "explanation_vi": "Dùng ở cuối câu để hỏi ý kiến, đánh giá hoặc tình trạng (như thế nào?): 这个杯子怎么样？ / 这本书怎么样？",
+              "sub_points": [],
+              "read_aloud": [
+                {
+                  "zh": "这个杯子怎么样？我很喜欢，也不贵。",
+                  "pinyin": "Zhège bēizi zěnmeyàng? Wǒ hěn xǐhuan, yě bú guì.",
+                  "vi": "Cái cốc này thế nào? Tôi rất thích, lại không đắt.",
+                  "audio": null,
+                  "en": "How about this cup? I like it a lot, and it’s not expensive."
+                },
+                {
+                  "zh": "这个菜怎么样？不太好吃。",
+                  "pinyin": "Zhège cài zěnmeyàng? Bú tài hǎochī.",
+                  "vi": "Món này thế nào? Không ngon lắm.",
+                  "audio": null,
+                  "en": "How is this dish? Not very tasty."
+                }
+              ],
+              "mini_practice": [],
+              "explanation_en": "Used at the end of a question to ask for an opinion or condition (“how is…?”): 这个杯子怎么样？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_2_tb_practice",
+      "part_no": 2,
+      "label_vi": "Luyện tập Giáo trình",
+      "pages": [
+        {
+          "page_id": "l10_p2_comprehensive",
+          "type": "comprehensive_exercises",
+          "label_vi": "Bài tập tổng hợp",
+          "cloze_bank": {
+            "options": [
+              {
+                "key": "A",
+                "zh": "杯子"
+              },
+              {
+                "key": "B",
+                "zh": "怎么样"
+              },
+              {
+                "key": "C",
+                "zh": "多少"
+              },
+              {
+                "key": "D",
+                "zh": "这些"
+              },
+              {
+                "key": "E",
+                "zh": "块"
+              }
+            ],
+            "items": [
+              {
+                "id": "l10_c1",
+                "prompt_zh": "请问，这本书____钱？",
+                "answer": "C"
+              },
+              {
+                "id": "l10_c2",
+                "prompt_zh": "这个____不便宜，六十五____钱一个。",
+                "answer": [
+                  "A",
+                  "E"
+                ]
+              },
+              {
+                "id": "l10_c3",
+                "prompt_zh": "售货员：____苹果很好吃，你买一些吧。 王一雪：好的，我买五个。",
+                "answer": "D"
+              },
+              {
+                "id": "l10_c4",
+                "prompt_zh": "安妮：这件衣服____？ 白家月：很好看。",
+                "answer": "B"
+              }
+            ]
+          },
+          "describe_pictures": [
+            {
+              "id": "l10_dp1",
+              "image_url": null,
+              "fallback_en": "Apples at a stall: The apples here are really cheap / delicious.",
+              "template_zh": "这儿的苹果____。",
+              "sample_answer_zh": "这儿的苹果真便宜！"
+            },
+            {
+              "id": "l10_dp2",
+              "image_url": null,
+              "fallback_en": "A movie poster: How is this movie?",
+              "template_zh": "这个电影____？",
+              "sample_answer_zh": "这个电影怎么样？"
+            },
+            {
+              "id": "l10_dp3",
+              "image_url": null,
+              "fallback_en": "Cups on a shelf: Those cups are not expensive, very pretty.",
+              "template_zh": "那些杯子____，非常____。",
+              "sample_answer_zh": "那些杯子不贵，非常好看。"
+            },
+            {
+              "id": "l10_dp4",
+              "image_url": null,
+              "fallback_en": "A piece of clothing: This piece of clothing is very pretty, 100 yuan each.",
+              "template_zh": "这件衣服____，一件____块。",
+              "sample_answer_zh": "这件衣服很好看，一件一百块。"
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p2_speak_deck",
+          "type": "speak_deck_page",
+          "label_vi": "Luyện nói liên tục",
+          "exType": "W_SPEAK_DECK",
+          "mode": "sentence",
+          "deck_items": [
+            {
+              "zh": "请问，有杯子吗？多少钱一个？",
+              "pinyin": "Qǐngwèn, yǒu bēizi ma? Duōshao qián yí gè?",
+              "vi": "Xin hỏi có cốc không? Bao nhiêu tiền một cái?",
+              "en": "Excuse me, do you have cups? How much is one?"
+            },
+            {
+              "zh": "我想买两斤苹果。",
+              "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+              "vi": "Tôi muốn mua hai cân táo.",
+              "en": "I'd like two jin of apples, please."
+            },
+            {
+              "zh": "这儿的苹果真便宜！",
+              "pinyin": "Zhèr de píngguǒ zhēn piányi!",
+              "vi": "Táo ở đây rẻ thật!",
+              "en": "The apples here are really cheap!"
+            },
+            {
+              "zh": "这件衣服一百元，怎么样？",
+              "pinyin": "Zhè jiàn yīfu yìbǎi yuán, zěnmeyàng?",
+              "vi": "Chiếc áo này 100 tệ, thấy thế nào?",
+              "en": "This piece of clothing is 100 yuan, how about it?"
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p2_bonus",
+          "type": "guide_bonus",
+          "label_vi": "Hoạt động & Góc văn hóa",
+          "bonus_content": {
+            "id": "10-1",
+            "title_zh": "认识人民币",
+            "title_vi": "Nhận biết đồng Nhân dân tệ (RMB)",
+            "note_vi": "Các mệnh giá phổ biến: 1 tệ (一元), 5 tệ (五元), 10 tệ (十元), 20 tệ (二十元), 50 tệ (五十元), 100 tệ (一百元). 1元 = 10角(毛) = 100分.",
+            "title_en": "Getting to Know RMB (Chinese Yuan)",
+            "note_en": "Common banknotes: 1 yuan (一元), 5 yuan (五元), 10 yuan (十元), 20 yuan (二十元), 50 yuan (五十元), 100 yuan (一百元). 1元 = 10角(毛) = 100分."
+          },
+          "classroom_activity_guide": {
+            "vi": "Đóng vai khách hàng và người bán hàng: hỏi giá (多少钱), nhận xét (怎么样 / 便宜 / 贵) và chốt mua.",
+            "ai_roleplay_prompt": "Role-play as a fruit vendor or clothing shop assistant in China negotiating prices using HSK 1 Lesson 10.",
+            "en": "Role-play customer and shopkeeper: ask prices (多少钱), comment (怎么样 / 便宜 / 贵), and decide to buy."
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "part_3_pronunciation",
+      "part_no": 3,
+      "label_vi": "Ngữ âm · Sách bài tập",
+      "pages": [
+        {
+          "page_id": "l10_p3_drills",
+          "type": "pronunciation_drills",
+          "label_vi": "Đánh dấu & Phân biệt thanh điệu",
+          "audio": "audio/hsk1/wb/10-1.mp3",
+          "exercises": [
+            {
+              "exType": "C11",
+              "label_vi": "Nghe và chọn thanh điệu",
+              "target_char_ids": [
+                "C_0838",
+                "C_0250",
+                "C_0782",
+                "C_0637"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_4_writing",
+      "part_no": 4,
+      "label_vi": "Luyện viết & Chữ Hán",
+      "pages": [
+        {
+          "page_id": "l10_p4_workbook_strokes",
+          "type": "workbook_char_lesson",
+          "label_vi": "Bút họa & Quy tắc bút thuận (III)",
+          "strokes": [
+            {
+              "name_zh": "横折",
+              "pinyin": "héng zhé",
+              "vi": "Nét ngang gập (𠃍)",
+              "en": "Horizontal turning (𠃍)"
+            },
+            {
+              "name_zh": "横撇",
+              "pinyin": "héng piě",
+              "vi": "Nét ngang phẩy (㇇)",
+              "en": "Horizontal left-falling (㇇)"
+            },
+            {
+              "name_zh": "竖折",
+              "pinyin": "shù zhé",
+              "vi": "Nét sổ gập (∟)",
+              "en": "Vertical turning (∟)"
+            },
+            {
+              "name_zh": "竖提",
+              "pinyin": "shù tí",
+              "vi": "Nét sổ hất (𠄌)",
+              "en": "Vertical rising (𠄌)"
+            }
+          ],
+          "stroke_order_rules": [
+            {
+              "rule_zh": "从左到右",
+              "rule_vi": "Từ trái sang phải",
+              "example_char": "的",
+              "rule_en": "Left to right"
+            },
+            {
+              "rule_zh": "先外后里",
+              "rule_vi": "Ngoài trước trong sau",
+              "example_char": "月",
+              "rule_en": "Outside before inside"
+            }
+          ],
+          "copy_words": [
+            "星期日",
+            "朋友",
+            "医生",
+            "可以"
+          ]
+        },
+        {
+          "page_id": "l10_p4_components",
+          "type": "radical_practice",
+          "label_vi": "Bộ thủ & Thành phần",
+          "target_component_ids": [
+            "R_0106",
+            "R_0257",
+            "R_0074",
+            "R_0029",
+            "R_0540",
+            "R_0023",
+            "R_0022",
+            "R_0111",
+            "R_0009",
+            "R_0349"
+          ],
+          "exercises": [
+            "R01",
+            "R02",
+            "R05"
+          ],
+          "radical_to_char_links": [
+            {
+              "component_id": "R_0106",
+              "char_ids": [
+                "C_0601"
+              ]
+            },
+            {
+              "component_id": "R_0257",
+              "char_ids": [
+                "C_0601"
+              ]
+            },
+            {
+              "component_id": "R_0074",
+              "char_ids": [
+                "C_0469"
+              ]
+            },
+            {
+              "component_id": "R_0029",
+              "char_ids": [
+                "C_0177"
+              ]
+            },
+            {
+              "component_id": "R_0540",
+              "char_ids": [
+                "C_0177"
+              ]
+            },
+            {
+              "component_id": "R_0023",
+              "char_ids": [
+                "C_0154"
+              ]
+            },
+            {
+              "component_id": "R_0022",
+              "char_ids": [
+                "C_0154"
+              ]
+            },
+            {
+              "component_id": "R_0111",
+              "char_ids": [
+                "C_0154"
+              ]
+            },
+            {
+              "component_id": "R_0009",
+              "char_ids": [
+                "C_0057"
+              ]
+            },
+            {
+              "component_id": "R_0349",
+              "char_ids": [
+                "C_0057"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p4_characters",
+          "type": "character_writing",
+          "label_vi": "Chữ Hán & Bút thuận",
+          "target_char_ids": [
+            "C_0601",
+            "C_0469",
+            "C_0177",
+            "C_0154",
+            "C_0057",
+            "C_0250"
+          ],
+          "exercises": [
+            "C06",
+            "C_TRACE",
+            "C_WRITE_BLIND"
+          ],
+          "auto_confusable_check": true,
+          "char_to_word_links": [
+            {
+              "char_id": "C_0601",
+              "vocab_ids": [
+                "HSK1_0067",
+                "HSK1_0026",
+                "HSK1_0439"
+              ]
+            },
+            {
+              "char_id": "C_0469",
+              "vocab_ids": [
+                "HSK1_0449",
+                "SUP_0024",
+                "SUP_0009"
+              ]
+            },
+            {
+              "char_id": "C_0177",
+              "vocab_ids": [
+                "HSK1_0281",
+                "HSK1_0373",
+                "HSK1_0260"
+              ]
+            },
+            {
+              "char_id": "C_0154",
+              "vocab_ids": [
+                "SUP_0040",
+                "HSK1_0426",
+                "HSK1_0427"
+              ]
+            },
+            {
+              "char_id": "C_0057",
+              "vocab_ids": [
+                "HSK2_0321",
+                "HSK2_0512",
+                "HSK2_0652"
+              ]
+            },
+            {
+              "char_id": "C_0250",
+              "vocab_ids": [
+                "HSK1_0202"
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p4_sentences",
+          "type": "sentence_writing",
+          "label_vi": "Viết từ & Viết câu",
+          "word_blind_write_ids": [
+            "HSK1_0018",
+            "HSK1_0343",
+            "HSK3_0539",
+            "HSK1_0425",
+            "HSK2_0413"
+          ],
+          "sentence_prompts": [
+            {
+              "vi": "Bao nhiêu tiền một cái?",
+              "en": "How much is one?",
+              "answer_zh": "多少钱一个？"
+            },
+            {
+              "vi": "Táo ở đây rẻ thật!",
+              "en": "The apples here are really cheap!",
+              "answer_zh": "这儿的苹果真便宜！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part_id": "part_5_review",
+      "part_no": 5,
+      "label_vi": "Đề mẫu HSK & Ôn tập",
+      "pages": [
+        {
+          "page_id": "l10_p5_sim_listening",
+          "type": "simulated_practice_listening",
+          "label_vi": "Đề mẫu HSK · Nghe (Q1–10)",
+          "audio": "audio/hsk1/wb/10-2.mp3",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 1–3: Nghe cụm từ, chọn hình đúng.",
+              "questions": [
+                {
+                  "q": 1,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🥬"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "🍎🍊"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🍞"
+                    }
+                  ]
+                },
+                {
+                  "q": 2,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "👟"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "📚"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "👖"
+                    }
+                  ]
+                },
+                {
+                  "q": 3,
+                  "options": [
+                    {
+                      "key": "A",
+                      "emoji": "🥗"
+                    },
+                    {
+                      "key": "B",
+                      "emoji": "🛍️"
+                    },
+                    {
+                      "key": "C",
+                      "emoji": "🛏️"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 4–5: Nghe câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 4,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "10:00"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "十块钱"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "十本书"
+                    }
+                  ]
+                },
+                {
+                  "q": 5,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "不贵"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "很好看"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "120元"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 6–8: Nghe hội thoại, chọn hình phù hợp (A–D).",
+              "questions": [
+                {
+                  "q": 6
+                },
+                {
+                  "q": 7
+                },
+                {
+                  "q": 8
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 9–10: Nghe câu và câu hỏi, chọn đáp án đúng.",
+              "questions": [
+                {
+                  "q": 9,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "很多"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "真贵"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "不好看"
+                    }
+                  ]
+                },
+                {
+                  "q": 10,
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "很少"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "很便宜"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "很漂亮"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p5_sim_reading",
+          "type": "simulated_practice_reading",
+          "label_vi": "Đề mẫu HSK · Đọc (Q11–20)",
+          "parts": [
+            {
+              "part": "I",
+              "instruction_vi": "Câu 11–13: Chọn hình khớp với câu.",
+              "questions": [
+                {
+                  "q": 11,
+                  "zh": "请问，包子多少钱一个？"
+                },
+                {
+                  "q": 12,
+                  "zh": "这边的苹果真便宜。"
+                },
+                {
+                  "q": 13,
+                  "zh": "这些是男孩子穿的衣服。"
+                }
+              ]
+            },
+            {
+              "part": "II",
+              "instruction_vi": "Câu 14–16: Ghép câu.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "十块钱。"
+                },
+                {
+                  "key": "B",
+                  "zh": "对不起，没有。"
+                },
+                {
+                  "key": "C",
+                  "zh": "在那边。"
+                },
+                {
+                  "key": "D",
+                  "zh": "好的，谢谢！"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 14,
+                  "zh": "女孩子的衣服在哪儿？",
+                  "answer": "C"
+                },
+                {
+                  "q": 15,
+                  "zh": "杯子多少钱一个？",
+                  "answer": "A"
+                },
+                {
+                  "q": 16,
+                  "zh": "请问这儿有牛奶吗？",
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "part": "III",
+              "instruction_vi": "Câu 17–18: Điền từ.",
+              "bank": [
+                {
+                  "key": "A",
+                  "zh": "穿"
+                },
+                {
+                  "key": "B",
+                  "zh": "块"
+                },
+                {
+                  "key": "C",
+                  "zh": "名字"
+                }
+              ],
+              "questions": [
+                {
+                  "q": 17,
+                  "zh": "那些苹果两（ ）钱一斤，很便宜。",
+                  "answer": "B"
+                },
+                {
+                  "q": 18,
+                  "zh": "男：这件衣服怎么样？ 女：很好看，10岁的男孩子能（ ）。",
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "part": "IV",
+              "instruction_vi": "Câu 19–20: Đọc hiểu.",
+              "questions": [
+                {
+                  "q": 19,
+                  "passage_zh": "我没有手机，今天想去商店买一个。",
+                  "question_zh": "说话人想买什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "杯子"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "手机"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "水果"
+                    }
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "q": 20,
+                  "passage_zh": "这件衣服很好看，你也能穿，买一件吧。",
+                  "question_zh": "那件衣服：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "zh": "好看"
+                    },
+                    {
+                      "key": "B",
+                      "zh": "便宜"
+                    },
+                    {
+                      "key": "C",
+                      "zh": "很贵"
+                    }
+                  ],
+                  "answer": "A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page_id": "l10_p5_random_review",
+          "type": "randomized_review",
+          "label_vi": "Ôn tập ngẫu nhiên (SRS)",
+          "listen_to_build_hanzi": [
+            {
+              "zh": "这儿的苹果真便宜！",
+              "tokens": [
+                "这儿",
+                "的",
+                "苹果",
+                "真",
+                "便宜",
+                "！"
+              ]
+            },
+            {
+              "zh": "这件一百元，怎么样？",
+              "tokens": [
+                "这",
+                "件",
+                "一百",
+                "元",
+                "，",
+                "怎么样",
+                "？"
+              ]
+            }
+          ],
+          "pool_config": {
+            "vocab_ids": "lesson.vocab_ids",
+            "char_ids": "lesson.char_ids",
+            "exercise_mix": [
+              "R05",
+              "C06",
+              "W_LISTEN_MEANING",
+              "W_SPEAK_DECK",
+              "W_WRITE_BLIND"
+            ],
+            "enable_auto_confusable_diff": true
+          }
+        }
+      ]
+    }
+  ]
+}
