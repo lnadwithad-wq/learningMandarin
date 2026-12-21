@@ -5,13 +5,13 @@ import {
   Clock,
   Eye,
   FileCheck2,
-  ImagePlus,
   Play,
   RotateCcw,
   Volume2,
 } from 'lucide-react';
 import type { MockTestData, SimExample, SimPart, SimQuestion } from '../types/hsk';
 import { loadMockTest } from '../data/hskLoader';
+import { getCoverUrl } from '../data/coverManifest';
 import { useLearner } from '../context/LearnerContext';
 import { AudioTrackPlayer } from '../components/AudioTrackPlayer';
 import { BearLoadingBar } from '../components/BearLoadingBar';
@@ -91,8 +91,6 @@ export function MockTestsPage({
     snapshot,
     uiLang,
     setExerciseState,
-    setLessonCover,
-    showToast,
     saveMockResult,
     markMastery,
     gradingJobs,
@@ -114,8 +112,6 @@ export function MockTestsPage({
   const [showSentFeedback, setShowSentFeedback] = useState(true);
   const [failedStatic, setFailedStatic] = useState<Record<string, boolean>>({});
 
-  const coverFileRef = useRef<HTMLInputElement | null>(null);
-  const targetTestCoverRef = useRef<string | null>(null);
   const startedAtRef = useRef<number>(Date.now());
   const topAnchorRef = useRef<HTMLDivElement | null>(null);
 
@@ -347,46 +343,16 @@ export function MockTestsPage({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [secondsLeft, mode, submitted, testData, countdownSec]);
 
-  const handleCoverUploadClick = (e: React.MouseEvent, testId: string) => {
-    e.stopPropagation();
-    targetTestCoverRef.current = testId;
-    coverFileRef.current?.click();
-  };
-
-  const handleCoverFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    const tid = targetTestCoverRef.current;
-    e.target.value = '';
-    if (!file || !tid) return;
-    const reader = new FileReader();
-    reader.onload = async () => {
-      if (typeof reader.result === 'string') {
-        await setLessonCover(tid, reader.result);
-        showToast(tr(uiLang, 'Đã cập nhật ảnh bìa', 'Cover image updated'));
-      }
-    };
-    reader.readAsDataURL(file);
-  };
-
-  // Browsing View — 40% cover image + 60% spacious text & buttons (Luyện tập left white, Thi thử right blue!)
+  // Browsing View — Permanent curated mock covers + balanced spacing
   if (!activeTestId || !testData) {
     return (
       <div className="page-content wide stack-lg">
         <h1>{tr(uiLang, 'Đề thi thử', 'Mock Tests')}</h1>
 
-        <input
-          ref={coverFileRef}
-          type="file"
-          accept="image/*"
-          hidden
-          onChange={handleCoverFileChange}
-        />
-
         <div className="lessons-grid">
           {allTests.map((t, idx) => {
-            const customCover = snapshot.lessonCovers[t.test_id];
-            const staticUrl = `${import.meta.env.BASE_URL}covers/${t.test_id}.jpg`;
-            const showStatic = !customCover && !failedStatic[t.test_id];
+            const coverUrl = getCoverUrl(t.test_id);
+            const showCover = Boolean(coverUrl) && !failedStatic[t.test_id];
             const latestRes = snapshot.mockResults
               .filter((r) => r.testId === t.test_id)
               .sort((a, b) => b.completedAt - a.completedAt)[0];
@@ -412,12 +378,11 @@ export function MockTestsPage({
                   className="lesson-cover-media mock-cover-media"
                   style={{ background: SOFT_MOCK_COVERS[idx % SOFT_MOCK_COVERS.length] }}
                 >
-                  {customCover ? (
-                    <img src={customCover} alt={t.title.zh} />
-                  ) : showStatic ? (
+                  {showCover && coverUrl ? (
                     <img
-                      src={staticUrl}
+                      src={coverUrl}
                       alt={t.title.zh}
+                      loading="lazy"
                       onError={() =>
                         setFailedStatic((prev) => ({ ...prev, [t.test_id]: true }))
                       }
@@ -438,15 +403,6 @@ export function MockTestsPage({
                       </div>
                     </div>
                   )}
-
-                  <button
-                    type="button"
-                    className="lesson-cover-upload"
-                    onClick={(e) => handleCoverUploadClick(e, t.test_id)}
-                    title={tr(uiLang, 'Thêm ảnh bìa', 'Add cover image')}
-                  >
-                    <ImagePlus size={14} /> {tr(uiLang, 'Ảnh bìa', 'Cover')}
-                  </button>
                 </div>
 
                 <div className="lesson-cover-body mock-cover-body">

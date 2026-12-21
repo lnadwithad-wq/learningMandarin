@@ -509,7 +509,7 @@ input:focus, textarea:focus, select:focus {
   gap: 18px;
 }
 .lesson-cover-card {
-  height: 372px;
+  height: auto;
   border-radius: 22px;
   overflow: hidden;
   background: var(--glass-card);
@@ -526,9 +526,9 @@ input:focus, textarea:focus, select:focus {
 }
 .lesson-cover-media {
   position: relative;
-  height: 63%;
-  flex-shrink: 0;
   width: 100%;
+  aspect-ratio: 3 / 2;
+  flex-shrink: 0;
   overflow: hidden;
   display: grid;
   place-items: center;
@@ -538,30 +538,16 @@ input:focus, textarea:focus, select:focus {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
 }
-.lesson-cover-upload {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  padding: 5px 10px;
-  border-radius: 999px;
-  font-size: 11.5px;
-  background: rgba(255, 255, 255, 0.90);
-  backdrop-filter: blur(8px);
-  opacity: 0.86;
-  transition: opacity 0.14s ease, transform 0.12s ease;
-}
-.lesson-cover-card:hover .lesson-cover-upload {
-  opacity: 1;
-}
 .lesson-cover-body {
-  height: 37%;
-  padding: 11px 15px 12px;
+  flex: 1;
+  padding: 12px 15px 14px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 4px;
+  gap: 10px;
   min-height: 0;
 }
 
@@ -1778,21 +1764,21 @@ input:focus, textarea:focus, select:focus {
   background: #ffffff !important;
 }
 .mock-cover-card {
-  height: 364px;
+  height: auto;
 }
 .mock-cover-media {
-  height: auto !important;
-  flex: 1 1 0;
-  min-height: 152px;
+  aspect-ratio: 16 / 10;
+  height: auto;
+  flex: 0 0 auto;
 }
 .mock-cover-body {
-  height: auto !important;
-  flex: 0 0 auto;
-  padding: 12px 16px 16px !important;
+  height: auto;
+  flex: 1 1 auto;
+  padding: 14px 16px 16px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start !important;
-  gap: 16px !important;
+  justify-content: space-between;
+  gap: 14px;
 }
 .mock-meta-row {
   gap: 6px;
@@ -1962,7 +1948,12 @@ input:focus, textarea:focus, select:focus {
   .mobile-menu-fab { display: inline-flex; }
   .unit-shell { grid-template-columns: minmax(0, 1fr); }
   .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .two-col, .three-col, .lessons-grid { grid-template-columns: 1fr; }
+  .two-col, .three-col { grid-template-columns: 1fr; }
+  .lessons-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .page-content { padding: 18px 16px 40px; }
   .unit-scroll { padding: 16px 16px 44px; }
+}
+
+@media (max-width: 560px) {
+  .lessons-grid { grid-template-columns: 1fr; gap: 14px; }
 }

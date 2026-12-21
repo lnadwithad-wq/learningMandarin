@@ -1,6 +1,7 @@
-import React, { useMemo, useRef, useState } from 'react';
-import { ArrowRight, FileCheck2, ImagePlus, Lock, Search } from 'lucide-react';
+import React, { useMemo, useState } from 'react';
+import { ArrowRight, FileCheck2, Lock, Search } from 'lucide-react';
 import { useLearner } from '../context/LearnerContext';
+import { getCoverUrl } from '../data/coverManifest';
 import { pickText, tr } from '../utils/i18n';
 
 interface CoursePageProps {
@@ -18,11 +19,9 @@ const SOFT_COVERS = [
 ];
 
 export function CoursePage({ courseId, onOpenLesson, onOpenMockTest }: CoursePageProps) {
-  const { manifest, snapshot, setLessonCover, showToast, uiLang } = useLearner();
+  const { manifest, snapshot, uiLang } = useLearner();
   const [query, setQuery] = useState('');
   const [failedStatic, setFailedStatic] = useState<Record<string, boolean>>({});
-  const fileRef = useRef<HTMLInputElement | null>(null);
-  const targetLessonRef = useRef<string | null>(null);
 
   const course = manifest?.courses.find((c) => c.course_id === courseId);
 
@@ -62,27 +61,6 @@ export function CoursePage({ courseId, onOpenLesson, onOpenMockTest }: CoursePag
     );
   }
 
-  const handleUploadClick = (e: React.MouseEvent, lessonId: string) => {
-    e.stopPropagation();
-    targetLessonRef.current = lessonId;
-    fileRef.current?.click();
-  };
-
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    const lid = targetLessonRef.current;
-    e.target.value = '';
-    if (!file || !lid) return;
-    const reader = new FileReader();
-    reader.onload = async () => {
-      if (typeof reader.result === 'string') {
-        await setLessonCover(lid, reader.result);
-        showToast(tr(uiLang, 'Đã cập nhật ảnh bìa', 'Cover image updated'));
-      }
-    };
-    reader.readAsDataURL(file);
-  };
-
   return (
     <div className="page-content wide stack-lg">
       <div className="row-between">
@@ -108,9 +86,7 @@ export function CoursePage({ courseId, onOpenLesson, onOpenMockTest }: CoursePag
         </div>
       </div>
 
-      <input ref={fileRef} type="file" accept="image/*" hidden onChange={handleFileChange} />
-
-      {/* 3-Column Lesson Grid with 60% Cover Image Area */}
+      {/* Responsive Lesson Grid */}
       <div className="lessons-grid">
         {filteredLessons.map((lesson) => {
           const donePages = Object.values(snapshot.pageProgress).filter(
@@ -121,9 +97,8 @@ export function CoursePage({ courseId, onOpenLesson, onOpenMockTest }: CoursePag
             Math.round((donePages / Math.max(1, lesson.page_count)) * 100)
           );
 
-          const customCover = snapshot.lessonCovers[lesson.lesson_id];
-          const staticUrl = `${import.meta.env.BASE_URL}covers/${lesson.lesson_id}.jpg`;
-          const showStatic = !customCover && !failedStatic[lesson.lesson_id];
+          const coverUrl = getCoverUrl(lesson.lesson_id);
+          const showCover = Boolean(coverUrl) && !failedStatic[lesson.lesson_id];
 
           return (
             <article
@@ -135,12 +110,11 @@ export function CoursePage({ courseId, onOpenLesson, onOpenMockTest }: CoursePag
                 className="lesson-cover-media"
                 style={{ background: SOFT_COVERS[(lesson.lesson_no - 1) % SOFT_COVERS.length] }}
               >
-                {customCover ? (
-                  <img src={customCover} alt={lesson.title.zh} />
-                ) : showStatic ? (
+                {showCover && coverUrl ? (
                   <img
-                    src={staticUrl}
+                    src={coverUrl}
                     alt={lesson.title.zh}
+                    loading="lazy"
                     onError={() =>
                       setFailedStatic((prev) => ({ ...prev, [lesson.lesson_id]: true }))
                     }
@@ -152,15 +126,6 @@ export function CoursePage({ courseId, onOpenLesson, onOpenMockTest }: CoursePag
                     </div>
                   </div>
                 )}
-
-                <button
-                  type="button"
-                  className="lesson-cover-upload"
-                  onClick={(e) => handleUploadClick(e, lesson.lesson_id)}
-                  title={tr(uiLang, 'Thêm ảnh bìa', 'Change cover image')}
-                >
-                  <ImagePlus size={14} /> {tr(uiLang, 'Ảnh bìa', 'Cover')}
-                </button>
               </div>
 
               <div className="lesson-cover-body">
