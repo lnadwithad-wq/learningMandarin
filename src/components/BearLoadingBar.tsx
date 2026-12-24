@@ -16,7 +16,7 @@ export function BearLoadingBar({
       <div className="bear-track">
         <div className="bear-track-fill">
           <span className="bear-runner" aria-hidden="true">
-            🐻
+            🐟
           </span>
         </div>
       </div>

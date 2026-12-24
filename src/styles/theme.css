@@ -1343,7 +1343,7 @@ input:focus, textarea:focus, select:focus {
   position: relative;
   height: 7px;
   border-radius: 999px;
-  background: rgba(143, 198, 232, 0.24);
+  background: rgba(114, 178, 136, 0.24);
   overflow: visible;
 }
 .bear-track-fill {
@@ -1351,18 +1351,18 @@ input:focus, textarea:focus, select:focus {
   height: 100%;
   width: 20%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #7db9e8, #63a4d8);
+  background: linear-gradient(90deg, #88c69b, #5ba876);
   animation: bearFillProgress 3.6s cubic-bezier(0.35, 0.05, 0.25, 1) infinite;
 }
 .bear-runner {
   position: absolute;
-  right: -9px;
+  right: -10px;
   top: 50%;
-  transform: translateY(-64%);
+  transform: translateY(-60%) scaleX(-1);
   font-size: 16px;
   line-height: 1;
   user-select: none;
-  filter: drop-shadow(0 1px 2px rgba(24, 48, 76, 0.18));
+  filter: drop-shadow(0 1px 2px rgba(24, 48, 76, 0.16));
   animation: bearBob 0.7s ease-in-out infinite;
 }
 .bear-loader-label {
@@ -1380,8 +1380,8 @@ input:focus, textarea:focus, select:focus {
   100% { width: 96%; }
 }
 @keyframes bearBob {
-  0%, 100% { transform: translateY(-64%) rotate(-3deg); }
-  50% { transform: translateY(-76%) rotate(3deg); }
+  0%, 100% { transform: translateY(-58%) scaleX(-1) rotate(-3deg); }
+  50% { transform: translateY(-70%) scaleX(-1) rotate(3deg); }
 }
 .summary-badge-ring {
   width: 74px;
