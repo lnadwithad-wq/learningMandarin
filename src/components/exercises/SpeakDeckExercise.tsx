@@ -1,8 +1,8 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Mic, MicOff, Volume2 } from 'lucide-react';
+import { ArrowRight, Check, Mic, MicOff, Volume2 } from 'lucide-react';
 import { useLearner } from '../../context/LearnerContext';
 import { useDeckTracker } from '../../hooks/useDeckTracker';
-import { speakChinese } from '../../utils/audioEngine';
+import { speakChinese, stopChineseTts } from '../../utils/audioEngine';
 import {
   buildPinyinLookup,
   scoreChineseSpeech,
@@ -47,6 +47,8 @@ function getSpeechRecCtor(): (new () => any) | null {
 
 // Patient pause window (ms) AFTER user speaks so thinking mid-sentence never triggers premature fail
 const SPEECH_SETTLE_MS = 2600;
+// Review pause (ms) after answering so learner can check pinyin/meaning and audio never overlaps
+const POST_ANSWER_DELAY_MS = 4000;
 
 export function SpeakDeckExercise({
   items,
@@ -90,6 +92,7 @@ export function SpeakDeckExercise({
   const finalSegmentsRef = useRef<string[]>([]);
   const latestInterimRef = useRef<string>('');
   const activeEntryRef = useRef<QueueEntry | null>(null);
+  const pendingAdvanceFnRef = useRef<(() => void) | null>(null);
 
   const total = items.length;
   const currentEntry = queue[0];
@@ -105,6 +108,7 @@ export function SpeakDeckExercise({
 
   const clearCardTimers = () => {
     clearSettleTimer();
+    pendingAdvanceFnRef.current = null;
     if (advanceTimerRef.current) {
       window.clearTimeout(advanceTimerRef.current);
       advanceTimerRef.current = null;
@@ -158,9 +162,10 @@ export function SpeakDeckExercise({
       entry: QueueEntry,
       rating: 'good' | 'easy' = 'good',
       scoreInfo?: SpeechScoreResult,
-      autoDelayMs = 950
+      autoDelayMs = POST_ANSWER_DELAY_MS
     ) => {
       stopMic(true);
+      stopChineseTts();
       clearCardTimers();
       playCorrect();
 
@@ -197,7 +202,9 @@ export function SpeakDeckExercise({
         });
       }
 
-      advanceTimerRef.current = window.setTimeout(() => {
+      const doAdvance = () => {
+        stopChineseTts();
+        clearCardTimers();
         setQueue((prev) => {
           const next = prev.slice(1);
           if (next.length === 0) {
@@ -213,7 +220,9 @@ export function SpeakDeckExercise({
         setRevealed(false);
         setStatusMsg('');
         setLastScore(null);
-      }, autoDelayMs);
+      };
+      pendingAdvanceFnRef.current = doAdvance;
+      advanceTimerRef.current = window.setTimeout(doAdvance, autoDelayMs);
     },
     [lessonId, markMastery, onFinishDeck, onRate, stopMic, tracker, uiLang]
   );
@@ -294,10 +303,13 @@ export function SpeakDeckExercise({
               'Moved to the back of the deck and saved to Review.'
             )
       );
+      stopChineseTts();
       speakChinese(entry.item.zh);
       onRate?.(entry.item, 'again');
 
-      advanceTimerRef.current = window.setTimeout(() => {
+      const doAdvanceFail = () => {
+        stopChineseTts();
+        clearCardTimers();
         setQueue((prev) => {
           if (retireCard) {
             const next = prev.slice(1);
@@ -323,7 +335,9 @@ export function SpeakDeckExercise({
         setRevealed(false);
         setStatusMsg('');
         setLastScore(null);
-      }, 1500);
+      };
+      pendingAdvanceFnRef.current = doAdvanceFail;
+      advanceTimerRef.current = window.setTimeout(doAdvanceFail, POST_ANSWER_DELAY_MS);
     },
     [lessonId, markMastery, onFinishDeck, onRate, stopMic, tracker, uiLang]
   );
@@ -362,6 +376,7 @@ export function SpeakDeckExercise({
       }
 
       stopMic(true);
+      stopChineseTts();
       manualStopRef.current = false;
       finalSegmentsRef.current = [];
       latestInterimRef.current = '';
@@ -589,6 +604,7 @@ export function SpeakDeckExercise({
   const skipCard = () => {
     if (!currentEntry || cardState === 'ok' || cardState === 'fail') return;
     stopMic(true);
+    stopChineseTts();
     clearCardTimers();
     playPop();
     if (!currentEntry.recorded) {
@@ -613,6 +629,7 @@ export function SpeakDeckExercise({
 
   const resetDeck = () => {
     stopContinuous();
+    stopChineseTts();
     clearCardTimers();
     tracker.reset();
     setQueue(
@@ -809,6 +826,16 @@ export function SpeakDeckExercise({
               }}
             >
               {tr(uiLang, 'Xem nghĩa', 'Show meaning')}
+            </button>
+          )}
+
+          {(cardState === 'ok' || cardState === 'fail') && (
+            <button
+              type="button"
+              className="primary sm"
+              onClick={() => pendingAdvanceFnRef.current?.()}
+            >
+              {tr(uiLang, 'Tiếp theo', 'Next')} <ArrowRight size={14} />
             </button>
           )}
         </div>

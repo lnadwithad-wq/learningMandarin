@@ -44,12 +44,31 @@ export function SoundsWarmupSection({
 }) {
   const { snapshot, setExerciseState, logAttempt, uiLang } = useLearner();
   const persisted = (snapshot.exerciseState[storageKey] as
-    | { tones: Record<number, number>; sim: Record<number, string>; sandhi: Record<number, string> }
+    | {
+        tones: Record<number, number>;
+        sim: Record<number, string>;
+        sandhi: Record<number, string>;
+        checkedTones?: boolean;
+        checkedSim?: boolean;
+        checkedSandhi?: boolean;
+      }
     | undefined) ?? { tones: {}, sim: {}, sandhi: {} };
 
   const tones = persisted.tones || {};
   const sim = persisted.sim || {};
   const sandhi = persisted.sandhi || {};
+  const checkedTones = Boolean(persisted.checkedTones);
+  const checkedSim = Boolean(persisted.checkedSim);
+  const checkedSandhi = Boolean(persisted.checkedSandhi);
+
+  const checkAllWarmupDone = (cT: boolean, cS: boolean, cSa: boolean) => {
+    const needT = Boolean(warmup.tone_marks?.length);
+    const needS = Boolean(warmup.similar_syllables?.length);
+    const needSa = Boolean(warmup.tone_sandhi?.length);
+    if ((!needT || cT) && (!needS || cS) && (!needSa || cSa)) {
+      onDone?.();
+    }
+  };
 
   const toneLabels = [
     { num: 1, mark: '1 (ā)' },
@@ -67,7 +86,7 @@ export function SoundsWarmupSection({
             <button
               type="button"
               className="ghost icon-only"
-              onClick={() => setExerciseState(storageKey, { ...persisted, tones: {} })}
+              onClick={() => setExerciseState(storageKey, { ...persisted, tones: {}, checkedTones: false })}
               aria-label="Làm lại"
             >
               <RotateCcw size={15} />
@@ -76,14 +95,14 @@ export function SoundsWarmupSection({
           <div className="stack-sm">
             {warmup.tone_marks.map((it) => {
               const picked = tones[it.no];
-              const isRight = picked !== undefined && picked === it.tone;
+              const isRight = checkedTones && picked === it.tone;
               return (
                 <div
                   key={it.no}
                   className="card-flat stack-xs"
                   style={{
                     background:
-                      picked === undefined ? undefined : isRight ? 'var(--word-soft)' : 'var(--rev-soft)',
+                      !checkedTones ? undefined : isRight ? 'var(--word-soft)' : 'var(--rev-soft)',
                   }}
                 >
                   <div className="row-between">
@@ -104,54 +123,34 @@ export function SoundsWarmupSection({
                   </div>
                   <div className="row-wrap" style={{ gap: 7 }}>
                     {toneLabels.map((tl) => {
-                      const cls =
-                        picked === undefined
-                          ? ''
-                          : tl.num === it.tone
-                          ? 'jade'
-                          : picked === tl.num
-                          ? 'pink'
-                          : '';
+                      const cls = !checkedTones
+                        ? picked === tl.num
+                          ? 'primary'
+                          : ''
+                        : tl.num === it.tone
+                        ? 'jade'
+                        : picked === tl.num
+                        ? 'pink'
+                        : '';
                       return (
                         <button
                           key={tl.num}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={picked !== undefined}
-                          onClick={() => {
-                            const ok = tl.num === it.tone;
-                            if (ok) playCorrect();
-                            else playWrong();
-                            const nextTones = { ...tones, [it.no]: tl.num };
+                          disabled={checkedTones}
+                          onClick={() =>
                             setExerciseState(storageKey, {
                               ...persisted,
-                              tones: nextTones,
-                            });
-                            logAttempt({
-                              skill: 'listening',
-                              exType: 'sounds_warmup_tone',
-                              lessonId,
-                              itemId: `tone_${it.no}`,
-                              correct: ok,
-                            });
-                            const totalWarmup =
-                              (warmup.tone_marks?.length ?? 0) +
-                              (warmup.similar_syllables?.length ?? 0) +
-                              (warmup.tone_sandhi?.length ?? 0);
-                            const answeredWarmup =
-                              Object.keys(nextTones).length +
-                              Object.keys(sim).length +
-                              Object.keys(sandhi).length;
-                            if (totalWarmup > 0 && answeredWarmup >= totalWarmup) {
-                              onDone?.();
-                            }
-                          }}
+                              tones: { ...tones, [it.no]: tl.num },
+                              checkedTones: false,
+                            })
+                          }
                         >
                           {tl.mark}
                         </button>
                       );
                     })}
-                    {picked !== undefined && (
+                    {checkedTones && (
                       <span className="pill pill-char" style={{ fontSize: 13 }}>
                         {it.answer}
                       </span>
@@ -160,6 +159,33 @@ export function SoundsWarmupSection({
                 </div>
               );
             })}
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(tones).length < warmup.tone_marks.length || checkedTones}
+              onClick={() => {
+                setExerciseState(storageKey, { ...persisted, checkedTones: true });
+                let okCount = 0;
+                for (const it of warmup.tone_marks!) {
+                  const ok = tones[it.no] === it.tone;
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'listening',
+                    exType: 'sounds_warmup_tone',
+                    lessonId,
+                    itemId: `tone_${it.no}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === warmup.tone_marks!.length) playCorrect();
+                else playWrong();
+                checkAllWarmupDone(true, checkedSim, checkedSandhi);
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -171,7 +197,7 @@ export function SoundsWarmupSection({
             <button
               type="button"
               className="ghost icon-only"
-              onClick={() => setExerciseState(storageKey, { ...persisted, sim: {} })}
+              onClick={() => setExerciseState(storageKey, { ...persisted, sim: {}, checkedSim: false })}
               aria-label="Làm lại"
             >
               <RotateCcw size={15} />
@@ -180,14 +206,14 @@ export function SoundsWarmupSection({
           <div className="stack-sm">
             {warmup.similar_syllables.map((it) => {
               const picked = sim[it.no];
-              const isRight = picked !== undefined && picked === it.answer.toLowerCase();
+              const isRight = checkedSim && picked === it.answer.toLowerCase();
               return (
                 <div
                   key={it.no}
                   className="card-flat row-between"
                   style={{
                     background:
-                      picked === undefined ? undefined : isRight ? 'var(--word-soft)' : 'var(--rev-soft)',
+                      !checkedSim ? undefined : isRight ? 'var(--word-soft)' : 'var(--rev-soft)',
                   }}
                 >
                   <div className="row" style={{ gap: 10 }}>
@@ -206,48 +232,28 @@ export function SoundsWarmupSection({
                   <div className="row-wrap" style={{ gap: 8 }}>
                     {it.options.map((rawOpt) => {
                       const opt = parseOptionChoice(rawOpt);
-                      const cls =
-                        picked === undefined
-                          ? ''
-                          : opt.key === it.answer.toLowerCase()
-                          ? 'jade'
-                          : picked === opt.key
-                          ? 'pink'
-                          : '';
+                      const cls = !checkedSim
+                        ? picked === opt.key
+                          ? 'primary'
+                          : ''
+                        : opt.key === it.answer.toLowerCase()
+                        ? 'jade'
+                        : picked === opt.key
+                        ? 'pink'
+                        : '';
                       return (
                         <button
                           key={opt.key}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={picked !== undefined}
-                          onClick={() => {
-                            const ok = opt.key === it.answer.toLowerCase();
-                            if (ok) playCorrect();
-                            else playWrong();
-                            const nextSim = { ...sim, [it.no]: opt.key };
+                          disabled={checkedSim}
+                          onClick={() =>
                             setExerciseState(storageKey, {
                               ...persisted,
-                              sim: nextSim,
-                            });
-                            logAttempt({
-                              skill: 'listening',
-                              exType: 'sounds_warmup_syllable',
-                              lessonId,
-                              itemId: `sim_${it.no}`,
-                              correct: ok,
-                            });
-                            const totalWarmup =
-                              (warmup.tone_marks?.length ?? 0) +
-                              (warmup.similar_syllables?.length ?? 0) +
-                              (warmup.tone_sandhi?.length ?? 0);
-                            const answeredWarmup =
-                              Object.keys(tones).length +
-                              Object.keys(nextSim).length +
-                              Object.keys(sandhi).length;
-                            if (totalWarmup > 0 && answeredWarmup >= totalWarmup) {
-                              onDone?.();
-                            }
-                          }}
+                              sim: { ...sim, [it.no]: opt.key },
+                              checkedSim: false,
+                            })
+                          }
                         >
                           {opt.text}
                         </button>
@@ -257,6 +263,33 @@ export function SoundsWarmupSection({
                 </div>
               );
             })}
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(sim).length < warmup.similar_syllables.length || checkedSim}
+              onClick={() => {
+                setExerciseState(storageKey, { ...persisted, checkedSim: true });
+                let okCount = 0;
+                for (const it of warmup.similar_syllables!) {
+                  const ok = sim[it.no] === it.answer.toLowerCase();
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'listening',
+                    exType: 'sounds_warmup_syllable',
+                    lessonId,
+                    itemId: `sim_${it.no}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === warmup.similar_syllables!.length) playCorrect();
+                else playWrong();
+                checkAllWarmupDone(checkedTones, true, checkedSandhi);
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -268,7 +301,7 @@ export function SoundsWarmupSection({
             <button
               type="button"
               className="ghost icon-only"
-              onClick={() => setExerciseState(storageKey, { ...persisted, sandhi: {} })}
+              onClick={() => setExerciseState(storageKey, { ...persisted, sandhi: {}, checkedSandhi: false })}
               aria-label="Làm lại"
             >
               <RotateCcw size={15} />
@@ -277,14 +310,14 @@ export function SoundsWarmupSection({
           <div className="stack-sm">
             {warmup.tone_sandhi.map((it) => {
               const picked = sandhi[it.no];
-              const isRight = picked !== undefined && picked === it.answer.toLowerCase();
+              const isRight = checkedSandhi && picked === it.answer.toLowerCase();
               return (
                 <div
                   key={it.no}
                   className="card-flat row-between"
                   style={{
                     background:
-                      picked === undefined ? undefined : isRight ? 'var(--word-soft)' : 'var(--rev-soft)',
+                      !checkedSandhi ? undefined : isRight ? 'var(--word-soft)' : 'var(--rev-soft)',
                   }}
                 >
                   <div className="row" style={{ gap: 10 }}>
@@ -303,48 +336,28 @@ export function SoundsWarmupSection({
                   <div className="row-wrap" style={{ gap: 8 }}>
                     {it.options.map((rawOpt) => {
                       const opt = parseOptionChoice(rawOpt);
-                      const cls =
-                        picked === undefined
-                          ? ''
-                          : opt.key === it.answer.toLowerCase()
-                          ? 'jade'
-                          : picked === opt.key
-                          ? 'pink'
-                          : '';
+                      const cls = !checkedSandhi
+                        ? picked === opt.key
+                          ? 'primary'
+                          : ''
+                        : opt.key === it.answer.toLowerCase()
+                        ? 'jade'
+                        : picked === opt.key
+                        ? 'pink'
+                        : '';
                       return (
                         <button
                           key={opt.key}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={picked !== undefined}
-                          onClick={() => {
-                            const ok = opt.key === it.answer.toLowerCase();
-                            if (ok) playCorrect();
-                            else playWrong();
-                            const nextSandhi = { ...sandhi, [it.no]: opt.key };
+                          disabled={checkedSandhi}
+                          onClick={() =>
                             setExerciseState(storageKey, {
                               ...persisted,
-                              sandhi: nextSandhi,
-                            });
-                            logAttempt({
-                              skill: 'listening',
-                              exType: 'sounds_warmup_sandhi',
-                              lessonId,
-                              itemId: `sandhi_${it.no}`,
-                              correct: ok,
-                            });
-                            const totalWarmup =
-                              (warmup.tone_marks?.length ?? 0) +
-                              (warmup.similar_syllables?.length ?? 0) +
-                              (warmup.tone_sandhi?.length ?? 0);
-                            const answeredWarmup =
-                              Object.keys(tones).length +
-                              Object.keys(sim).length +
-                              Object.keys(nextSandhi).length;
-                            if (totalWarmup > 0 && answeredWarmup >= totalWarmup) {
-                              onDone?.();
-                            }
-                          }}
+                              sandhi: { ...sandhi, [it.no]: opt.key },
+                              checkedSandhi: false,
+                            })
+                          }
                         >
                           {opt.text}
                         </button>
@@ -354,6 +367,33 @@ export function SoundsWarmupSection({
                 </div>
               );
             })}
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(sandhi).length < warmup.tone_sandhi.length || checkedSandhi}
+              onClick={() => {
+                setExerciseState(storageKey, { ...persisted, checkedSandhi: true });
+                let okCount = 0;
+                for (const it of warmup.tone_sandhi!) {
+                  const ok = sandhi[it.no] === it.answer.toLowerCase();
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'listening',
+                    exType: 'sounds_warmup_sandhi',
+                    lessonId,
+                    itemId: `sandhi_${it.no}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === warmup.tone_sandhi!.length) playCorrect();
+                else playWrong();
+                checkAllWarmupDone(checkedTones, checkedSim, true);
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -379,8 +419,12 @@ export function ExtraWordsExBSection({
     <div className="stack-lg">
       {blocks.map((block, bIdx) => {
         if (block.type === 'odd_one_out') {
-          const oddKey = `${storagePrefix}:odd_${bIdx}`;
-          const pickedMap = (snapshot.exerciseState[oddKey] as Record<number, string> | undefined) ?? {};
+          const oddKey = `${storagePrefix}:odd_v2_${bIdx}`;
+          const oddState = (snapshot.exerciseState[oddKey] as
+            | { picked: Record<number, string>; checked: boolean }
+            | undefined) ?? { picked: {}, checked: false };
+          const pickedMap = oddState.picked || {};
+          const oddChecked = Boolean(oddState.checked);
           return (
             <section key={oddKey} className="card stack-md">
               <div className="row-between">
@@ -397,7 +441,7 @@ export function ExtraWordsExBSection({
                 <button
                   type="button"
                   className="ghost icon-only"
-                  onClick={() => setExerciseState(oddKey, {})}
+                  onClick={() => setExerciseState(oddKey, { picked: {}, checked: false })}
                   aria-label={tr(uiLang, 'Làm lại', 'Reset')}
                 >
                   <RotateCcw size={15} />
@@ -406,13 +450,24 @@ export function ExtraWordsExBSection({
               <div className="stack-sm">
                 {block.items.map((it) => {
                   const chosen = pickedMap[it.no];
+                  const isQRight = oddChecked && chosen === it.answer;
                   return (
-                    <div key={it.no} className="card-flat stack-xs">
+                    <div
+                      key={it.no}
+                      className="card-flat stack-xs"
+                      style={{
+                        background: !oddChecked
+                          ? undefined
+                          : isQRight
+                          ? 'var(--word-soft)'
+                          : 'var(--rev-soft)',
+                      }}
+                    >
                       <div className="row-between">
                         <strong>{tr(uiLang, 'Câu', 'Q')} {it.no}</strong>
-                        {chosen && (
-                          <span className={`pill ${chosen === it.answer ? 'pill-word' : 'pill-rev'}`}>
-                            {chosen === it.answer
+                        {oddChecked && (
+                          <span className={`pill ${isQRight ? 'pill-word' : 'pill-rev'}`}>
+                            {isQRight
                               ? tr(uiLang, 'Đúng', 'Correct')
                               : `${tr(uiLang, 'Đáp án', 'Answer')}: ${it.answer}`}
                           </span>
@@ -420,8 +475,10 @@ export function ExtraWordsExBSection({
                       </div>
                       <div className="row-wrap" style={{ gap: 8 }}>
                         {(it.items || []).map((word) => {
-                          const cls = !chosen
-                            ? ''
+                          const cls = !oddChecked
+                            ? chosen === word
+                              ? 'primary'
+                              : ''
                             : word === it.answer
                             ? 'jade'
                             : chosen === word
@@ -433,24 +490,13 @@ export function ExtraWordsExBSection({
                               type="button"
                               className={`zh ${cls}`}
                               style={{ fontSize: 17, padding: '7px 16px' }}
-                              disabled={Boolean(chosen)}
+                              disabled={oddChecked}
                               onClick={() => {
                                 speakChinese(word);
-                                const ok = word === it.answer;
-                                if (ok) playCorrect();
-                                else playWrong();
-                                const nextPicked = { ...pickedMap, [it.no]: word };
-                                setExerciseState(oddKey, nextPicked);
-                                logAttempt({
-                                  skill: 'reading',
-                                  exType: 'odd_one_out',
-                                  lessonId,
-                                  itemId: `${oddKey}_${it.no}`,
-                                  correct: ok,
+                                setExerciseState(oddKey, {
+                                  picked: { ...pickedMap, [it.no]: word },
+                                  checked: false,
                                 });
-                                if (Object.keys(nextPicked).length >= block.items.length) {
-                                  onDone();
-                                }
                               }}
                             >
                               {word}
@@ -461,6 +507,33 @@ export function ExtraWordsExBSection({
                     </div>
                   );
                 })}
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+                <button
+                  type="button"
+                  className="primary"
+                  disabled={Object.keys(pickedMap).length < block.items.length || oddChecked}
+                  onClick={() => {
+                    setExerciseState(oddKey, { picked: pickedMap, checked: true });
+                    let okCount = 0;
+                    for (const it of block.items) {
+                      const ok = pickedMap[it.no] === it.answer;
+                      if (ok) okCount++;
+                      logAttempt({
+                        skill: 'reading',
+                        exType: 'odd_one_out',
+                        lessonId,
+                        itemId: `${oddKey}_${it.no}`,
+                        correct: ok,
+                      });
+                    }
+                    if (okCount === block.items.length) playCorrect();
+                    else playWrong();
+                    onDone();
+                  }}
+                >
+                  <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+                </button>
               </div>
             </section>
           );
@@ -982,19 +1055,31 @@ export function ListeningReadingStoryView({
   onSignal: (signal: string) => void;
 }) {
   const { master, snapshot, setExerciseState, logAttempt, uiLang } = useLearner();
-  const stateKey = `${page.page_id}:lr`;
+  const stateKey = `${page.page_id}:lr_v2`;
   const persisted = (snapshot.exerciseState[stateKey] as
-    | { tf: Record<string, boolean>; mcq: Record<string, string> }
-    | undefined) ?? { tf: {}, mcq: {} };
+    | {
+        tf: Record<string, boolean>;
+        mcq: Record<string, string>;
+        checkedStories?: Record<number, boolean>;
+      }
+    | undefined) ?? { tf: {}, mcq: {}, checkedStories: {} };
 
   const tfAns = persisted.tf || {};
   const mcqAns = persisted.mcq || {};
+  const checkedStories = persisted.checkedStories || {};
   const [openText, setOpenText] = useState<Record<number, boolean>>({});
 
   return (
     <div className="stack-lg">
       {page.stories.map((story, sIdx) => {
         const showText = Boolean(openText[sIdx]);
+        const storyChecked = Boolean(checkedStories[sIdx]);
+        const tfList = story.questions_tf ?? [];
+        const mcqList = story.questions_mcq ?? [];
+        const storyTotalQs = tfList.length + mcqList.length;
+        const storyAnsweredQs =
+          tfList.filter((q) => tfAns[`${sIdx}_tf_${q.no}`] !== undefined).length +
+          mcqList.filter((q) => mcqAns[`${sIdx}_mcq_${q.no}`] !== undefined).length;
         return (
           <section key={sIdx} className="card stack-md">
             <div className="row-between">
@@ -1050,20 +1135,19 @@ export function ListeningReadingStoryView({
             )}
 
             {/* True / False questions */}
-            {story.questions_tf && story.questions_tf.length > 0 && (
+            {tfList.length > 0 && (
               <div className="stack-sm">
                 <div className="eyebrow">{tr(uiLang, 'Phán đoán Đúng / Sai', 'True or False')}</div>
-                {story.questions_tf.map((q) => {
+                {tfList.map((q) => {
                   const qKey = `${sIdx}_tf_${q.no}`;
                   const picked = tfAns[qKey];
-                  const answered = picked !== undefined;
-                  const isRight = answered && picked === q.answer;
+                  const isRight = storyChecked && picked === q.answer;
                   return (
                     <div
                       key={qKey}
                       className="card-flat row-between"
                       style={{
-                        background: !answered
+                        background: !storyChecked
                           ? undefined
                           : isRight
                           ? 'var(--word-soft)'
@@ -1074,7 +1158,7 @@ export function ListeningReadingStoryView({
                         <div className="zh" style={{ fontSize: 16.5, fontWeight: 700 }}>
                           {q.no}. {q.statement}
                         </div>
-                        {pickText(uiLang, q.vi, q.en) && answered && (
+                        {pickText(uiLang, q.vi, q.en) && storyChecked && (
                           <div className="muted" style={{ fontSize: 12.5 }}>
                             {pickText(uiLang, q.vi, q.en)}
                           </div>
@@ -1082,8 +1166,10 @@ export function ListeningReadingStoryView({
                       </div>
                       <div className="row" style={{ gap: 6 }}>
                         {[true, false].map((val) => {
-                          const cls = !answered
-                            ? ''
+                          const cls = !storyChecked
+                            ? picked === val
+                              ? 'primary'
+                              : ''
                             : val === q.answer
                             ? 'jade'
                             : picked === val
@@ -1094,37 +1180,13 @@ export function ListeningReadingStoryView({
                               key={String(val)}
                               type="button"
                               className={`sm ${cls}`}
-                              disabled={answered}
-                              onClick={() => {
-                                const ok = val === q.answer;
-                                if (ok) playCorrect();
-                                else playWrong();
-                                const nextTf = { ...tfAns, [qKey]: val };
+                              disabled={storyChecked}
+                              onClick={() =>
                                 setExerciseState(stateKey, {
                                   ...persisted,
-                                  tf: nextTf,
-                                });
-                                logAttempt({
-                                  skill: 'listening',
-                                  exType: 'listening_reading_tf',
-                                  lessonId,
-                                  itemId: qKey,
-                                  correct: ok,
-                                });
-                                const totalLrQs = page.stories.reduce(
-                                  (sum, st) =>
-                                    sum +
-                                    (st.questions_tf?.length ?? 0) +
-                                    (st.questions_mcq?.length ?? 0),
-                                  0
-                                );
-                                if (
-                                  totalLrQs > 0 &&
-                                  Object.keys(nextTf).length + Object.keys(mcqAns).length >= totalLrQs
-                                ) {
-                                  onSignal('lr_done');
-                                }
-                              }}
+                                  tf: { ...tfAns, [qKey]: val },
+                                })
+                              }
                             >
                               {val ? tr(uiLang, 'Đúng', 'True') : tr(uiLang, 'Sai', 'False')}
                             </button>
@@ -1138,14 +1200,25 @@ export function ListeningReadingStoryView({
             )}
 
             {/* Multiple choice questions */}
-            {story.questions_mcq && story.questions_mcq.length > 0 && (
+            {mcqList.length > 0 && (
               <div className="stack-sm">
                 <div className="eyebrow">{tr(uiLang, 'Chọn đáp án đúng', 'Choose the right answer')}</div>
-                {story.questions_mcq.map((q) => {
+                {mcqList.map((q) => {
                   const qKey = `${sIdx}_mcq_${q.no}`;
                   const picked = mcqAns[qKey];
+                  const isQRight = storyChecked && picked === q.answer.toLowerCase();
                   return (
-                    <div key={qKey} className="card-flat stack-sm">
+                    <div
+                      key={qKey}
+                      className="card-flat stack-sm"
+                      style={{
+                        background: !storyChecked
+                          ? undefined
+                          : isQRight
+                          ? 'var(--word-soft)'
+                          : 'var(--rev-soft)',
+                      }}
+                    >
                       <div className="zh" style={{ fontSize: 16.5, fontWeight: 700 }}>
                         {q.no}. {q.q}
                       </div>
@@ -1154,42 +1227,27 @@ export function ListeningReadingStoryView({
                           const opt = parseOptionChoice(rawOpt);
                           const isRight = opt.key === q.answer.toLowerCase();
                           const isPicked = picked === opt.key;
-                          const cls = !picked ? '' : isRight ? 'jade' : isPicked ? 'pink' : '';
+                          const cls = !storyChecked
+                            ? isPicked
+                              ? 'primary'
+                              : ''
+                            : isRight
+                            ? 'jade'
+                            : isPicked
+                            ? 'pink'
+                            : '';
                           return (
                             <button
                               key={opt.key}
                               type="button"
                               className={`sm ${cls}`}
-                              disabled={Boolean(picked)}
-                              onClick={() => {
-                                if (isRight) playCorrect();
-                                else playWrong();
-                                const nextMcq = { ...mcqAns, [qKey]: opt.key };
+                              disabled={storyChecked}
+                              onClick={() =>
                                 setExerciseState(stateKey, {
                                   ...persisted,
-                                  mcq: nextMcq,
-                                });
-                                logAttempt({
-                                  skill: 'listening',
-                                  exType: 'listening_reading_mcq',
-                                  lessonId,
-                                  itemId: qKey,
-                                  correct: isRight,
-                                });
-                                const totalLrQs = page.stories.reduce(
-                                  (sum, st) =>
-                                    sum +
-                                    (st.questions_tf?.length ?? 0) +
-                                    (st.questions_mcq?.length ?? 0),
-                                  0
-                                );
-                                if (
-                                  totalLrQs > 0 &&
-                                  Object.keys(tfAns).length + Object.keys(nextMcq).length >= totalLrQs
-                                ) {
-                                  onSignal('lr_done');
-                                }
-                              }}
+                                  mcq: { ...mcqAns, [qKey]: opt.key },
+                                })
+                              }
                             >
                               <strong>{opt.key.toUpperCase()}.</strong>{' '}
                               <span className="zh">{opt.text}</span>
@@ -1200,6 +1258,76 @@ export function ListeningReadingStoryView({
                     </div>
                   );
                 })}
+              </div>
+            )}
+
+            {storyTotalQs > 0 && (
+              <div className="row-between">
+                <button
+                  type="button"
+                  className="ghost icon-only"
+                  onClick={() => {
+                    const nextTf = { ...tfAns };
+                    const nextMcq = { ...mcqAns };
+                    tfList.forEach((q) => delete nextTf[`${sIdx}_tf_${q.no}`]);
+                    mcqList.forEach((q) => delete nextMcq[`${sIdx}_mcq_${q.no}`]);
+                    setExerciseState(stateKey, {
+                      tf: nextTf,
+                      mcq: nextMcq,
+                      checkedStories: { ...checkedStories, [sIdx]: false },
+                    });
+                  }}
+                  aria-label={tr(uiLang, 'Làm lại', 'Reset')}
+                >
+                  <RotateCcw size={15} />
+                </button>
+                <button
+                  type="button"
+                  className="primary"
+                  disabled={storyAnsweredQs < storyTotalQs || storyChecked}
+                  onClick={() => {
+                    const nextCheckedStories = { ...checkedStories, [sIdx]: true };
+                    setExerciseState(stateKey, {
+                      ...persisted,
+                      checkedStories: nextCheckedStories,
+                    });
+                    let okCount = 0;
+                    for (const q of tfList) {
+                      const qKey = `${sIdx}_tf_${q.no}`;
+                      const ok = tfAns[qKey] === q.answer;
+                      if (ok) okCount++;
+                      logAttempt({
+                        skill: 'listening',
+                        exType: 'listening_reading_tf',
+                        lessonId,
+                        itemId: qKey,
+                        correct: ok,
+                      });
+                    }
+                    for (const q of mcqList) {
+                      const qKey = `${sIdx}_mcq_${q.no}`;
+                      const ok = mcqAns[qKey] === q.answer.toLowerCase();
+                      if (ok) okCount++;
+                      logAttempt({
+                        skill: 'listening',
+                        exType: 'listening_reading_mcq',
+                        lessonId,
+                        itemId: qKey,
+                        correct: ok,
+                      });
+                    }
+                    if (okCount === storyTotalQs) playCorrect();
+                    else playWrong();
+                    const allStoriesChecked = page.stories.every(
+                      (st, idx) =>
+                        ((st.questions_tf?.length ?? 0) + (st.questions_mcq?.length ?? 0) === 0) ||
+                        Boolean(nextCheckedStories[idx])
+                    );
+                    if (allStoriesChecked) onSignal('lr_done');
+                  }}
+                >
+                  <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+                </button>
               </div>
             )}
           </section>
@@ -1220,14 +1348,29 @@ export function CheckpointReviewView({
   onSignal: (signal: string) => void;
 }) {
   const { snapshot, setExerciseState, logAttempt, uiLang } = useLearner();
-  const stateKey = `${page.page_id}:chk`;
+  const stateKey = `${page.page_id}:chk_v2`;
   const persisted = (snapshot.exerciseState[stateKey] as
-    | { reply: Record<number, string>; read: Record<number, string> }
+    | {
+        reply: Record<number, string>;
+        read: Record<number, string>;
+        checkedReply?: boolean;
+        checkedRead?: boolean;
+      }
     | undefined) ?? { reply: {}, read: {} };
 
   const replyAns = persisted.reply || {};
   const readAns = persisted.read || {};
+  const checkedReply = Boolean(persisted.checkedReply);
+  const checkedRead = Boolean(persisted.checkedRead);
   const cleanTitle = pickText(uiLang, page.title_vi, page.title).replace(/\s*·\s*/g, ': ');
+
+  const checkAllChkDone = (cReply: boolean, cRead: boolean) => {
+    const needReply = Boolean(page.best_reply?.length);
+    const needRead = Boolean(page.reading_mcq?.length);
+    if ((!needReply || cReply) && (!needRead || cRead)) {
+      onSignal('chk_done');
+    }
+  };
 
   return (
     <div className="stack-lg">
@@ -1243,7 +1386,7 @@ export function CheckpointReviewView({
             <button
               type="button"
               className="ghost icon-only"
-              onClick={() => setExerciseState(stateKey, { ...persisted, reply: {} })}
+              onClick={() => setExerciseState(stateKey, { ...persisted, reply: {}, checkedReply: false })}
               aria-label="Làm lại"
             >
               <RotateCcw size={15} />
@@ -1252,8 +1395,19 @@ export function CheckpointReviewView({
           <div className="stack-sm">
             {page.best_reply.map((q) => {
               const picked = replyAns[q.no];
+              const isQRight = checkedReply && picked === q.answer.toLowerCase();
               return (
-                <div key={q.no} className="card-flat stack-sm">
+                <div
+                  key={q.no}
+                  className="card-flat stack-sm"
+                  style={{
+                    background: !checkedReply
+                      ? undefined
+                      : isQRight
+                      ? 'var(--word-soft)'
+                      : 'var(--rev-soft)',
+                  }}
+                >
                   <div className="row-between">
                     <div className="zh" style={{ fontSize: 17, fontWeight: 700 }}>
                       {q.no}. {q.prompt}
@@ -1272,37 +1426,28 @@ export function CheckpointReviewView({
                       const opt = parseOptionChoice(rawOpt);
                       const isRight = opt.key === q.answer.toLowerCase();
                       const isPicked = picked === opt.key;
-                      const cls = !picked ? '' : isRight ? 'jade' : isPicked ? 'pink' : '';
+                      const cls = !checkedReply
+                        ? isPicked
+                          ? 'primary'
+                          : ''
+                        : isRight
+                        ? 'jade'
+                        : isPicked
+                        ? 'pink'
+                        : '';
                       return (
                         <button
                           key={opt.key}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={Boolean(picked)}
-                          onClick={() => {
-                            if (isRight) playCorrect();
-                            else playWrong();
-                            const nextReply = { ...replyAns, [q.no]: opt.key };
+                          disabled={checkedReply}
+                          onClick={() =>
                             setExerciseState(stateKey, {
                               ...persisted,
-                              reply: nextReply,
-                            });
-                            logAttempt({
-                              skill: 'reading',
-                              exType: 'checkpoint_best_reply',
-                              lessonId,
-                              itemId: `${page.review_id}_reply_${q.no}`,
-                              correct: isRight,
-                            });
-                            const totalReply = page.best_reply?.length ?? 0;
-                            const totalRead = page.reading_mcq?.length ?? 0;
-                            if (
-                              Object.keys(nextReply).length >= totalReply &&
-                              Object.keys(readAns).length >= totalRead
-                            ) {
-                              onSignal('chk_done');
-                            }
-                          }}
+                              reply: { ...replyAns, [q.no]: opt.key },
+                              checkedReply: false,
+                            })
+                          }
                         >
                           <strong>{opt.key.toUpperCase()}.</strong>{' '}
                           <span className="zh">{opt.text}</span>
@@ -1313,6 +1458,33 @@ export function CheckpointReviewView({
                 </div>
               );
             })}
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(replyAns).length < page.best_reply.length || checkedReply}
+              onClick={() => {
+                setExerciseState(stateKey, { ...persisted, checkedReply: true });
+                let okCount = 0;
+                for (const q of page.best_reply!) {
+                  const ok = replyAns[q.no] === q.answer.toLowerCase();
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'reading',
+                    exType: 'checkpoint_best_reply',
+                    lessonId,
+                    itemId: `${page.review_id}_reply_${q.no}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === page.best_reply!.length) playCorrect();
+                else playWrong();
+                checkAllChkDone(true, checkedRead);
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -1358,7 +1530,7 @@ export function CheckpointReviewView({
             <button
               type="button"
               className="ghost icon-only"
-              onClick={() => setExerciseState(stateKey, { ...persisted, read: {} })}
+              onClick={() => setExerciseState(stateKey, { ...persisted, read: {}, checkedRead: false })}
               aria-label="Làm lại"
             >
               <RotateCcw size={15} />
@@ -1367,8 +1539,19 @@ export function CheckpointReviewView({
           <div className="stack-sm">
             {page.reading_mcq.map((q) => {
               const picked = readAns[q.no];
+              const isQRight = checkedRead && picked === q.answer.toLowerCase();
               return (
-                <div key={q.no} className="card-flat stack-sm">
+                <div
+                  key={q.no}
+                  className="card-flat stack-sm"
+                  style={{
+                    background: !checkedRead
+                      ? undefined
+                      : isQRight
+                      ? 'var(--word-soft)'
+                      : 'var(--rev-soft)',
+                  }}
+                >
                   <div className="zh" style={{ fontSize: 16.5, fontWeight: 700 }}>
                     {q.passage}
                   </div>
@@ -1380,37 +1563,28 @@ export function CheckpointReviewView({
                       const opt = parseOptionChoice(rawOpt);
                       const isRight = opt.key === q.answer.toLowerCase();
                       const isPicked = picked === opt.key;
-                      const cls = !picked ? '' : isRight ? 'jade' : isPicked ? 'pink' : '';
+                      const cls = !checkedRead
+                        ? isPicked
+                          ? 'primary'
+                          : ''
+                        : isRight
+                        ? 'jade'
+                        : isPicked
+                        ? 'pink'
+                        : '';
                       return (
                         <button
                           key={opt.key}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={Boolean(picked)}
-                          onClick={() => {
-                            if (isRight) playCorrect();
-                            else playWrong();
-                            const nextRead = { ...readAns, [q.no]: opt.key };
+                          disabled={checkedRead}
+                          onClick={() =>
                             setExerciseState(stateKey, {
                               ...persisted,
-                              read: nextRead,
-                            });
-                            logAttempt({
-                              skill: 'reading',
-                              exType: 'checkpoint_reading',
-                              lessonId,
-                              itemId: `${page.review_id}_read_${q.no}`,
-                              correct: isRight,
-                            });
-                            const totalReply = page.best_reply?.length ?? 0;
-                            const totalRead = page.reading_mcq?.length ?? 0;
-                            if (
-                              Object.keys(replyAns).length >= totalReply &&
-                              Object.keys(nextRead).length >= totalRead
-                            ) {
-                              onSignal('chk_done');
-                            }
-                          }}
+                              read: { ...readAns, [q.no]: opt.key },
+                              checkedRead: false,
+                            })
+                          }
                         >
                           <strong>{opt.key.toUpperCase()}.</strong>{' '}
                           <span className="zh">{opt.text}</span>
@@ -1421,6 +1595,33 @@ export function CheckpointReviewView({
                 </div>
               );
             })}
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(readAns).length < page.reading_mcq.length || checkedRead}
+              onClick={() => {
+                setExerciseState(stateKey, { ...persisted, checkedRead: true });
+                let okCount = 0;
+                for (const q of page.reading_mcq!) {
+                  const ok = readAns[q.no] === q.answer.toLowerCase();
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'reading',
+                    exType: 'checkpoint_reading',
+                    lessonId,
+                    itemId: `${page.review_id}_read_${q.no}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === page.reading_mcq!.length) playCorrect();
+                else playWrong();
+                checkAllChkDone(checkedReply, true);
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}

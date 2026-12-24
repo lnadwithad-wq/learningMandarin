@@ -12,6 +12,7 @@ import { getVocabMeaning, lookupCharByGlyph, lookupVocab } from '../../data/hskL
 import { AudioTrackPlayer } from '../AudioTrackPlayer';
 import { FreezeDragCloze } from '../exercises/FreezeDragCloze';
 import { RadicalAssemblyExercise } from '../exercises/RadicalAssemblyExercise';
+import { SpeakDeckExercise } from '../exercises/SpeakDeckExercise';
 import { BearLoadingBar } from '../BearLoadingBar';
 import { speakChinese } from '../../utils/audioEngine';
 import { playCorrect, playPop, playWrong } from '../../utils/soundEngine';
@@ -42,14 +43,27 @@ export function NarrativeLessonView({
   onSignal: (signal: string) => void;
 }) {
   const { master, snapshot, showPinyin, logAttempt, markMastery, setExerciseState, uiLang } = useLearner();
-  const preKey = `${page.page_id}:pre`;
-  const tfKey = `${page.page_id}:tf`;
-  const mcqKey = `${page.page_id}:mcq`;
+  const preKey = `${page.page_id}:pre_v2`;
+  const tfKey = `${page.page_id}:tf_v2`;
+  const mcqKey = `${page.page_id}:mcq_v2`;
   const gpKey = `${page.page_id}:gp_prac`;
 
-  const preAnswers = (snapshot.exerciseState[preKey] as Record<string, string> | undefined) ?? {};
-  const tfAnswers = (snapshot.exerciseState[tfKey] as Record<number, boolean> | undefined) ?? {};
-  const mcqAnswers = (snapshot.exerciseState[mcqKey] as Record<number, string> | undefined) ?? {};
+  const preState = (snapshot.exerciseState[preKey] as
+    | { answers: Record<string, string>; checked: boolean }
+    | undefined) ?? { answers: {}, checked: false };
+  const tfState = (snapshot.exerciseState[tfKey] as
+    | { answers: Record<number, boolean>; checked: boolean }
+    | undefined) ?? { answers: {}, checked: false };
+  const mcqState = (snapshot.exerciseState[mcqKey] as
+    | { answers: Record<number, string>; checked: boolean }
+    | undefined) ?? { answers: {}, checked: false };
+
+  const preAnswers = preState.answers || {};
+  const preChecked = Boolean(preState.checked);
+  const tfAnswers = tfState.answers || {};
+  const tfChecked = Boolean(tfState.checked);
+  const mcqAnswers = mcqState.answers || {};
+  const mcqChecked = Boolean(mcqState.checked);
   const gpState = (snapshot.exerciseState[gpKey] as
     | { drafts: Record<string, string>; checked: Record<string, 'ok' | 'err'> }
     | undefined) ?? { drafts: {}, checked: {} };
@@ -121,8 +135,19 @@ export function NarrativeLessonView({
           <div className="stack-sm">
             {page.pre_listening.map((q, idx) => {
               const picked = preAnswers[q.id];
+              const isQRight = preChecked && (!q.answer || picked === q.answer);
               return (
-                <div key={q.id} className="card-flat stack-sm">
+                <div
+                  key={q.id}
+                  className="card-flat stack-sm"
+                  style={{
+                    background: !preChecked
+                      ? undefined
+                      : isQRight
+                      ? 'var(--word-soft)'
+                      : 'var(--rev-soft)',
+                  }}
+                >
                   <div className="zh" style={{ fontSize: 16.5, fontWeight: 700 }}>
                     {idx + 1}. {q.question_zh}
                   </div>
@@ -130,8 +155,10 @@ export function NarrativeLessonView({
                     {q.options.map((opt) => {
                       const isRight = q.answer ? opt.key === q.answer : false;
                       const isPicked = picked === opt.key;
-                      const cls = !picked
-                        ? ''
+                      const cls = !preChecked
+                        ? isPicked
+                          ? 'primary'
+                          : ''
                         : q.answer
                         ? isRight
                           ? 'jade'
@@ -146,21 +173,13 @@ export function NarrativeLessonView({
                           key={opt.key}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={Boolean(picked)}
-                          onClick={() => {
-                            setExerciseState(preKey, { ...preAnswers, [q.id]: opt.key });
-                            const ok = q.answer ? isRight : true;
-                            if (ok) playCorrect();
-                            else playWrong();
-                            logAttempt({
-                              skill: 'listening',
-                              exType: 'pre_listening',
-                              lessonId,
-                              itemId: q.id,
-                              correct: ok,
-                            });
-                            onSignal('done');
-                          }}
+                          disabled={preChecked}
+                          onClick={() =>
+                            setExerciseState(preKey, {
+                              answers: { ...preAnswers, [q.id]: opt.key },
+                              checked: false,
+                            })
+                          }
                         >
                           <strong>{opt.key}.</strong>{' '}
                           <span className="zh">{opt.zh || opt.key}</span>
@@ -171,6 +190,41 @@ export function NarrativeLessonView({
                 </div>
               );
             })}
+          </div>
+          <div className="row-between">
+            <button
+              type="button"
+              className="ghost icon-only"
+              onClick={() => setExerciseState(preKey, { answers: {}, checked: false })}
+              aria-label={tr(uiLang, 'Làm lại', 'Reset')}
+            >
+              <RotateCcw size={15} />
+            </button>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(preAnswers).length < page.pre_listening.length || preChecked}
+              onClick={() => {
+                setExerciseState(preKey, { answers: preAnswers, checked: true });
+                let okCount = 0;
+                for (const q of page.pre_listening!) {
+                  const ok = q.answer ? preAnswers[q.id] === q.answer : true;
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'listening',
+                    exType: 'pre_listening',
+                    lessonId,
+                    itemId: q.id,
+                    correct: ok,
+                  });
+                }
+                if (okCount === page.pre_listening!.length) playCorrect();
+                else playWrong();
+                onSignal('done');
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -189,14 +243,13 @@ export function NarrativeLessonView({
           <div className="stack-sm">
             {page.pre_listening_tf.map((item, idx) => {
               const picked = tfAnswers[idx];
-              const answered = picked !== undefined;
-              const isRight = answered && picked === item.answer;
+              const isRight = tfChecked && picked === item.answer;
               return (
                 <div
                   key={idx}
                   className="card-flat row-between"
                   style={{
-                    background: !answered
+                    background: !tfChecked
                       ? undefined
                       : isRight
                       ? 'var(--word-soft)'
@@ -207,41 +260,72 @@ export function NarrativeLessonView({
                     {idx + 1}. {item.statement}
                   </div>
                   <div className="row" style={{ gap: 6 }}>
-                    {[true, false].map((val) => (
-                      <button
-                        key={String(val)}
-                        type="button"
-                        className={`sm ${
-                          answered
-                            ? val === item.answer
-                              ? 'jade'
-                              : picked === val
-                              ? 'pink'
-                              : ''
-                            : ''
-                        }`}
-                        disabled={answered}
-                        onClick={() => {
-                          setExerciseState(tfKey, { ...tfAnswers, [idx]: val });
-                          const ok = val === item.answer;
-                          if (ok) playCorrect();
-                          else playWrong();
-                          logAttempt({
-                            skill: 'listening',
-                            exType: 'pre_listening',
-                            lessonId,
-                            itemId: `${page.page_id}_tf_${idx}`,
-                            correct: ok,
-                          });
-                        }}
-                      >
-                        {val ? tr(uiLang, '✓ Đúng', '✓ True') : tr(uiLang, '✕ Sai', '✕ False')}
-                      </button>
-                    ))}
+                    {[true, false].map((val) => {
+                      const cls = !tfChecked
+                        ? picked === val
+                          ? 'primary'
+                          : ''
+                        : val === item.answer
+                        ? 'jade'
+                        : picked === val
+                        ? 'pink'
+                        : '';
+                      return (
+                        <button
+                          key={String(val)}
+                          type="button"
+                          className={`sm ${cls}`}
+                          disabled={tfChecked}
+                          onClick={() =>
+                            setExerciseState(tfKey, {
+                              answers: { ...tfAnswers, [idx]: val },
+                              checked: false,
+                            })
+                          }
+                        >
+                          {val ? tr(uiLang, '✓ Đúng', '✓ True') : tr(uiLang, '✕ Sai', '✕ False')}
+                        </button>
+                      );
+                    })}
                   </div>
                 </div>
               );
             })}
+          </div>
+          <div className="row-between">
+            <button
+              type="button"
+              className="ghost icon-only"
+              onClick={() => setExerciseState(tfKey, { answers: {}, checked: false })}
+              aria-label={tr(uiLang, 'Làm lại', 'Reset')}
+            >
+              <RotateCcw size={15} />
+            </button>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(tfAnswers).length < page.pre_listening_tf.length || tfChecked}
+              onClick={() => {
+                setExerciseState(tfKey, { answers: tfAnswers, checked: true });
+                let okCount = 0;
+                for (let idx = 0; idx < page.pre_listening_tf!.length; idx++) {
+                  const ok = tfAnswers[idx] === page.pre_listening_tf![idx].answer;
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'listening',
+                    exType: 'pre_listening',
+                    lessonId,
+                    itemId: `${page.page_id}_tf_${idx}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === page.pre_listening_tf!.length) playCorrect();
+                else playWrong();
+                onSignal('done');
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -362,13 +446,7 @@ export function NarrativeLessonView({
         <section className="card stack-md">
           <div className="row-between">
             <h3 className="zh">生词</h3>
-            {page.audio_vocab && (
-              <AudioTrackPlayer
-                src={page.audio_vocab}
-                compact
-                onPlayed={() => onSignal('audio_vocab')}
-              />
-            )}
+            {page.audio_vocab && <AudioTrackPlayer src={page.audio_vocab} compact />}
           </div>
           <div className="two-col">
             {newVocab.map((v) => (
@@ -405,6 +483,32 @@ export function NarrativeLessonView({
               </div>
             ))}
           </div>
+
+          <div className="stack-xs" style={{ paddingTop: 8, borderTop: '1px solid var(--divider)' }}>
+            <div className="eyebrow">
+              {tr(uiLang, 'Luyện nói từ mới (nói hết các từ để hoàn thành)', 'Speak New Words (complete all words)')}
+            </div>
+            <SpeakDeckExercise
+              items={newVocab.map((v) => ({
+                zh: v.word,
+                pinyin: v.pinyin,
+                vi: getVocabMeaning(v, 'vi'),
+                en: getVocabMeaning(v, 'en'),
+              }))}
+              showPinyinGlobal={showPinyin}
+              lessonId={lessonId}
+              onRate={(item, rating) => {
+                logAttempt({
+                  skill: 'speaking',
+                  exType: 'W_SPEAK_NEW_VOCAB',
+                  lessonId,
+                  itemId: item.zh,
+                  correct: rating !== 'again',
+                });
+              }}
+              onFinishDeck={() => onSignal('audio_vocab')}
+            />
+          </div>
         </section>
       )}
 
@@ -414,8 +518,19 @@ export function NarrativeLessonView({
           <div className="stack-sm">
             {page.post_reading_mcq.map((q, idx) => {
               const picked = mcqAnswers[idx];
+              const isQRight = mcqChecked && picked === q.answer;
               return (
-                <div key={idx} className="card-flat stack-sm">
+                <div
+                  key={idx}
+                  className="card-flat stack-sm"
+                  style={{
+                    background: !mcqChecked
+                      ? undefined
+                      : isQRight
+                      ? 'var(--word-soft)'
+                      : 'var(--rev-soft)',
+                  }}
+                >
                   <div className="zh" style={{ fontSize: 16.5, fontWeight: 700 }}>
                     {idx + 1}. {q.q}
                   </div>
@@ -424,26 +539,27 @@ export function NarrativeLessonView({
                       const opt = parseChoice(rawOpt);
                       const isRight = opt.key === q.answer;
                       const isPicked = picked === opt.key;
-                      const cls = !picked ? '' : isRight ? 'jade' : isPicked ? 'pink' : '';
+                      const cls = !mcqChecked
+                        ? isPicked
+                          ? 'primary'
+                          : ''
+                        : isRight
+                        ? 'jade'
+                        : isPicked
+                        ? 'pink'
+                        : '';
                       return (
                         <button
                           key={opt.key}
                           type="button"
                           className={`sm ${cls}`}
-                          disabled={Boolean(picked)}
-                          onClick={() => {
-                            setExerciseState(mcqKey, { ...mcqAnswers, [idx]: opt.key });
-                            if (isRight) playCorrect();
-                            else playWrong();
-                            logAttempt({
-                              skill: 'reading',
-                              exType: 'post_reading',
-                              lessonId,
-                              itemId: `${page.page_id}_mcq_${idx}`,
-                              correct: isRight,
-                            });
-                            onSignal('done');
-                          }}
+                          disabled={mcqChecked}
+                          onClick={() =>
+                            setExerciseState(mcqKey, {
+                              answers: { ...mcqAnswers, [idx]: opt.key },
+                              checked: false,
+                            })
+                          }
                         >
                           <strong>{opt.key}.</strong>{' '}
                           <span className="zh">{opt.text || rawOpt}</span>
@@ -454,6 +570,41 @@ export function NarrativeLessonView({
                 </div>
               );
             })}
+          </div>
+          <div className="row-between">
+            <button
+              type="button"
+              className="ghost icon-only"
+              onClick={() => setExerciseState(mcqKey, { answers: {}, checked: false })}
+              aria-label={tr(uiLang, 'Làm lại', 'Reset')}
+            >
+              <RotateCcw size={15} />
+            </button>
+            <button
+              type="button"
+              className="primary"
+              disabled={Object.keys(mcqAnswers).length < page.post_reading_mcq.length || mcqChecked}
+              onClick={() => {
+                setExerciseState(mcqKey, { answers: mcqAnswers, checked: true });
+                let okCount = 0;
+                for (let idx = 0; idx < page.post_reading_mcq!.length; idx++) {
+                  const ok = mcqAnswers[idx] === page.post_reading_mcq![idx].answer;
+                  if (ok) okCount++;
+                  logAttempt({
+                    skill: 'reading',
+                    exType: 'post_reading',
+                    lessonId,
+                    itemId: `${page.page_id}_mcq_${idx}`,
+                    correct: ok,
+                  });
+                }
+                if (okCount === page.post_reading_mcq!.length) playCorrect();
+                else playWrong();
+                onSignal('done');
+              }}
+            >
+              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+            </button>
           </div>
         </section>
       )}
@@ -749,7 +900,6 @@ export function WordExpansionView({
             id: String(it.no),
             labelPrefix: `${it.no}.`,
             prompt: it.sentence,
-            sub: showPinyin ? it.pinyin : undefined,
             answer: it.answer,
           }))}
           onChecked={(results) => {
@@ -768,6 +918,32 @@ export function WordExpansionView({
           }}
         />
       )}
+
+      {compounds.length > 0 && (
+        <section className="card stack-md">
+          <h3>{tr(uiLang, 'Luyện nói từ mở rộng', 'Speak Expanded Words')}</h3>
+          <SpeakDeckExercise
+            items={compounds.map((c) => ({
+              zh: c.zh,
+              pinyin: c.pinyin,
+              vi: c.vi || c.en || c.zh,
+              en: c.en || c.vi || c.zh,
+            }))}
+            showPinyinGlobal={showPinyin}
+            lessonId={lessonId}
+            onRate={(item, rating) => {
+              logAttempt({
+                skill: 'speaking',
+                exType: 'W_SPEAK_EXPANSION',
+                lessonId,
+                itemId: item.zh,
+                correct: rating !== 'again',
+              });
+            }}
+            onFinishDeck={() => onSignal('speak_expansion')}
+          />
+        </section>
+      )}
     </div>
   );
 }
@@ -782,7 +958,7 @@ export function WordBankView({
   lessonId: string;
   onSignal: (signal: string) => void;
 }) {
-  const { snapshot, setExerciseState, logAttempt, uiLang } = useLearner();
+  const { master, snapshot, showPinyin, setExerciseState, logAttempt, uiLang } = useLearner();
   const [inputMode, setInputMode] = useState<'drag' | 'type'>('drag');
   const stateKey = `${page.page_id}:wb_cloze`;
   const persisted = (snapshot.exerciseState[stateKey] as
@@ -999,6 +1175,45 @@ export function WordBankView({
           )}
         </div>
       )}
+
+      {(() => {
+        const seen = new Set<string>();
+        const speakWords: Array<{ zh: string; pinyin?: string; vi: string; en?: string }> = [];
+        for (const t of page.themes ?? []) {
+          for (const w of t.words) {
+            if (!w || seen.has(w)) continue;
+            seen.add(w);
+            const vHit = master ? Object.values(master.vocab).find((v) => v.word === w) : null;
+            speakWords.push({
+              zh: w,
+              pinyin: vHit?.pinyin,
+              vi: vHit ? getVocabMeaning(vHit, 'vi') : w,
+              en: vHit ? getVocabMeaning(vHit, 'en') : w,
+            });
+          }
+        }
+        if (speakWords.length === 0) return null;
+        return (
+          <section className="card stack-md">
+            <h3>{tr(uiLang, 'Luyện nói kho từ vựng', 'Speak Word Bank')}</h3>
+            <SpeakDeckExercise
+              items={speakWords.slice(0, 12)}
+              showPinyinGlobal={showPinyin}
+              lessonId={lessonId}
+              onRate={(item, rating) => {
+                logAttempt({
+                  skill: 'speaking',
+                  exType: 'W_SPEAK_WORDBANK',
+                  lessonId,
+                  itemId: item.zh,
+                  correct: rating !== 'again',
+                });
+              }}
+              onFinishDeck={() => onSignal('speak_wordbank')}
+            />
+          </section>
+        );
+      })()}
     </div>
   );
 }

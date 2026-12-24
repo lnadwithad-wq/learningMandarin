@@ -1489,12 +1489,12 @@ export function CharacterWritingView({
                   }}
                 >
                   <div style={{ fontWeight: 800 }}>{getCharMeaning(opt.entry, uiLang)}</div>
-                  {showPinyin && opt.entry.pinyin && (
+                  {pickedIdx !== null && showPinyin && opt.entry.pinyin && (
                     <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--ice-dark)' }}>
                       {opt.entry.pinyin}
                     </div>
                   )}
-                  {uiLang === 'vi' && opt.entry.han_viet && (
+                  {pickedIdx !== null && uiLang === 'vi' && opt.entry.han_viet && (
                     <div className="muted" style={{ fontSize: 12 }}>
                       Hán Việt: {opt.entry.han_viet}
                     </div>

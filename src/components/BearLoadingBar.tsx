@@ -10,19 +10,17 @@ export function BearLoadingBar({
   compact?: boolean;
 }) {
   const { uiLang } = useLearner();
-  const displayLabel = label || tr(uiLang, 'Đang chấm câu...', 'Grading sentences...');
+  const displayLabel = label || tr(uiLang, 'Đang tạo...', 'Generating...');
   return (
     <div className={`bear-loader ${compact ? 'compact' : ''}`} role="status" aria-live="polite">
-      <div className="bear-loader-head">
-        <span className="bear-loader-label">{displayLabel}</span>
-        <span className="bear-loader-dots" aria-hidden="true">✨</span>
-      </div>
       <div className="bear-track">
-        <div className="bear-track-fill" />
-        <span className="bear-runner" aria-hidden="true">
-          🐳
-        </span>
+        <div className="bear-track-fill">
+          <span className="bear-runner" aria-hidden="true">
+            🐻
+          </span>
+        </div>
       </div>
+      <div className="bear-loader-label">{displayLabel}</div>
     </div>
   );
 }

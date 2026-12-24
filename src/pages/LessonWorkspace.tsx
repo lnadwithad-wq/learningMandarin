@@ -185,7 +185,7 @@ function getRequiredSignals(page: LessonPage): number {
   if (page.type === 'dialogue_lesson') {
     let n = 0;
     if (page.audio_dialogue) n++;
-    if (page.audio_vocab) n++;
+    if (page.audio_vocab || page.new_vocab_ids?.length) n++;
     if (page.pre_listening?.length) n++;
     if (page.sentence_match?.pairs?.length) n++;
     if (
@@ -200,7 +200,7 @@ function getRequiredSignals(page: LessonPage): number {
   if (page.type === 'narrative_lesson') {
     let n = 0;
     if (page.audio_dialogue) n++;
-    if (page.audio_vocab) n++;
+    if (page.audio_vocab || page.new_vocab_ids?.length) n++;
     if (page.pre_listening?.length || page.pre_listening_tf?.length || page.post_reading_mcq?.length) n++;
     if (
       page.grammar_points?.some(

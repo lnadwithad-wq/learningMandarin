@@ -5,6 +5,7 @@ import {
   BookMarked,
   BookOpen,
   FileCheck2,
+  Fish,
   Home,
   Layers,
   Lock,
@@ -22,6 +23,7 @@ export { formatDuration };
 export type NavTab =
   | 'today'
   | 'progress'
+  | 'ask'
   | 'hsk1'
   | 'hsk2'
   | 'hsk3'
@@ -96,6 +98,7 @@ export function Sidebar({
           <div className="nav-section-label">{tr(uiLang, 'Bắt đầu', 'Start')}</div>
           {renderBtn('today', tr(uiLang, 'Hôm nay', 'Today'), Home)}
           {renderBtn('progress', tr(uiLang, 'Tiến độ', 'Progress'), BarChart3)}
+          {renderBtn('ask', tr(uiLang, 'Đặt câu hỏi', 'Ask a Question'), Fish)}
 
           <div className="nav-section-label">{tr(uiLang, 'Khóa học', 'Courses')}</div>
           {renderBtn('hsk1', 'HSK 1', BookOpen)}

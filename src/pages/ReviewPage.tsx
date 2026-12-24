@@ -29,6 +29,7 @@ export function ReviewPage() {
     reviewNote,
     reviewQuickNote,
     reviewErrorLog,
+    reviewQaItem,
     resolveConfusable,
   } = useLearner();
 
@@ -37,6 +38,7 @@ export function ReviewPage() {
   const [holdingCardId, setHoldingCardId] = useState<string | null>(null);
   const [holdingRows, setHoldingRows] = useState<Record<string, boolean>>({});
   const [revealedErrors, setRevealedErrors] = useState<Record<string, boolean>>({});
+  const [revealedQa, setRevealedQa] = useState<Record<string, boolean>>({});
   const timersRef = useRef<number[]>([]);
   const tracker = useDeckTracker();
 
@@ -472,6 +474,84 @@ export function ReviewPage() {
                           className="jade sm"
                           disabled={Boolean(holdingRows[rKey])}
                           onClick={() => holdThenRun(rKey, 'pass', () => reviewErrorLog(e.id, 'pass'))}
+                        >
+                          {tr(uiLang, 'Đã nhớ', 'Got it')}
+                        </button>
+                      </div>
+                    </>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* Due Q&A Notes */}
+      {due.dueQa.length > 0 && (
+        <section className="card stack-md">
+          <div className="eyebrow">{tr(uiLang, 'Câu hỏi cần ôn', 'Questions to review')}</div>
+          <div className="stack-sm">
+            {due.dueQa.map((q) => {
+              const rKey = `qa_${q.id}`;
+              const isRev = Boolean(revealedQa[q.id]);
+              return (
+                <div
+                  key={q.id}
+                  className={`card-flat stack-sm ${holdingRows[rKey] ? 'review-hold-pass' : ''}`}
+                >
+                  <div style={{ fontWeight: 800, fontSize: 15.5 }}>{q.title || q.question}</div>
+                  {q.title && q.question !== q.title && (
+                    <div className="muted" style={{ fontSize: 13 }}>
+                      {q.question}
+                    </div>
+                  )}
+                  {!isRev ? (
+                    <div>
+                      <button
+                        type="button"
+                        className="sm primary"
+                        onClick={() => setRevealedQa((p) => ({ ...p, [q.id]: true }))}
+                      >
+                        <Eye size={14} /> {tr(uiLang, 'Hiện ghi chú', 'Show note')}
+                      </button>
+                    </div>
+                  ) : (
+                    <>
+                      <div
+                        style={{
+                          whiteSpace: 'pre-line',
+                          fontSize: 14,
+                          lineHeight: 1.6,
+                        }}
+                      >
+                        {q.note}
+                      </div>
+                      <div className="row" style={{ gap: 6 }}>
+                        <button
+                          type="button"
+                          className="pink sm"
+                          disabled={Boolean(holdingRows[rKey])}
+                          onClick={() => {
+                            setRevealedQa((p) => ({ ...p, [q.id]: false }));
+                            holdThenRun(rKey, 'wrong', () => reviewQaItem(q.id, 'wrong'));
+                          }}
+                        >
+                          {tr(uiLang, 'Quên', 'Forgot')}
+                        </button>
+                        <button
+                          type="button"
+                          className="sm"
+                          disabled={Boolean(holdingRows[rKey])}
+                          onClick={() => holdThenRun(rKey, 'snooze', () => reviewQaItem(q.id, 'snooze'))}
+                        >
+                          {tr(uiLang, 'Mai ôn', 'Tomorrow')}
+                        </button>
+                        <button
+                          type="button"
+                          className="jade sm"
+                          disabled={Boolean(holdingRows[rKey])}
+                          onClick={() => holdThenRun(rKey, 'pass', () => reviewQaItem(q.id, 'pass'))}
                         >
                           {tr(uiLang, 'Đã nhớ', 'Got it')}
                         </button>

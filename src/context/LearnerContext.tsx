@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import {
+  createQaRecord,
   dbAddSpacedQuickNote,
   dbAddStudySeconds,
   dbDeleteErrorLog,
@@ -15,6 +16,7 @@ import {
   dbSaveErrorLog,
   dbSaveMockResult,
   dbSaveNote,
+  dbSaveQaItems,
   dbSetPageCompleted,
   dbSetSetting,
   dbToggleBookmark,
@@ -24,6 +26,7 @@ import {
   getLocalDateKey,
   importLearnerBackup,
   loadLearnerSnapshot,
+  transitionQaReview,
   type AttemptRecord,
   type BookmarkRecord,
   type ErrorLogEntry,
@@ -32,6 +35,7 @@ import {
   type MasteryItemKind,
   type MockTestResultRecord,
   type NoteRecord,
+  type QaItemRecord,
   type WeeklyPlan,
 } from '../data/learnerDb';
 import { loadManifest, loadMasterData } from '../data/hskLoader';
@@ -40,6 +44,7 @@ import { setGlobalAudioSpeed, type AudioSpeed } from '../utils/audioEngine';
 import { setGlobalSoundEnabled } from '../utils/soundEngine';
 import { tr, type UiLang } from '../utils/i18n';
 import {
+  askMandarinQuestion,
   gradeChineseSentenceBatch,
   type BatchSentenceInput,
   type SentenceGradeResult,
@@ -62,6 +67,7 @@ const EMPTY_SNAPSHOT: LearnerSnapshot = {
   notes: [],
   errorLogs: [],
   spacedItems: [],
+  qaItems: [],
   studyLogs: {},
   mockResults: [],
   lessonCovers: {},
@@ -168,6 +174,13 @@ interface LearnerContextValue {
   addQuickNote: (text: string, title?: string) => Promise<void>;
   reviewQuickNote: (id: string, outcome: 'pass' | 'wrong' | 'snooze') => Promise<void>;
   removeQuickNote: (id: string) => Promise<void>;
+  askAndSaveQuestion: (params: {
+    question: string;
+    lessonId?: string;
+    contextLabel?: string;
+  }) => Promise<QaItemRecord>;
+  reviewQaItem: (id: string, outcome: 'pass' | 'wrong' | 'snooze') => Promise<void>;
+  removeQaItem: (id: string) => Promise<void>;
   saveMockResult: (res: Omit<MockTestResultRecord, 'id'>) => Promise<void>;
   exportBackup: () => Promise<string>;
   importBackup: (json: string) => Promise<void>;
@@ -707,6 +720,43 @@ export function LearnerProvider({ children }: { children: React.ReactNode }) {
     setSnapshot((prev) => ({ ...prev, spacedItems: prev.spacedItems.filter((s) => s.id !== id) }));
   }, []);
 
+  const askAndSaveQuestion = useCallback(
+    async (params: { question: string; lessonId?: string; contextLabel?: string }) => {
+      const generated = await askMandarinQuestion(
+        params.question,
+        snapshotRef.current.uiLang,
+        params.contextLabel
+      );
+      const rec = createQaRecord({
+        question: params.question.trim(),
+        title: generated.title,
+        note: generated.note,
+        exercises: generated.exercises,
+        lessonId: params.lessonId,
+        contextLabel: params.contextLabel,
+      });
+      const nextItems = [rec, ...(snapshotRef.current.qaItems ?? [])];
+      await dbSaveQaItems(nextItems);
+      setSnapshot((prev) => ({ ...prev, qaItems: nextItems }));
+      return rec;
+    },
+    []
+  );
+
+  const reviewQaItem = useCallback(async (id: string, outcome: 'pass' | 'wrong' | 'snooze') => {
+    const nextItems = (snapshotRef.current.qaItems ?? []).map((q) =>
+      q.id === id ? transitionQaReview(q, outcome) : q
+    );
+    await dbSaveQaItems(nextItems);
+    setSnapshot((prev) => ({ ...prev, qaItems: nextItems }));
+  }, []);
+
+  const removeQaItem = useCallback(async (id: string) => {
+    const nextItems = (snapshotRef.current.qaItems ?? []).filter((q) => q.id !== id);
+    await dbSaveQaItems(nextItems);
+    setSnapshot((prev) => ({ ...prev, qaItems: nextItems }));
+  }, []);
+
   const saveMockResult = useCallback(
     async (res: Omit<MockTestResultRecord, 'id'>) => {
       const rec = await dbSaveMockResult(res);
@@ -777,6 +827,9 @@ export function LearnerProvider({ children }: { children: React.ReactNode }) {
         addQuickNote,
         reviewQuickNote,
         removeQuickNote,
+        askAndSaveQuestion,
+        reviewQaItem,
+        removeQaItem,
         saveMockResult,
         exportBackup: exportLearnerBackup,
         importBackup,

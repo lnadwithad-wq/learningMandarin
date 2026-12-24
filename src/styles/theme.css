@@ -1329,69 +1329,59 @@ input:focus, textarea:focus, select:focus {
   transform: scale(1.08);
 }
 
-/* Cute Running Bear Background Grading Loader */
+/* Sleek Running Bear Progress Loader */
 .bear-loader {
-  border-radius: 16px;
-  padding: 12px 15px;
-  background: linear-gradient(145deg, rgba(235, 247, 255, 0.94), rgba(212, 239, 255, 0.78));
-  border: 1px solid rgba(143, 198, 232, 0.55);
-  box-shadow: 0 3px 0 rgba(143, 198, 232, 0.45), 0 8px 18px rgba(136, 198, 238, 0.22);
+  padding: 12px 2px 4px;
   display: grid;
   gap: 8px;
 }
 .bear-loader.compact {
-  padding: 9px 11px;
-  border-radius: 14px;
+  padding: 10px 2px 2px;
   gap: 6px;
 }
-.bear-loader-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
+.bear-track {
+  position: relative;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(143, 198, 232, 0.24);
+  overflow: visible;
+}
+.bear-track-fill {
+  position: relative;
+  height: 100%;
+  width: 20%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7db9e8, #63a4d8);
+  animation: bearFillProgress 3.6s cubic-bezier(0.35, 0.05, 0.25, 1) infinite;
+}
+.bear-runner {
+  position: absolute;
+  right: -9px;
+  top: 50%;
+  transform: translateY(-64%);
+  font-size: 16px;
+  line-height: 1;
+  user-select: none;
+  filter: drop-shadow(0 1px 2px rgba(24, 48, 76, 0.18));
+  animation: bearBob 0.7s ease-in-out infinite;
 }
 .bear-loader-label {
-  font-size: 12px;
-  font-weight: 800;
-  color: var(--ink-deep);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.bear-track {
-  position: relative;
-  height: 22px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(143, 198, 232, 0.45);
-  overflow: hidden;
+@keyframes bearFillProgress {
+  0% { width: 8%; }
+  45% { width: 68%; }
+  85% { width: 92%; }
+  100% { width: 96%; }
 }
-.bear-track-fill {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(194, 233, 255, 0.25), rgba(143, 206, 245, 0.85), rgba(194, 233, 255, 0.25));
-  background-size: 200% 100%;
-  animation: bearTrackFlow 2s linear infinite;
-}
-.bear-runner {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  font-size: 15px;
-  line-height: 1;
-  animation: bearRunAcross 3.2s ease-in-out infinite;
-}
-@keyframes bearTrackFlow {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 200% 50%; }
-}
-@keyframes bearRunAcross {
-  0%   { left: 4%; transform: translateY(-50%) scaleX(-1) rotate(-4deg); }
-  25%  { transform: translateY(-62%) scaleX(-1) rotate(4deg); }
-  48%  { left: calc(100% - 22px); transform: translateY(-50%) scaleX(-1) rotate(-4deg); }
-  50%  { left: calc(100% - 22px); transform: translateY(-50%) scaleX(1) rotate(4deg); }
-  75%  { transform: translateY(-62%) scaleX(1) rotate(-4deg); }
-  100% { left: 4%; transform: translateY(-50%) scaleX(1) rotate(4deg); }
+@keyframes bearBob {
+  0%, 100% { transform: translateY(-64%) rotate(-3deg); }
+  50% { transform: translateY(-76%) rotate(3deg); }
 }
 .summary-badge-ring {
   width: 74px;

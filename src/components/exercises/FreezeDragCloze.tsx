@@ -111,14 +111,37 @@ export function FreezeDragCloze({
     }
   };
 
+  // Helper to evaluate whether a cloze item's filled blanks match expected answer(s)
+  const isItemCorrect = (item: ClozeBankItem, userArr: string[], totalBlanks: number): boolean => {
+    const exp = Array.isArray(item.answer)
+      ? item.answer
+      : item.answer
+      ? item.answer.includes('/') && totalBlanks === 1
+        ? item.answer.split('/').map((s) => s.trim()).filter(Boolean)
+        : [item.answer]
+      : [];
+    if (exp.length === 0) return userArr.some(Boolean);
+    // Single blank with multiple accepted alternatives
+    if (totalBlanks === 1) {
+      const filledVal = (userArr[0] || '').trim();
+      return Boolean(filledVal) && exp.some((ans) => ans.trim() === filledVal);
+    }
+    return exp.every((ans, i) => (userArr[i] || '').trim() === ans.trim());
+  };
+
   const handleCheck = () => {
     updatePersisted(filled, true);
     let okCount = 0;
     const results: Array<{ id: string; correct: boolean; expected?: string[] }> = [];
     for (const item of items) {
+      const hasInlineBlank = /_{2,}|（\s*）|\(\s*\)/.test(item.prompt);
+      const segments = hasInlineBlank
+        ? item.prompt.split(/_{2,}|（\s*）|\(\s*\)/g)
+        : [item.prompt, ''];
+      const totalBlanks = Math.max(1, segments.length - 1);
       const exp = Array.isArray(item.answer) ? item.answer : item.answer ? [item.answer] : [];
       const userArr = filled[item.id] ?? [];
-      const ok = exp.length === 0 ? userArr.some(Boolean) : exp.every((ans, i) => userArr[i] === ans);
+      const ok = isItemCorrect(item, userArr, totalBlanks);
       if (ok) okCount++;
       results.push({ id: item.id, correct: ok, expected: exp });
     }
@@ -211,9 +234,7 @@ export function FreezeDragCloze({
             : [item.prompt, ''];
           const totalBlanks = Math.max(1, segments.length - 1);
           const userArr = filled[item.id] ?? [];
-          const allRight =
-            checked &&
-            (exp.length > 0 ? exp.every((ans, i) => userArr[i] === ans) : userArr.some(Boolean));
+          const allRight = checked && isItemCorrect(item, userArr, totalBlanks);
 
           return (
             <div

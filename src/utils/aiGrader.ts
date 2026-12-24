@@ -299,3 +299,157 @@ export async function gradeChineseSentenceBatch(
   }
   return items.map((it) => localMap.get(it.item_id)!);
 }
+
+export interface GeneratedQaExercise {
+  question: string;
+  options: string[];
+  answer: string;
+  explanation: string;
+}
+
+export interface GeneratedQaResponse {
+  title: string;
+  note: string;
+  exercises: GeneratedQaExercise[];
+  source: 'ai' | 'local';
+}
+
+const QA_SYSTEM_PROMPT_VI = `Bạn là giáo viên tiếng Trung HSK 1-3 trả lời câu hỏi của học viên Việt Nam.
+
+YÊU CẦU:
+1. \`title\`: tiêu đề ngắn gọn (tối đa 10 từ).
+2. \`note\`: ghi chú cực kỳ ngắn gọn, súc tích, dễ nhớ (3-5 dòng ngắn, có ví dụ tiếng Trung ngắn kèm nghĩa tiếng Việt). KHÔNG dùng dấu gạch ngang dài (— hoặc –), KHÔNG viết lời mở đầu rườm rà.
+3. \`exercises\`: ĐÚNG 3 câu trắc nghiệm chọn đáp án (A, B, C, D) để kiểm tra khả năng phân biệt hoặc hiểu câu liên quan trực tiếp đến câu hỏi.
+   - KHÔNG hiện Pinyin trong đề câu hỏi hoặc đáp án trắc nghiệm (chỉ dùng chữ Hán / tiếng Việt).
+   - Mỗi câu gồm \`question\`, \`options\` (đúng 4 lựa chọn dạng "A. ...", "B. ...", "C. ...", "D. ..."), \`answer\` ("A" | "B" | "C" | "D"), và \`explanation\` (1 câu tiếng Việt ngắn gọn).
+
+Trả về duy nhất JSON hợp lệ theo schema.`;
+
+const QA_SYSTEM_PROMPT_EN = `You are a Mandarin Chinese HSK 1-3 teacher answering a learner's question in English.
+
+REQUIREMENTS:
+1. \`title\`: concise short title (max 10 words).
+2. \`note\`: ultra-concise, clear study note (3-5 short lines, with brief Chinese examples and English glosses). NEVER use em dashes (— or –), NO filler intros.
+3. \`exercises\`: EXACTLY 3 multiple-choice questions (A, B, C, D) testing differentiation, usage, or sentence comprehension directly related to the question.
+   - Do NOT show Pinyin in the question prompt or answer choices.
+   - Each item has \`question\`, \`options\` (exactly 4 choices formatted "A. ...", "B. ...", "C. ...", "D. ..."), \`answer\` ("A" | "B" | "C" | "D"), and \`explanation\` (1 short English sentence).
+
+Return ONLY valid JSON matching the schema.`;
+
+const QA_RESPONSE_SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    title: { type: 'STRING' },
+    note: { type: 'STRING' },
+    exercises: {
+      type: 'ARRAY',
+      items: {
+        type: 'OBJECT',
+        properties: {
+          question: { type: 'STRING' },
+          options: {
+            type: 'ARRAY',
+            items: { type: 'STRING' },
+          },
+          answer: { type: 'STRING', enum: ['A', 'B', 'C', 'D'] },
+          explanation: { type: 'STRING' },
+        },
+        required: ['question', 'options', 'answer', 'explanation'],
+      },
+    },
+  },
+  required: ['title', 'note', 'exercises'],
+};
+
+export async function askMandarinQuestion(
+  question: string,
+  lang: UiLang = 'vi',
+  contextLabel?: string
+): Promise<GeneratedQaResponse> {
+  const cleanQ = question.trim();
+  const apiKey = getGeminiApiKey();
+  if (!apiKey) {
+    throw new Error(
+      lang === 'en'
+        ? 'Missing VITE_GEMINI_API_KEY in .env.'
+        : 'Chưa có VITE_GEMINI_API_KEY trong file .env.'
+    );
+  }
+
+  let lastErr = '';
+  for (let i = 0; i < MODELS.length; i++) {
+    const model = MODELS[i];
+    if (i > 0) await new Promise((r) => setTimeout(r, 800));
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(
+      apiKey
+    )}`;
+    const controller = new AbortController();
+    const timer = globalThis.setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
+        body: JSON.stringify({
+          systemInstruction: {
+            parts: [{ text: lang === 'en' ? QA_SYSTEM_PROMPT_EN : QA_SYSTEM_PROMPT_VI }],
+          },
+          contents: [
+            {
+              role: 'user',
+              parts: [
+                {
+                  text: contextLabel
+                    ? `Context: ${contextLabel}\nQuestion: ${cleanQ}`
+                    : cleanQ,
+                },
+              ],
+            },
+          ],
+          generationConfig: {
+            temperature: 0.3,
+            responseMimeType: 'application/json',
+            responseSchema: QA_RESPONSE_SCHEMA,
+          },
+        }),
+      });
+      globalThis.clearTimeout(timer);
+      if (!res.ok) {
+        lastErr = `HTTP ${res.status}`;
+        continue;
+      }
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!rawText) continue;
+      const parsed = JSON.parse(rawText) as {
+        title?: string;
+        note?: string;
+        exercises?: GeneratedQaExercise[];
+      };
+      const exercises = (parsed.exercises || []).slice(0, 3).map((ex) => ({
+        question: cleanNoEmDash(ex.question || ''),
+        options: (ex.options || []).slice(0, 4).map((o) => cleanNoEmDash(o)),
+        answer: String(ex.answer || 'A').trim().toUpperCase().slice(0, 1),
+        explanation: cleanNoEmDash(ex.explanation || ''),
+      }));
+      return {
+        title: cleanNoEmDash(parsed.title || cleanQ.slice(0, 48)),
+        note: cleanNoEmDash(parsed.note || ''),
+        exercises,
+        source: 'ai',
+      };
+    } catch (e) {
+      globalThis.clearTimeout(timer);
+      const isAbort = e instanceof Error && e.name === 'AbortError';
+      lastErr = isAbort
+        ? `timeout (${REQUEST_TIMEOUT_MS / 1000}s)`
+        : String(e instanceof Error ? e.message : e);
+    }
+  }
+
+  throw new Error(
+    lang === 'en'
+      ? `Could not generate answer (${lastErr || 'network error'}).`
+      : `Không thể tạo câu trả lời (${lastErr || 'lỗi mạng'}).`
+  );
+}

@@ -1,11 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { AlertCircle, NotebookPen, X } from 'lucide-react';
+import { AlertCircle, Fish, NotebookPen, Send, X } from 'lucide-react';
 import { useLearner } from '../context/LearnerContext';
 import {
   ERROR_CATEGORIES,
   type ErrorSkill,
+  type QaItemRecord,
 } from '../data/learnerDb';
+import { BearLoadingBar } from './BearLoadingBar';
+import { QaExerciseBlock } from '../pages/AskQuestionPage';
 import { playCorrect } from '../utils/soundEngine';
 import { getErrorCategoryLabel, getErrorSkillText, tr } from '../utils/i18n';
 
@@ -25,8 +28,13 @@ export function TopBarQuickTools({
   contextLabel?: string;
   defaultSkill?: ErrorSkill;
 }) {
-  const { upsertNote, upsertErrorLog, uiLang } = useLearner();
-  const [openPanel, setOpenPanel] = useState<'note' | 'error' | null>(null);
+  const { upsertNote, upsertErrorLog, askAndSaveQuestion, uiLang } = useLearner();
+  const [openPanel, setOpenPanel] = useState<'note' | 'error' | 'ask' | null>(null);
+
+  const [qaInput, setQaInput] = useState('');
+  const [qaLoading, setQaLoading] = useState(false);
+  const [qaError, setQaError] = useState<string | null>(null);
+  const [latestQa, setLatestQa] = useState<QaItemRecord | null>(null);
 
   const [noteTitle, setNoteTitle] = useState('');
   const [noteBody, setNoteBody] = useState('');
@@ -86,8 +94,35 @@ export function TopBarQuickTools({
     setOpenPanel(null);
   };
 
+  const handleAskQuestion = async () => {
+    const q = qaInput.trim();
+    if (!q || qaLoading) return;
+    setQaLoading(true);
+    setQaError(null);
+    try {
+      const created = await askAndSaveQuestion({ question: q, lessonId, contextLabel });
+      playCorrect();
+      setLatestQa(created);
+      setQaInput('');
+    } catch (e) {
+      setQaError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setQaLoading(false);
+    }
+  };
+
   return (
     <>
+      <button
+        type="button"
+        className={`topbar-tool-btn ${openPanel === 'ask' ? 'active' : ''}`}
+        onClick={() => setOpenPanel((p) => (p === 'ask' ? null : 'ask'))}
+        title={tr(uiLang, 'Đặt câu hỏi', 'Ask a Question')}
+        aria-label={tr(uiLang, 'Đặt câu hỏi', 'Ask a Question')}
+      >
+        <Fish size={17} />
+      </button>
+
       <button
         type="button"
         className={`topbar-tool-btn ${openPanel === 'note' ? 'active' : ''}`}
@@ -107,6 +142,82 @@ export function TopBarQuickTools({
       >
         <AlertCircle size={17} />
       </button>
+
+      {openPanel === 'ask' &&
+        createPortal(
+          <div
+            className="topbar-popover"
+            role="dialog"
+            style={{ maxHeight: '82vh', overflowY: 'auto' }}
+            aria-label={tr(uiLang, 'Đặt câu hỏi', 'Ask a Question')}
+          >
+            <div className="row-between">
+              <div className="row" style={{ gap: 7 }}>
+                <Fish size={16} />
+                <strong>{tr(uiLang, 'Đặt câu hỏi', 'Ask a Question')}</strong>
+              </div>
+              <button
+                type="button"
+                className="ghost icon-only"
+                onClick={() => setOpenPanel(null)}
+                aria-label={tr(uiLang, 'Đóng', 'Close')}
+              >
+                <X size={16} />
+              </button>
+            </div>
+
+            <textarea
+              rows={3}
+              placeholder={tr(uiLang, 'Bạn muốn hỏi gì?', 'What would you like to ask?')}
+              value={qaInput}
+              disabled={qaLoading}
+              onChange={(e) => setQaInput(e.target.value)}
+            />
+
+            {qaLoading && (
+              <BearLoadingBar
+                compact
+                label={tr(uiLang, 'Đang tạo ghi chú & 3 bài tập...', 'Generating note & 3 exercises...')}
+              />
+            )}
+
+            {qaError && (
+              <div className="feedback-banner err" style={{ fontSize: 13 }}>
+                {qaError}
+              </div>
+            )}
+
+            <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
+              <button
+                type="button"
+                className="primary sm"
+                disabled={!qaInput.trim() || qaLoading}
+                onClick={handleAskQuestion}
+              >
+                <Send size={14} /> {tr(uiLang, 'Gửi', 'Ask')}
+              </button>
+            </div>
+
+            {latestQa && (
+              <div className="stack-sm" style={{ paddingTop: 6, borderTop: '1px solid var(--divider)' }}>
+                <strong style={{ fontSize: 14.5 }}>{latestQa.title}</strong>
+                <div
+                  className="card-flat"
+                  style={{
+                    whiteSpace: 'pre-line',
+                    fontSize: 13.5,
+                    lineHeight: 1.6,
+                    background: 'var(--ice-mist)',
+                  }}
+                >
+                  {latestQa.note}
+                </div>
+                <QaExerciseBlock qaId={latestQa.id} exercises={latestQa.exercises} />
+              </div>
+            )}
+          </div>,
+          document.body
+        )}
 
       {openPanel === 'note' &&
         createPortal(

@@ -8,6 +8,7 @@ import {
   Languages,
   Lightbulb,
   Mic,
+  RotateCcw,
   Volume2,
 } from 'lucide-react';
 import type { DialogueLessonPage, ObjectivesWarmupPage } from '../../types/hsk';
@@ -15,6 +16,7 @@ import { useLearner } from '../../context/LearnerContext';
 import { getVocabMeaning, lookupCast, lookupVocab } from '../../data/hskLoader';
 import { AudioTrackPlayer } from '../AudioTrackPlayer';
 import { MatchingExercise } from '../exercises/MatchingExercise';
+import { SpeakDeckExercise } from '../exercises/SpeakDeckExercise';
 import { speakChinese } from '../../utils/audioEngine';
 import { playCorrect, playWrong } from '../../utils/soundEngine';
 import { pickText, tr } from '../../utils/i18n';
@@ -100,7 +102,6 @@ export function ObjectivesWarmupView({
           pairs={page.warm_up.pairs.map((p, i) => ({
             id: p.key || `wu_${i}`,
             leftZh: p.zh,
-            leftSub: showPinyin ? p.pinyin : undefined,
             rightText: pickText(uiLang, p.vi, p.en),
           }))}
           onAllMatched={(hadMistake) => {
@@ -133,10 +134,14 @@ export function DialogueLessonView({
 }) {
   const { master, snapshot, showPinyin, logAttempt, markMastery, setExerciseState, uiLang } = useLearner();
   const [showPreListening, setShowPreListening] = useState(Boolean(page.pre_listening?.length));
-  const preKey = `${page.page_id}:pre`;
-  const preAnswers = (snapshot.exerciseState[preKey] as Record<string, string> | undefined) ?? {};
+  const preKey = `${page.page_id}:pre_v2`;
+  const preState = (snapshot.exerciseState[preKey] as
+    | { answers: Record<string, string>; checked: boolean }
+    | undefined) ?? { answers: {}, checked: false };
+  const preAnswers = preState.answers || {};
+  const preChecked = Boolean(preState.checked);
   const setPreAnswer = (qid: string, val: string) => {
-    setExerciseState(preKey, { ...preAnswers, [qid]: val });
+    setExerciseState(preKey, { answers: { ...preAnswers, [qid]: val }, checked: false });
   };
 
   const gpKey = `${page.page_id}:gp_practice`;
@@ -228,8 +233,19 @@ export function DialogueLessonView({
               />
               {page.pre_listening.map((q, qIdx) => {
                 const picked = preAnswers[q.id];
+                const isQRight = preChecked && picked === q.answer;
                 return (
-                  <div key={q.id} className="card-flat stack-sm">
+                  <div
+                    key={q.id}
+                    className="card-flat stack-sm"
+                    style={{
+                      background: !preChecked
+                        ? undefined
+                        : isQRight
+                        ? 'var(--word-soft)'
+                        : 'var(--rev-soft)',
+                    }}
+                  >
                     <div className="zh" style={{ fontSize: 16.5, fontWeight: 700 }}>
                       {qIdx + 1}. {q.question_zh}
                     </div>
@@ -237,29 +253,22 @@ export function DialogueLessonView({
                       {q.options.map((opt) => {
                         const isPicked = picked === opt.key;
                         const isRight = opt.key === q.answer;
-                        const cls = !picked ? '' : isRight ? 'jade' : isPicked ? 'pink' : '';
+                        const cls = !preChecked
+                          ? isPicked
+                            ? 'primary'
+                            : ''
+                          : isRight
+                          ? 'jade'
+                          : isPicked
+                          ? 'pink'
+                          : '';
                         return (
                           <button
                             key={opt.key}
                             type="button"
                             className={`sm ${cls}`}
-                            disabled={Boolean(picked)}
-                            onClick={() => {
-                              setPreAnswer(q.id, opt.key);
-                              if (isRight) playCorrect();
-                              else playWrong();
-                              logAttempt({
-                                skill: 'listening',
-                                exType: 'pre_listening',
-                                lessonId,
-                                itemId: q.id,
-                                correct: isRight,
-                              });
-                              const answeredAfter = Object.keys({ ...preAnswers, [q.id]: opt.key }).length;
-                              if (answeredAfter >= (page.pre_listening?.length ?? 0)) {
-                                onSignal('pre_listening');
-                              }
-                            }}
+                            disabled={preChecked}
+                            onClick={() => setPreAnswer(q.id, opt.key)}
                           >
                             <strong>{opt.key}.</strong>
                             <span className="zh" style={{ fontSize: 15.5 }}>{opt.zh}</span>
@@ -270,6 +279,42 @@ export function DialogueLessonView({
                   </div>
                 );
               })}
+
+              <div className="row-between">
+                <button
+                  type="button"
+                  className="ghost icon-only"
+                  onClick={() => setExerciseState(preKey, { answers: {}, checked: false })}
+                  aria-label={tr(uiLang, 'Làm lại', 'Reset')}
+                >
+                  <RotateCcw size={15} />
+                </button>
+                <button
+                  type="button"
+                  className="primary"
+                  disabled={Object.keys(preAnswers).length < page.pre_listening.length || preChecked}
+                  onClick={() => {
+                    setExerciseState(preKey, { answers: preAnswers, checked: true });
+                    let okCount = 0;
+                    for (const q of page.pre_listening!) {
+                      const ok = preAnswers[q.id] === q.answer;
+                      if (ok) okCount++;
+                      logAttempt({
+                        skill: 'listening',
+                        exType: 'pre_listening',
+                        lessonId,
+                        itemId: q.id,
+                        correct: ok,
+                      });
+                    }
+                    if (okCount === page.pre_listening!.length) playCorrect();
+                    else playWrong();
+                    onSignal('pre_listening');
+                  }}
+                >
+                  <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+                </button>
+              </div>
             </div>
           )}
         </section>
@@ -419,37 +464,35 @@ export function DialogueLessonView({
         </div>
       </section>
 
-      {/* New Words */}
-      {page.new_vocab_ids && page.new_vocab_ids.length > 0 && (
-        <section className="card stack-md">
-          <div className="row-between">
-            <h3>{tr(uiLang, 'Từ mới', 'New Words')}</h3>
-            <span className="pill">
-              {page.new_vocab_ids.length} {tr(uiLang, 'từ', 'words')}
-            </span>
-          </div>
+      {/* New Words + Interactive Speaking Practice */}
+      {page.new_vocab_ids && page.new_vocab_ids.length > 0 && (() => {
+        const resolvedVocab = page.new_vocab_ids
+          .map((vid) => lookupVocab(master, vid))
+          .filter((v): v is NonNullable<typeof v> => Boolean(v));
+        if (resolvedVocab.length === 0) return null;
+        return (
+          <section className="card stack-md">
+            <div className="row-between">
+              <h3>{tr(uiLang, 'Từ mới', 'New Words')}</h3>
+              <span className="pill">
+                {resolvedVocab.length} {tr(uiLang, 'từ', 'words')}
+              </span>
+            </div>
 
-          {page.audio_vocab && (
-            <AudioTrackPlayer
-              src={page.audio_vocab}
-              compact
-              onPlayed={() => onSignal('audio_vocab')}
-            />
-          )}
+            {page.audio_vocab && (
+              <AudioTrackPlayer src={page.audio_vocab} compact />
+            )}
 
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(175px, 1fr))',
-              gap: 10,
-            }}
-          >
-            {page.new_vocab_ids.map((vid) => {
-              const v = lookupVocab(master, vid);
-              if (!v) return null;
-              return (
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(175px, 1fr))',
+                gap: 10,
+              }}
+            >
+              {resolvedVocab.map((v) => (
                 <div
-                  key={vid}
+                  key={v.word_group_id}
                   className="card-flat stack-xs"
                   style={{ cursor: 'pointer' }}
                   onClick={() => {
@@ -463,7 +506,7 @@ export function DialogueLessonView({
                       lessonId,
                       outcome: 'encounter',
                     });
-                    onInspect({ type: 'vocab', id: vid });
+                    onInspect({ type: 'vocab', id: v.word_group_id });
                   }}
                 >
                   <div className="row-between">
@@ -485,11 +528,37 @@ export function DialogueLessonView({
                     </div>
                   )}
                 </div>
-              );
-            })}
-          </div>
-        </section>
-      )}
+              ))}
+            </div>
+
+            <div className="stack-xs" style={{ paddingTop: 8, borderTop: '1px solid var(--divider)' }}>
+              <div className="eyebrow">
+                {tr(uiLang, 'Luyện nói từ mới (nói hết các từ để hoàn thành)', 'Speak New Words (complete all words)')}
+              </div>
+              <SpeakDeckExercise
+                items={resolvedVocab.map((v) => ({
+                  zh: v.word,
+                  pinyin: v.pinyin,
+                  vi: getVocabMeaning(v, 'vi'),
+                  en: getVocabMeaning(v, 'en'),
+                }))}
+                showPinyinGlobal={showPinyin}
+                lessonId={lessonId}
+                onRate={(item, rating) => {
+                  logAttempt({
+                    skill: 'speaking',
+                    exType: 'W_SPEAK_NEW_VOCAB',
+                    lessonId,
+                    itemId: item.zh,
+                    correct: rating !== 'again',
+                  });
+                }}
+                onFinishDeck={() => onSignal('audio_vocab')}
+              />
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Xiaoyu Tips (colon instead of dot) */}
       {page.tips && page.tips.length > 0 && (

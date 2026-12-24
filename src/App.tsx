@@ -10,6 +10,7 @@ import { MockTestsPage } from './pages/MockTestsPage';
 import { ReviewPage } from './pages/ReviewPage';
 import { CollectionPage, NotebookPage } from './pages/PersonalSpacePages';
 import { ErrorLogPage } from './pages/ErrorLogPage';
+import { AskQuestionPage } from './pages/AskQuestionPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { LessonWorkspace } from './pages/LessonWorkspace';
 import { getDueReviewSummary } from './data/learnerDb';
@@ -210,6 +211,7 @@ function AppInner() {
             <TodayPage onNavigate={navigateTab} onOpenLesson={openLesson} />
           )}
           {activeTab === 'progress' && <ProgressPage />}
+          {activeTab === 'ask' && <AskQuestionPage />}
           {activeTab === 'hsk1' && (
             <CoursePage
               courseId="hsk1"

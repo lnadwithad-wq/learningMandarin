@@ -8,7 +8,7 @@ import type {
   SpeakDeckPage,
 } from '../../types/hsk';
 import { useLearner } from '../../context/LearnerContext';
-import { lookupChar } from '../../data/hskLoader';
+import { getCharMeaning, lookupChar } from '../../data/hskLoader';
 import { AudioTrackPlayer } from '../AudioTrackPlayer';
 import { MatchingExercise } from '../exercises/MatchingExercise';
 import { ToneDrillC11 } from '../exercises/MultipleChoiceExercises';
@@ -643,7 +643,7 @@ export function PronunciationRulesView({
   );
 }
 
-/** Part 3.2: Pronunciation Drills (Nghe & Phân biệt) */
+/** Part 3.2: Pronunciation Drills (Nghe & Phân biệt + Luyện nói) */
 export function PronunciationDrillsView({
   page,
   lessonId,
@@ -653,8 +653,44 @@ export function PronunciationDrillsView({
   lessonId: string;
   onSignal: (signal: string) => void;
 }) {
-  const { master, logAttempt, uiLang } = useLearner();
+  const { master, showPinyin, logAttempt, uiLang } = useLearner();
   if (!master) return null;
+
+  const speakItems: Array<{ zh: string; pinyin?: string; vi: string; en?: string }> = [];
+  const seenZh = new Set<string>();
+  const addSpeak = (item: { zh: string; pinyin?: string; vi: string; en?: string }) => {
+    const clean = item.zh.trim();
+    if (!clean || seenZh.has(clean)) return;
+    seenZh.add(clean);
+    speakItems.push(item);
+  };
+
+  for (const ex of page.exercises) {
+    if (ex.exType === 'C11' && ex.target_char_ids) {
+      for (const id of ex.target_char_ids) {
+        const ch = lookupChar(master, id);
+        if (ch) {
+          addSpeak({
+            zh: ch.char,
+            pinyin: ch.pinyin,
+            vi: getCharMeaning(ch, 'vi'),
+            en: getCharMeaning(ch, 'en'),
+          });
+        }
+      }
+    }
+  }
+  if (page.sounds_warmup) {
+    for (const it of page.sounds_warmup.tone_marks ?? []) {
+      addSpeak({ zh: it.zh, pinyin: it.answer, vi: it.vi || it.en || it.zh, en: it.en || it.vi || it.zh });
+    }
+    for (const it of page.sounds_warmup.similar_syllables ?? []) {
+      addSpeak({ zh: it.zh, vi: it.vi || it.en || it.zh, en: it.en || it.vi || it.zh });
+    }
+    for (const it of page.sounds_warmup.tone_sandhi ?? []) {
+      addSpeak({ zh: it.zh, vi: it.vi || it.en || it.zh, en: it.en || it.vi || it.zh });
+    }
+  }
 
   return (
     <div className="stack-lg">
@@ -720,6 +756,27 @@ export function PronunciationDrillsView({
 
         return null;
       })}
+
+      {speakItems.length > 0 && (
+        <section className="card stack-md">
+          <h3>{tr(uiLang, 'Luyện nói các từ vừa học', 'Speak These Words')}</h3>
+          <SpeakDeckExercise
+            items={speakItems}
+            showPinyinGlobal={showPinyin}
+            lessonId={lessonId}
+            onRate={(item, rating) => {
+              logAttempt({
+                skill: 'speaking',
+                exType: 'W_SPEAK_PHONETICS',
+                lessonId,
+                itemId: item.zh,
+                correct: rating !== 'again',
+              });
+            }}
+            onFinishDeck={() => onSignal('pron_speak_done')}
+          />
+        </section>
+      )}
     </div>
   );
 }

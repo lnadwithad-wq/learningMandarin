@@ -157,6 +157,28 @@ export interface SpacedQuickNote {
   createdAt: number;
 }
 
+export interface QaExerciseItem {
+  question: string;
+  options: string[];
+  answer: string;
+  explanation: string;
+}
+
+export interface QaItemRecord {
+  id: string;
+  question: string;
+  title: string;
+  note: string;
+  exercises: QaExerciseItem[];
+  lessonId?: string;
+  contextLabel?: string;
+  reviewStageIndex: number;
+  nextReviewDate?: string;
+  lastReviewedDate?: string;
+  inReview: boolean;
+  createdAt: number;
+}
+
 export interface StudyDayLog {
   dateKey: string;
   secondsStudied: number;
@@ -208,6 +230,7 @@ export interface LearnerSnapshot {
   notes: NoteRecord[];
   errorLogs: ErrorLogEntry[];
   spacedItems: SpacedQuickNote[];
+  qaItems: QaItemRecord[];
   studyLogs: Record<string, StudyDayLog>;
   mockResults: MockTestResultRecord[];
   lessonCovers: Record<string, string>;
@@ -312,6 +335,9 @@ export async function loadLearnerSnapshot(): Promise<LearnerSnapshot> {
     notes: notes.sort((a, b) => b.updatedAt - a.updatedAt),
     errorLogs: errorLogs.sort((a, b) => b.createdAt - a.createdAt),
     spacedItems: spacedItems.sort((a, b) => b.createdAt - a.createdAt),
+    qaItems: ((settingsMap.get('qaItems') as QaItemRecord[] | undefined) ?? []).sort(
+      (a, b) => b.createdAt - a.createdAt
+    ),
     studyLogs: Object.fromEntries(logsArr.map((l) => [l.dateKey, l])),
     mockResults: mockResults.sort((a, b) => b.completedAt - a.completedAt),
     lessonCovers: (settingsMap.get('lessonCovers') as Record<string, string>) ?? {},
@@ -702,6 +728,53 @@ export async function dbDeleteSpacedQuickNote(id: string): Promise<void> {
   await db.delete('spacedItems', id);
 }
 
+export async function dbSaveQaItems(items: QaItemRecord[]): Promise<void> {
+  await dbSetSetting('qaItems', items);
+}
+
+export function createQaRecord(params: {
+  question: string;
+  title: string;
+  note: string;
+  exercises: QaExerciseItem[];
+  lessonId?: string;
+  contextLabel?: string;
+}): QaItemRecord {
+  const today = getLocalDateKey();
+  return {
+    id: `qa_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+    question: params.question,
+    title: params.title,
+    note: params.note,
+    exercises: params.exercises,
+    lessonId: params.lessonId,
+    contextLabel: params.contextLabel,
+    reviewStageIndex: 0,
+    nextReviewDate: today,
+    inReview: true,
+    createdAt: Date.now(),
+  };
+}
+
+export function transitionQaReview(
+  prev: QaItemRecord,
+  outcome: 'pass' | 'wrong' | 'snooze'
+): QaItemRecord {
+  const sr = computeNextReviewTransition({
+    currentStage: prev.reviewStageIndex,
+    currentNextReviewDate: prev.nextReviewDate,
+    lastReviewedDate: prev.lastReviewedDate,
+    outcome,
+  });
+  return {
+    ...prev,
+    reviewStageIndex: sr.stageIndex,
+    nextReviewDate: sr.nextReviewDate,
+    lastReviewedDate: sr.lastReviewedDate,
+    inReview: sr.inReview,
+  };
+}
+
 export async function dbSaveMockResult(result: Omit<MockTestResultRecord, 'id'>): Promise<MockTestResultRecord> {
   const db = await getDb();
   const rec: MockTestResultRecord = {
@@ -766,6 +839,7 @@ export async function importLearnerBackup(rawJson: string): Promise<LearnerSnaps
   if (data.weeklyPlan) await db.put('settings', { key: 'weeklyPlan', value: data.weeklyPlan });
   if (data.lastLocation) await db.put('settings', { key: 'lastLocation', value: data.lastLocation });
   if (data.uiLang) await db.put('settings', { key: 'uiLang', value: data.uiLang });
+  if (Array.isArray(data.qaItems)) await db.put('settings', { key: 'qaItems', value: data.qaItems });
 
   return loadLearnerSnapshot();
 }
@@ -807,6 +881,11 @@ export function getDueReviewSummary(snapshot: LearnerSnapshot) {
       Boolean(e.problem?.trim() || e.fix?.trim()) &&
       isSrDueToday(e.reviewStageIndex, e.nextReviewDate, today, e.inReview)
   );
+  const dueQa = (snapshot.qaItems ?? []).filter(
+    (q) =>
+      Boolean(q.question?.trim() && q.note?.trim()) &&
+      isSrDueToday(q.reviewStageIndex, q.nextReviewDate, today, q.inReview)
+  );
   return {
     dueRadicals,
     dueChars,
@@ -817,6 +896,7 @@ export function getDueReviewSummary(snapshot: LearnerSnapshot) {
     dueNotes,
     dueQuick,
     dueErrors,
+    dueQa,
     totalDue:
       dueRadicals.length +
       dueChars.length +
@@ -826,7 +906,8 @@ export function getDueReviewSummary(snapshot: LearnerSnapshot) {
       dueSentences.length +
       dueNotes.length +
       dueQuick.length +
-      dueErrors.length,
+      dueErrors.length +
+      dueQa.length,
   };
 }
 
