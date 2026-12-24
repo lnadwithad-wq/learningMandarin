@@ -188,9 +188,12 @@ export function SpeakDeckExercise({
           glyph: entry.item.zh,
           pinyin: entry.item.pinyin,
           meaning: pickText(uiLang, entry.item.vi, entry.item.en),
+          meaningVi: entry.item.vi,
+          meaningEn: entry.item.en,
           lessonId,
           outcome: 'wrong',
           enrollInReview: true,
+          skipWrongIncrement: true,
         });
       }
 
@@ -232,6 +235,8 @@ export function SpeakDeckExercise({
         glyph: entry.item.zh,
         pinyin: entry.item.pinyin,
         meaning: pickText(uiLang, entry.item.vi, entry.item.en),
+        meaningVi: entry.item.vi,
+        meaningEn: entry.item.en,
         lessonId,
         outcome: 'wrong',
         enrollInReview: true,

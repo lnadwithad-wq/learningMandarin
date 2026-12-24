@@ -1048,11 +1048,54 @@ export function CharacterWritingView({
     uiLang,
   } = useLearner();
   const [viewMode, setViewMode] = useState<'cards' | 'list'>('cards');
-  const stepKey = `${page.page_id}:stepIdx`;
+  const setIdxKey = `${page.page_id}:setIdx`;
+  const completedSetsKey = `${page.page_id}:completedSets`;
+  const [activeSetIdx, setActiveSetIdxRaw] = useState<number>(() => {
+    const saved = snapshot.exerciseState[setIdxKey];
+    return typeof saved === 'number' && saved >= 0 ? saved : 0;
+  });
+  const setActiveSetIdx = (next: number) => {
+    setActiveSetIdxRaw(next);
+    setExerciseState(setIdxKey, next);
+  };
+  const completedSets = (snapshot.exerciseState[completedSetsKey] as number[] | undefined) ?? [];
+
+  const allCharsInPage = useMemo(
+    () =>
+      master
+        ? page.target_char_ids
+            .map((id) => lookupChar(master, id))
+            .filter((c): c is CharacterEntry => Boolean(c))
+        : [],
+    [master, page.target_char_ids]
+  );
+
+  const charSets = useMemo(() => {
+    const chunkSize = 5;
+    const chunks: CharacterEntry[][] = [];
+    for (let i = 0; i < allCharsInPage.length; i += chunkSize) {
+      chunks.push(allCharsInPage.slice(i, i + chunkSize));
+    }
+    return chunks.length > 0 ? chunks : [[]];
+  }, [allCharsInPage]);
+
+  const safeSetIdx = Math.min(activeSetIdx, Math.max(0, charSets.length - 1));
+  const chars = charSets[safeSetIdx] ?? [];
+
+  const stepKey = `${page.page_id}:set${safeSetIdx}:stepIdx`;
   const [stepIdx, setStepIdxRaw] = useState<number>(() => {
     const saved = snapshot.exerciseState[stepKey];
     return typeof saved === 'number' && saved >= 0 ? saved : 0;
   });
+  useEffect(() => {
+    const saved = snapshot.exerciseState[stepKey];
+    setStepIdxRaw(typeof saved === 'number' && saved >= 0 ? saved : 0);
+    setPickedIdx(null);
+    scoredStepsRef.current.clear();
+    tracker.reset();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stepKey]);
+
   const setStepIdx = (val: number | ((prev: number) => number)) => {
     const next = typeof val === 'function' ? val(stepIdx) : val;
     setStepIdxRaw(next);
@@ -1074,16 +1117,6 @@ export function CharacterWritingView({
       if (timerRef.current) window.clearTimeout(timerRef.current);
     };
   }, []);
-
-  const chars = useMemo(
-    () =>
-      master
-        ? page.target_char_ids
-            .map((id) => lookupChar(master, id))
-            .filter((c): c is CharacterEntry => Boolean(c))
-        : [],
-    [master, page.target_char_ids]
-  );
 
   const wordLinksMap = useMemo(
     () => new Map((page.char_to_word_links ?? []).map((l) => [l.char_id, l.vocab_ids])),
@@ -1143,7 +1176,7 @@ export function CharacterWritingView({
     return out;
   }, [master, chars, wordLinksMap, page.auto_confusable_check, uiLang]);
 
-  if (!master || chars.length === 0) return null;
+  if (!master || allCharsInPage.length === 0) return null;
 
   const advance = () => {
     if (timerRef.current) window.clearTimeout(timerRef.current);
@@ -1152,7 +1185,13 @@ export function CharacterWritingView({
     setStepIdx(next);
     if (next >= steps.length) {
       tracker.finish();
-      onSignal('chars_done');
+      const nextCompleted = completedSets.includes(safeSetIdx)
+        ? completedSets
+        : [...completedSets, safeSetIdx];
+      setExerciseState(completedSetsKey, nextCompleted);
+      if (nextCompleted.length >= charSets.length) {
+        onSignal('chars_done');
+      }
     }
   };
 
@@ -1176,7 +1215,13 @@ export function CharacterWritingView({
           </div>
         </div>
         <div className="two-col">
-          {chars.map((ch, idx) => (
+          {allCharsInPage.map((ch, idx) => {
+            const targetSet = Math.floor(idx / 5);
+            const idxInSet = idx % 5;
+            const breakdownText =
+              uiLang === 'vi' ? ch.breakdown_vi : ch.breakdown_en || buildCharBreakdownEn(ch, master);
+            const mnemonicText = uiLang === 'vi' ? ch.mnemonic_vi : ch.mnemonic_en;
+            return (
             <div key={ch.char_id} className="card stack-xs">
               <div className="row-between" style={{ flexWrap: 'nowrap', alignItems: 'flex-start', gap: 10 }}>
                 <div className="row" style={{ gap: 12, flex: 1, minWidth: 0, alignItems: 'flex-start' }}>
@@ -1210,7 +1255,9 @@ export function CharacterWritingView({
                   className="sm primary"
                   style={{ flexShrink: 0 }}
                   onClick={() => {
-                    setStepIdx(idx * 4);
+                    setActiveSetIdx(targetSet);
+                    setExerciseState(`${page.page_id}:set${targetSet}:stepIdx`, idxInSet * 4);
+                    setStepIdxRaw(idxInSet * 4);
                     setPickedIdx(null);
                     setViewMode('cards');
                   }}
@@ -1218,15 +1265,15 @@ export function CharacterWritingView({
                   {tr(uiLang, 'Học', 'Study')}
                 </button>
               </div>
-              {uiLang === 'vi' ? (
-                ch.mnemonic_vi && <div className="mnemonic-yellow">💡 {ch.mnemonic_vi}</div>
-              ) : (
-                buildCharBreakdownEn(ch, master) && (
-                  <div className="mnemonic-yellow">💡 {buildCharBreakdownEn(ch, master)}</div>
-                )
+              {breakdownText && (
+                <div className="muted" style={{ fontSize: 12.5, lineHeight: 1.5 }}>
+                  {breakdownText}
+                </div>
               )}
+              {mnemonicText && <div className="mnemonic-yellow">💡 {mnemonicText}</div>}
             </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     );
@@ -1237,6 +1284,25 @@ export function CharacterWritingView({
 
   return (
     <div className="duo-stage">
+      {charSets.length > 1 && (
+        <div className="row-wrap" style={{ gap: 6, justifyContent: 'center' }}>
+          {charSets.map((chunk, sIdx) => {
+            const isDone = completedSets.includes(sIdx);
+            const isActive = sIdx === safeSetIdx;
+            return (
+              <button
+                key={sIdx}
+                type="button"
+                className={`sm ${isActive ? 'primary' : isDone ? 'jade' : ''}`}
+                onClick={() => setActiveSetIdx(sIdx)}
+              >
+                {tr(uiLang, `Nhóm ${sIdx + 1}`, `Set ${sIdx + 1}`)} ({chunk.map((c) => c.char).join('')})
+                {isDone ? ' ✓' : ''}
+              </button>
+            );
+          })}
+        </div>
+      )}
       <div className="row-between">
         <div className="progress-track" style={{ flex: 1 }}>
           <div className="progress-fill jade" style={{ width: `${pct}%` }} />
@@ -1252,17 +1318,34 @@ export function CharacterWritingView({
       </div>
 
       {!step ? (
-        <DeckSummaryCard
-          correct={tracker.correct}
-          total={Math.max(1, tracker.total)}
-          elapsedSeconds={tracker.getElapsedSeconds()}
-          maxStreak={tracker.maxStreak}
-          onRetry={() => {
-            scoredStepsRef.current.clear();
-            tracker.reset();
-            setStepIdx(0);
-          }}
-        />
+        <div className="stack-md">
+          <DeckSummaryCard
+            correct={tracker.correct}
+            total={Math.max(1, tracker.total)}
+            elapsedSeconds={tracker.getElapsedSeconds()}
+            maxStreak={tracker.maxStreak}
+            onRetry={() => {
+              scoredStepsRef.current.clear();
+              tracker.reset();
+              setStepIdx(0);
+            }}
+          />
+          {safeSetIdx + 1 < charSets.length && (
+            <button
+              type="button"
+              className="primary"
+              style={{ width: '100%', padding: 12 }}
+              onClick={() => setActiveSetIdx(safeSetIdx + 1)}
+            >
+              {tr(
+                uiLang,
+                `Sang Nhóm ${safeSetIdx + 2}/${charSets.length}`,
+                `Continue to Set ${safeSetIdx + 2}/${charSets.length}`
+              )}{' '}
+              <ArrowRight size={15} />
+            </button>
+          )}
+        </div>
       ) : step.kind === 'intro' ? (
         <div key={`ch-intro-${stepIdx}`} className="duo-card" style={{ textAlign: 'center' }}>
           <div className="row-between">
@@ -1298,11 +1381,23 @@ export function CharacterWritingView({
           </div>
 
           {uiLang === 'vi' ? (
-            step.char.mnemonic_vi && <div className="mnemonic-yellow">💡 {step.char.mnemonic_vi}</div>
+            <>
+              {step.char.breakdown_vi && (
+                <div className="muted" style={{ fontSize: 13.5, lineHeight: 1.5 }}>
+                  {step.char.breakdown_vi}
+                </div>
+              )}
+              {step.char.mnemonic_vi && <div className="mnemonic-yellow">💡 {step.char.mnemonic_vi}</div>}
+            </>
           ) : (
-            buildCharBreakdownEn(step.char, master) && (
-              <div className="mnemonic-yellow">💡 {buildCharBreakdownEn(step.char, master)}</div>
-            )
+            <>
+              {(step.char.breakdown_en || buildCharBreakdownEn(step.char, master)) && (
+                <div className="muted" style={{ fontSize: 13.5, lineHeight: 1.5 }}>
+                  {step.char.breakdown_en || buildCharBreakdownEn(step.char, master)}
+                </div>
+              )}
+              {step.char.mnemonic_en && <div className="mnemonic-yellow">💡 {step.char.mnemonic_en}</div>}
+            </>
           )}
 
           {step.words.length > 0 && (
@@ -1458,7 +1553,11 @@ export function CharacterWritingView({
             pinyin={step.char.pinyin}
             hanViet={uiLang === 'vi' ? step.char.han_viet : undefined}
             showPinyin={showPinyin}
-            mnemonic={uiLang === 'vi' ? step.char.mnemonic_vi : buildCharBreakdownEn(step.char, master)}
+            mnemonic={
+              uiLang === 'vi'
+                ? step.char.mnemonic_vi
+                : step.char.mnemonic_en || buildCharBreakdownEn(step.char, master)
+            }
             onComplete={({ correct, usedHint }) => {
               recordStepOnce(stepIdx, correct);
               logAttempt({
@@ -1637,7 +1736,9 @@ export function SentenceWritingView({
         .map((g) => {
           const ce = lookupCharByGlyph(master, g);
           if (!ce) return undefined;
-          return uiLang === 'vi' ? ce.mnemonic_vi : buildCharBreakdownEn(ce, master);
+          return uiLang === 'vi'
+            ? ce.mnemonic_vi
+            : ce.mnemonic_en || buildCharBreakdownEn(ce, master);
         })
         .filter((x): x is string => Boolean(x));
       return { kind: 'word', vocab: v, mnemonics: mns };

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRight, Check, CheckCircle2, FileText, RotateCcw, Shuffle, Volume2 } from 'lucide-react';
+import { ArrowRight, Check, CheckCircle2, RotateCcw, Shuffle, Volume2 } from 'lucide-react';
 import type {
   CharacterEntry,
   LessonData,
@@ -26,10 +26,21 @@ import { useDeckTracker } from '../../hooks/useDeckTracker';
 import { DeckSummaryCard } from '../DeckSummaryCard';
 import { buildCharBreakdownEn, getMockPartInstructionEn, tr } from '../../utils/i18n';
 
-function shuffle<T>(arr: T[]): T[] {
+function mulberry32(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffle<T>(arr: T[], rand: () => number = Math.random): T[] {
   const copy = [...arr];
   for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
+    const j = Math.floor(rand() * (i + 1));
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
@@ -39,7 +50,7 @@ function normalizeZh(s: string): string {
   return s.replace(/[\s，。！？,.!?;；：:、\-—]/g, '').trim();
 }
 
-/** 5.1: Simulated Listening (Q1–10) */
+/** 5.1: Simulated Listening (only questions with both transcript & answer key) */
 export function SimulatedListeningView({
   page,
   lessonId,
@@ -49,29 +60,39 @@ export function SimulatedListeningView({
   lessonId: string;
   onSignal: (signal: string) => void;
 }) {
-  const { snapshot, setExerciseState, logAttempt, setExamTranscript, setExamAnswer, uiLang } = useLearner();
+  const { snapshot, setExerciseState, logAttempt, uiLang } = useLearner();
   const listenKey = `${page.page_id}:listen`;
   const persistedListen = (snapshot.exerciseState[listenKey] as
     | { answers: Record<number, string>; submitted: boolean }
     | undefined) ?? { answers: {}, submitted: false };
   const answers = persistedListen.answers || {};
   const submitted = Boolean(persistedListen.submitted);
-  const [openMeta, setOpenMeta] = useState<Record<number, boolean>>({});
 
-  const allQs = page.parts.flatMap((p) => p.questions);
+  const validParts = useMemo(
+    () =>
+      page.parts
+        .map((pt) => ({
+          ...pt,
+          questions: pt.questions.filter(
+            (q) => Boolean(q.answer?.trim()) && Boolean(q.transcript?.trim())
+          ),
+        }))
+        .filter((pt) => pt.questions.length > 0),
+    [page.parts]
+  );
+
+  const allQs = validParts.flatMap((p) => p.questions);
   const totalQs = allQs.length;
   const answeredCount = Object.keys(answers).length;
-  const getKey = (qNo: number) => `${page.page_id}:q${qNo}`;
-  const getAns = (qNo: number, jsonAns?: string) => snapshot.examAnswers[getKey(qNo)] || jsonAns;
+  const correctCount = allQs.filter((q) => answers[q.q] === q.answer).length;
 
-  const gradable = allQs.filter((q) => Boolean(getAns(q.q, q.answer)));
-  const correctCount = gradable.filter((q) => answers[q.q] === getAns(q.q, q.answer)).length;
+  if (totalQs === 0) return null;
 
   return (
     <div className="stack-lg">
       <AudioTrackPlayer src={page.audio} onPlayed={() => onSignal('sim_listen_audio')} />
 
-      {page.parts.map((part) => (
+      {validParts.map((part) => (
         <section key={part.part} className="card stack-md">
           <div className="row-between">
             <h3>{tr(uiLang, 'Phần', 'Part')} {part.part}</h3>
@@ -83,13 +104,8 @@ export function SimulatedListeningView({
           <div className="stack-xs">
             {part.questions.map((q) => {
               const chosen = answers[q.q];
-              const effectiveAns = getAns(q.q, q.answer);
-              const transcriptVal = snapshot.examTranscripts[getKey(q.q)] ?? q.transcript ?? '';
-              const isRight = submitted && effectiveAns ? chosen === effectiveAns : null;
+              const isRight = submitted && q.answer ? chosen === q.answer : null;
               const fallbackKeys = part.part === 'III' ? ['A', 'B', 'C', 'D'] : ['A', 'B', 'C'];
-              const optionKeys =
-                q.options && q.options.length > 0 ? q.options.map((o) => o.key) : fallbackKeys;
-              const metaOpen = Boolean(openMeta[q.q]);
 
               return (
                 <div
@@ -111,7 +127,7 @@ export function SimulatedListeningView({
                         <span className={`pill ${isRight ? 'pill-word' : 'pill-rev'}`}>
                           {isRight
                             ? tr(uiLang, '✓ Đúng', '✓ Correct')
-                            : `${tr(uiLang, 'Đáp án', 'Answer')}: ${effectiveAns}`}
+                            : `${tr(uiLang, 'Đáp án', 'Answer')}: ${q.answer}`}
                         </span>
                       )}
                     </div>
@@ -152,48 +168,12 @@ export function SimulatedListeningView({
                               {k}
                             </button>
                           ))}
-                      <button
-                        type="button"
-                        className="ghost sm"
-                        onClick={() => setOpenMeta((p) => ({ ...p, [q.q]: !p[q.q] }))}
-                        title="Lời thoại & Đáp án"
-                      >
-                        <FileText size={13} />
-                      </button>
                     </div>
                   </div>
 
-                  {metaOpen && (
-                    <div className="listening-meta-box">
-                      <div className="stack-xs">
-                        <span className="eyebrow">{tr(uiLang, 'Lời thoại nghe (Transcript)', 'Audio Transcript')}</span>
-                        <textarea
-                          rows={2}
-                          className="zh"
-                          placeholder={tr(uiLang, 'Nhập lời thoại nghe cho câu này...', 'Enter listening transcript for this question...')}
-                          value={transcriptVal}
-                          onChange={(e) => setExamTranscript(getKey(q.q), e.target.value)}
-                        />
-                      </div>
-                      <div className="row-between">
-                        <span className="eyebrow">{tr(uiLang, 'Đáp án chuẩn', 'Answer Key')}</span>
-                        <div className="row-wrap" style={{ gap: 5 }}>
-                          {optionKeys.map((k) => (
-                            <button
-                              key={k}
-                              type="button"
-                              className={`sm ${effectiveAns === k ? 'jade' : ''}`}
-                              style={{ minWidth: 34, padding: '4px 9px' }}
-                              onClick={() => {
-                                playPop();
-                                setExamAnswer(getKey(q.q), effectiveAns === k ? '' : k);
-                              }}
-                            >
-                              {k}
-                            </button>
-                          ))}
-                        </div>
-                      </div>
+                  {submitted && q.transcript && (
+                    <div className="muted zh" style={{ fontSize: 14, paddingTop: 4 }}>
+                      {q.transcript}
                     </div>
                   )}
                 </div>
@@ -217,38 +197,31 @@ export function SimulatedListeningView({
         <button
           type="button"
           className="primary"
-          disabled={answeredCount === 0}
+          disabled={answeredCount < totalQs}
           onClick={() => {
             setExerciseState(listenKey, { answers, submitted: true });
-            playCorrect();
+            if (correctCount >= Math.ceil(totalQs * 0.7)) playCorrect();
+            else playWrong();
             logAttempt({
               skill: 'listening',
               exType: 'simulated_practice_listening',
               lessonId,
-              correct:
-                gradable.length > 0
-                  ? correctCount >= Math.ceil(gradable.length * 0.7)
-                  : answeredCount >= Math.ceil(totalQs * 0.7),
+              correct: correctCount >= Math.ceil(totalQs * 0.7),
             });
             onSignal('sim_listen_done');
           }}
         >
-          <CheckCircle2 size={15} />{' '}
-          {gradable.length > 0
-            ? tr(uiLang, 'Chấm điểm bài nghe', 'Grade Listening')
-            : tr(uiLang, 'Lưu bài nghe', 'Save Answers')}
+          <CheckCircle2 size={15} /> {tr(uiLang, 'Chấm điểm bài nghe', 'Grade Listening')}
         </button>
       </div>
 
       {submitted && (
         <div className="feedback-banner ok">
-          {gradable.length > 0
-            ? tr(
-                uiLang,
-                `Đúng ${correctCount}/${gradable.length} câu có đáp án.`,
-                `Correct ${correctCount}/${gradable.length} graded questions.`
-              )
-            : tr(uiLang, 'Đã ghi nhận kết quả luyện nghe.', 'Listening answers saved.')}
+          {tr(
+            uiLang,
+            `Đúng ${correctCount}/${totalQs} câu.`,
+            `Correct ${correctCount}/${totalQs} questions.`
+          )}
         </div>
       )}
     </div>
@@ -573,7 +546,16 @@ export function RandomizedReviewView({
 }) {
   const { master, snapshot, setExerciseState, showPinyin, logAttempt, markMastery, uiLang } = useLearner();
   const [viewMode, setViewMode] = useState<'random' | 'list'>('random');
-  const [seed, setSeed] = useState(0);
+  const seedKey = `${page.page_id}:seed`;
+  const [seed, setSeedRaw] = useState<number>(() => {
+    const saved = snapshot.exerciseState[seedKey];
+    return typeof saved === 'number' && saved > 0 ? saved : 1;
+  });
+  const setSeed = (val: number | ((prev: number) => number)) => {
+    const next = typeof val === 'function' ? val(seed) : val;
+    setSeedRaw(next);
+    setExerciseState(seedKey, next);
+  };
   const stepKey = `${page.page_id}:stepIdx`;
   const [stepIdx, setStepIdxRaw] = useState<number>(() => {
     const saved = snapshot.exerciseState[stepKey];
@@ -627,72 +609,83 @@ export function RandomizedReviewView({
 
   const randomDeck: RandomMixStep[] = useMemo(() => {
     if (!master) return [];
+    const rand = mulberry32(seed * 2654435761 + page.page_id.length * 97);
     const allChars = Object.values(master.characters);
     const allVocab = Object.values(master.vocab);
     const steps: RandomMixStep[] = [];
 
     // 3 random C06 character cards
-    for (const ch of shuffle(lessonChars).slice(0, 3)) {
+    for (const ch of shuffle(lessonChars, rand).slice(0, 3)) {
       const dist = shuffle(
         allChars.filter(
           (d) =>
             d.char_id !== ch.char_id &&
             getCharMeaning(d, uiLang).toLowerCase() !== getCharMeaning(ch, uiLang).toLowerCase()
-        )
+        ),
+        rand
       ).slice(0, 3);
       steps.push({
         kind: 'c06',
         char: ch,
-        options: shuffle([
-          { id: ch.char_id, entry: ch, correct: true },
-          ...dist.map((d) => ({ id: d.char_id, entry: d, correct: false })),
-        ]),
+        options: shuffle(
+          [
+            { id: ch.char_id, entry: ch, correct: true },
+            ...dist.map((d) => ({ id: d.char_id, entry: d, correct: false })),
+          ],
+          rand
+        ),
       });
     }
 
     // 3 random listen-meaning cards
-    for (const v of shuffle(lessonVocab).slice(0, 3)) {
+    for (const v of shuffle(lessonVocab, rand).slice(0, 3)) {
       const dist = shuffle(
         allVocab.filter(
           (d) =>
             d.word_group_id !== v.word_group_id &&
             d.pinyin.toLowerCase() !== v.pinyin.toLowerCase() &&
             getVocabMeaning(d, uiLang).toLowerCase() !== getVocabMeaning(v, uiLang).toLowerCase()
-        )
+        ),
+        rand
       ).slice(0, 3);
       steps.push({
         kind: 'listen',
         vocab: v,
-        options: shuffle([
-          { id: v.word_group_id, entry: v, correct: true },
-          ...dist.map((d) => ({ id: d.word_group_id, entry: d, correct: false })),
-        ]),
+        options: shuffle(
+          [
+            { id: v.word_group_id, entry: v, correct: true },
+            ...dist.map((d) => ({ id: d.word_group_id, entry: d, correct: false })),
+          ],
+          rand
+        ),
       });
     }
 
     // 2 random listen-to-build sentences
-    for (const item of shuffle(page.listen_to_build_hanzi ?? []).slice(0, 2)) {
+    for (const item of shuffle(page.listen_to_build_hanzi ?? [], rand).slice(0, 2)) {
       steps.push({ kind: 'build', item });
     }
 
     // 2 random blind word writing cards
-    for (const v of shuffle(lessonVocab).slice(0, 2)) {
+    for (const v of shuffle(lessonVocab, rand).slice(0, 2)) {
       const mns = [...v.word]
         .map((g) => {
           const ce = lookupCharByGlyph(master, g);
           if (!ce) return undefined;
-          return uiLang === 'vi' ? ce.mnemonic_vi : buildCharBreakdownEn(ce, master);
+          return uiLang === 'vi'
+            ? ce.mnemonic_vi
+            : ce.mnemonic_en || buildCharBreakdownEn(ce, master);
         })
         .filter((x): x is string => Boolean(x));
       steps.push({ kind: 'write', vocab: v, mnemonics: mns });
     }
 
-    const mixed = shuffle(steps);
+    const mixed = shuffle(steps, rand);
     if (lessonVocab.length >= 4) {
-      mixed.push({ kind: 'match', items: shuffle(lessonVocab).slice(0, 5) });
+      mixed.push({ kind: 'match', items: shuffle(lessonVocab, rand).slice(0, 5) });
     }
     return mixed;
-  }, [master, lessonVocab, lessonChars, page.listen_to_build_hanzi, seed, uiLang]);
+  }, [master, lessonVocab, lessonChars, page.listen_to_build_hanzi, page.page_id, seed, uiLang]);
 
   if (!master) return null;
 

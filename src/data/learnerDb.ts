@@ -61,6 +61,8 @@ export interface MasteryRecord {
   glyph: string;
   pinyin?: string;
   meaning?: string;
+  meaningVi?: string;
+  meaningEn?: string;
   lessonId?: string;
   stage: MasteryStage;
   correctCount: number;
@@ -358,10 +360,13 @@ export async function dbUpsertMastery(params: {
   glyph: string;
   pinyin?: string;
   meaning?: string;
+  meaningVi?: string;
+  meaningEn?: string;
   lessonId?: string;
   outcome?: 'pass' | 'close' | 'wrong' | 'encounter';
   allowSameDayAdvance?: boolean;
   enrollInReview?: boolean;
+  skipWrongIncrement?: boolean;
 }): Promise<MasteryRecord> {
   const db = await getDb();
   const prev = await db.get('mastery', params.itemId);
@@ -420,8 +425,10 @@ export async function dbUpsertMastery(params: {
       });
     }
   } else if (outcome === 'wrong') {
-    wrongCount++;
-    stage = Math.max(1, stage - 1) as MasteryStage;
+    if (!params.skipWrongIncrement) {
+      wrongCount++;
+      stage = Math.max(1, stage - 1) as MasteryStage;
+    }
     sr = computeNextReviewTransition({
       currentStage: prev?.reviewStageIndex ?? 0,
       outcome: 'wrong',
@@ -435,6 +442,8 @@ export async function dbUpsertMastery(params: {
     glyph: params.glyph,
     pinyin: params.pinyin ?? prev?.pinyin,
     meaning: params.meaning ?? prev?.meaning,
+    meaningVi: params.meaningVi ?? prev?.meaningVi,
+    meaningEn: params.meaningEn ?? prev?.meaningEn,
     lessonId: params.lessonId ?? prev?.lessonId,
     stage,
     correctCount,

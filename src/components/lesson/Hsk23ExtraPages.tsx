@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Check, CheckCircle2, ChevronDown, ChevronUp, Eye, Mic, RotateCcw, Volume2 } from 'lucide-react';
 import type {
   Hsk2WritingPracticePage,
@@ -542,17 +542,37 @@ export function NarrativeLessonView({
                           const checkOne = () => {
                             const cleanDraft = normalizeZh(draft);
                             const cleanSample = normalizeZh(pr.sample || '');
+                            const draftHanzi = [...cleanDraft].filter((c) => /[\u4e00-\u9fff]/.test(c));
+                            const sampleHanzi = [...cleanSample].filter((c) => /[\u4e00-\u9fff]/.test(c));
+                            const patternHanzi = [...normalizeZh(gp.title_zh || '')].filter((c) =>
+                              /[\u4e00-\u9fff]/.test(c)
+                            );
+                            const hasEnoughHanzi =
+                              draftHanzi.length >= 1 &&
+                              draftHanzi.length / Math.max(1, [...cleanDraft].length) >= 0.5;
+                            const sharedWithSample = sampleHanzi.filter((c) =>
+                              draftHanzi.includes(c)
+                            ).length;
+                            const matchesPattern =
+                              patternHanzi.length > 0 &&
+                              patternHanzi.some((c) => draftHanzi.includes(c));
                             const ok =
-                              Boolean(cleanDraft) &&
+                              hasEnoughHanzi &&
                               (!cleanSample ||
                                 cleanDraft.includes(cleanSample) ||
                                 cleanSample.includes(cleanDraft) ||
-                                cleanDraft.length >= Math.max(2, cleanSample.length - 1));
+                                (sampleHanzi.length > 0 &&
+                                  sharedWithSample / sampleHanzi.length >= 0.4) ||
+                                (matchesPattern && draftHanzi.length >= Math.max(2, sampleHanzi.length - 1)));
                             if (ok) playCorrect();
                             else playWrong();
+                            const nextChecked: Record<string, 'ok' | 'err'> = {
+                              ...gpState.checked,
+                              [pk]: ok ? 'ok' : 'err',
+                            };
                             setExerciseState(gpKey, {
                               drafts: gpState.drafts,
-                              checked: { ...gpState.checked, [pk]: ok ? 'ok' : 'err' },
+                              checked: nextChecked,
                             });
                             logAttempt({
                               skill: 'grammar',
@@ -561,7 +581,16 @@ export function NarrativeLessonView({
                               itemId: pk,
                               correct: ok,
                             });
-                            onSignal('grammar_practice');
+                            const allPracticeKeys = (page.grammar_points ?? []).flatMap((g, gi) => {
+                              const k = g.grammar_id || `${page.page_id}_gp_${gi}`;
+                              return (g.practice ?? []).map((_: unknown, idx: number) => `${k}_pr_${idx}`);
+                            });
+                            if (
+                              allPracticeKeys.length > 0 &&
+                              allPracticeKeys.every((k) => nextChecked[k] === 'ok')
+                            ) {
+                              onSignal('grammar_practice');
+                            }
                           };
 
                           return (
@@ -743,7 +772,7 @@ export function WordExpansionView({
   );
 }
 
-/** HSK 3 Part 3: Word Bank (词语汇聚) — Sticky Inputs */
+/** HSK 3 Part 3: Word Bank (词语汇聚) — Unified FreezeDragCloze with optional Type Mode */
 export function WordBankView({
   page,
   lessonId,
@@ -754,6 +783,7 @@ export function WordBankView({
   onSignal: (signal: string) => void;
 }) {
   const { snapshot, setExerciseState, logAttempt, uiLang } = useLearner();
+  const [inputMode, setInputMode] = useState<'drag' | 'type'>('drag');
   const stateKey = `${page.page_id}:wb_cloze`;
   const persisted = (snapshot.exerciseState[stateKey] as
     | { answers: Record<number, string>; checked: boolean }
@@ -762,6 +792,19 @@ export function WordBankView({
   const answers = persisted.answers || {};
   const checked = Boolean(persisted.checked);
   const cloze = page.cloze ?? [];
+
+  const clozeOptions = useMemo(() => {
+    const seen = new Set<string>();
+    const list: Array<{ key: string; label: string; speakText: string }> = [];
+    for (const item of cloze) {
+      const primary = item.answer.split('/')[0].trim();
+      if (primary && !seen.has(primary)) {
+        seen.add(primary);
+        list.push({ key: primary, label: primary, speakText: primary });
+      }
+    }
+    return list;
+  }, [cloze]);
 
   const isAnswerMatch = (userVal: string, expected: string) => {
     const clean = userVal.trim();
@@ -843,60 +886,118 @@ export function WordBankView({
       )}
 
       {cloze.length > 0 && (
-        <section className="card stack-md">
+        <div className="stack-sm">
           <div className="row-between">
-            <h3>{tr(uiLang, 'Điền từ phù hợp', 'Fill in the Blanks')}</h3>
-            <button
-              type="button"
-              className="ghost icon-only"
-              onClick={() => setExerciseState(stateKey, { answers: {}, checked: false })}
-              aria-label={tr(uiLang, 'Làm lại', 'Reset')}
-            >
-              <RotateCcw size={15} />
-            </button>
+            <span className="eyebrow">{tr(uiLang, 'Chế độ làm bài', 'Practice Mode')}</span>
+            <div className="segmented">
+              <button
+                type="button"
+                className={inputMode === 'drag' ? 'active' : ''}
+                onClick={() => setInputMode('drag')}
+              >
+                {tr(uiLang, 'Kéo thả từ', 'Drag & Drop')}
+              </button>
+              <button
+                type="button"
+                className={inputMode === 'type' ? 'active' : ''}
+                onClick={() => setInputMode('type')}
+              >
+                {tr(uiLang, 'Gõ phím', 'Type Mode')}
+              </button>
+            </div>
           </div>
-          <div className="stack-sm">
-            {cloze.map((item) => {
-              const val = answers[item.no] ?? '';
-              const ok = checked && isAnswerMatch(val, item.answer);
-              return (
-                <div
-                  key={item.no}
-                  className="card-flat stack-xs"
-                  style={{
-                    background: !checked ? undefined : ok ? 'var(--word-soft)' : 'var(--rev-soft)',
-                  }}
+
+          {inputMode === 'drag' && clozeOptions.length > 0 ? (
+            <FreezeDragCloze
+              storageKey={`${page.page_id}:wb_drag_cloze`}
+              title={tr(uiLang, 'Điền từ phù hợp', 'Fill in the Blanks')}
+              subtitle={tr(
+                uiLang,
+                'Kéo thả từ bên trên vào ô trống (bấm ô đã điền để tháo)',
+                'Drag or click words above into each blank (click a filled blank to remove)'
+              )}
+              showKeyBadge={false}
+              options={clozeOptions}
+              items={cloze.map((it) => ({
+                id: String(it.no),
+                labelPrefix: `${it.no}.`,
+                prompt: it.sentence,
+                answer: it.answer.includes('/')
+                  ? it.answer.split('/').map((x) => x.trim())
+                  : it.answer,
+              }))}
+              onChecked={(results) => {
+                let allOk = true;
+                for (const r of results) {
+                  if (!r.correct) allOk = false;
+                  logAttempt({
+                    skill: 'reading',
+                    exType: 'word_bank',
+                    lessonId,
+                    itemId: `${page.page_id}_${r.id}`,
+                    correct: r.correct,
+                  });
+                }
+                if (allOk) onSignal('done');
+              }}
+            />
+          ) : (
+            <section className="card stack-md">
+              <div className="row-between">
+                <h3>{tr(uiLang, 'Điền từ phù hợp', 'Fill in the Blanks')}</h3>
+                <button
+                  type="button"
+                  className="ghost icon-only"
+                  onClick={() => setExerciseState(stateKey, { answers: {}, checked: false })}
+                  aria-label={tr(uiLang, 'Làm lại', 'Reset')}
                 >
-                  <div className="zh" style={{ fontSize: 17, fontWeight: 700 }}>
-                    {item.no}. {item.sentence}
-                  </div>
-                  <input
-                    type="text"
-                    className="zh"
-                    placeholder={tr(uiLang, 'Gõ từ tiếng Trung...', 'Type the Chinese word...')}
-                    value={val}
-                    onChange={(e) =>
-                      setExerciseState(stateKey, {
-                        answers: { ...answers, [item.no]: e.target.value },
-                        checked: false,
-                      })
-                    }
-                  />
-                  {checked && !ok && (
-                    <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--rev-ink)' }}>
-                      {tr(uiLang, 'Đáp án', 'Answer')}: <span className="zh">{item.answer}</span>
+                  <RotateCcw size={15} />
+                </button>
+              </div>
+              <div className="stack-sm">
+                {cloze.map((item) => {
+                  const val = answers[item.no] ?? '';
+                  const ok = checked && isAnswerMatch(val, item.answer);
+                  return (
+                    <div
+                      key={item.no}
+                      className="card-flat stack-xs"
+                      style={{
+                        background: !checked ? undefined : ok ? 'var(--word-soft)' : 'var(--rev-soft)',
+                      }}
+                    >
+                      <div className="zh" style={{ fontSize: 17, fontWeight: 700 }}>
+                        {item.no}. {item.sentence}
+                      </div>
+                      <input
+                        type="text"
+                        className="zh"
+                        placeholder={tr(uiLang, 'Gõ từ tiếng Trung...', 'Type the Chinese word...')}
+                        value={val}
+                        onChange={(e) =>
+                          setExerciseState(stateKey, {
+                            answers: { ...answers, [item.no]: e.target.value },
+                            checked: false,
+                          })
+                        }
+                      />
+                      {checked && !ok && (
+                        <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--rev-ink)' }}>
+                          {tr(uiLang, 'Đáp án', 'Answer')}: <span className="zh">{item.answer}</span>
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
-          <div>
-            <button type="button" className="primary" onClick={handleCheck}>
-              <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
-            </button>
-          </div>
-        </section>
+                  );
+                })}
+              </div>
+              <div>
+                <button type="button" className="primary" onClick={handleCheck}>
+                  <Check size={15} /> {tr(uiLang, 'Kiểm tra', 'Check')}
+                </button>
+              </div>
+            </section>
+          )}
+        </div>
       )}
     </div>
   );

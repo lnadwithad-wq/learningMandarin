@@ -86,7 +86,7 @@ export function ComprehensiveExercisesView({
         userSentence: picState.drafts[dp.id] || '',
       })),
       onResultsReady: () => {
-        onSignal('cloze_done');
+        onSignal('describe_done');
       },
     });
   };
@@ -159,7 +159,7 @@ export function ComprehensiveExercisesView({
           blocks={page.extra_words_ex_b}
           storagePrefix={page.page_id}
           lessonId={lessonId}
-          onDone={() => onSignal('cloze_done')}
+          onDone={() => onSignal('words_ex_b_done')}
         />
       )}
 
@@ -379,8 +379,20 @@ export function GuideBonusView({
   lessonId: string;
   onSignal: (signal: string) => void;
 }) {
-  const { showPinyin, logAttempt, showToast, uiLang } = useLearner();
-  const [checkedSummary, setCheckedSummary] = useState<Record<number, boolean>>({});
+  const { snapshot, setExerciseState, showPinyin, logAttempt, showToast, uiLang } = useLearner();
+  const stateKey = `${page.page_id}:guide`;
+  const persisted = (snapshot.exerciseState[stateKey] as
+    | { checkedSummary?: Record<number, boolean>; bonusDone?: boolean }
+    | undefined) ?? {};
+  const checkedSummary = persisted.checkedSummary ?? {};
+  const bonusDone = Boolean(persisted.bonusDone);
+
+  const checklist =
+    uiLang === 'en' && page.learning_summary?.checklist_en?.length
+      ? page.learning_summary.checklist_en
+      : page.learning_summary?.checklist_vi ?? [];
+
+  const needsManualComplete = !page.tongue_twister && checklist.length === 0;
 
   return (
     <div className="stack-lg">
@@ -475,11 +487,11 @@ export function GuideBonusView({
         </section>
       )}
 
-      {page.learning_summary && (
+      {page.learning_summary && checklist.length > 0 && (
         <section className="card stack-md">
           <h3>{tr(uiLang, 'Tổng kết tự kiểm tra', 'Self-Check Summary')}</h3>
           <div className="stack-xs">
-            {page.learning_summary.checklist_vi.map((item, idx) => {
+            {checklist.map((item, idx) => {
               const checked = Boolean(checkedSummary[idx]);
               return (
                 <button
@@ -494,13 +506,11 @@ export function GuideBonusView({
                   }}
                   onClick={() => {
                     playPop();
-                    setCheckedSummary((p) => {
-                      const next = { ...p, [idx]: !p[idx] };
-                      if (Object.values(next).filter(Boolean).length >= page.learning_summary!.checklist_vi.length) {
-                        onSignal('summary_done');
-                      }
-                      return next;
-                    });
+                    const next = { ...checkedSummary, [idx]: !checkedSummary[idx] };
+                    setExerciseState(stateKey, { ...persisted, checkedSummary: next });
+                    if (Object.values(next).filter(Boolean).length >= checklist.length) {
+                      onSignal('summary_done');
+                    }
                   }}
                 >
                   <CheckCircle2
@@ -513,6 +523,25 @@ export function GuideBonusView({
             })}
           </div>
         </section>
+      )}
+
+      {needsManualComplete && (
+        <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+          <button
+            type="button"
+            className={bonusDone ? 'jade' : 'primary'}
+            onClick={() => {
+              playCorrect();
+              setExerciseState(stateKey, { ...persisted, bonusDone: true });
+              onSignal('bonus_viewed');
+            }}
+          >
+            <CheckCircle2 size={15} />{' '}
+            {bonusDone
+              ? tr(uiLang, 'Đã hoàn thành', 'Completed')
+              : tr(uiLang, 'Đánh dấu đã đọc xong', 'Mark as Read')}
+          </button>
+        </div>
       )}
     </div>
   );

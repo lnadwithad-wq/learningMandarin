@@ -126,10 +126,13 @@ interface LearnerContextValue {
     glyph: string;
     pinyin?: string;
     meaning?: string;
+    meaningVi?: string;
+    meaningEn?: string;
     lessonId?: string;
     outcome?: 'pass' | 'close' | 'wrong' | 'encounter';
     allowSameDayAdvance?: boolean;
     enrollInReview?: boolean;
+    skipWrongIncrement?: boolean;
   }) => Promise<void>;
   logAttempt: (attempt: Omit<AttemptRecord, 'id' | 'updatedAt'>) => Promise<void>;
   recordPageSignal: (

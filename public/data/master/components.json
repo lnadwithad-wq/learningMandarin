@@ -10,8 +10,7 @@
     "han_viet": "Nhất",
     "pinyin": "yī",
     "meaning_vi": "số một, nét ngang",
-    "distinct_char_count": 50,
-    "meaning_en": "one"
+    "distinct_char_count": 50
   },
   "R_0002": {
     "component_id": "R_0002",
@@ -24,8 +23,7 @@
     "han_viet": "Cổn",
     "pinyin": "gǔn",
     "meaning_vi": "nét sổ dọc",
-    "distinct_char_count": 14,
-    "meaning_en": "vertical line"
+    "distinct_char_count": 14
   },
   "R_0003": {
     "component_id": "R_0003",
@@ -38,8 +36,7 @@
     "han_viet": "Chủ",
     "pinyin": "zhǔ",
     "meaning_vi": "nét chấm",
-    "distinct_char_count": 16,
-    "meaning_en": "dot"
+    "distinct_char_count": 16
   },
   "R_0004": {
     "component_id": "R_0004",
@@ -52,8 +49,7 @@
     "han_viet": "Phiệt",
     "pinyin": "piě",
     "meaning_vi": "nét phẩy",
-    "distinct_char_count": 21,
-    "meaning_en": "left-falling slash"
+    "distinct_char_count": 21
   },
   "R_0005": {
     "component_id": "R_0005",
@@ -66,8 +62,7 @@
     "han_viet": "Ất",
     "pinyin": "yǐ",
     "meaning_vi": "can Ất, uốn cong",
-    "distinct_char_count": 9,
-    "meaning_en": "second (in order); the second party (in a contract)"
+    "distinct_char_count": 9
   },
   "R_0006": {
     "component_id": "R_0006",
@@ -80,8 +75,7 @@
     "han_viet": "Quyết",
     "pinyin": "jué",
     "meaning_vi": "nét sổ móc",
-    "distinct_char_count": 3,
-    "meaning_en": "vertical hook"
+    "distinct_char_count": 3
   },
   "R_0007": {
     "component_id": "R_0007",
@@ -94,8 +88,7 @@
     "han_viet": "Nhị",
     "pinyin": "èr",
     "meaning_vi": "số hai",
-    "distinct_char_count": 11,
-    "meaning_en": "two"
+    "distinct_char_count": 11
   },
   "R_0008": {
     "component_id": "R_0008",
@@ -108,8 +101,7 @@
     "han_viet": "Đầu",
     "pinyin": "tóu",
     "meaning_vi": "nắp đậy, phần đầu",
-    "distinct_char_count": 14,
-    "meaning_en": "lid; top cover"
+    "distinct_char_count": 14
   },
   "R_0009": {
     "component_id": "R_0009",
@@ -122,8 +114,7 @@
     "han_viet": "Nhân",
     "pinyin": "rén",
     "meaning_vi": "con người",
-    "distinct_char_count": 72,
-    "meaning_en": "person; people"
+    "distinct_char_count": 72
   },
   "R_0010": {
     "component_id": "R_0010",
@@ -136,8 +127,7 @@
     "han_viet": "Nhi",
     "pinyin": "ér",
     "meaning_vi": "trẻ con, đôi chân người",
-    "distinct_char_count": 13,
-    "meaning_en": "child; son; retroflex suffix"
+    "distinct_char_count": 13
   },
   "R_0011": {
     "component_id": "R_0011",
@@ -150,8 +140,7 @@
     "han_viet": "Nhập",
     "pinyin": "rù",
     "meaning_vi": "đi vào",
-    "distinct_char_count": 1,
-    "meaning_en": "to enter; to go into; to join"
+    "distinct_char_count": 1
   },
   "R_0012": {
     "component_id": "R_0012",
@@ -164,8 +153,7 @@
     "han_viet": "Bát",
     "pinyin": "bā",
     "meaning_vi": "số tám, chia tách",
-    "distinct_char_count": 33,
-    "meaning_en": "eight"
+    "distinct_char_count": 33
   },
   "R_0013": {
     "component_id": "R_0013",
@@ -178,8 +166,7 @@
     "han_viet": "Quynh",
     "pinyin": "jiōng",
     "meaning_vi": "vùng biên giới, khung ngoài",
-    "distinct_char_count": 8,
-    "meaning_en": "wide; down box"
+    "distinct_char_count": 8
   },
   "R_0014": {
     "component_id": "R_0014",
@@ -192,8 +179,7 @@
     "han_viet": "Mịch",
     "pinyin": "mì",
     "meaning_vi": "trùm khăn, che phủ",
-    "distinct_char_count": 12,
-    "meaning_en": "cover; cloth cover"
+    "distinct_char_count": 12
   },
   "R_0015": {
     "component_id": "R_0015",
@@ -206,8 +192,7 @@
     "han_viet": "Băng",
     "pinyin": "bīng",
     "meaning_vi": "nước đá, băng giá",
-    "distinct_char_count": 13,
-    "meaning_en": "ice"
+    "distinct_char_count": 13
   },
   "R_0016": {
     "component_id": "R_0016",
@@ -220,8 +205,7 @@
     "han_viet": "Kỷ",
     "pinyin": "jǐ",
     "meaning_vi": "cái bàn nhỏ, ghế tựa",
-    "distinct_char_count": 9,
-    "meaning_en": "how many; a few; several"
+    "distinct_char_count": 9
   },
   "R_0017": {
     "component_id": "R_0017",
@@ -234,8 +218,7 @@
     "han_viet": "Khảm",
     "pinyin": "kǎn",
     "meaning_vi": "há miệng, hố sâu",
-    "distinct_char_count": 2,
-    "meaning_en": "open box; receptacle"
+    "distinct_char_count": 2
   },
   "R_0018": {
     "component_id": "R_0018",
@@ -248,8 +231,7 @@
     "han_viet": "Đao",
     "pinyin": "dāo",
     "meaning_vi": "con dao, cắt gọt",
-    "distinct_char_count": 33,
-    "meaning_en": "knife; blade; single-edged sword"
+    "distinct_char_count": 33
   },
   "R_0019": {
     "component_id": "R_0019",
@@ -262,8 +244,7 @@
     "han_viet": "Lực",
     "pinyin": "lì",
     "meaning_vi": "sức mạnh, nỗ lực",
-    "distinct_char_count": 17,
-    "meaning_en": "power; force; strength"
+    "distinct_char_count": 17
   },
   "R_0020": {
     "component_id": "R_0020",
@@ -276,8 +257,7 @@
     "han_viet": "Bao",
     "pinyin": "bāo",
     "meaning_vi": "bao bọc, ôm trọn",
-    "distinct_char_count": 5,
-    "meaning_en": "wrap; embrace"
+    "distinct_char_count": 5
   },
   "R_0021": {
     "component_id": "R_0021",
@@ -290,8 +270,7 @@
     "han_viet": "Chủy",
     "pinyin": "bǐ",
     "meaning_vi": "cái thìa, dao găm",
-    "distinct_char_count": 12,
-    "meaning_en": "spoon; dagger"
+    "distinct_char_count": 12
   },
   "R_0022": {
     "component_id": "R_0022",
@@ -304,8 +283,7 @@
     "han_viet": "Phương",
     "pinyin": "fāng",
     "meaning_vi": "cái hộp đựng đồ",
-    "distinct_char_count": 2,
-    "meaning_en": "right open box"
+    "distinct_char_count": 2
   },
   "R_0023": {
     "component_id": "R_0023",
@@ -318,8 +296,7 @@
     "han_viet": "Hệ",
     "pinyin": "xǐ",
     "meaning_vi": "che đậy, giấu giếm",
-    "distinct_char_count": 0,
-    "meaning_en": "hiding enclosure"
+    "distinct_char_count": 0
   },
   "R_0024": {
     "component_id": "R_0024",
@@ -332,8 +309,7 @@
     "han_viet": "Thập",
     "pinyin": "shí",
     "meaning_vi": "số mười, đầy đủ",
-    "distinct_char_count": 23,
-    "meaning_en": "ten"
+    "distinct_char_count": 23
   },
   "R_0025": {
     "component_id": "R_0025",
@@ -346,8 +322,7 @@
     "han_viet": "Bốc",
     "pinyin": "bǔ",
     "meaning_vi": "xem bói",
-    "distinct_char_count": 12,
-    "meaning_en": "divination"
+    "distinct_char_count": 12
   },
   "R_0026": {
     "component_id": "R_0026",
@@ -360,8 +335,7 @@
     "han_viet": "Tiết",
     "pinyin": "jié",
     "meaning_vi": "đốt tre, ấn tín, người quỳ",
-    "distinct_char_count": 11,
-    "meaning_en": "seal; kneeling person"
+    "distinct_char_count": 11
   },
   "R_0027": {
     "component_id": "R_0027",
@@ -374,8 +348,7 @@
     "han_viet": "Hán",
     "pinyin": "hǎn",
     "meaning_vi": "sườn núi, vách đá, nhà xưởng",
-    "distinct_char_count": 12,
-    "meaning_en": "factory; yard; depot"
+    "distinct_char_count": 12
   },
   "R_0028": {
     "component_id": "R_0028",
@@ -388,8 +361,7 @@
     "han_viet": "Tư",
     "pinyin": "sī",
     "meaning_vi": "riêng tư",
-    "distinct_char_count": 10,
-    "meaning_en": "private"
+    "distinct_char_count": 10
   },
   "R_0029": {
     "component_id": "R_0029",
@@ -402,8 +374,7 @@
     "han_viet": "Hựu",
     "pinyin": "yòu",
     "meaning_vi": "bàn tay phải, lại nữa",
-    "distinct_char_count": 39,
-    "meaning_en": "again (already happened); also"
+    "distinct_char_count": 39
   },
   "R_0030": {
     "component_id": "R_0030",
@@ -416,8 +387,7 @@
     "han_viet": "Khẩu",
     "pinyin": "kǒu",
     "meaning_vi": "cái miệng, lời nói, ăn uống",
-    "distinct_char_count": 111,
-    "meaning_en": "mouth; measure word for family members"
+    "distinct_char_count": 111
   },
   "R_0031": {
     "component_id": "R_0031",
@@ -430,8 +400,7 @@
     "han_viet": "Vi",
     "pinyin": "wéi",
     "meaning_vi": "vây quanh, ranh giới",
-    "distinct_char_count": 10,
-    "meaning_en": "enclosure; border"
+    "distinct_char_count": 10
   },
   "R_0032": {
     "component_id": "R_0032",
@@ -444,8 +413,7 @@
     "han_viet": "Thổ",
     "pinyin": "tǔ",
     "meaning_vi": "đất đai, địa điểm",
-    "distinct_char_count": 34,
-    "meaning_en": "soil; earth; dust"
+    "distinct_char_count": 34
   },
   "R_0033": {
     "component_id": "R_0033",
@@ -458,8 +426,7 @@
     "han_viet": "Sĩ",
     "pinyin": "shì",
     "meaning_vi": "kẻ sĩ, học giả, chiến sĩ",
-    "distinct_char_count": 5,
-    "meaning_en": "scholar; warrior"
+    "distinct_char_count": 5
   },
   "R_0034": {
     "component_id": "R_0034",
@@ -472,8 +439,7 @@
     "han_viet": "Trĩ",
     "pinyin": "zhǐ",
     "meaning_vi": "đi chậm từ phía sau",
-    "distinct_char_count": 13,
-    "meaning_en": "go slowly"
+    "distinct_char_count": 13
   },
   "R_0035": {
     "component_id": "R_0035",
@@ -486,8 +452,7 @@
     "han_viet": "Tuy",
     "pinyin": "suī",
     "meaning_vi": "đi chậm rãi",
-    "distinct_char_count": 0,
-    "meaning_en": "walk slowly"
+    "distinct_char_count": 0
   },
   "R_0036": {
     "component_id": "R_0036",
@@ -500,8 +465,7 @@
     "han_viet": "Tịch",
     "pinyin": "xī",
     "meaning_vi": "chiều tối, hoàng hôn",
-    "distinct_char_count": 8,
-    "meaning_en": "evening; sunset"
+    "distinct_char_count": 8
   },
   "R_0037": {
     "component_id": "R_0037",
@@ -514,8 +478,7 @@
     "han_viet": "Đại",
     "pinyin": "dà",
     "meaning_vi": "to lớn",
-    "distinct_char_count": 21,
-    "meaning_en": "big; large; old (age)"
+    "distinct_char_count": 21
   },
   "R_0038": {
     "component_id": "R_0038",
@@ -528,8 +491,7 @@
     "han_viet": "Nữ",
     "pinyin": "nǚ",
     "meaning_vi": "phụ nữ, con gái",
-    "distinct_char_count": 21,
-    "meaning_en": "female"
+    "distinct_char_count": 21
   },
   "R_0039": {
     "component_id": "R_0039",
@@ -542,8 +504,7 @@
     "han_viet": "Tử",
     "pinyin": "zǐ",
     "meaning_vi": "con cái, trẻ nhỏ",
-    "distinct_char_count": 9,
-    "meaning_en": "(noun suffix, as in 桌子 \"table\")"
+    "distinct_char_count": 9
   },
   "R_0040": {
     "component_id": "R_0040",
@@ -556,8 +517,7 @@
     "han_viet": "Miên",
     "pinyin": "mián",
     "meaning_vi": "mái nhà, che chở",
-    "distinct_char_count": 21,
-    "meaning_en": "roof; shelter"
+    "distinct_char_count": 21
   },
   "R_0041": {
     "component_id": "R_0041",
@@ -570,8 +530,7 @@
     "han_viet": "Thốn",
     "pinyin": "cùn",
     "meaning_vi": "tấc, đơn vị đo, bàn tay",
-    "distinct_char_count": 17,
-    "meaning_en": "cun (Chinese inch, about 3.3 cm); inch"
+    "distinct_char_count": 17
   },
   "R_0042": {
     "component_id": "R_0042",
@@ -584,8 +543,7 @@
     "han_viet": "Tiểu",
     "pinyin": "xiǎo",
     "meaning_vi": "nhỏ bé",
-    "distinct_char_count": 17,
-    "meaning_en": "small; little; young"
+    "distinct_char_count": 17
   },
   "R_0043": {
     "component_id": "R_0043",
@@ -598,8 +556,7 @@
     "han_viet": "Uông",
     "pinyin": "wāng",
     "meaning_vi": "chân yếu, khập khiễng",
-    "distinct_char_count": 0,
-    "meaning_en": "lame"
+    "distinct_char_count": 0
   },
   "R_0044": {
     "component_id": "R_0044",
@@ -612,8 +569,7 @@
     "han_viet": "Thi",
     "pinyin": "shī",
     "meaning_vi": "thân thể, xác chết, mái nhà",
-    "distinct_char_count": 9,
-    "meaning_en": "body; corpse; shelter"
+    "distinct_char_count": 9
   },
   "R_0045": {
     "component_id": "R_0045",
@@ -626,8 +582,7 @@
     "han_viet": "Triệt",
     "pinyin": "chè",
     "meaning_vi": "mầm non, cỏ mới mọc",
-    "distinct_char_count": 1,
-    "meaning_en": "sprout"
+    "distinct_char_count": 1
   },
   "R_0046": {
     "component_id": "R_0046",
@@ -640,8 +595,7 @@
     "han_viet": "Sơn",
     "pinyin": "shān",
     "meaning_vi": "ngọn núi",
-    "distinct_char_count": 2,
-    "meaning_en": "mountain; hill"
+    "distinct_char_count": 2
   },
   "R_0047": {
     "component_id": "R_0047",
@@ -654,8 +608,7 @@
     "han_viet": "Xuyên",
     "pinyin": "chuān",
     "meaning_vi": "dòng sông",
-    "distinct_char_count": 3,
-    "meaning_en": "river"
+    "distinct_char_count": 3
   },
   "R_0048": {
     "component_id": "R_0048",
@@ -668,8 +621,7 @@
     "han_viet": "Công",
     "pinyin": "gōng",
     "meaning_vi": "công việc, người thợ, thước thợ",
-    "distinct_char_count": 11,
-    "meaning_en": "work; worker; industry"
+    "distinct_char_count": 11
   },
   "R_0049": {
     "component_id": "R_0049",
@@ -682,8 +634,7 @@
     "han_viet": "Kỷ",
     "pinyin": "jǐ",
     "meaning_vi": "bản thân mình",
-    "distinct_char_count": 8,
-    "meaning_en": "self; oneself"
+    "distinct_char_count": 8
   },
   "R_0050": {
     "component_id": "R_0050",
@@ -696,8 +647,7 @@
     "han_viet": "Cân",
     "pinyin": "jīn",
     "meaning_vi": "cái khăn, vải vóc",
-    "distinct_char_count": 9,
-    "meaning_en": "cloth; towel"
+    "distinct_char_count": 9
   },
   "R_0051": {
     "component_id": "R_0051",
@@ -710,8 +660,7 @@
     "han_viet": "Can",
     "pinyin": "gān",
     "meaning_vi": "cái khiên, can thiệp, khô ráo",
-    "distinct_char_count": 5,
-    "meaning_en": "to do; to work"
+    "distinct_char_count": 5
   },
   "R_0052": {
     "component_id": "R_0052",
@@ -724,8 +673,7 @@
     "han_viet": "Yêu",
     "pinyin": "yāo",
     "meaning_vi": "nhỏ bé, sợi tơ nhỏ",
-    "distinct_char_count": 0,
-    "meaning_en": "tiny; short thread"
+    "distinct_char_count": 0
   },
   "R_0053": {
     "component_id": "R_0053",
@@ -738,8 +686,7 @@
     "han_viet": "Nghiễm",
     "pinyin": "yǎn",
     "meaning_vi": "mái nhà lớn, kiến trúc",
-    "distinct_char_count": 14,
-    "meaning_en": "wide; numerous; to spread"
+    "distinct_char_count": 14
   },
   "R_0054": {
     "component_id": "R_0054",
@@ -752,8 +699,7 @@
     "han_viet": "Dẫn",
     "pinyin": "yǐn",
     "meaning_vi": "bước dài, kéo dài",
-    "distinct_char_count": 4,
-    "meaning_en": "long stride"
+    "distinct_char_count": 4
   },
   "R_0055": {
     "component_id": "R_0055",
@@ -766,8 +712,7 @@
     "han_viet": "Củng",
     "pinyin": "gǒng",
     "meaning_vi": "chắp hai tay",
-    "distinct_char_count": 3,
-    "meaning_en": "two hands joined"
+    "distinct_char_count": 3
   },
   "R_0056": {
     "component_id": "R_0056",
@@ -780,8 +725,7 @@
     "han_viet": "Dặc",
     "pinyin": "yì",
     "meaning_vi": "cọc gỗ, mũi tên buộc dây",
-    "distinct_char_count": 4,
-    "meaning_en": "shoot; arrow"
+    "distinct_char_count": 4
   },
   "R_0057": {
     "component_id": "R_0057",
@@ -794,8 +738,7 @@
     "han_viet": "Cung",
     "pinyin": "gōng",
     "meaning_vi": "cây cung bắn tên",
-    "distinct_char_count": 3,
-    "meaning_en": "a bow (weapon); to bend; to arch (one's back etc)"
+    "distinct_char_count": 3
   },
   "R_0058": {
     "component_id": "R_0058",
@@ -808,8 +751,7 @@
     "han_viet": "Kệ",
     "pinyin": "jì",
     "meaning_vi": "đầu con nhím, bàn tay",
-    "distinct_char_count": 7,
-    "meaning_en": "snout; hand"
+    "distinct_char_count": 7
   },
   "R_0059": {
     "component_id": "R_0059",
@@ -822,8 +764,7 @@
     "han_viet": "Sam",
     "pinyin": "shān",
     "meaning_vi": "lông tóc dài, hoa văn trang trí",
-    "distinct_char_count": 8,
-    "meaning_en": "bristle; beard; pattern"
+    "distinct_char_count": 8
   },
   "R_0060": {
     "component_id": "R_0060",
@@ -836,8 +777,7 @@
     "han_viet": "Xích",
     "pinyin": "chì",
     "meaning_vi": "bước chân trái, đi bộ",
-    "distinct_char_count": 5,
-    "meaning_en": "step; walk"
+    "distinct_char_count": 5
   },
   "R_0061": {
     "component_id": "R_0061",
@@ -850,8 +790,7 @@
     "han_viet": "Tâm",
     "pinyin": "xīn",
     "meaning_vi": "trái tim, tâm tư, tình cảm",
-    "distinct_char_count": 27,
-    "meaning_en": "heart; mind; intention"
+    "distinct_char_count": 27
   },
   "R_0062": {
     "component_id": "R_0062",
@@ -864,8 +803,7 @@
     "han_viet": "Qua",
     "pinyin": "gē",
     "meaning_vi": "cây giáo, vũ khí, chiến tranh",
-    "distinct_char_count": 5,
-    "meaning_en": "halberd; weapon"
+    "distinct_char_count": 5
   },
   "R_0063": {
     "component_id": "R_0063",
@@ -878,8 +816,7 @@
     "han_viet": "Hộ",
     "pinyin": "hù",
     "meaning_vi": "cánh cửa một cánh, hộ gia đình",
-    "distinct_char_count": 5,
-    "meaning_en": "door; household"
+    "distinct_char_count": 5
   },
   "R_0064": {
     "component_id": "R_0064",
@@ -892,8 +829,7 @@
     "han_viet": "Thủ",
     "pinyin": "shǒu",
     "meaning_vi": "bàn tay, động tác tay",
-    "distinct_char_count": 32,
-    "meaning_en": "hand"
+    "distinct_char_count": 32
   },
   "R_0065": {
     "component_id": "R_0065",
@@ -906,8 +842,7 @@
     "han_viet": "Chi",
     "pinyin": "zhī",
     "meaning_vi": "cành nhánh, chống đỡ",
-    "distinct_char_count": 1,
-    "meaning_en": "measure word for pens/songs; to support"
+    "distinct_char_count": 1
   },
   "R_0066": {
     "component_id": "R_0066",
@@ -920,8 +855,7 @@
     "han_viet": "Phộc",
     "pinyin": "pū",
     "meaning_vi": "cầm gậy đánh nhẹ, hành động",
-    "distinct_char_count": 13,
-    "meaning_en": "tap; strike; action"
+    "distinct_char_count": 13
   },
   "R_0067": {
     "component_id": "R_0067",
@@ -934,8 +868,7 @@
     "han_viet": "Văn",
     "pinyin": "wén",
     "meaning_vi": "văn tự, hoa văn, văn hóa",
-    "distinct_char_count": 3,
-    "meaning_en": "language; culture; writing"
+    "distinct_char_count": 3
   },
   "R_0068": {
     "component_id": "R_0068",
@@ -948,8 +881,7 @@
     "han_viet": "Đẩu",
     "pinyin": "dǒu",
     "meaning_vi": "cái đấu đong gạo",
-    "distinct_char_count": 1,
-    "meaning_en": "to fight; to struggle; to condemn"
+    "distinct_char_count": 1
   },
   "R_0069": {
     "component_id": "R_0069",
@@ -962,8 +894,7 @@
     "han_viet": "Cân",
     "pinyin": "jīn",
     "meaning_vi": "cái rìu, đơn vị cân",
-    "distinct_char_count": 6,
-    "meaning_en": "jin (half a kilogram)"
+    "distinct_char_count": 6
   },
   "R_0070": {
     "component_id": "R_0070",
@@ -976,8 +907,7 @@
     "han_viet": "Phương",
     "pinyin": "fāng",
     "meaning_vi": "hình vuông, phương hướng",
-    "distinct_char_count": 8,
-    "meaning_en": "square; power or involution (math.); upright"
+    "distinct_char_count": 8
   },
   "R_0071": {
     "component_id": "R_0071",
@@ -990,8 +920,7 @@
     "han_viet": "Vô",
     "pinyin": "wú",
     "meaning_vi": "không có",
-    "distinct_char_count": 2,
-    "meaning_en": "to lack; not to have; no"
+    "distinct_char_count": 2
   },
   "R_0072": {
     "component_id": "R_0072",
@@ -1004,8 +933,7 @@
     "han_viet": "Nhật",
     "pinyin": "rì",
     "meaning_vi": "mặt trời, ngày, thời gian",
-    "distinct_char_count": 50,
-    "meaning_en": "day; day of the month; sun"
+    "distinct_char_count": 50
   },
   "R_0073": {
     "component_id": "R_0073",
@@ -1018,8 +946,7 @@
     "han_viet": "Viết",
     "pinyin": "yuē",
     "meaning_vi": "nói rằng",
-    "distinct_char_count": 1,
-    "meaning_en": "to speak; to say"
+    "distinct_char_count": 1
   },
   "R_0074": {
     "component_id": "R_0074",
@@ -1032,8 +959,7 @@
     "han_viet": "Nguyệt",
     "pinyin": "yuè",
     "meaning_vi": "mặt trăng, tháng (hoặc biến thể bộ Nhục)",
-    "distinct_char_count": 9,
-    "meaning_en": "month; moon"
+    "distinct_char_count": 9
   },
   "R_0075": {
     "component_id": "R_0075",
@@ -1046,8 +972,7 @@
     "han_viet": "Mộc",
     "pinyin": "mù",
     "meaning_vi": "cây cối, gỗ",
-    "distinct_char_count": 52,
-    "meaning_en": "wood; tree"
+    "distinct_char_count": 52
   },
   "R_0076": {
     "component_id": "R_0076",
@@ -1060,8 +985,7 @@
     "han_viet": "Khiếm",
     "pinyin": "qiàn",
     "meaning_vi": "ngáp, thiếu thốn, há miệng",
-    "distinct_char_count": 5,
-    "meaning_en": "to owe; to lack; to raise slightly (a part of one's body)"
+    "distinct_char_count": 5
   },
   "R_0077": {
     "component_id": "R_0077",
@@ -1074,8 +998,7 @@
     "han_viet": "Chỉ",
     "pinyin": "zhǐ",
     "meaning_vi": "dừng lại, bàn chân",
-    "distinct_char_count": 8,
-    "meaning_en": "to stop; to prohibit; until"
+    "distinct_char_count": 8
   },
   "R_0078": {
     "component_id": "R_0078",
@@ -1088,8 +1011,7 @@
     "han_viet": "Đãi",
     "pinyin": "dǎi",
     "meaning_vi": "xương vỡ, chết chóc, xấu xa",
-    "distinct_char_count": 3,
-    "meaning_en": "death; bad"
+    "distinct_char_count": 3
   },
   "R_0079": {
     "component_id": "R_0079",
@@ -1102,8 +1024,7 @@
     "han_viet": "Thù",
     "pinyin": "shū",
     "meaning_vi": "cây gậy dài, binh khí",
-    "distinct_char_count": 5,
-    "meaning_en": "weapon; pole"
+    "distinct_char_count": 5
   },
   "R_0080": {
     "component_id": "R_0080",
@@ -1116,8 +1037,7 @@
     "han_viet": "Vô",
     "pinyin": "wú",
     "meaning_vi": "chớ, đừng (liên hệ mẫu/mẹ)",
-    "distinct_char_count": 1,
-    "meaning_en": "do not"
+    "distinct_char_count": 1
   },
   "R_0081": {
     "component_id": "R_0081",
@@ -1130,8 +1050,7 @@
     "han_viet": "Tỷ",
     "pinyin": "bǐ",
     "meaning_vi": "so sánh, sánh vai",
-    "distinct_char_count": 2,
-    "meaning_en": "than (in comparisons); to compare"
+    "distinct_char_count": 2
   },
   "R_0082": {
     "component_id": "R_0082",
@@ -1144,8 +1063,7 @@
     "han_viet": "Mao",
     "pinyin": "máo",
     "meaning_vi": "lông, tóc",
-    "distinct_char_count": 2,
-    "meaning_en": "mao (one tenth of a yuan)"
+    "distinct_char_count": 2
   },
   "R_0083": {
     "component_id": "R_0083",
@@ -1158,8 +1076,7 @@
     "han_viet": "Thị",
     "pinyin": "shì",
     "meaning_vi": "họ tộc, gia tộc",
-    "distinct_char_count": 4,
-    "meaning_en": "clan; family"
+    "distinct_char_count": 4
   },
   "R_0084": {
     "component_id": "R_0084",
@@ -1172,8 +1089,7 @@
     "han_viet": "Khí",
     "pinyin": "qì",
     "meaning_vi": "hơi thở, không khí, khí chất",
-    "distinct_char_count": 2,
-    "meaning_en": "to make angry; anger; air"
+    "distinct_char_count": 2
   },
   "R_0085": {
     "component_id": "R_0085",
@@ -1186,8 +1102,7 @@
     "han_viet": "Thủy",
     "pinyin": "shuǐ",
     "meaning_vi": "nước, chất lỏng",
-    "distinct_char_count": 36,
-    "meaning_en": "water"
+    "distinct_char_count": 36
   },
   "R_0086": {
     "component_id": "R_0086",
@@ -1200,8 +1115,7 @@
     "han_viet": "Hỏa",
     "pinyin": "huǒ",
     "meaning_vi": "lửa, nhiệt độ, nấu nướng",
-    "distinct_char_count": 14,
-    "meaning_en": "fire"
+    "distinct_char_count": 14
   },
   "R_0087": {
     "component_id": "R_0087",
@@ -1214,8 +1128,7 @@
     "han_viet": "Trảo",
     "pinyin": "zhǎo",
     "meaning_vi": "móng vuốt, bàn tay chụp xuống",
-    "distinct_char_count": 8,
-    "meaning_en": "claw; hand"
+    "distinct_char_count": 8
   },
   "R_0088": {
     "component_id": "R_0088",
@@ -1228,8 +1141,7 @@
     "han_viet": "Phụ",
     "pinyin": "fù",
     "meaning_vi": "người cha",
-    "distinct_char_count": 3,
-    "meaning_en": "father"
+    "distinct_char_count": 3
   },
   "R_0089": {
     "component_id": "R_0089",
@@ -1242,8 +1154,7 @@
     "han_viet": "Hào",
     "pinyin": "yáo",
     "meaning_vi": "hào quẻ Kinh Dịch, giao nhau",
-    "distinct_char_count": 0,
-    "meaning_en": "mix; trigram lines"
+    "distinct_char_count": 0
   },
   "R_0090": {
     "component_id": "R_0090",
@@ -1256,8 +1167,7 @@
     "han_viet": "Tường",
     "pinyin": "qiáng",
     "meaning_vi": "mảnh gỗ xẻ dọc, cái giường",
-    "distinct_char_count": 3,
-    "meaning_en": "split wood; bed"
+    "distinct_char_count": 3
   },
   "R_0091": {
     "component_id": "R_0091",
@@ -1270,8 +1180,7 @@
     "han_viet": "Phiến",
     "pinyin": "piàn",
     "meaning_vi": "mảnh, lát mỏng, tấm",
-    "distinct_char_count": 2,
-    "meaning_en": "measure word for slices, pieces, tablets"
+    "distinct_char_count": 2
   },
   "R_0092": {
     "component_id": "R_0092",
@@ -1284,8 +1193,7 @@
     "han_viet": "Nha",
     "pinyin": "yá",
     "meaning_vi": "cái răng",
-    "distinct_char_count": 1,
-    "meaning_en": "tooth"
+    "distinct_char_count": 1
   },
   "R_0093": {
     "component_id": "R_0093",
@@ -1298,8 +1206,7 @@
     "han_viet": "Ngưu",
     "pinyin": "niú",
     "meaning_vi": "con trâu, con bò",
-    "distinct_char_count": 8,
-    "meaning_en": "cow; ox; cattle"
+    "distinct_char_count": 8
   },
   "R_0094": {
     "component_id": "R_0094",
@@ -1312,8 +1219,7 @@
     "han_viet": "Khuyển",
     "pinyin": "quǎn",
     "meaning_vi": "con chó, loài thú",
-    "distinct_char_count": 8,
-    "meaning_en": "dog; beast"
+    "distinct_char_count": 8
   },
   "R_0095": {
     "component_id": "R_0095",
@@ -1326,8 +1232,7 @@
     "han_viet": "Huyền",
     "pinyin": "xuán",
     "meaning_vi": "màu đen thẫm, huyền bí",
-    "distinct_char_count": 0,
-    "meaning_en": "black; mysterious"
+    "distinct_char_count": 0
   },
   "R_0096": {
     "component_id": "R_0096",
@@ -1340,8 +1245,7 @@
     "han_viet": "Ngọc",
     "pinyin": "yù",
     "meaning_vi": "đá quý, ngọc báu",
-    "distinct_char_count": 9,
-    "meaning_en": "jade"
+    "distinct_char_count": 9
   },
   "R_0097": {
     "component_id": "R_0097",
@@ -1354,8 +1258,7 @@
     "han_viet": "Qua",
     "pinyin": "guā",
     "meaning_vi": "quả dưa",
-    "distinct_char_count": 0,
-    "meaning_en": "melon"
+    "distinct_char_count": 0
   },
   "R_0098": {
     "component_id": "R_0098",
@@ -1368,8 +1271,7 @@
     "han_viet": "Ngõa",
     "pinyin": "wǎ",
     "meaning_vi": "ngói lợp, đồ gốm sứ",
-    "distinct_char_count": 1,
-    "meaning_en": "roof tile"
+    "distinct_char_count": 1
   },
   "R_0099": {
     "component_id": "R_0099",
@@ -1382,8 +1284,7 @@
     "han_viet": "Cam",
     "pinyin": "gān",
     "meaning_vi": "vị ngọt",
-    "distinct_char_count": 3,
-    "meaning_en": "sweet"
+    "distinct_char_count": 3
   },
   "R_0100": {
     "component_id": "R_0100",
@@ -1396,8 +1297,7 @@
     "han_viet": "Sinh",
     "pinyin": "shēng",
     "meaning_vi": "sinh trưởng, sự sống",
-    "distinct_char_count": 5,
-    "meaning_en": "to give birth; raw; unfamiliar"
+    "distinct_char_count": 5
   },
   "R_0101": {
     "component_id": "R_0101",
@@ -1410,8 +1310,7 @@
     "han_viet": "Dụng",
     "pinyin": "yòng",
     "meaning_vi": "sử dụng, công dụng",
-    "distinct_char_count": 3,
-    "meaning_en": "to use"
+    "distinct_char_count": 3
   },
   "R_0102": {
     "component_id": "R_0102",
@@ -1424,8 +1323,7 @@
     "han_viet": "Điền",
     "pinyin": "tián",
     "meaning_vi": "ruộng đồng",
-    "distinct_char_count": 15,
-    "meaning_en": "field; farm"
+    "distinct_char_count": 15
   },
   "R_0103": {
     "component_id": "R_0103",
@@ -1438,8 +1336,7 @@
     "han_viet": "Sơ / Thất",
     "pinyin": "pǐ",
     "meaning_vi": "tấm vải, đơn vị đo vải",
-    "distinct_char_count": 4,
-    "meaning_en": "bolt of cloth"
+    "distinct_char_count": 4
   },
   "R_0104": {
     "component_id": "R_0104",
@@ -1452,8 +1349,7 @@
     "han_viet": "Nạch",
     "pinyin": "nè",
     "meaning_vi": "bệnh tật, đau ốm",
-    "distinct_char_count": 3,
-    "meaning_en": "sickness; illness"
+    "distinct_char_count": 3
   },
   "R_0105": {
     "component_id": "R_0105",
@@ -1466,8 +1362,7 @@
     "han_viet": "Bát",
     "pinyin": "bō",
     "meaning_vi": "hai bàn chân bước lên",
-    "distinct_char_count": 0,
-    "meaning_en": "footsteps"
+    "distinct_char_count": 0
   },
   "R_0106": {
     "component_id": "R_0106",
@@ -1480,8 +1375,7 @@
     "han_viet": "Bạch",
     "pinyin": "bái",
     "meaning_vi": "màu trắng, sáng rõ",
-    "distinct_char_count": 7,
-    "meaning_en": "white"
+    "distinct_char_count": 7
   },
   "R_0107": {
     "component_id": "R_0107",
@@ -1494,8 +1388,7 @@
     "han_viet": "Bì",
     "pinyin": "pí",
     "meaning_vi": "lớp da, vỏ ngoài",
-    "distinct_char_count": 3,
-    "meaning_en": "skin; peel; rind"
+    "distinct_char_count": 3
   },
   "R_0108": {
     "component_id": "R_0108",
@@ -1508,8 +1401,7 @@
     "han_viet": "Mãnh",
     "pinyin": "mǐn",
     "meaning_vi": "bát đĩa, đồ đựng",
-    "distinct_char_count": 4,
-    "meaning_en": "dish; vessel"
+    "distinct_char_count": 4
   },
   "R_0109": {
     "component_id": "R_0109",
@@ -1522,8 +1414,7 @@
     "han_viet": "Mục",
     "pinyin": "mù",
     "meaning_vi": "con mắt, nhìn ngắm",
-    "distinct_char_count": 16,
-    "meaning_en": "eye; item; list"
+    "distinct_char_count": 16
   },
   "R_0110": {
     "component_id": "R_0110",
@@ -1536,8 +1427,7 @@
     "han_viet": "Mâu",
     "pinyin": "máo",
     "meaning_vi": "cây giáo, cái mâu",
-    "distinct_char_count": 0,
-    "meaning_en": "spear"
+    "distinct_char_count": 0
   },
   "R_0111": {
     "component_id": "R_0111",
@@ -1550,8 +1440,7 @@
     "han_viet": "Thỉ",
     "pinyin": "shǐ",
     "meaning_vi": "mũi tên",
-    "distinct_char_count": 5,
-    "meaning_en": "arrow"
+    "distinct_char_count": 5
   },
   "R_0112": {
     "component_id": "R_0112",
@@ -1564,8 +1453,7 @@
     "han_viet": "Thạch",
     "pinyin": "shí",
     "meaning_vi": "hòn đá, khoáng vật",
-    "distinct_char_count": 5,
-    "meaning_en": "stone; rock"
+    "distinct_char_count": 5
   },
   "R_0113": {
     "component_id": "R_0113",
@@ -1578,8 +1466,7 @@
     "han_viet": "Thị",
     "pinyin": "shì",
     "meaning_vi": "bàn thờ, thần linh, lễ nghi",
-    "distinct_char_count": 12,
-    "meaning_en": "to show; to indicate"
+    "distinct_char_count": 12
   },
   "R_0114": {
     "component_id": "R_0114",
@@ -1592,8 +1479,7 @@
     "han_viet": "Nhựu",
     "pinyin": "róu",
     "meaning_vi": "dấu chân thú",
-    "distinct_char_count": 1,
-    "meaning_en": "animal track"
+    "distinct_char_count": 1
   },
   "R_0115": {
     "component_id": "R_0115",
@@ -1606,8 +1492,7 @@
     "han_viet": "Hòa",
     "pinyin": "hé",
     "meaning_vi": "cây lúa, ngũ cốc",
-    "distinct_char_count": 10,
-    "meaning_en": "grain; standing crop"
+    "distinct_char_count": 10
   },
   "R_0116": {
     "component_id": "R_0116",
@@ -1620,8 +1505,7 @@
     "han_viet": "Huyệt",
     "pinyin": "xué",
     "meaning_vi": "hang động, lỗ hổng",
-    "distinct_char_count": 3,
-    "meaning_en": "cave; hole"
+    "distinct_char_count": 3
   },
   "R_0117": {
     "component_id": "R_0117",
@@ -1634,8 +1518,7 @@
     "han_viet": "Lập",
     "pinyin": "lì",
     "meaning_vi": "đứng thẳng, thiết lập",
-    "distinct_char_count": 14,
-    "meaning_en": "to stand; to set up; to establish"
+    "distinct_char_count": 14
   },
   "R_0118": {
     "component_id": "R_0118",
@@ -1648,8 +1531,7 @@
     "han_viet": "Trúc",
     "pinyin": "zhú",
     "meaning_vi": "cây tre, cây trúc, đồ làm từ tre",
-    "distinct_char_count": 12,
-    "meaning_en": "bamboo"
+    "distinct_char_count": 12
   },
   "R_0119": {
     "component_id": "R_0119",
@@ -1662,8 +1544,7 @@
     "han_viet": "Mễ",
     "pinyin": "mǐ",
     "meaning_vi": "hạt gạo, lương thực",
-    "distinct_char_count": 10,
-    "meaning_en": "meter"
+    "distinct_char_count": 10
   },
   "R_0120": {
     "component_id": "R_0120",
@@ -1676,8 +1557,7 @@
     "han_viet": "Mịch",
     "pinyin": "mì",
     "meaning_vi": "sợi tơ, dây dợ, vải vóc",
-    "distinct_char_count": 22,
-    "meaning_en": "silk; thread"
+    "distinct_char_count": 22
   },
   "R_0121": {
     "component_id": "R_0121",
@@ -1690,8 +1570,7 @@
     "han_viet": "Phẫu",
     "pinyin": "fǒu",
     "meaning_vi": "cái vò, đồ sành sứ",
-    "distinct_char_count": 1,
-    "meaning_en": "jar; pottery"
+    "distinct_char_count": 1
   },
   "R_0122": {
     "component_id": "R_0122",
@@ -1704,8 +1583,7 @@
     "han_viet": "Võng",
     "pinyin": "wǎng",
     "meaning_vi": "tấm lưới, bao phủ",
-    "distinct_char_count": 2,
-    "meaning_en": "net; network; the Internet"
+    "distinct_char_count": 2
   },
   "R_0123": {
     "component_id": "R_0123",
@@ -1718,8 +1596,7 @@
     "han_viet": "Dương",
     "pinyin": "yáng",
     "meaning_vi": "con dê, con cừu",
-    "distinct_char_count": 8,
-    "meaning_en": "sheep; goat"
+    "distinct_char_count": 8
   },
   "R_0124": {
     "component_id": "R_0124",
@@ -1732,8 +1609,7 @@
     "han_viet": "Vũ",
     "pinyin": "yǔ",
     "meaning_vi": "lông chim, đôi cánh",
-    "distinct_char_count": 0,
-    "meaning_en": "feather; wing"
+    "distinct_char_count": 0
   },
   "R_0125": {
     "component_id": "R_0125",
@@ -1746,8 +1622,7 @@
     "han_viet": "Lão",
     "pinyin": "lǎo",
     "meaning_vi": "già cả, lâu năm",
-    "distinct_char_count": 6,
-    "meaning_en": "old; elderly"
+    "distinct_char_count": 6
   },
   "R_0126": {
     "component_id": "R_0126",
@@ -1760,8 +1635,7 @@
     "han_viet": "Nhi",
     "pinyin": "ér",
     "meaning_vi": "mà, bộ râu cằm",
-    "distinct_char_count": 2,
-    "meaning_en": "and; but; while (showing contrast)"
+    "distinct_char_count": 2
   },
   "R_0127": {
     "component_id": "R_0127",
@@ -1774,8 +1648,7 @@
     "han_viet": "Lỗi",
     "pinyin": "lěi",
     "meaning_vi": "cái cày",
-    "distinct_char_count": 0,
-    "meaning_en": "plow"
+    "distinct_char_count": 0
   },
   "R_0128": {
     "component_id": "R_0128",
@@ -1788,8 +1661,7 @@
     "han_viet": "Nhĩ",
     "pinyin": "ěr",
     "meaning_vi": "cái tai, nghe ngóng",
-    "distinct_char_count": 6,
-    "meaning_en": "ear; listen"
+    "distinct_char_count": 6
   },
   "R_0129": {
     "component_id": "R_0129",
@@ -1802,8 +1674,7 @@
     "han_viet": "Duật",
     "pinyin": "yù",
     "meaning_vi": "cây bút lông",
-    "distinct_char_count": 4,
-    "meaning_en": "writing brush"
+    "distinct_char_count": 4
   },
   "R_0130": {
     "component_id": "R_0130",
@@ -1816,8 +1687,7 @@
     "han_viet": "Nhục",
     "pinyin": "ròu",
     "meaning_vi": "thịt, bộ phận cơ thể",
-    "distinct_char_count": 19,
-    "meaning_en": "meat"
+    "distinct_char_count": 19
   },
   "R_0131": {
     "component_id": "R_0131",
@@ -1830,8 +1700,7 @@
     "han_viet": "Thần",
     "pinyin": "chén",
     "meaning_vi": "bề tôi, quan lại",
-    "distinct_char_count": 0,
-    "meaning_en": "minister; official"
+    "distinct_char_count": 0
   },
   "R_0132": {
     "component_id": "R_0132",
@@ -1844,8 +1713,7 @@
     "han_viet": "Tự",
     "pinyin": "zì",
     "meaning_vi": "cái mũi, tự bản thân",
-    "distinct_char_count": 5,
-    "meaning_en": "from; since; oneself"
+    "distinct_char_count": 5
   },
   "R_0133": {
     "component_id": "R_0133",
@@ -1858,8 +1726,7 @@
     "han_viet": "Chí",
     "pinyin": "zhì",
     "meaning_vi": "đi đến, đạt tới",
-    "distinct_char_count": 6,
-    "meaning_en": "to arrive; most; to"
+    "distinct_char_count": 6
   },
   "R_0134": {
     "component_id": "R_0134",
@@ -1872,8 +1739,7 @@
     "han_viet": "Cữu",
     "pinyin": "jiù",
     "meaning_vi": "cái cối giã gạo",
-    "distinct_char_count": 0,
-    "meaning_en": "mortar"
+    "distinct_char_count": 0
   },
   "R_0135": {
     "component_id": "R_0135",
@@ -1886,8 +1752,7 @@
     "han_viet": "Thiệt",
     "pinyin": "shé",
     "meaning_vi": "cái lưỡi",
-    "distinct_char_count": 6,
-    "meaning_en": "tongue"
+    "distinct_char_count": 6
   },
   "R_0136": {
     "component_id": "R_0136",
@@ -1900,8 +1765,7 @@
     "han_viet": "Suyễn",
     "pinyin": "chuǎn",
     "meaning_vi": "trái ngược, hai chân đối nhau",
-    "distinct_char_count": 1,
-    "meaning_en": "oppose"
+    "distinct_char_count": 1
   },
   "R_0137": {
     "component_id": "R_0137",
@@ -1914,8 +1778,7 @@
     "han_viet": "Chu",
     "pinyin": "zhōu",
     "meaning_vi": "con thuyền",
-    "distinct_char_count": 3,
-    "meaning_en": "boat"
+    "distinct_char_count": 3
   },
   "R_0138": {
     "component_id": "R_0138",
@@ -1928,8 +1791,7 @@
     "han_viet": "Cấn",
     "pinyin": "gèn",
     "meaning_vi": "dừng lại, ngoái nhìn, cứng rắn",
-    "distinct_char_count": 8,
-    "meaning_en": "stopping; tough"
+    "distinct_char_count": 8
   },
   "R_0139": {
     "component_id": "R_0139",
@@ -1942,8 +1804,7 @@
     "han_viet": "Sắc",
     "pinyin": "sè",
     "meaning_vi": "màu sắc, vẻ mặt",
-    "distinct_char_count": 1,
-    "meaning_en": "color; look"
+    "distinct_char_count": 1
   },
   "R_0140": {
     "component_id": "R_0140",
@@ -1956,8 +1817,7 @@
     "han_viet": "Thảo",
     "pinyin": "cǎo",
     "meaning_vi": "cỏ cây, thực vật",
-    "distinct_char_count": 18,
-    "meaning_en": "grass; plant"
+    "distinct_char_count": 18
   },
   "R_0141": {
     "component_id": "R_0141",
@@ -1970,8 +1830,7 @@
     "han_viet": "Hô",
     "pinyin": "hū",
     "meaning_vi": "vằn con hổ",
-    "distinct_char_count": 0,
-    "meaning_en": "tiger stripes"
+    "distinct_char_count": 0
   },
   "R_0142": {
     "component_id": "R_0142",
@@ -1984,8 +1843,7 @@
     "han_viet": "Trùng",
     "pinyin": "chóng",
     "meaning_vi": "côn trùng, sâu bọ",
-    "distinct_char_count": 3,
-    "meaning_en": "insect; worm"
+    "distinct_char_count": 3
   },
   "R_0143": {
     "component_id": "R_0143",
@@ -1998,8 +1856,7 @@
     "han_viet": "Huyết",
     "pinyin": "xuè",
     "meaning_vi": "máu, huyết thống",
-    "distinct_char_count": 1,
-    "meaning_en": "blood"
+    "distinct_char_count": 1
   },
   "R_0144": {
     "component_id": "R_0144",
@@ -2012,8 +1869,7 @@
     "han_viet": "Hành",
     "pinyin": "xíng",
     "meaning_vi": "đi lại, con đường, ngã tư",
-    "distinct_char_count": 1,
-    "meaning_en": "OK; all right; to be capable"
+    "distinct_char_count": 1
   },
   "R_0145": {
     "component_id": "R_0145",
@@ -2026,8 +1882,7 @@
     "han_viet": "Y",
     "pinyin": "yī",
     "meaning_vi": "quần áo, trang phục",
-    "distinct_char_count": 13,
-    "meaning_en": "clothing; clothes"
+    "distinct_char_count": 13
   },
   "R_0146": {
     "component_id": "R_0146",
@@ -2040,8 +1895,7 @@
     "han_viet": "Á / Tây",
     "pinyin": "yà",
     "meaning_vi": "che phủ, phương Tây",
-    "distinct_char_count": 4,
-    "meaning_en": "cover; west"
+    "distinct_char_count": 4
   },
   "R_0147": {
     "component_id": "R_0147",
@@ -2054,8 +1908,7 @@
     "han_viet": "Kiến",
     "pinyin": "jiàn",
     "meaning_vi": "nhìn thấy, gặp gỡ",
-    "distinct_char_count": 5,
-    "meaning_en": "see; meet"
+    "distinct_char_count": 5
   },
   "R_0148": {
     "component_id": "R_0148",
@@ -2068,8 +1921,7 @@
     "han_viet": "Giác",
     "pinyin": "jiǎo",
     "meaning_vi": "cái sừng, góc cạnh",
-    "distinct_char_count": 3,
-    "meaning_en": "jiao (one tenth of a yuan); angle; corner; horn"
+    "distinct_char_count": 3
   },
   "R_0149": {
     "component_id": "R_0149",
@@ -2082,8 +1934,7 @@
     "han_viet": "Ngôn",
     "pinyin": "yán",
     "meaning_vi": "lời nói, ngôn ngữ",
-    "distinct_char_count": 34,
-    "meaning_en": "speech; word; language"
+    "distinct_char_count": 34
   },
   "R_0150": {
     "component_id": "R_0150",
@@ -2096,8 +1947,7 @@
     "han_viet": "Cốc",
     "pinyin": "gǔ",
     "meaning_vi": "thung lũng",
-    "distinct_char_count": 1,
-    "meaning_en": "valley"
+    "distinct_char_count": 1
   },
   "R_0151": {
     "component_id": "R_0151",
@@ -2110,8 +1960,7 @@
     "han_viet": "Đậu",
     "pinyin": "dòu",
     "meaning_vi": "hạt đậu, bát có chân",
-    "distinct_char_count": 1,
-    "meaning_en": "bean"
+    "distinct_char_count": 1
   },
   "R_0152": {
     "component_id": "R_0152",
@@ -2124,8 +1973,7 @@
     "han_viet": "Thỉ",
     "pinyin": "shǐ",
     "meaning_vi": "con lợn",
-    "distinct_char_count": 1,
-    "meaning_en": "pig"
+    "distinct_char_count": 1
   },
   "R_0153": {
     "component_id": "R_0153",
@@ -2138,8 +1986,7 @@
     "han_viet": "Trãi",
     "pinyin": "zhì",
     "meaning_vi": "loài thú dữ lưng dài",
-    "distinct_char_count": 0,
-    "meaning_en": "badger; beast"
+    "distinct_char_count": 0
   },
   "R_0154": {
     "component_id": "R_0154",
@@ -2152,8 +1999,7 @@
     "han_viet": "Bối",
     "pinyin": "bèi",
     "meaning_vi": "vỏ sò, tiền bạc, tài sản",
-    "distinct_char_count": 10,
-    "meaning_en": "shell; money; wealth"
+    "distinct_char_count": 10
   },
   "R_0155": {
     "component_id": "R_0155",
@@ -2166,8 +2012,7 @@
     "han_viet": "Xích",
     "pinyin": "chì",
     "meaning_vi": "màu đỏ",
-    "distinct_char_count": 0,
-    "meaning_en": "red"
+    "distinct_char_count": 0
   },
   "R_0156": {
     "component_id": "R_0156",
@@ -2180,8 +2025,7 @@
     "han_viet": "Tẩu",
     "pinyin": "zǒu",
     "meaning_vi": "chạy, bước đi nhanh",
-    "distinct_char_count": 4,
-    "meaning_en": "to walk; to go; to leave"
+    "distinct_char_count": 4
   },
   "R_0157": {
     "component_id": "R_0157",
@@ -2194,8 +2038,7 @@
     "han_viet": "Túc",
     "pinyin": "zú",
     "meaning_vi": "bàn chân, động tác chân",
-    "distinct_char_count": 4,
-    "meaning_en": "enough; sufficient; fully; foot"
+    "distinct_char_count": 4
   },
   "R_0158": {
     "component_id": "R_0158",
@@ -2208,8 +2051,7 @@
     "han_viet": "Thân",
     "pinyin": "shēn",
     "meaning_vi": "thân thể, cơ thể",
-    "distinct_char_count": 2,
-    "meaning_en": "measure word for sets of clothes: suit, twinset; body; life"
+    "distinct_char_count": 2
   },
   "R_0159": {
     "component_id": "R_0159",
@@ -2222,8 +2064,7 @@
     "han_viet": "Xa",
     "pinyin": "chē",
     "meaning_vi": "xe cộ, phương tiện",
-    "distinct_char_count": 8,
-    "meaning_en": "cart; vehicle"
+    "distinct_char_count": 8
   },
   "R_0160": {
     "component_id": "R_0160",
@@ -2236,8 +2077,7 @@
     "han_viet": "Tân",
     "pinyin": "xīn",
     "meaning_vi": "cay đắng, vất vả",
-    "distinct_char_count": 0,
-    "meaning_en": "bitter; hard work"
+    "distinct_char_count": 0
   },
   "R_0161": {
     "component_id": "R_0161",
@@ -2250,8 +2090,7 @@
     "han_viet": "Thần",
     "pinyin": "chén",
     "meaning_vi": "nhật nguyệt, thời gian, vỏ sò",
-    "distinct_char_count": 1,
-    "meaning_en": "morning; time"
+    "distinct_char_count": 1
   },
   "R_0162": {
     "component_id": "R_0162",
@@ -2264,8 +2103,7 @@
     "han_viet": "Xước",
     "pinyin": "chuò",
     "meaning_vi": "bước đi, di chuyển, con đường",
-    "distinct_char_count": 23,
-    "meaning_en": "walk; road"
+    "distinct_char_count": 23
   },
   "R_0163": {
     "component_id": "R_0163",
@@ -2278,8 +2116,7 @@
     "han_viet": "Ấp",
     "pinyin": "yì",
     "meaning_vi": "vùng đất, thành ấp, địa danh",
-    "distinct_char_count": 6,
-    "meaning_en": "city; town"
+    "distinct_char_count": 6
   },
   "R_0164": {
     "component_id": "R_0164",
@@ -2292,8 +2129,7 @@
     "han_viet": "Dậu",
     "pinyin": "yǒu",
     "meaning_vi": "bình rượu, lên men",
-    "distinct_char_count": 2,
-    "meaning_en": "wine vessel; fermentation"
+    "distinct_char_count": 2
   },
   "R_0165": {
     "component_id": "R_0165",
@@ -2306,8 +2142,7 @@
     "han_viet": "Biện",
     "pinyin": "biàn",
     "meaning_vi": "phân biệt, hái lượm",
-    "distinct_char_count": 1,
-    "meaning_en": "distinguish"
+    "distinct_char_count": 1
   },
   "R_0166": {
     "component_id": "R_0166",
@@ -2320,8 +2155,7 @@
     "han_viet": "Lý",
     "pinyin": "lǐ",
     "meaning_vi": "làng xóm, đơn vị dặm, bên trong",
-    "distinct_char_count": 3,
-    "meaning_en": "inside; in"
+    "distinct_char_count": 3
   },
   "R_0167": {
     "component_id": "R_0167",
@@ -2334,8 +2168,7 @@
     "han_viet": "Kim",
     "pinyin": "jīn",
     "meaning_vi": "kim loại, vàng bạc, tiền",
-    "distinct_char_count": 6,
-    "meaning_en": "gold; metal"
+    "distinct_char_count": 6
   },
   "R_0168": {
     "component_id": "R_0168",
@@ -2348,8 +2181,7 @@
     "han_viet": "Trường / Trưởng",
     "pinyin": "cháng",
     "meaning_vi": "dài lâu, trưởng thành",
-    "distinct_char_count": 3,
-    "meaning_en": "long; grow"
+    "distinct_char_count": 3
   },
   "R_0169": {
     "component_id": "R_0169",
@@ -2362,8 +2194,7 @@
     "han_viet": "Môn",
     "pinyin": "mén",
     "meaning_vi": "cánh cửa, cổng",
-    "distinct_char_count": 6,
-    "meaning_en": "gate; door"
+    "distinct_char_count": 6
   },
   "R_0170": {
     "component_id": "R_0170",
@@ -2376,8 +2207,7 @@
     "han_viet": "Phụ",
     "pinyin": "fù",
     "meaning_vi": "gò đất, bậc thềm, địa thế",
-    "distinct_char_count": 9,
-    "meaning_en": "mound; hill"
+    "distinct_char_count": 9
   },
   "R_0171": {
     "component_id": "R_0171",
@@ -2390,8 +2220,7 @@
     "han_viet": "Đãi / Lệ",
     "pinyin": "lì",
     "meaning_vi": "bắt kịp, phụ thuộc",
-    "distinct_char_count": 1,
-    "meaning_en": "reach; subordinate"
+    "distinct_char_count": 1
   },
   "R_0172": {
     "component_id": "R_0172",
@@ -2404,8 +2233,7 @@
     "han_viet": "Chuy",
     "pinyin": "zhuī",
     "meaning_vi": "chim đuôi ngắn",
-    "distinct_char_count": 6,
-    "meaning_en": "short-tailed bird"
+    "distinct_char_count": 6
   },
   "R_0173": {
     "component_id": "R_0173",
@@ -2418,8 +2246,7 @@
     "han_viet": "Vũ",
     "pinyin": "yǔ",
     "meaning_vi": "mưa, hiện tượng thời tiết",
-    "distinct_char_count": 4,
-    "meaning_en": "rain"
+    "distinct_char_count": 4
   },
   "R_0174": {
     "component_id": "R_0174",
@@ -2432,8 +2259,7 @@
     "han_viet": "Thanh",
     "pinyin": "qīng",
     "meaning_vi": "màu xanh, tươi trẻ",
-    "distinct_char_count": 7,
-    "meaning_en": "blue-green; young"
+    "distinct_char_count": 7
   },
   "R_0175": {
     "component_id": "R_0175",
@@ -2446,8 +2272,7 @@
     "han_viet": "Phi",
     "pinyin": "fēi",
     "meaning_vi": "không phải, trái ngược",
-    "distinct_char_count": 4,
-    "meaning_en": "not; non-; (非…不可) must"
+    "distinct_char_count": 4
   },
   "R_0176": {
     "component_id": "R_0176",
@@ -2460,8 +2285,7 @@
     "han_viet": "Diện",
     "pinyin": "miàn",
     "meaning_vi": "khuôn mặt, bề mặt, mì sợi",
-    "distinct_char_count": 1,
-    "meaning_en": "suffix for nouns of locality"
+    "distinct_char_count": 1
   },
   "R_0177": {
     "component_id": "R_0177",
@@ -2474,8 +2298,7 @@
     "han_viet": "Cách",
     "pinyin": "gé",
     "meaning_vi": "da thuộc, thay đổi",
-    "distinct_char_count": 1,
-    "meaning_en": "leather; reform"
+    "distinct_char_count": 1
   },
   "R_0178": {
     "component_id": "R_0178",
@@ -2488,8 +2311,7 @@
     "han_viet": "Vi",
     "pinyin": "wéi",
     "meaning_vi": "da mềm, vây quanh",
-    "distinct_char_count": 2,
-    "meaning_en": "tanned leather"
+    "distinct_char_count": 2
   },
   "R_0179": {
     "component_id": "R_0179",
@@ -2502,8 +2324,7 @@
     "han_viet": "Cửu",
     "pinyin": "jiǔ",
     "meaning_vi": "rau hẹ",
-    "distinct_char_count": 0,
-    "meaning_en": "leek"
+    "distinct_char_count": 0
   },
   "R_0180": {
     "component_id": "R_0180",
@@ -2516,8 +2337,7 @@
     "han_viet": "Âm",
     "pinyin": "yīn",
     "meaning_vi": "âm thanh, tiếng động",
-    "distinct_char_count": 2,
-    "meaning_en": "sound; tone"
+    "distinct_char_count": 2
   },
   "R_0181": {
     "component_id": "R_0181",
@@ -2530,8 +2350,7 @@
     "han_viet": "Hiệt",
     "pinyin": "yè",
     "meaning_vi": "cái đầu, trang giấy",
-    "distinct_char_count": 10,
-    "meaning_en": "head; page"
+    "distinct_char_count": 10
   },
   "R_0182": {
     "component_id": "R_0182",
@@ -2544,8 +2363,7 @@
     "han_viet": "Phong",
     "pinyin": "fēng",
     "meaning_vi": "ngọn gió, phong cách",
-    "distinct_char_count": 0,
-    "meaning_en": "wind"
+    "distinct_char_count": 0
   },
   "R_0183": {
     "component_id": "R_0183",
@@ -2558,8 +2376,7 @@
     "han_viet": "Phi",
     "pinyin": "fēi",
     "meaning_vi": "bay lượn",
-    "distinct_char_count": 1,
-    "meaning_en": "fly"
+    "distinct_char_count": 1
   },
   "R_0184": {
     "component_id": "R_0184",
@@ -2572,8 +2389,7 @@
     "han_viet": "Thực",
     "pinyin": "shí",
     "meaning_vi": "đồ ăn, ăn uống",
-    "distinct_char_count": 6,
-    "meaning_en": "food; to eat"
+    "distinct_char_count": 6
   },
   "R_0185": {
     "component_id": "R_0185",
@@ -2586,8 +2402,7 @@
     "han_viet": "Thủ",
     "pinyin": "shǒu",
     "meaning_vi": "cái đầu, đứng đầu",
-    "distinct_char_count": 1,
-    "meaning_en": "measure word for songs and poems"
+    "distinct_char_count": 1
   },
   "R_0186": {
     "component_id": "R_0186",
@@ -2600,8 +2415,7 @@
     "han_viet": "Hương",
     "pinyin": "xiāng",
     "meaning_vi": "mùi thơm",
-    "distinct_char_count": 0,
-    "meaning_en": "fragrant; sweet smelling; aromatic"
+    "distinct_char_count": 0
   },
   "R_0187": {
     "component_id": "R_0187",
@@ -2614,8 +2428,7 @@
     "han_viet": "Mã",
     "pinyin": "mǎ",
     "meaning_vi": "con ngựa",
-    "distinct_char_count": 5,
-    "meaning_en": "horse"
+    "distinct_char_count": 5
   },
   "R_0188": {
     "component_id": "R_0188",
@@ -2628,8 +2441,7 @@
     "han_viet": "Cốt",
     "pinyin": "gǔ",
     "meaning_vi": "xương cốt",
-    "distinct_char_count": 0,
-    "meaning_en": "bone"
+    "distinct_char_count": 0
   },
   "R_0189": {
     "component_id": "R_0189",
@@ -2642,8 +2454,7 @@
     "han_viet": "Cao",
     "pinyin": "gāo",
     "meaning_vi": "cao lớn",
-    "distinct_char_count": 0,
-    "meaning_en": "tall; high"
+    "distinct_char_count": 0
   },
   "R_0190": {
     "component_id": "R_0190",
@@ -2656,8 +2467,7 @@
     "han_viet": "Bưu / Tiêu",
     "pinyin": "biāo",
     "meaning_vi": "tóc dài",
-    "distinct_char_count": 0,
-    "meaning_en": "long hair"
+    "distinct_char_count": 0
   },
   "R_0191": {
     "component_id": "R_0191",
@@ -2670,8 +2480,7 @@
     "han_viet": "Đấu",
     "pinyin": "dòu",
     "meaning_vi": "chiến đấu, tranh đấu",
-    "distinct_char_count": 0,
-    "meaning_en": "fight"
+    "distinct_char_count": 0
   },
   "R_0192": {
     "component_id": "R_0192",
@@ -2684,8 +2493,7 @@
     "han_viet": "Sướng",
     "pinyin": "chàng",
     "meaning_vi": "rượu thơm tế lễ",
-    "distinct_char_count": 0,
-    "meaning_en": "sacrificial wine"
+    "distinct_char_count": 0
   },
   "R_0193": {
     "component_id": "R_0193",
@@ -2698,8 +2506,7 @@
     "han_viet": "Cách",
     "pinyin": "lì",
     "meaning_vi": "cái đỉnh ba chân",
-    "distinct_char_count": 0,
-    "meaning_en": "cauldron"
+    "distinct_char_count": 0
   },
   "R_0194": {
     "component_id": "R_0194",
@@ -2712,8 +2519,7 @@
     "han_viet": "Quỷ",
     "pinyin": "guǐ",
     "meaning_vi": "ma quỷ, hồn ma",
-    "distinct_char_count": 0,
-    "meaning_en": "disembodied spirit; ghost; devil"
+    "distinct_char_count": 0
   },
   "R_0195": {
     "component_id": "R_0195",
@@ -2726,8 +2532,7 @@
     "han_viet": "Ngư",
     "pinyin": "yú",
     "meaning_vi": "con cá",
-    "distinct_char_count": 0,
-    "meaning_en": "fish"
+    "distinct_char_count": 0
   },
   "R_0196": {
     "component_id": "R_0196",
@@ -2740,8 +2545,7 @@
     "han_viet": "Điểu",
     "pinyin": "niǎo",
     "meaning_vi": "con chim",
-    "distinct_char_count": 2,
-    "meaning_en": "bird"
+    "distinct_char_count": 2
   },
   "R_0197": {
     "component_id": "R_0197",
@@ -2754,8 +2558,7 @@
     "han_viet": "Lỗ",
     "pinyin": "lǔ",
     "meaning_vi": "muối mặn, đất mặn",
-    "distinct_char_count": 0,
-    "meaning_en": "salt"
+    "distinct_char_count": 0
   },
   "R_0198": {
     "component_id": "R_0198",
@@ -2768,8 +2571,7 @@
     "han_viet": "Lộc",
     "pinyin": "lù",
     "meaning_vi": "con hươu",
-    "distinct_char_count": 0,
-    "meaning_en": "deer"
+    "distinct_char_count": 0
   },
   "R_0199": {
     "component_id": "R_0199",
@@ -2782,8 +2584,7 @@
     "han_viet": "Mạch",
     "pinyin": "mài",
     "meaning_vi": "lúa mạch, lúa mì",
-    "distinct_char_count": 0,
-    "meaning_en": "wheat"
+    "distinct_char_count": 0
   },
   "R_0200": {
     "component_id": "R_0200",
@@ -2796,8 +2597,7 @@
     "han_viet": "Ma",
     "pinyin": "má",
     "meaning_vi": "cây gai, tê dại",
-    "distinct_char_count": 0,
-    "meaning_en": "hemp; numb; troublesome"
+    "distinct_char_count": 0
   },
   "R_0201": {
     "component_id": "R_0201",
@@ -2810,8 +2610,7 @@
     "han_viet": "Hoàng",
     "pinyin": "huáng",
     "meaning_vi": "màu vàng",
-    "distinct_char_count": 0,
-    "meaning_en": "yellow"
+    "distinct_char_count": 0
   },
   "R_0202": {
     "component_id": "R_0202",
@@ -2824,8 +2623,7 @@
     "han_viet": "Thử",
     "pinyin": "shǔ",
     "meaning_vi": "cây kê nếp",
-    "distinct_char_count": 0,
-    "meaning_en": "millet"
+    "distinct_char_count": 0
   },
   "R_0203": {
     "component_id": "R_0203",
@@ -2838,8 +2636,7 @@
     "han_viet": "Hắc",
     "pinyin": "hēi",
     "meaning_vi": "màu đen, tối tăm",
-    "distinct_char_count": 1,
-    "meaning_en": "black; dark"
+    "distinct_char_count": 1
   },
   "R_0204": {
     "component_id": "R_0204",
@@ -2852,8 +2649,7 @@
     "han_viet": "Chỉ",
     "pinyin": "zhǐ",
     "meaning_vi": "thêu thùa",
-    "distinct_char_count": 0,
-    "meaning_en": "embroidery"
+    "distinct_char_count": 0
   },
   "R_0205": {
     "component_id": "R_0205",
@@ -2866,8 +2662,7 @@
     "han_viet": "Mãnh",
     "pinyin": "mǐn",
     "meaning_vi": "con ếch, cố gắng",
-    "distinct_char_count": 0,
-    "meaning_en": "frog"
+    "distinct_char_count": 0
   },
   "R_0206": {
     "component_id": "R_0206",
@@ -2880,8 +2675,7 @@
     "han_viet": "Đỉnh",
     "pinyin": "dǐng",
     "meaning_vi": "cái đỉnh đồng",
-    "distinct_char_count": 0,
-    "meaning_en": "tripod cauldron"
+    "distinct_char_count": 0
   },
   "R_0207": {
     "component_id": "R_0207",
@@ -2894,8 +2688,7 @@
     "han_viet": "Cổ",
     "pinyin": "gǔ",
     "meaning_vi": "cái trống",
-    "distinct_char_count": 0,
-    "meaning_en": "to drum; to strike; to rouse"
+    "distinct_char_count": 0
   },
   "R_0208": {
     "component_id": "R_0208",
@@ -2908,8 +2701,7 @@
     "han_viet": "Thử",
     "pinyin": "shǔ",
     "meaning_vi": "con chuột",
-    "distinct_char_count": 0,
-    "meaning_en": "rat; mouse"
+    "distinct_char_count": 0
   },
   "R_0209": {
     "component_id": "R_0209",
@@ -2922,8 +2714,7 @@
     "han_viet": "Tỵ",
     "pinyin": "bí",
     "meaning_vi": "cái mũi",
-    "distinct_char_count": 0,
-    "meaning_en": "nose"
+    "distinct_char_count": 0
   },
   "R_0210": {
     "component_id": "R_0210",
@@ -2936,8 +2727,7 @@
     "han_viet": "Tề",
     "pinyin": "qí",
     "meaning_vi": "ngay ngắn, đồng đều",
-    "distinct_char_count": 1,
-    "meaning_en": "even; uniform"
+    "distinct_char_count": 1
   },
   "R_0211": {
     "component_id": "R_0211",
@@ -2950,8 +2740,7 @@
     "han_viet": "Xỉ",
     "pinyin": "chǐ",
     "meaning_vi": "cái răng",
-    "distinct_char_count": 0,
-    "meaning_en": "tooth"
+    "distinct_char_count": 0
   },
   "R_0212": {
     "component_id": "R_0212",
@@ -2964,8 +2753,7 @@
     "han_viet": "Long",
     "pinyin": "lóng",
     "meaning_vi": "con rồng",
-    "distinct_char_count": 1,
-    "meaning_en": "dragon"
+    "distinct_char_count": 1
   },
   "R_0213": {
     "component_id": "R_0213",
@@ -2978,8 +2766,7 @@
     "han_viet": "Quy",
     "pinyin": "guī",
     "meaning_vi": "con rùa",
-    "distinct_char_count": 0,
-    "meaning_en": "turtle"
+    "distinct_char_count": 0
   },
   "R_0214": {
     "component_id": "R_0214",
@@ -2992,8 +2779,7 @@
     "han_viet": "Dược",
     "pinyin": "yuè",
     "meaning_vi": "ống sáo cổ",
-    "distinct_char_count": 0,
-    "meaning_en": "flute"
+    "distinct_char_count": 0
   },
   "R_0215": {
     "component_id": "R_0215",
@@ -3006,8 +2792,7 @@
     "han_viet": "Khả",
     "pinyin": "kě",
     "meaning_vi": "có thể, đáng (v/aux); nhưng (conj)",
-    "distinct_char_count": 8,
-    "meaning_en": "but; however; (for emphasis) really"
+    "distinct_char_count": 8
   },
   "R_0216": {
     "component_id": "R_0216",
@@ -3020,8 +2805,7 @@
     "han_viet": "Cổ",
     "pinyin": "gǔ",
     "meaning_vi": "cổ xưa, cũ (adj)",
-    "distinct_char_count": 8,
-    "meaning_en": "ancient; old; paleo-"
+    "distinct_char_count": 8
   },
   "R_0217": {
     "component_id": "R_0217",
@@ -3034,8 +2818,7 @@
     "han_viet": "Đinh",
     "pinyin": "dīng",
     "meaning_vi": "bộ phận cấu tạo chữ (Đinh - dīng)",
-    "distinct_char_count": 7,
-    "meaning_en": "fourth (in order); adult man; small cube (of meat or vegetables)"
+    "distinct_char_count": 7
   },
   "R_0218": {
     "component_id": "R_0218",
@@ -3048,8 +2831,7 @@
     "han_viet": "Nghệ",
     "pinyin": "yì",
     "meaning_vi": "bộ phận cấu tạo chữ (Nghệ - yì)",
-    "distinct_char_count": 6,
-    "meaning_en": "character component (yì)"
+    "distinct_char_count": 6
   },
   "R_0219": {
     "component_id": "R_0219",
@@ -3062,8 +2844,7 @@
     "han_viet": "Ất",
     "pinyin": "yǐ",
     "meaning_vi": "bộ phận cấu tạo chữ (Ất - yǐ)",
-    "distinct_char_count": 7,
-    "meaning_en": "character component (yǐ)"
+    "distinct_char_count": 7
   },
   "R_0220": {
     "component_id": "R_0220",
@@ -3076,8 +2857,7 @@
     "han_viet": "Vân",
     "pinyin": "yún",
     "meaning_vi": "mây (n); nói, bảo (v)",
-    "distinct_char_count": 6,
-    "meaning_en": "cloud"
+    "distinct_char_count": 6
   },
   "R_0221": {
     "component_id": "R_0221",
@@ -3090,8 +2870,7 @@
     "han_viet": "Ba",
     "pinyin": "bā",
     "meaning_vi": "bộ phận cấu tạo chữ (Ba - bā)",
-    "distinct_char_count": 6,
-    "meaning_en": "character component (bā)"
+    "distinct_char_count": 6
   },
   "R_0222": {
     "component_id": "R_0222",
@@ -3104,8 +2883,7 @@
     "han_viet": "Nhân Nằm",
     "pinyin": "rén",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhân Nằm - rén)",
-    "distinct_char_count": 6,
-    "meaning_en": "character component (rén)"
+    "distinct_char_count": 6
   },
   "R_0223": {
     "component_id": "R_0223",
@@ -3118,8 +2896,7 @@
     "han_viet": "Bất",
     "pinyin": "bù",
     "meaning_vi": "không, chẳng (adv)",
-    "distinct_char_count": 6,
-    "meaning_en": "not; no"
+    "distinct_char_count": 6
   },
   "R_0224": {
     "component_id": "R_0224",
@@ -3132,8 +2909,7 @@
     "han_viet": "Thả / Thư",
     "pinyin": "qiě",
     "meaning_vi": "vả lại, hơn nữa (conj); tạm thời (adv)",
-    "distinct_char_count": 6,
-    "meaning_en": "for the time being; just"
+    "distinct_char_count": 6
   },
   "R_0225": {
     "component_id": "R_0225",
@@ -3146,8 +2922,7 @@
     "han_viet": "Quái",
     "pinyin": "guài",
     "meaning_vi": "bộ phận cấu tạo chữ (Quái - guài)",
-    "distinct_char_count": 5,
-    "meaning_en": "character component (guài)"
+    "distinct_char_count": 5
   },
   "R_0226": {
     "component_id": "R_0226",
@@ -3160,8 +2935,7 @@
     "han_viet": "Tài",
     "pinyin": "cái",
     "meaning_vi": "tài năng (n); mới, chỉ mới (adv)",
-    "distinct_char_count": 5,
-    "meaning_en": "not until; only then"
+    "distinct_char_count": 5
   },
   "R_0227": {
     "component_id": "R_0227",
@@ -3174,8 +2948,7 @@
     "han_viet": "Chính",
     "pinyin": "zhèng",
     "meaning_vi": "ngay thẳng, đúng (adj); đang (adv)",
-    "distinct_char_count": 5,
-    "meaning_en": "just (now); in the middle of (doing sth)"
+    "distinct_char_count": 5
   },
   "R_0228": {
     "component_id": "R_0228",
@@ -3188,8 +2961,7 @@
     "han_viet": "Do",
     "pinyin": "yóu",
     "meaning_vi": "do, bởi, nguyên do (prep/n)",
-    "distinct_char_count": 5,
-    "meaning_en": "by; from; because of"
+    "distinct_char_count": 5
   },
   "R_0229": {
     "component_id": "R_0229",
@@ -3202,8 +2974,7 @@
     "han_viet": "Vong",
     "pinyin": "wáng",
     "meaning_vi": "bộ phận cấu tạo chữ (Vong - wáng)",
-    "distinct_char_count": 4,
-    "meaning_en": "character component (wáng)"
+    "distinct_char_count": 4
   },
   "R_0230": {
     "component_id": "R_0230",
@@ -3216,8 +2987,7 @@
     "han_viet": "Giao",
     "pinyin": "jiāo",
     "meaning_vi": "giao, nộp, trao đổi, kết bạn, cắt nhau (v)",
-    "distinct_char_count": 4,
-    "meaning_en": "to hand over; to make (friends); to pay (fees)"
+    "distinct_char_count": 4
   },
   "R_0231": {
     "component_id": "R_0231",
@@ -3230,8 +3000,7 @@
     "han_viet": "Kinh",
     "pinyin": "jīng",
     "meaning_vi": "kinh đô, thủ đô (n); to lớn, cao lớn (adj)",
-    "distinct_char_count": 4,
-    "meaning_en": "capital city"
+    "distinct_char_count": 4
   },
   "R_0232": {
     "component_id": "R_0232",
@@ -3244,8 +3013,7 @@
     "han_viet": "Thiêm",
     "pinyin": "qiān",
     "meaning_vi": "bộ phận cấu tạo chữ (Thiêm - qiān)",
-    "distinct_char_count": 4,
-    "meaning_en": "character component (qiān)"
+    "distinct_char_count": 4
   },
   "R_0233": {
     "component_id": "R_0233",
@@ -3258,8 +3026,7 @@
     "han_viet": "Nguyên",
     "pinyin": "yuán",
     "meaning_vi": "đầu tiên, nguyên vẹn (adj); đồng nhân dân tệ, nguyên tố (n)",
-    "distinct_char_count": 4,
-    "meaning_en": "yuan (unit of Chinese currency)"
+    "distinct_char_count": 4
   },
   "R_0234": {
     "component_id": "R_0234",
@@ -3272,8 +3039,7 @@
     "han_viet": "Các",
     "pinyin": "gè",
     "meaning_vi": "mỗi, từng, các (pron/adj)",
-    "distinct_char_count": 4,
-    "meaning_en": "each; every"
+    "distinct_char_count": 4
   },
   "R_0235": {
     "component_id": "R_0235",
@@ -3286,8 +3052,7 @@
     "han_viet": "Huyên",
     "pinyin": "xuān",
     "meaning_vi": "bộ phận cấu tạo chữ (Huyên - xuān)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (xuān)"
+    "distinct_char_count": 3
   },
   "R_0236": {
     "component_id": "R_0236",
@@ -3300,8 +3065,7 @@
     "han_viet": "Hợp",
     "pinyin": "hé",
     "meaning_vi": "gộp lại, phù hợp, đóng (v)",
-    "distinct_char_count": 4,
-    "meaning_en": "to close; to join; to fit"
+    "distinct_char_count": 4
   },
   "R_0237": {
     "component_id": "R_0237",
@@ -3314,8 +3078,7 @@
     "han_viet": "Khuê",
     "pinyin": "guī",
     "meaning_vi": "bộ phận cấu tạo chữ (Khuê - guī)",
-    "distinct_char_count": 4,
-    "meaning_en": "character component (guī)"
+    "distinct_char_count": 4
   },
   "R_0238": {
     "component_id": "R_0238",
@@ -3328,8 +3091,7 @@
     "han_viet": "Thiên",
     "pinyin": "tiān",
     "meaning_vi": "trời, bầu trời, ngày (n)",
-    "distinct_char_count": 4,
-    "meaning_en": "day; sky"
+    "distinct_char_count": 4
   },
   "R_0239": {
     "component_id": "R_0239",
@@ -3342,8 +3104,7 @@
     "han_viet": "Tự",
     "pinyin": "sì",
     "meaning_vi": "bộ phận cấu tạo chữ (Tự - sì)",
-    "distinct_char_count": 4,
-    "meaning_en": "Buddhist temple; mosque"
+    "distinct_char_count": 4
   },
   "R_0240": {
     "component_id": "R_0240",
@@ -3356,8 +3117,7 @@
     "han_viet": "Thiểu / Thiếu",
     "pinyin": "shǎo / shào",
     "meaning_vi": "ít (adj); trẻ (adj)",
-    "distinct_char_count": 4,
-    "meaning_en": "few; little; to be missing"
+    "distinct_char_count": 4
   },
   "R_0241": {
     "component_id": "R_0241",
@@ -3370,8 +3130,7 @@
     "han_viet": "Nhập",
     "pinyin": "niàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhập - niàn)",
-    "distinct_char_count": 4,
-    "meaning_en": "character component (niàn)"
+    "distinct_char_count": 4
   },
   "R_0242": {
     "component_id": "R_0242",
@@ -3384,8 +3143,7 @@
     "han_viet": "Tảo",
     "pinyin": "zǎo",
     "meaning_vi": "sớm, buổi sáng (adj/n)",
-    "distinct_char_count": 5,
-    "meaning_en": "early; good morning"
+    "distinct_char_count": 5
   },
   "R_0243": {
     "component_id": "R_0243",
@@ -3398,8 +3156,7 @@
     "han_viet": "Chủ",
     "pinyin": "zhǔ",
     "meaning_vi": "bộ phận cấu tạo chữ (Chủ - zhǔ)",
-    "distinct_char_count": 4,
-    "meaning_en": "character component (zhǔ)"
+    "distinct_char_count": 4
   },
   "R_0244": {
     "component_id": "R_0244",
@@ -3412,8 +3169,7 @@
     "han_viet": "Khảo",
     "pinyin": "kǎo",
     "meaning_vi": "bộ phận cấu tạo chữ (Khảo - kǎo)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (kǎo)"
+    "distinct_char_count": 3
   },
   "R_0245": {
     "component_id": "R_0245",
@@ -3426,8 +3182,7 @@
     "han_viet": "Trung / Trúng",
     "pinyin": "zhōng",
     "meaning_vi": "giữa, trung tâm (n); trúng (v)",
-    "distinct_char_count": 3,
-    "meaning_en": "middle; in; among"
+    "distinct_char_count": 3
   },
   "R_0246": {
     "component_id": "R_0246",
@@ -3440,8 +3195,7 @@
     "han_viet": "Hoàn",
     "pinyin": "wán",
     "meaning_vi": "bộ phận cấu tạo chữ (Hoàn - wán)",
-    "distinct_char_count": 3,
-    "meaning_en": "pill; ball; measure word for pills"
+    "distinct_char_count": 3
   },
   "R_0247": {
     "component_id": "R_0247",
@@ -3454,8 +3208,7 @@
     "han_viet": "Chủ",
     "pinyin": "zhǔ",
     "meaning_vi": "chủ nhân (n); chủ yếu (adj)",
-    "distinct_char_count": 3,
-    "meaning_en": "host; master; main"
+    "distinct_char_count": 3
   },
   "R_0248": {
     "component_id": "R_0248",
@@ -3468,8 +3221,7 @@
     "han_viet": "Sạ",
     "pinyin": "zhà",
     "meaning_vi": "bộ phận cấu tạo chữ (Sạ - zhà)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (zhà)"
+    "distinct_char_count": 3
   },
   "R_0249": {
     "component_id": "R_0249",
@@ -3482,8 +3234,7 @@
     "han_viet": "Dã",
     "pinyin": "yě",
     "meaning_vi": "cũng (adv); vậy, thay (part)",
-    "distinct_char_count": 4,
-    "meaning_en": "also; too"
+    "distinct_char_count": 4
   },
   "R_0250": {
     "component_id": "R_0250",
@@ -3496,8 +3247,7 @@
     "han_viet": "Mãi",
     "pinyin": "mǎi",
     "meaning_vi": "mua (v)",
-    "distinct_char_count": 3,
-    "meaning_en": "to buy"
+    "distinct_char_count": 3
   },
   "R_0251": {
     "component_id": "R_0251",
@@ -3510,8 +3260,7 @@
     "han_viet": "Hợi",
     "pinyin": "hài",
     "meaning_vi": "bộ phận cấu tạo chữ (Hợi - hài)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (hài)"
+    "distinct_char_count": 3
   },
   "R_0252": {
     "component_id": "R_0252",
@@ -3524,8 +3273,7 @@
     "han_viet": "Tập",
     "pinyin": "jí",
     "meaning_vi": "bộ phận cấu tạo chữ (Tập - jí)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (jí)"
+    "distinct_char_count": 3
   },
   "R_0253": {
     "component_id": "R_0253",
@@ -3538,8 +3286,7 @@
     "han_viet": "Tùng / Tòng",
     "pinyin": "cóng",
     "meaning_vi": "đi theo (v); từ (prep)",
-    "distinct_char_count": 3,
-    "meaning_en": "from"
+    "distinct_char_count": 3
   },
   "R_0254": {
     "component_id": "R_0254",
@@ -3552,8 +3299,7 @@
     "han_viet": "Lệnh",
     "pinyin": "lìng",
     "meaning_vi": "bộ phận cấu tạo chữ (Lệnh - lìng)",
-    "distinct_char_count": 3,
-    "meaning_en": "to order; to command; to cause"
+    "distinct_char_count": 3
   },
   "R_0255": {
     "component_id": "R_0255",
@@ -3566,8 +3312,7 @@
     "han_viet": "Kỳ",
     "pinyin": "qí",
     "meaning_vi": "ấy, đó, của nó (pron)",
-    "distinct_char_count": 3,
-    "meaning_en": "his; her; its; their; that"
+    "distinct_char_count": 3
   },
   "R_0256": {
     "component_id": "R_0256",
@@ -3580,8 +3325,7 @@
     "han_viet": "Đông",
     "pinyin": "dōng",
     "meaning_vi": "mùa đông (n)",
-    "distinct_char_count": 3,
-    "meaning_en": "winter"
+    "distinct_char_count": 3
   },
   "R_0257": {
     "component_id": "R_0257",
@@ -3594,8 +3338,7 @@
     "han_viet": "Thược",
     "pinyin": "sháo",
     "meaning_vi": "bộ phận cấu tạo chữ (Thược - sháo)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (sháo)"
+    "distinct_char_count": 3
   },
   "R_0258": {
     "component_id": "R_0258",
@@ -3608,8 +3351,7 @@
     "han_viet": "Vật",
     "pinyin": "wù",
     "meaning_vi": "bộ phận cấu tạo chữ (Vật - wù)",
-    "distinct_char_count": 3,
-    "meaning_en": "do not"
+    "distinct_char_count": 3
   },
   "R_0259": {
     "component_id": "R_0259",
@@ -3622,8 +3364,7 @@
     "han_viet": "Chiếm / Chiêm",
     "pinyin": "zhàn / zhān",
     "meaning_vi": "chiếm giữ; bói toán (v)",
-    "distinct_char_count": 3,
-    "meaning_en": "to occupy; to take up"
+    "distinct_char_count": 3
   },
   "R_0260": {
     "component_id": "R_0260",
@@ -3636,8 +3377,7 @@
     "han_viet": "Chỉ / Chích",
     "pinyin": "zhǐ / zhī",
     "meaning_vi": "chỉ (adv); con, chiếc (m)",
-    "distinct_char_count": 3,
-    "meaning_en": "measure word for animals and one of a pair"
+    "distinct_char_count": 3
   },
   "R_0261": {
     "component_id": "R_0261",
@@ -3650,8 +3390,7 @@
     "han_viet": "Triệu",
     "pinyin": "zhào",
     "meaning_vi": "bộ phận cấu tạo chữ (Triệu - zhào)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (zhào)"
+    "distinct_char_count": 3
   },
   "R_0262": {
     "component_id": "R_0262",
@@ -3664,8 +3403,7 @@
     "han_viet": "Nhâm",
     "pinyin": "rén",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhâm - rén)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (rén)"
+    "distinct_char_count": 3
   },
   "R_0263": {
     "component_id": "R_0263",
@@ -3678,8 +3416,7 @@
     "han_viet": "Nhĩ",
     "pinyin": "ěr",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhĩ - ěr)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (ěr)"
+    "distinct_char_count": 3
   },
   "R_0264": {
     "component_id": "R_0264",
@@ -3692,8 +3429,7 @@
     "han_viet": "Đán",
     "pinyin": "dàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Đán - dàn)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (dàn)"
+    "distinct_char_count": 3
   },
   "R_0265": {
     "component_id": "R_0265",
@@ -3706,8 +3442,7 @@
     "han_viet": "Cầu",
     "pinyin": "qiú",
     "meaning_vi": "cầu xin, tìm kiếm, yêu cầu (v)",
-    "distinct_char_count": 3,
-    "meaning_en": "to ask for; to beg; to seek"
+    "distinct_char_count": 3
   },
   "R_0266": {
     "component_id": "R_0266",
@@ -3720,8 +3455,7 @@
     "han_viet": "Vương",
     "pinyin": "wáng",
     "meaning_vi": "bộ phận cấu tạo chữ (Vương - wáng)",
-    "distinct_char_count": 5,
-    "meaning_en": "character component (wáng)"
+    "distinct_char_count": 5
   },
   "R_0267": {
     "component_id": "R_0267",
@@ -3734,8 +3468,7 @@
     "han_viet": "Lương",
     "pinyin": "liáng",
     "meaning_vi": "bộ phận cấu tạo chữ (Lương - liáng)",
-    "distinct_char_count": 3,
-    "meaning_en": "good; very; very much"
+    "distinct_char_count": 3
   },
   "R_0268": {
     "component_id": "R_0268",
@@ -3748,8 +3481,7 @@
     "han_viet": "Chỉ",
     "pinyin": "zhǐ",
     "meaning_vi": "bộ phận cấu tạo chữ (Chỉ - zhǐ)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (zhǐ)"
+    "distinct_char_count": 3
   },
   "R_0269": {
     "component_id": "R_0269",
@@ -3762,8 +3494,7 @@
     "han_viet": "Ất",
     "pinyin": "yǐ",
     "meaning_vi": "bộ phận cấu tạo chữ (Ất - yǐ)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (yǐ)"
+    "distinct_char_count": 3
   },
   "R_0270": {
     "component_id": "R_0270",
@@ -3776,8 +3507,7 @@
     "han_viet": "Chủ",
     "pinyin": "zhǔ",
     "meaning_vi": "bộ phận cấu tạo chữ (Chủ - zhǔ)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (zhǔ)"
+    "distinct_char_count": 2
   },
   "R_0271": {
     "component_id": "R_0271",
@@ -3790,8 +3520,7 @@
     "han_viet": "Cổn",
     "pinyin": "gǔn",
     "meaning_vi": "bộ phận cấu tạo chữ (Cổn - gǔn)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (gǔn)"
+    "distinct_char_count": 2
   },
   "R_0272": {
     "component_id": "R_0272",
@@ -3804,8 +3533,7 @@
     "han_viet": "Tam",
     "pinyin": "sān",
     "meaning_vi": "ba (num)",
-    "distinct_char_count": 2,
-    "meaning_en": "three"
+    "distinct_char_count": 2
   },
   "R_0273": {
     "component_id": "R_0273",
@@ -3818,8 +3546,7 @@
     "han_viet": "Thượng",
     "pinyin": "shàng",
     "meaning_vi": "trên (n); lên (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "up; on; above; to go up; to get on"
+    "distinct_char_count": 2
   },
   "R_0274": {
     "component_id": "R_0274",
@@ -3832,8 +3559,7 @@
     "han_viet": "Chuyên",
     "pinyin": "zhuān",
     "meaning_vi": "chuyên, chuyên môn (adj); tập trung (adv)",
-    "distinct_char_count": 3,
-    "meaning_en": "specialized; focused"
+    "distinct_char_count": 3
   },
   "R_0275": {
     "component_id": "R_0275",
@@ -3846,8 +3572,7 @@
     "han_viet": "Lưỡng",
     "pinyin": "liǎng",
     "meaning_vi": "hai, đôi (num); lạng (m)",
-    "distinct_char_count": 2,
-    "meaning_en": "two (before measure words); tael (50g)"
+    "distinct_char_count": 2
   },
   "R_0276": {
     "component_id": "R_0276",
@@ -3860,8 +3585,7 @@
     "han_viet": "Tịnh",
     "pinyin": "bìng",
     "meaning_vi": "bộ phận cấu tạo chữ (Tịnh - bìng)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (bìng)"
+    "distinct_char_count": 2
   },
   "R_0277": {
     "component_id": "R_0277",
@@ -3874,8 +3598,7 @@
     "han_viet": "Cưu",
     "pinyin": "jiū",
     "meaning_vi": "bộ phận cấu tạo chữ (Cưu - jiū)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (jiū)"
+    "distinct_char_count": 2
   },
   "R_0278": {
     "component_id": "R_0278",
@@ -3888,8 +3611,7 @@
     "han_viet": "Phong",
     "pinyin": "fēng",
     "meaning_vi": "phong phú, dồi dào (adj); dáng vẻ (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "abundant; rich; plentiful"
+    "distinct_char_count": 2
   },
   "R_0279": {
     "component_id": "R_0279",
@@ -3902,8 +3624,7 @@
     "han_viet": "Nãi",
     "pinyin": "nǎi",
     "meaning_vi": "bộ phận cấu tạo chữ (Nãi - nǎi)",
-    "distinct_char_count": 2,
-    "meaning_en": "to be; so; therefore"
+    "distinct_char_count": 2
   },
   "R_0280": {
     "component_id": "R_0280",
@@ -3916,8 +3637,7 @@
     "han_viet": "Dư",
     "pinyin": "yǔ",
     "meaning_vi": "bộ phận cấu tạo chữ (Dư - yǔ)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (yǔ)"
+    "distinct_char_count": 2
   },
   "R_0281": {
     "component_id": "R_0281",
@@ -3930,8 +3650,7 @@
     "han_viet": "Tranh",
     "pinyin": "zhēng",
     "meaning_vi": "tranh giành, đấu tranh, cố gắng giành lấy (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "to strive for; to vie for; to argue or debate"
+    "distinct_char_count": 2
   },
   "R_0282": {
     "component_id": "R_0282",
@@ -3944,8 +3663,7 @@
     "han_viet": "Tỉnh",
     "pinyin": "jǐng",
     "meaning_vi": "bộ phận cấu tạo chữ (Tỉnh - jǐng)",
-    "distinct_char_count": 2,
-    "meaning_en": "a well; neat; orderly"
+    "distinct_char_count": 2
   },
   "R_0283": {
     "component_id": "R_0283",
@@ -3958,8 +3676,7 @@
     "han_viet": "Giới",
     "pinyin": "jiè",
     "meaning_vi": "ở giữa, giới thiệu, trung gian (v/n)",
-    "distinct_char_count": 2,
-    "meaning_en": "to introduce; between"
+    "distinct_char_count": 2
   },
   "R_0284": {
     "component_id": "R_0284",
@@ -3972,8 +3689,7 @@
     "han_viet": "Huynh",
     "pinyin": "xiōng",
     "meaning_vi": "bộ phận cấu tạo chữ (Huynh - xiōng)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (xiōng)"
+    "distinct_char_count": 2
   },
   "R_0285": {
     "component_id": "R_0285",
@@ -3986,8 +3702,7 @@
     "han_viet": "Tiên",
     "pinyin": "xiān",
     "meaning_vi": "trước, trước tiên (adv); người đi trước (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "first; earlier; in advance"
+    "distinct_char_count": 2
   },
   "R_0286": {
     "component_id": "R_0286",
@@ -4000,8 +3715,7 @@
     "han_viet": "Quan",
     "pinyin": "guān",
     "meaning_vi": "đóng, tắt, liên quan, cửa ải (v/n)",
-    "distinct_char_count": 2,
-    "meaning_en": "to close; to turn off"
+    "distinct_char_count": 2
   },
   "R_0287": {
     "component_id": "R_0287",
@@ -4014,8 +3728,7 @@
     "han_viet": "Sách",
     "pinyin": "cè",
     "meaning_vi": "bộ phận cấu tạo chữ (Sách - cè)",
-    "distinct_char_count": 2,
-    "meaning_en": "measure word for books; book; booklet"
+    "distinct_char_count": 2
   },
   "R_0288": {
     "component_id": "R_0288",
@@ -4028,8 +3741,7 @@
     "han_viet": "Phàm",
     "pinyin": "fán",
     "meaning_vi": "bộ phận cấu tạo chữ (Phàm - fán)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (fán)"
+    "distinct_char_count": 1
   },
   "R_0289": {
     "component_id": "R_0289",
@@ -4042,8 +3754,7 @@
     "han_viet": "Hung",
     "pinyin": "xiōng",
     "meaning_vi": "bộ phận cấu tạo chữ (Hung - xiōng)",
-    "distinct_char_count": 2,
-    "meaning_en": "vicious; fierce; ominous"
+    "distinct_char_count": 2
   },
   "R_0290": {
     "component_id": "R_0290",
@@ -4056,8 +3767,7 @@
     "han_viet": "Liệt",
     "pinyin": "liè",
     "meaning_vi": "bộ phận cấu tạo chữ (Liệt - liè)",
-    "distinct_char_count": 2,
-    "meaning_en": "to list; to arrange; row; measure word for trains and rows"
+    "distinct_char_count": 2
   },
   "R_0291": {
     "component_id": "R_0291",
@@ -4070,8 +3780,7 @@
     "han_viet": "Gia",
     "pinyin": "jiā",
     "meaning_vi": "thêm, cộng, gia tăng (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "to add; plus"
+    "distinct_char_count": 2
   },
   "R_0292": {
     "component_id": "R_0292",
@@ -4084,8 +3793,7 @@
     "han_viet": "Bao",
     "pinyin": "bāo",
     "meaning_vi": "gói, bọc (v); cái túi, gói (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "bag; package; to wrap"
+    "distinct_char_count": 2
   },
   "R_0293": {
     "component_id": "R_0293",
@@ -4098,8 +3806,7 @@
     "han_viet": "Hóa",
     "pinyin": "huà",
     "meaning_vi": "biến hóa, thay đổi (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "-ization; to make into; to change into"
+    "distinct_char_count": 2
   },
   "R_0294": {
     "component_id": "R_0294",
@@ -4112,8 +3819,7 @@
     "han_viet": "Bắc",
     "pinyin": "běi",
     "meaning_vi": "phương bắc (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "north"
+    "distinct_char_count": 2
   },
   "R_0295": {
     "component_id": "R_0295",
@@ -4126,8 +3832,7 @@
     "han_viet": "Thiên",
     "pinyin": "qiān",
     "meaning_vi": "một nghìn (num)",
-    "distinct_char_count": 2,
-    "meaning_en": "thousand"
+    "distinct_char_count": 2
   },
   "R_0296": {
     "component_id": "R_0296",
@@ -4140,8 +3845,7 @@
     "han_viet": "Ngọ",
     "pinyin": "wǔ",
     "meaning_vi": "buổi trưa, giờ Ngọ (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "noon; midday"
+    "distinct_char_count": 2
   },
   "R_0297": {
     "component_id": "R_0297",
@@ -4154,8 +3858,7 @@
     "han_viet": "Bán",
     "pinyin": "bàn",
     "meaning_vi": "một nửa (num)",
-    "distinct_char_count": 2,
-    "meaning_en": "half"
+    "distinct_char_count": 2
   },
   "R_0298": {
     "component_id": "R_0298",
@@ -4168,8 +3871,7 @@
     "han_viet": "Ti",
     "pinyin": "bēi",
     "meaning_vi": "bộ phận cấu tạo chữ (Ti - bēi)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (bēi)"
+    "distinct_char_count": 2
   },
   "R_0299": {
     "component_id": "R_0299",
@@ -4182,8 +3884,7 @@
     "han_viet": "Trác",
     "pinyin": "zhuó",
     "meaning_vi": "bộ phận cấu tạo chữ (Trác - zhuó)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (zhuó)"
+    "distinct_char_count": 2
   },
   "R_0300": {
     "component_id": "R_0300",
@@ -4196,8 +3897,7 @@
     "han_viet": "Mại",
     "pinyin": "mài",
     "meaning_vi": "bán (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "to sell"
+    "distinct_char_count": 2
   },
   "R_0301": {
     "component_id": "R_0301",
@@ -4210,8 +3910,7 @@
     "han_viet": "Ách",
     "pinyin": "è",
     "meaning_vi": "bộ phận cấu tạo chữ (Ách - è)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (è)"
+    "distinct_char_count": 2
   },
   "R_0302": {
     "component_id": "R_0302",
@@ -4224,8 +3923,7 @@
     "han_viet": "Khứ",
     "pinyin": "qù",
     "meaning_vi": "đi, rời khỏi, đã qua (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "to go"
+    "distinct_char_count": 2
   },
   "R_0303": {
     "component_id": "R_0303",
@@ -4238,8 +3936,7 @@
     "han_viet": "Cập",
     "pinyin": "jí",
     "meaning_vi": "kịp, đạt tới (v); và (conj)",
-    "distinct_char_count": 3,
-    "meaning_en": "and; up to; in time for"
+    "distinct_char_count": 3
   },
   "R_0304": {
     "component_id": "R_0304",
@@ -4252,8 +3949,7 @@
     "han_viet": "Hữu",
     "pinyin": "yǒu",
     "meaning_vi": "bạn bè (n); thân thiện (adj)",
-    "distinct_char_count": 2,
-    "meaning_en": "friend; friendly"
+    "distinct_char_count": 2
   },
   "R_0305": {
     "component_id": "R_0305",
@@ -4266,8 +3962,7 @@
     "han_viet": "Phản",
     "pinyin": "fǎn",
     "meaning_vi": "ngược lại, lật lại, phản đối (v/adj)",
-    "distinct_char_count": 2,
-    "meaning_en": "opposite; reverse; on the contrary; to oppose"
+    "distinct_char_count": 2
   },
   "R_0306": {
     "component_id": "R_0306",
@@ -4280,8 +3975,7 @@
     "han_viet": "Cú",
     "pinyin": "jù",
     "meaning_vi": "câu (n/m)",
-    "distinct_char_count": 2,
-    "meaning_en": "measure word for sentences and lines"
+    "distinct_char_count": 2
   },
   "R_0307": {
     "component_id": "R_0307",
@@ -4294,8 +3988,7 @@
     "han_viet": "Cát",
     "pinyin": "jí",
     "meaning_vi": "bộ phận cấu tạo chữ (Cát - jí)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (jí)"
+    "distinct_char_count": 2
   },
   "R_0308": {
     "component_id": "R_0308",
@@ -4308,8 +4001,7 @@
     "han_viet": "Quân",
     "pinyin": "jūn",
     "meaning_vi": "bộ phận cấu tạo chữ (Quân - jūn)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (jūn)"
+    "distinct_char_count": 2
   },
   "R_0309": {
     "component_id": "R_0309",
@@ -4322,8 +4014,7 @@
     "han_viet": "Cáo",
     "pinyin": "gào",
     "meaning_vi": "báo, nói cho biết, kiện (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "to tell; to announce; to report"
+    "distinct_char_count": 2
   },
   "R_0310": {
     "component_id": "R_0310",
@@ -4336,8 +4027,7 @@
     "han_viet": "Hàm",
     "pinyin": "xián",
     "meaning_vi": "bộ phận cấu tạo chữ (Hàm - xián)",
-    "distinct_char_count": 2,
-    "meaning_en": "salted; salty; stingy"
+    "distinct_char_count": 2
   },
   "R_0311": {
     "component_id": "R_0311",
@@ -4350,8 +4040,7 @@
     "han_viet": "Thánh",
     "pinyin": "shèng",
     "meaning_vi": "bộ phận cấu tạo chữ (Thánh - shèng)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (shèng)"
+    "distinct_char_count": 2
   },
   "R_0312": {
     "component_id": "R_0312",
@@ -4364,8 +4053,7 @@
     "han_viet": "Phu",
     "pinyin": "fū",
     "meaning_vi": "chồng, người đàn ông trưởng thành (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "husband; man"
+    "distinct_char_count": 2
   },
   "R_0313": {
     "component_id": "R_0313",
@@ -4378,8 +4066,7 @@
     "han_viet": "Đầu",
     "pinyin": "tóu",
     "meaning_vi": "cái đầu, phần đầu, dẫn đầu (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "head; measure word for cattle"
+    "distinct_char_count": 2
   },
   "R_0314": {
     "component_id": "R_0314",
@@ -4392,8 +4079,7 @@
     "han_viet": "Kỳ",
     "pinyin": "qí",
     "meaning_vi": "kỳ lạ, kỳ diệu (adj)",
-    "distinct_char_count": 2,
-    "meaning_en": "strange; wonderful"
+    "distinct_char_count": 2
   },
   "R_0315": {
     "component_id": "R_0315",
@@ -4406,8 +4092,7 @@
     "han_viet": "Lâu",
     "pinyin": "lóu",
     "meaning_vi": "bộ phận cấu tạo chữ (Lâu - lóu)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (lóu)"
+    "distinct_char_count": 2
   },
   "R_0316": {
     "component_id": "R_0316",
@@ -4420,8 +4105,7 @@
     "han_viet": "Quan",
     "pinyin": "guān",
     "meaning_vi": "bộ phận cấu tạo chữ (Quan - guān)",
-    "distinct_char_count": 2,
-    "meaning_en": "government official; governmental; official"
+    "distinct_char_count": 2
   },
   "R_0317": {
     "component_id": "R_0317",
@@ -4434,8 +4118,7 @@
     "han_viet": "Thượng",
     "pinyin": "shàng",
     "meaning_vi": "bộ phận cấu tạo chữ (Thượng - shàng)",
-    "distinct_char_count": 2,
-    "meaning_en": "still; yet; (formal) to value"
+    "distinct_char_count": 2
   },
   "R_0318": {
     "component_id": "R_0318",
@@ -4448,8 +4131,7 @@
     "han_viet": "Vưu",
     "pinyin": "yóu",
     "meaning_vi": "bộ phận cấu tạo chữ (Vưu - yóu)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (yóu)"
+    "distinct_char_count": 2
   },
   "R_0319": {
     "component_id": "R_0319",
@@ -4462,8 +4144,7 @@
     "han_viet": "Doãn",
     "pinyin": "yǐn",
     "meaning_vi": "bộ phận cấu tạo chữ (Doãn - yǐn)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (yǐn)"
+    "distinct_char_count": 2
   },
   "R_0320": {
     "component_id": "R_0320",
@@ -4476,8 +4157,7 @@
     "han_viet": "Cư",
     "pinyin": "jū",
     "meaning_vi": "bộ phận cấu tạo chữ (Cư - jū)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (jū)"
+    "distinct_char_count": 2
   },
   "R_0321": {
     "component_id": "R_0321",
@@ -4490,8 +4170,7 @@
     "han_viet": "Bình",
     "pinyin": "píng",
     "meaning_vi": "bằng phẳng, bình đẳng (adj); bình an (adj)",
-    "distinct_char_count": 2,
-    "meaning_en": "flat; level"
+    "distinct_char_count": 2
   },
   "R_0322": {
     "component_id": "R_0322",
@@ -4504,8 +4183,7 @@
     "han_viet": "Đình",
     "pinyin": "tíng",
     "meaning_vi": "bộ phận cấu tạo chữ (Đình - tíng)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (tíng)"
+    "distinct_char_count": 2
   },
   "R_0323": {
     "component_id": "R_0323",
@@ -4518,8 +4196,7 @@
     "han_viet": "Khai",
     "pinyin": "kāi",
     "meaning_vi": "mở, bắt đầu, lái xe (v)",
-    "distinct_char_count": 2,
-    "meaning_en": "to open; to turn on; to drive"
+    "distinct_char_count": 2
   },
   "R_0324": {
     "component_id": "R_0324",
@@ -4532,8 +4209,7 @@
     "han_viet": "Đệ",
     "pinyin": "dì",
     "meaning_vi": "em trai (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "younger brother"
+    "distinct_char_count": 2
   },
   "R_0325": {
     "component_id": "R_0325",
@@ -4546,8 +4222,7 @@
     "han_viet": "Mậu",
     "pinyin": "wù",
     "meaning_vi": "bộ phận cấu tạo chữ (Mậu - wù)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (wù)"
+    "distinct_char_count": 2
   },
   "R_0326": {
     "component_id": "R_0326",
@@ -4560,8 +4235,7 @@
     "han_viet": "Tiên",
     "pinyin": "jiān",
     "meaning_vi": "bộ phận cấu tạo chữ (Tiên - jiān)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (jiān)"
+    "distinct_char_count": 2
   },
   "R_0327": {
     "component_id": "R_0327",
@@ -4574,8 +4248,7 @@
     "han_viet": "Biển",
     "pinyin": "biǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Biển - biǎn)",
-    "distinct_char_count": 2,
-    "meaning_en": "flat; to beat (sb) up"
+    "distinct_char_count": 2
   },
   "R_0328": {
     "component_id": "R_0328",
@@ -4588,8 +4261,7 @@
     "han_viet": "Chấp",
     "pinyin": "zhí",
     "meaning_vi": "bộ phận cấu tạo chữ (Chấp - zhí)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (zhí)"
+    "distinct_char_count": 2
   },
   "R_0329": {
     "component_id": "R_0329",
@@ -4602,8 +4274,7 @@
     "han_viet": "Tích",
     "pinyin": "xī",
     "meaning_vi": "bộ phận cấu tạo chữ (Tích - xī)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (xī)"
+    "distinct_char_count": 2
   },
   "R_0330": {
     "component_id": "R_0330",
@@ -4616,8 +4287,7 @@
     "han_viet": "Thị",
     "pinyin": "shì",
     "meaning_vi": "là, đúng, phải (v/adj)",
-    "distinct_char_count": 2,
-    "meaning_en": "to be; yes"
+    "distinct_char_count": 2
   },
   "R_0331": {
     "component_id": "R_0331",
@@ -4630,8 +4300,7 @@
     "han_viet": "Hạt",
     "pinyin": "hé",
     "meaning_vi": "bộ phận cấu tạo chữ (Hạt - hé)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (hé)"
+    "distinct_char_count": 2
   },
   "R_0332": {
     "component_id": "R_0332",
@@ -4644,8 +4313,7 @@
     "han_viet": "Tằng / Tăng",
     "pinyin": "céng / zēng",
     "meaning_vi": "từng, đã từng (adv); họ Tăng (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "once; formerly; ever (in the past)"
+    "distinct_char_count": 2
   },
   "R_0333": {
     "component_id": "R_0333",
@@ -4658,8 +4326,7 @@
     "han_viet": "Vị",
     "pinyin": "wèi",
     "meaning_vi": "bộ phận cấu tạo chữ (Vị - wèi)",
-    "distinct_char_count": 2,
-    "meaning_en": "not yet; did not; have not"
+    "distinct_char_count": 2
   },
   "R_0334": {
     "component_id": "R_0334",
@@ -4672,8 +4339,7 @@
     "han_viet": "Thúc",
     "pinyin": "shù",
     "meaning_vi": "bó, trói, ràng buộc (v); bó, chùm (clf)",
-    "distinct_char_count": 2,
-    "meaning_en": "measure word for bunches, bundles, beams of light etc; bunch; bundle"
+    "distinct_char_count": 2
   },
   "R_0335": {
     "component_id": "R_0335",
@@ -4686,8 +4352,7 @@
     "han_viet": "Lâm",
     "pinyin": "lín",
     "meaning_vi": "bộ phận cấu tạo chữ (Lâm - lín)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (lín)"
+    "distinct_char_count": 2
   },
   "R_0336": {
     "component_id": "R_0336",
@@ -4700,8 +4365,7 @@
     "han_viet": "Đê",
     "pinyin": "dī",
     "meaning_vi": "bộ phận cấu tạo chữ (Đê - dī)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (dī)"
+    "distinct_char_count": 2
   },
   "R_0337": {
     "component_id": "R_0337",
@@ -4714,8 +4378,7 @@
     "han_viet": "Vĩnh",
     "pinyin": "yǒng",
     "meaning_vi": "mãi mãi, lâu dài (adv/adj)",
-    "distinct_char_count": 2,
-    "meaning_en": "forever; eternal"
+    "distinct_char_count": 2
   },
   "R_0338": {
     "component_id": "R_0338",
@@ -4728,8 +4391,7 @@
     "han_viet": "Dũng",
     "pinyin": "yǒng",
     "meaning_vi": "bộ phận cấu tạo chữ (Dũng - yǒng)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (yǒng)"
+    "distinct_char_count": 2
   },
   "R_0339": {
     "component_id": "R_0339",
@@ -4742,8 +4404,7 @@
     "han_viet": "Phúc",
     "pinyin": "fú",
     "meaning_vi": "bộ phận cấu tạo chữ (Phúc - fú)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (fú)"
+    "distinct_char_count": 2
   },
   "R_0340": {
     "component_id": "R_0340",
@@ -4756,8 +4417,7 @@
     "han_viet": "Giám",
     "pinyin": "jiān",
     "meaning_vi": "bộ phận cấu tạo chữ (Giám - jiān)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (jiān)"
+    "distinct_char_count": 2
   },
   "R_0341": {
     "component_id": "R_0341",
@@ -4770,8 +4430,7 @@
     "han_viet": "Trực",
     "pinyin": "zhí",
     "meaning_vi": "thẳng, ngay thẳng (adj), trực tiếp (adv)",
-    "distinct_char_count": 2,
-    "meaning_en": "straight; straight on; continuously; frank"
+    "distinct_char_count": 2
   },
   "R_0342": {
     "component_id": "R_0342",
@@ -4784,8 +4443,7 @@
     "han_viet": "Tương / Tướng",
     "pinyin": "xiāng / xiàng",
     "meaning_vi": "lẫn nhau (adv), quan sát (v), tướng mạo (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "each other; to observe; appearance"
+    "distinct_char_count": 2
   },
   "R_0343": {
     "component_id": "R_0343",
@@ -4798,8 +4456,7 @@
     "han_viet": "Giả",
     "pinyin": "zhě",
     "meaning_vi": "người (pron), kẻ (pron), cái (pron)",
-    "distinct_char_count": 2,
-    "meaning_en": "(suffix) -er, -ist, as in 志愿者 \"volunteer\""
+    "distinct_char_count": 2
   },
   "R_0344": {
     "component_id": "R_0344",
@@ -4812,8 +4469,7 @@
     "han_viet": "Tượng",
     "pinyin": "xiàng",
     "meaning_vi": "con voi, hình tượng, hiện tượng (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "elephant; image; phenomenon"
+    "distinct_char_count": 2
   },
   "R_0345": {
     "component_id": "R_0345",
@@ -4826,8 +4482,7 @@
     "han_viet": "Thái",
     "pinyin": "cǎi",
     "meaning_vi": "hái, thu thập, áp dụng (v); sắc thái (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "to pick; to pluck; to collect"
+    "distinct_char_count": 2
   },
   "R_0346": {
     "component_id": "R_0346",
@@ -4840,8 +4495,7 @@
     "han_viet": "Nhập",
     "pinyin": "niàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhập - niàn)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (niàn)"
+    "distinct_char_count": 2
   },
   "R_0347": {
     "component_id": "R_0347",
@@ -4854,8 +4508,7 @@
     "han_viet": "Trảo",
     "pinyin": "zhǎo",
     "meaning_vi": "bộ phận cấu tạo chữ (Trảo - zhǎo)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (zhǎo)"
+    "distinct_char_count": 2
   },
   "R_0348": {
     "component_id": "R_0348",
@@ -4868,8 +4521,7 @@
     "han_viet": "Dương",
     "pinyin": "yáng",
     "meaning_vi": "bộ phận cấu tạo chữ (Dương - yáng)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (yáng)"
+    "distinct_char_count": 2
   },
   "R_0349": {
     "component_id": "R_0349",
@@ -4882,8 +4534,7 @@
     "han_viet": "Thụ Đề",
     "pinyin": "tí",
     "meaning_vi": "bộ phận cấu tạo chữ (Thụ Đề - tí)",
-    "distinct_char_count": 2,
-    "meaning_en": "character component (tí)"
+    "distinct_char_count": 2
   },
   "R_0350": {
     "component_id": "R_0350",
@@ -4896,8 +4547,7 @@
     "han_viet": "Nại",
     "pinyin": "nà",
     "meaning_vi": "bộ phận cấu tạo chữ (Nại - nà)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (nà)"
+    "distinct_char_count": 1
   },
   "R_0351": {
     "component_id": "R_0351",
@@ -4910,8 +4560,7 @@
     "han_viet": "Khoá",
     "pinyin": "kuà",
     "meaning_vi": "bộ phận cấu tạo chữ (Khoá - kuà)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (kuà)"
+    "distinct_char_count": 1
   },
   "R_0352": {
     "component_id": "R_0352",
@@ -4924,8 +4573,7 @@
     "han_viet": "Lưu",
     "pinyin": "liú",
     "meaning_vi": "bộ phận cấu tạo chữ (Lưu - liú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (liú)"
+    "distinct_char_count": 1
   },
   "R_0353": {
     "component_id": "R_0353",
@@ -4938,8 +4586,7 @@
     "han_viet": "Duyên",
     "pinyin": "yǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Duyên - yǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yǎn)"
+    "distinct_char_count": 1
   },
   "R_0354": {
     "component_id": "R_0354",
@@ -4952,8 +4599,7 @@
     "han_viet": "Đắc",
     "pinyin": "dé",
     "meaning_vi": "bộ phận cấu tạo chữ (Đắc - dé)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (dé)"
+    "distinct_char_count": 1
   },
   "R_0355": {
     "component_id": "R_0355",
@@ -4966,8 +4612,7 @@
     "han_viet": "Yển",
     "pinyin": "yǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Yển - yǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yǎn)"
+    "distinct_char_count": 1
   },
   "R_0356": {
     "component_id": "R_0356",
@@ -4980,8 +4625,7 @@
     "han_viet": "Bát Nhất",
     "pinyin": "bā yī",
     "meaning_vi": "bộ phận cấu tạo chữ (Bát Nhất - bā yī)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (bā yī)"
+    "distinct_char_count": 1
   },
   "R_0357": {
     "component_id": "R_0357",
@@ -4994,8 +4638,7 @@
     "han_viet": "Thất",
     "pinyin": "qī",
     "meaning_vi": "bảy (num)",
-    "distinct_char_count": 2,
-    "meaning_en": "seven"
+    "distinct_char_count": 2
   },
   "R_0358": {
     "component_id": "R_0358",
@@ -5008,8 +4651,7 @@
     "han_viet": "Dữ",
     "pinyin": "yǔ",
     "meaning_vi": "bộ phận cấu tạo chữ (Dữ - yǔ)",
-    "distinct_char_count": 1,
-    "meaning_en": "and; with; together with"
+    "distinct_char_count": 1
   },
   "R_0359": {
     "component_id": "R_0359",
@@ -5022,8 +4664,7 @@
     "han_viet": "Bính",
     "pinyin": "bǐng",
     "meaning_vi": "bộ phận cấu tạo chữ (Bính - bǐng)",
-    "distinct_char_count": 1,
-    "meaning_en": "third (in order); C (grade)"
+    "distinct_char_count": 1
   },
   "R_0360": {
     "component_id": "R_0360",
@@ -5036,8 +4677,7 @@
     "han_viet": "Nghiệp",
     "pinyin": "yè",
     "meaning_vi": "nghề nghiệp, sự nghiệp (n); đã (adv)",
-    "distinct_char_count": 2,
-    "meaning_en": "(suffix) industry, as in 服务业 \"service industry\""
+    "distinct_char_count": 2
   },
   "R_0361": {
     "component_id": "R_0361",
@@ -5050,8 +4690,7 @@
     "han_viet": "Đông",
     "pinyin": "dōng",
     "meaning_vi": "phương đông (n); chủ nhân (n)",
-    "distinct_char_count": 2,
-    "meaning_en": "east"
+    "distinct_char_count": 2
   },
   "R_0362": {
     "component_id": "R_0362",
@@ -5064,8 +4703,7 @@
     "han_viet": "Thực",
     "pinyin": "shí",
     "meaning_vi": "bộ phận cấu tạo chữ (Thực - shí)",
-    "distinct_char_count": 0,
-    "meaning_en": "character component (shí)"
+    "distinct_char_count": 0
   },
   "R_0363": {
     "component_id": "R_0363",
@@ -5078,8 +4716,7 @@
     "han_viet": "Nghĩa",
     "pinyin": "yì",
     "meaning_vi": "chính nghĩa, đạo nghĩa (n); ý nghĩa (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "meaning; righteousness; justice"
+    "distinct_char_count": 1
   },
   "R_0364": {
     "component_id": "R_0364",
@@ -5092,8 +4729,7 @@
     "han_viet": "Kiều",
     "pinyin": "qiáo",
     "meaning_vi": "bộ phận cấu tạo chữ (Kiều - qiáo)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (qiáo)"
+    "distinct_char_count": 1
   },
   "R_0365": {
     "component_id": "R_0365",
@@ -5106,8 +4742,7 @@
     "han_viet": "Cửu",
     "pinyin": "jiǔ",
     "meaning_vi": "chín (num)",
-    "distinct_char_count": 1,
-    "meaning_en": "nine"
+    "distinct_char_count": 1
   },
   "R_0366": {
     "component_id": "R_0366",
@@ -5120,8 +4755,7 @@
     "han_viet": "Khất",
     "pinyin": "qǐ",
     "meaning_vi": "bộ phận cấu tạo chữ (Khất - qǐ)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (qǐ)"
+    "distinct_char_count": 1
   },
   "R_0367": {
     "component_id": "R_0367",
@@ -5134,8 +4768,7 @@
     "han_viet": "Thư",
     "pinyin": "shū",
     "meaning_vi": "sách, thư từ (n); viết (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "book"
+    "distinct_char_count": 1
   },
   "R_0368": {
     "component_id": "R_0368",
@@ -5148,8 +4781,7 @@
     "han_viet": "Xúc",
     "pinyin": "chù",
     "meaning_vi": "bộ phận cấu tạo chữ (Xúc - chù)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (chù)"
+    "distinct_char_count": 1
   },
   "R_0369": {
     "component_id": "R_0369",
@@ -5162,8 +4794,7 @@
     "han_viet": "Ngũ",
     "pinyin": "wǔ",
     "meaning_vi": "năm, số năm (num)",
-    "distinct_char_count": 2,
-    "meaning_en": "five"
+    "distinct_char_count": 2
   },
   "R_0370": {
     "component_id": "R_0370",
@@ -5176,8 +4807,7 @@
     "han_viet": "Tuyên / Hằng",
     "pinyin": "xuān / gèn",
     "meaning_vi": "bộ phận cấu tạo chữ (Tuyên / Hằng - xuān / gèn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (xuān / gèn)"
+    "distinct_char_count": 1
   },
   "R_0371": {
     "component_id": "R_0371",
@@ -5190,8 +4820,7 @@
     "han_viet": "Diệc",
     "pinyin": "yì",
     "meaning_vi": "bộ phận cấu tạo chữ (Diệc - yì)",
-    "distinct_char_count": 1,
-    "meaning_en": "also"
+    "distinct_char_count": 1
   },
   "R_0372": {
     "component_id": "R_0372",
@@ -5204,8 +4833,7 @@
     "han_viet": "Hưởng",
     "pinyin": "xiǎng",
     "meaning_vi": "bộ phận cấu tạo chữ (Hưởng - xiǎng)",
-    "distinct_char_count": 1,
-    "meaning_en": "to enjoy; to benefit; to have the use of"
+    "distinct_char_count": 1
   },
   "R_0373": {
     "component_id": "R_0373",
@@ -5218,8 +4846,7 @@
     "han_viet": "Đình",
     "pinyin": "tíng",
     "meaning_vi": "bộ phận cấu tạo chữ (Đình - tíng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (tíng)"
+    "distinct_char_count": 1
   },
   "R_0374": {
     "component_id": "R_0374",
@@ -5232,8 +4859,7 @@
     "han_viet": "Thân",
     "pinyin": "qīn / qìng",
     "meaning_vi": "thân thiết, ruột thịt (adj); người thân, cha mẹ (n); hôn (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "parent; one's own (flesh and blood); relative"
+    "distinct_char_count": 1
   },
   "R_0375": {
     "component_id": "R_0375",
@@ -5246,8 +4872,7 @@
     "han_viet": "Kim",
     "pinyin": "jīn",
     "meaning_vi": "nay, bây giờ, hiện tại (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "today; present; now"
+    "distinct_char_count": 1
   },
   "R_0376": {
     "component_id": "R_0376",
@@ -5260,8 +4885,7 @@
     "han_viet": "Luân",
     "pinyin": "lún",
     "meaning_vi": "bộ phận cấu tạo chữ (Luân - lún)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (lún)"
+    "distinct_char_count": 1
   },
   "R_0377": {
     "component_id": "R_0377",
@@ -5274,8 +4898,7 @@
     "han_viet": "Thương",
     "pinyin": "cāng",
     "meaning_vi": "bộ phận cấu tạo chữ (Thương - cāng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (cāng)"
+    "distinct_char_count": 1
   },
   "R_0378": {
     "component_id": "R_0378",
@@ -5288,8 +4911,7 @@
     "han_viet": "Dĩ",
     "pinyin": "yǐ",
     "meaning_vi": "dùng, lấy, bởi vì (prep/v)",
-    "distinct_char_count": 1,
-    "meaning_en": "with; by means of; in order to; because of"
+    "distinct_char_count": 1
   },
   "R_0379": {
     "component_id": "R_0379",
@@ -5302,8 +4924,7 @@
     "han_viet": "Dư",
     "pinyin": "yú",
     "meaning_vi": "bộ phận cấu tạo chữ (Dư - yú)",
-    "distinct_char_count": 1,
-    "meaning_en": "more than; over (after a number); surplus"
+    "distinct_char_count": 1
   },
   "R_0380": {
     "component_id": "R_0380",
@@ -5316,8 +4937,7 @@
     "han_viet": "Nhĩ",
     "pinyin": "nǐ",
     "meaning_vi": "bạn, anh, chị, cậu (pron)",
-    "distinct_char_count": 1,
-    "meaning_en": "you"
+    "distinct_char_count": 1
   },
   "R_0381": {
     "component_id": "R_0381",
@@ -5330,8 +4950,7 @@
     "han_viet": "Du",
     "pinyin": "yú",
     "meaning_vi": "bộ phận cấu tạo chữ (Du - yú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yú)"
+    "distinct_char_count": 1
   },
   "R_0382": {
     "component_id": "R_0382",
@@ -5344,8 +4963,7 @@
     "han_viet": "Ngột",
     "pinyin": "wù",
     "meaning_vi": "bộ phận cấu tạo chữ (Ngột - wù)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (wù)"
+    "distinct_char_count": 1
   },
   "R_0383": {
     "component_id": "R_0383",
@@ -5358,8 +4976,7 @@
     "han_viet": "Doãn",
     "pinyin": "yǔn",
     "meaning_vi": "bộ phận cấu tạo chữ (Doãn - yǔn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yǔn)"
+    "distinct_char_count": 1
   },
   "R_0384": {
     "component_id": "R_0384",
@@ -5372,8 +4989,7 @@
     "han_viet": "Triệu",
     "pinyin": "zhào",
     "meaning_vi": "bộ phận cấu tạo chữ (Triệu - zhào)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zhào)"
+    "distinct_char_count": 1
   },
   "R_0385": {
     "component_id": "R_0385",
@@ -5386,8 +5002,7 @@
     "han_viet": "Miễn",
     "pinyin": "miǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Miễn - miǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "to excuse sb; to exempt; to remove or dismiss from office"
+    "distinct_char_count": 1
   },
   "R_0386": {
     "component_id": "R_0386",
@@ -5400,8 +5015,7 @@
     "han_viet": "Đoài",
     "pinyin": "duì",
     "meaning_vi": "bộ phận cấu tạo chữ (Đoài - duì)",
-    "distinct_char_count": 1,
-    "meaning_en": "to cash; to exchange; to add (liquid)"
+    "distinct_char_count": 1
   },
   "R_0387": {
     "component_id": "R_0387",
@@ -5414,8 +5028,7 @@
     "han_viet": "Mạo",
     "pinyin": "mào",
     "meaning_vi": "bộ phận cấu tạo chữ (Mạo - mào)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (mào)"
+    "distinct_char_count": 1
   },
   "R_0388": {
     "component_id": "R_0388",
@@ -5428,8 +5041,7 @@
     "han_viet": "Nhiễm",
     "pinyin": "rǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhiễm - rǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (rǎn)"
+    "distinct_char_count": 1
   },
   "R_0389": {
     "component_id": "R_0389",
@@ -5442,8 +5054,7 @@
     "han_viet": "Cương",
     "pinyin": "gāng",
     "meaning_vi": "bộ phận cấu tạo chữ (Cương - gāng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (gāng)"
+    "distinct_char_count": 1
   },
   "R_0390": {
     "component_id": "R_0390",
@@ -5456,8 +5067,7 @@
     "han_viet": "Nhiễm",
     "pinyin": "rǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhiễm - rǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (rǎn)"
+    "distinct_char_count": 1
   },
   "R_0391": {
     "component_id": "R_0391",
@@ -5470,8 +5080,7 @@
     "han_viet": "Quynh",
     "pinyin": "jiōng",
     "meaning_vi": "bộ phận cấu tạo chữ (Quynh - jiōng)",
-    "distinct_char_count": 3,
-    "meaning_en": "character component (jiōng)"
+    "distinct_char_count": 3
   },
   "R_0392": {
     "component_id": "R_0392",
@@ -5484,8 +5093,7 @@
     "han_viet": "Xuất",
     "pinyin": "chū",
     "meaning_vi": "đi ra, xuất hiện, sản xuất (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to go out; to come out; to appear"
+    "distinct_char_count": 1
   },
   "R_0393": {
     "component_id": "R_0393",
@@ -5498,8 +5106,7 @@
     "han_viet": "Phân",
     "pinyin": "fēn",
     "meaning_vi": "chia, phân chia (v); phút (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "minute; cent (fen); point (score)"
+    "distinct_char_count": 1
   },
   "R_0394": {
     "component_id": "R_0394",
@@ -5512,8 +5119,7 @@
     "han_viet": "Đáo",
     "pinyin": "dào",
     "meaning_vi": "đến, tới (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to arrive; to reach; to (a place)"
+    "distinct_char_count": 1
   },
   "R_0395": {
     "component_id": "R_0395",
@@ -5526,8 +5132,7 @@
     "han_viet": "Cái",
     "pinyin": "gài",
     "meaning_vi": "bộ phận cấu tạo chữ (Cái - gài)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (gài)"
+    "distinct_char_count": 1
   },
   "R_0396": {
     "component_id": "R_0396",
@@ -5540,8 +5145,7 @@
     "han_viet": "Táp",
     "pinyin": "sà",
     "meaning_vi": "bộ phận cấu tạo chữ (Táp - sà)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (sà)"
+    "distinct_char_count": 1
   },
   "R_0397": {
     "component_id": "R_0397",
@@ -5554,8 +5158,7 @@
     "han_viet": "Thăng",
     "pinyin": "shēng",
     "meaning_vi": "lên cao, thăng tiến; lít (v/m)",
-    "distinct_char_count": 1,
-    "meaning_en": "to rise; liter"
+    "distinct_char_count": 1
   },
   "R_0398": {
     "component_id": "R_0398",
@@ -5568,8 +5171,7 @@
     "han_viet": "Nam",
     "pinyin": "nán",
     "meaning_vi": "phương nam (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "south"
+    "distinct_char_count": 1
   },
   "R_0399": {
     "component_id": "R_0399",
@@ -5582,8 +5184,7 @@
     "han_viet": "Vệ",
     "pinyin": "wèi",
     "meaning_vi": "bảo vệ, canh gác (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to guard; to defend"
+    "distinct_char_count": 1
   },
   "R_0400": {
     "component_id": "R_0400",
@@ -5596,8 +5197,7 @@
     "han_viet": "Ngang",
     "pinyin": "áng",
     "meaning_vi": "bộ phận cấu tạo chữ (Ngang - áng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (áng)"
+    "distinct_char_count": 1
   },
   "R_0401": {
     "component_id": "R_0401",
@@ -5610,8 +5210,7 @@
     "han_viet": "Khước",
     "pinyin": "què",
     "meaning_vi": "bộ phận cấu tạo chữ (Khước - què)",
-    "distinct_char_count": 1,
-    "meaning_en": "but; yet; however"
+    "distinct_char_count": 1
   },
   "R_0402": {
     "component_id": "R_0402",
@@ -5624,8 +5223,7 @@
     "han_viet": "Nguyên",
     "pinyin": "yuán",
     "meaning_vi": "nguồn gốc, ban đầu, đồng bằng (n/adj)",
-    "distinct_char_count": 1,
-    "meaning_en": "former; original; primary"
+    "distinct_char_count": 1
   },
   "R_0403": {
     "component_id": "R_0403",
@@ -5638,8 +5236,7 @@
     "han_viet": "Thủ",
     "pinyin": "qǔ",
     "meaning_vi": "lấy, nhận, chọn (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to take; to get; to fetch"
+    "distinct_char_count": 1
   },
   "R_0404": {
     "component_id": "R_0404",
@@ -5652,8 +5249,7 @@
     "han_viet": "Giả",
     "pinyin": "jiǎ",
     "meaning_vi": "bộ phận cấu tạo chữ (Giả - jiǎ)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (jiǎ)"
+    "distinct_char_count": 1
   },
   "R_0405": {
     "component_id": "R_0405",
@@ -5666,8 +5262,7 @@
     "han_viet": "Lánh",
     "pinyin": "lìng",
     "meaning_vi": "khác, riêng (adj/adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "another; other; separately"
+    "distinct_char_count": 1
   },
   "R_0406": {
     "component_id": "R_0406",
@@ -5680,8 +5275,7 @@
     "han_viet": "Khấu",
     "pinyin": "kòu",
     "meaning_vi": "bộ phận cấu tạo chữ (Khấu - kòu)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (kòu)"
+    "distinct_char_count": 1
   },
   "R_0407": {
     "component_id": "R_0407",
@@ -5694,8 +5288,7 @@
     "han_viet": "Đài / Thai",
     "pinyin": "tái",
     "meaning_vi": "đài, bục, bàn (n); chiếc (m)",
-    "distinct_char_count": 1,
-    "meaning_en": "measure word for vehicles or machines; platform; stage"
+    "distinct_char_count": 1
   },
   "R_0408": {
     "component_id": "R_0408",
@@ -5708,8 +5301,7 @@
     "han_viet": "Tư",
     "pinyin": "sī",
     "meaning_vi": "quản lý, phụ trách (v); cơ quan (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "to manage; department"
+    "distinct_char_count": 1
   },
   "R_0409": {
     "component_id": "R_0409",
@@ -5722,8 +5314,7 @@
     "han_viet": "Lại",
     "pinyin": "lì",
     "meaning_vi": "bộ phận cấu tạo chữ (Lại - lì)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (lì)"
+    "distinct_char_count": 1
   },
   "R_0410": {
     "component_id": "R_0410",
@@ -5736,8 +5327,7 @@
     "han_viet": "Hướng",
     "pinyin": "xiàng",
     "meaning_vi": "hướng về, phía, đối với (prep/n)",
-    "distinct_char_count": 1,
-    "meaning_en": "towards; to; to face"
+    "distinct_char_count": 1
   },
   "R_0411": {
     "component_id": "R_0411",
@@ -5750,8 +5340,7 @@
     "han_viet": "Lữ",
     "pinyin": "lǚ",
     "meaning_vi": "bộ phận cấu tạo chữ (Lữ - lǚ)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (lǚ)"
+    "distinct_char_count": 1
   },
   "R_0412": {
     "component_id": "R_0412",
@@ -5764,8 +5353,7 @@
     "han_viet": "Ngô",
     "pinyin": "wú",
     "meaning_vi": "bộ phận cấu tạo chữ (Ngô - wú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (wú)"
+    "distinct_char_count": 1
   },
   "R_0413": {
     "component_id": "R_0413",
@@ -5778,8 +5366,7 @@
     "han_viet": "Ngô",
     "pinyin": "wú",
     "meaning_vi": "bộ phận cấu tạo chữ (Ngô - wú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (wú)"
+    "distinct_char_count": 1
   },
   "R_0414": {
     "component_id": "R_0414",
@@ -5792,8 +5379,7 @@
     "han_viet": "Ngốc",
     "pinyin": "dāi",
     "meaning_vi": "bộ phận cấu tạo chữ (Ngốc - dāi)",
-    "distinct_char_count": 1,
-    "meaning_en": "foolish; stupid; expressionless"
+    "distinct_char_count": 1
   },
   "R_0415": {
     "component_id": "R_0415",
@@ -5806,8 +5392,7 @@
     "han_viet": "Trình",
     "pinyin": "chéng",
     "meaning_vi": "bộ phận cấu tạo chữ (Trình - chéng)",
-    "distinct_char_count": 1,
-    "meaning_en": "to present to a superior; to present (a certain appearance); memorial"
+    "distinct_char_count": 1
   },
   "R_0416": {
     "component_id": "R_0416",
@@ -5820,8 +5405,7 @@
     "han_viet": "Chu",
     "pinyin": "zhōu",
     "meaning_vi": "chu vi, tuần lễ, chu đáo (n/adj)",
-    "distinct_char_count": 1,
-    "meaning_en": "week"
+    "distinct_char_count": 1
   },
   "R_0417": {
     "component_id": "R_0417",
@@ -5834,8 +5418,7 @@
     "han_viet": "Phẫu",
     "pinyin": "pǒu",
     "meaning_vi": "bộ phận cấu tạo chữ (Phẫu - pǒu)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (pǒu)"
+    "distinct_char_count": 1
   },
   "R_0418": {
     "component_id": "R_0418",
@@ -5848,8 +5431,7 @@
     "han_viet": "Phẩm",
     "pinyin": "pǐn",
     "meaning_vi": "vật phẩm, phẩm chất (n); nếm thử (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to taste; to sample; to appraise"
+    "distinct_char_count": 1
   },
   "R_0419": {
     "component_id": "R_0419",
@@ -5862,8 +5444,7 @@
     "han_viet": "Ca",
     "pinyin": "gē",
     "meaning_vi": "anh trai (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "older brother"
+    "distinct_char_count": 1
   },
   "R_0420": {
     "component_id": "R_0420",
@@ -5876,8 +5457,7 @@
     "han_viet": "Đường",
     "pinyin": "táng",
     "meaning_vi": "bộ phận cấu tạo chữ (Đường - táng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (táng)"
+    "distinct_char_count": 1
   },
   "R_0421": {
     "component_id": "R_0421",
@@ -5890,8 +5470,7 @@
     "han_viet": "Sắc",
     "pinyin": "sè",
     "meaning_vi": "bộ phận cấu tạo chữ (Sắc - sè)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (sè)"
+    "distinct_char_count": 1
   },
   "R_0422": {
     "component_id": "R_0422",
@@ -5904,8 +5483,7 @@
     "han_viet": "Táo",
     "pinyin": "sào",
     "meaning_vi": "bộ phận cấu tạo chữ (Táo - sào)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (sào)"
+    "distinct_char_count": 1
   },
   "R_0423": {
     "component_id": "R_0423",
@@ -5918,8 +5496,7 @@
     "han_viet": "Hồi",
     "pinyin": "huí",
     "meaning_vi": "trở về, quay lại (v), lần (m)",
-    "distinct_char_count": 1,
-    "meaning_en": "to go back; to return"
+    "distinct_char_count": 1
   },
   "R_0424": {
     "component_id": "R_0424",
@@ -5932,8 +5509,7 @@
     "han_viet": "Nhân",
     "pinyin": "yīn",
     "meaning_vi": "nguyên nhân (n), bởi vì (conj)",
-    "distinct_char_count": 1,
-    "meaning_en": "because; because of; cause"
+    "distinct_char_count": 1
   },
   "R_0425": {
     "component_id": "R_0425",
@@ -5946,8 +5522,7 @@
     "han_viet": "Tọa",
     "pinyin": "zuò",
     "meaning_vi": "ngồi, đi bằng phương tiện (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to sit; to take (a bus, plane etc.)"
+    "distinct_char_count": 1
   },
   "R_0426": {
     "component_id": "R_0426",
@@ -5960,8 +5535,7 @@
     "han_viet": "Thùy",
     "pinyin": "chuí",
     "meaning_vi": "bộ phận cấu tạo chữ (Thùy - chuí)",
-    "distinct_char_count": 1,
-    "meaning_en": "to hang (down); droop; dangle"
+    "distinct_char_count": 1
   },
   "R_0427": {
     "component_id": "R_0427",
@@ -5974,8 +5548,7 @@
     "han_viet": "Tráng",
     "pinyin": "zhuàng",
     "meaning_vi": "bộ phận cấu tạo chữ (Tráng - zhuàng)",
-    "distinct_char_count": 1,
-    "meaning_en": "to strengthen; strong; robust"
+    "distinct_char_count": 1
   },
   "R_0428": {
     "component_id": "R_0428",
@@ -5988,8 +5561,7 @@
     "han_viet": "Trú",
     "pinyin": "zhù",
     "meaning_vi": "bộ phận cấu tạo chữ (Trú - zhù)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zhù)"
+    "distinct_char_count": 1
   },
   "R_0429": {
     "component_id": "R_0429",
@@ -6002,8 +5574,7 @@
     "han_viet": "Uyển",
     "pinyin": "yuàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Uyển - yuàn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yuàn)"
+    "distinct_char_count": 1
   },
   "R_0430": {
     "component_id": "R_0430",
@@ -6016,8 +5587,7 @@
     "han_viet": "Đa",
     "pinyin": "duō",
     "meaning_vi": "nhiều, đa số (adj)",
-    "distinct_char_count": 1,
-    "meaning_en": "many; much; more; how (old, long…)"
+    "distinct_char_count": 1
   },
   "R_0431": {
     "component_id": "R_0431",
@@ -6030,8 +5600,7 @@
     "han_viet": "Thái",
     "pinyin": "tài",
     "meaning_vi": "quá, rất, cực kỳ (adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "too (much); extremely"
+    "distinct_char_count": 1
   },
   "R_0432": {
     "component_id": "R_0432",
@@ -6044,8 +5613,7 @@
     "han_viet": "Yêu",
     "pinyin": "yāo",
     "meaning_vi": "bộ phận cấu tạo chữ (Yêu - yāo)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yāo)"
+    "distinct_char_count": 1
   },
   "R_0433": {
     "component_id": "R_0433",
@@ -6058,8 +5626,7 @@
     "han_viet": "Ương",
     "pinyin": "yāng",
     "meaning_vi": "bộ phận cấu tạo chữ (Ương - yāng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yāng)"
+    "distinct_char_count": 1
   },
   "R_0434": {
     "component_id": "R_0434",
@@ -6072,8 +5639,7 @@
     "han_viet": "Thất",
     "pinyin": "shī",
     "meaning_vi": "mất, đánh mất, thất bại (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to lose; to miss"
+    "distinct_char_count": 1
   },
   "R_0435": {
     "component_id": "R_0435",
@@ -6086,8 +5652,7 @@
     "han_viet": "Hoán",
     "pinyin": "huàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Hoán - huàn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (huàn)"
+    "distinct_char_count": 1
   },
   "R_0436": {
     "component_id": "R_0436",
@@ -6100,8 +5665,7 @@
     "han_viet": "Nô",
     "pinyin": "nú",
     "meaning_vi": "bộ phận cấu tạo chữ (Nô - nú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (nú)"
+    "distinct_char_count": 1
   },
   "R_0437": {
     "component_id": "R_0437",
@@ -6114,8 +5678,7 @@
     "han_viet": "Thiếp",
     "pinyin": "qiè",
     "meaning_vi": "bộ phận cấu tạo chữ (Thiếp - qiè)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (qiè)"
+    "distinct_char_count": 1
   },
   "R_0438": {
     "component_id": "R_0438",
@@ -6128,8 +5691,7 @@
     "han_viet": "Hiếu",
     "pinyin": "xiào",
     "meaning_vi": "bộ phận cấu tạo chữ (Hiếu - xiào)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (xiào)"
+    "distinct_char_count": 1
   },
   "R_0439": {
     "component_id": "R_0439",
@@ -6142,8 +5704,7 @@
     "han_viet": "Thục",
     "pinyin": "shú",
     "meaning_vi": "bộ phận cấu tạo chữ (Thục - shú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (shú)"
+    "distinct_char_count": 1
   },
   "R_0440": {
     "component_id": "R_0440",
@@ -6156,8 +5717,7 @@
     "han_viet": "An",
     "pinyin": "ān",
     "meaning_vi": "yên ổn, an toàn (adj); lắp đặt (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to calm; to set at ease; peaceful"
+    "distinct_char_count": 1
   },
   "R_0441": {
     "component_id": "R_0441",
@@ -6170,8 +5730,7 @@
     "han_viet": "Hoàn",
     "pinyin": "wán",
     "meaning_vi": "xong, hoàn thành (v); trọn vẹn (adj)",
-    "distinct_char_count": 1,
-    "meaning_en": "to finish; to be over"
+    "distinct_char_count": 1
   },
   "R_0442": {
     "component_id": "R_0442",
@@ -6184,8 +5743,7 @@
     "han_viet": "Uyển",
     "pinyin": "wǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Uyển - wǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (wǎn)"
+    "distinct_char_count": 1
   },
   "R_0443": {
     "component_id": "R_0443",
@@ -6198,8 +5756,7 @@
     "han_viet": "Dần",
     "pinyin": "yín",
     "meaning_vi": "bộ phận cấu tạo chữ (Dần - yín)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yín)"
+    "distinct_char_count": 1
   },
   "R_0444": {
     "component_id": "R_0444",
@@ -6212,8 +5769,7 @@
     "han_viet": "Đối",
     "pinyin": "duì",
     "meaning_vi": "đúng (adj); đối với (prep); đôi (mw)",
-    "distinct_char_count": 1,
-    "meaning_en": "right; correct"
+    "distinct_char_count": 1
   },
   "R_0445": {
     "component_id": "R_0445",
@@ -6226,8 +5782,7 @@
     "han_viet": "Xạ",
     "pinyin": "shè",
     "meaning_vi": "bộ phận cấu tạo chữ (Xạ - shè)",
-    "distinct_char_count": 1,
-    "meaning_en": "to shoot; to launch; to allude to"
+    "distinct_char_count": 1
   },
   "R_0446": {
     "component_id": "R_0446",
@@ -6240,8 +5795,7 @@
     "han_viet": "Xích",
     "pinyin": "chǐ",
     "meaning_vi": "bộ phận cấu tạo chữ (Xích - chǐ)",
-    "distinct_char_count": 1,
-    "meaning_en": "a Chinese foot; one-third of a meter; a ruler"
+    "distinct_char_count": 1
   },
   "R_0447": {
     "component_id": "R_0447",
@@ -6254,8 +5808,7 @@
     "han_viet": "Ni",
     "pinyin": "ní",
     "meaning_vi": "bộ phận cấu tạo chữ (Ni - ní)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (ní)"
+    "distinct_char_count": 1
   },
   "R_0448": {
     "component_id": "R_0448",
@@ -6268,8 +5821,7 @@
     "han_viet": "Ốc",
     "pinyin": "wū",
     "meaning_vi": "phòng (n); căn nhà (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "room; house"
+    "distinct_char_count": 1
   },
   "R_0449": {
     "component_id": "R_0449",
@@ -6282,8 +5834,7 @@
     "han_viet": "Truân",
     "pinyin": "tún",
     "meaning_vi": "bộ phận cấu tạo chữ (Truân - tún)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (tún)"
+    "distinct_char_count": 1
   },
   "R_0450": {
     "component_id": "R_0450",
@@ -6296,8 +5847,7 @@
     "han_viet": "Củng",
     "pinyin": "gǒng",
     "meaning_vi": "bộ phận cấu tạo chữ (Củng - gǒng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (gǒng)"
+    "distinct_char_count": 1
   },
   "R_0451": {
     "component_id": "R_0451",
@@ -6310,8 +5860,7 @@
     "han_viet": "Táp",
     "pinyin": "zā",
     "meaning_vi": "bộ phận cấu tạo chữ (Táp - zā)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zā)"
+    "distinct_char_count": 1
   },
   "R_0452": {
     "component_id": "R_0452",
@@ -6324,8 +5873,7 @@
     "han_viet": "Bố",
     "pinyin": "bù",
     "meaning_vi": "vải (n); phân bố, công bố (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "cloth; to declare; to announce"
+    "distinct_char_count": 1
   },
   "R_0453": {
     "component_id": "R_0453",
@@ -6338,8 +5886,7 @@
     "han_viet": "Niên",
     "pinyin": "nián",
     "meaning_vi": "năm, tuổi (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "year"
+    "distinct_char_count": 1
   },
   "R_0454": {
     "component_id": "R_0454",
@@ -6352,8 +5899,7 @@
     "han_viet": "Tịnh",
     "pinyin": "bìng",
     "meaning_vi": "và, đồng thời (conj); gộp lại, đặt song song (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "and; besides; (before a negative) not at all"
+    "distinct_char_count": 1
   },
   "R_0455": {
     "component_id": "R_0455",
@@ -6366,8 +5912,7 @@
     "han_viet": "Trang",
     "pinyin": "zhuāng",
     "meaning_vi": "bộ phận cấu tạo chữ (Trang - zhuāng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zhuāng)"
+    "distinct_char_count": 1
   },
   "R_0456": {
     "component_id": "R_0456",
@@ -6380,8 +5925,7 @@
     "han_viet": "Khố",
     "pinyin": "kù",
     "meaning_vi": "bộ phận cấu tạo chữ (Khố - kù)",
-    "distinct_char_count": 1,
-    "meaning_en": "warehouse; storehouse; (file) library"
+    "distinct_char_count": 1
   },
   "R_0457": {
     "component_id": "R_0457",
@@ -6394,8 +5938,7 @@
     "han_viet": "Kiến",
     "pinyin": "jiàn",
     "meaning_vi": "xây dựng, thiết lập (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to establish; to found; to set up"
+    "distinct_char_count": 1
   },
   "R_0458": {
     "component_id": "R_0458",
@@ -6408,8 +5951,7 @@
     "han_viet": "Thức",
     "pinyin": "shì",
     "meaning_vi": "kiểu, mẫu, nghi thức, công thức (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "type; form; pattern"
+    "distinct_char_count": 1
   },
   "R_0459": {
     "component_id": "R_0459",
@@ -6422,8 +5964,7 @@
     "han_viet": "Phất",
     "pinyin": "fú",
     "meaning_vi": "bộ phận cấu tạo chữ (Phất - fú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (fú)"
+    "distinct_char_count": 1
   },
   "R_0460": {
     "component_id": "R_0460",
@@ -6436,8 +5977,7 @@
     "han_viet": "Lục",
     "pinyin": "lù",
     "meaning_vi": "ghi chép, thu âm, tuyển chọn (v); bản ghi (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "to hit; to copy; diary"
+    "distinct_char_count": 1
   },
   "R_0461": {
     "component_id": "R_0461",
@@ -6450,8 +5990,7 @@
     "han_viet": "Ngạn",
     "pinyin": "yàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Ngạn - yàn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yàn)"
+    "distinct_char_count": 1
   },
   "R_0462": {
     "component_id": "R_0462",
@@ -6464,8 +6003,7 @@
     "han_viet": "Tất",
     "pinyin": "bì",
     "meaning_vi": "nhất định, chắc chắn, cần thiết (adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "certainly; must; will"
+    "distinct_char_count": 1
   },
   "R_0463": {
     "component_id": "R_0463",
@@ -6478,8 +6016,7 @@
     "han_viet": "Khoái",
     "pinyin": "kuài",
     "meaning_vi": "nhanh, sắp (adj/adv); vui vẻ, sảng khoái (adj)",
-    "distinct_char_count": 1,
-    "meaning_en": "fast; quick; soon"
+    "distinct_char_count": 1
   },
   "R_0464": {
     "component_id": "R_0464",
@@ -6492,8 +6029,7 @@
     "han_viet": "Việt",
     "pinyin": "yuè",
     "meaning_vi": "bộ phận cấu tạo chữ (Việt - yuè)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yuè)"
+    "distinct_char_count": 1
   },
   "R_0465": {
     "component_id": "R_0465",
@@ -6506,8 +6042,7 @@
     "han_viet": "Thành",
     "pinyin": "chéng",
     "meaning_vi": "trở thành, hoàn thành (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to become; to succeed"
+    "distinct_char_count": 1
   },
   "R_0466": {
     "component_id": "R_0466",
@@ -6520,8 +6055,7 @@
     "han_viet": "Ngã",
     "pinyin": "wǒ",
     "meaning_vi": "tôi, ta (pron)",
-    "distinct_char_count": 2,
-    "meaning_en": "I; me"
+    "distinct_char_count": 2
   },
   "R_0467": {
     "component_id": "R_0467",
@@ -6534,8 +6068,7 @@
     "han_viet": "Cố",
     "pinyin": "gù",
     "meaning_vi": "nguyên nhân, cũ, cố ý (n/adj/adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "therefore; so; reason; old"
+    "distinct_char_count": 1
   },
   "R_0468": {
     "component_id": "R_0468",
@@ -6548,8 +6081,7 @@
     "han_viet": "Sắc",
     "pinyin": "chì",
     "meaning_vi": "bộ phận cấu tạo chữ (Sắc - chì)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (chì)"
+    "distinct_char_count": 1
   },
   "R_0469": {
     "component_id": "R_0469",
@@ -6562,8 +6094,7 @@
     "han_viet": "Kính",
     "pinyin": "jìng",
     "meaning_vi": "bộ phận cấu tạo chữ (Kính - jìng)",
-    "distinct_char_count": 1,
-    "meaning_en": "to respect; to offer politely; respectful"
+    "distinct_char_count": 1
   },
   "R_0470": {
     "component_id": "R_0470",
@@ -6576,8 +6107,7 @@
     "han_viet": "Xích",
     "pinyin": "chì",
     "meaning_vi": "bộ phận cấu tạo chữ (Xích - chì)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (chì)"
+    "distinct_char_count": 1
   },
   "R_0471": {
     "component_id": "R_0471",
@@ -6590,8 +6120,7 @@
     "han_viet": "Du",
     "pinyin": "yóu",
     "meaning_vi": "bộ phận cấu tạo chữ (Du - yóu)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yóu)"
+    "distinct_char_count": 1
   },
   "R_0472": {
     "component_id": "R_0472",
@@ -6604,8 +6133,7 @@
     "han_viet": "Ký",
     "pinyin": "jì",
     "meaning_vi": "bộ phận cấu tạo chữ (Ký - jì)",
-    "distinct_char_count": 1,
-    "meaning_en": "already; since; both... (and...)"
+    "distinct_char_count": 1
   },
   "R_0473": {
     "component_id": "R_0473",
@@ -6618,8 +6146,7 @@
     "han_viet": "Chỉ",
     "pinyin": "zhǐ",
     "meaning_vi": "bộ phận cấu tạo chữ (Chỉ - zhǐ)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zhǐ)"
+    "distinct_char_count": 1
   },
   "R_0474": {
     "component_id": "R_0474",
@@ -6632,8 +6159,7 @@
     "han_viet": "Xương",
     "pinyin": "chāng",
     "meaning_vi": "bộ phận cấu tạo chữ (Xương - chāng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (chāng)"
+    "distinct_char_count": 1
   },
   "R_0475": {
     "component_id": "R_0475",
@@ -6646,8 +6172,7 @@
     "han_viet": "Hôn",
     "pinyin": "hūn",
     "meaning_vi": "bộ phận cấu tạo chữ (Hôn - hūn)",
-    "distinct_char_count": 1,
-    "meaning_en": "to faint; to lose consciousness; muddle-headed"
+    "distinct_char_count": 1
   },
   "R_0476": {
     "component_id": "R_0476",
@@ -6660,8 +6185,7 @@
     "han_viet": "Chiêu",
     "pinyin": "zhāo",
     "meaning_vi": "bộ phận cấu tạo chữ (Chiêu - zhāo)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zhāo)"
+    "distinct_char_count": 1
   },
   "R_0477": {
     "component_id": "R_0477",
@@ -6674,8 +6198,7 @@
     "han_viet": "Ôn",
     "pinyin": "wēn",
     "meaning_vi": "bộ phận cấu tạo chữ (Ôn - wēn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (wēn)"
+    "distinct_char_count": 1
   },
   "R_0478": {
     "component_id": "R_0478",
@@ -6688,8 +6211,7 @@
     "han_viet": "Cảnh",
     "pinyin": "jǐng",
     "meaning_vi": "cảnh vật, phong cảnh, ánh sáng (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "scenery; view"
+    "distinct_char_count": 1
   },
   "R_0479": {
     "component_id": "R_0479",
@@ -6702,8 +6224,7 @@
     "han_viet": "Khúc",
     "pinyin": "qū",
     "meaning_vi": "bộ phận cấu tạo chữ (Khúc - qū)",
-    "distinct_char_count": 1,
-    "meaning_en": "tune; song"
+    "distinct_char_count": 1
   },
   "R_0480": {
     "component_id": "R_0480",
@@ -6716,8 +6237,7 @@
     "han_viet": "Canh / Cánh",
     "pinyin": "gèng / gēng",
     "meaning_vi": "càng, hơn nữa (adv); thay đổi (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "more; even more"
+    "distinct_char_count": 1
   },
   "R_0481": {
     "component_id": "R_0481",
@@ -6730,8 +6250,7 @@
     "han_viet": "Mạn",
     "pinyin": "màn",
     "meaning_vi": "bộ phận cấu tạo chữ (Mạn - màn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (màn)"
+    "distinct_char_count": 1
   },
   "R_0482": {
     "component_id": "R_0482",
@@ -6744,8 +6263,7 @@
     "han_viet": "Hữu",
     "pinyin": "yǒu",
     "meaning_vi": "có, sở hữu (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to have; there is; there are"
+    "distinct_char_count": 1
   },
   "R_0483": {
     "component_id": "R_0483",
@@ -6758,8 +6276,7 @@
     "han_viet": "Bản / Bổn",
     "pinyin": "běn",
     "meaning_vi": "gốc rễ (n); vốn dĩ (adv); quyển, cuốn (clf)",
-    "distinct_char_count": 1,
-    "meaning_en": "volume; copy (for books, notebooks)"
+    "distinct_char_count": 1
   },
   "R_0484": {
     "component_id": "R_0484",
@@ -6772,8 +6289,7 @@
     "han_viet": "Quả",
     "pinyin": "guǒ",
     "meaning_vi": "trái cây, kết quả (n); quả nhiên (adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "fruit; result"
+    "distinct_char_count": 1
   },
   "R_0485": {
     "component_id": "R_0485",
@@ -6786,8 +6302,7 @@
     "han_viet": "Mỗ",
     "pinyin": "mǒu",
     "meaning_vi": "nào đó, ai đó (pron)",
-    "distinct_char_count": 1,
-    "meaning_en": "some; a certain; sb or sth indefinite"
+    "distinct_char_count": 1
   },
   "R_0486": {
     "component_id": "R_0486",
@@ -6800,8 +6315,7 @@
     "han_viet": "Thứ",
     "pinyin": "cì",
     "meaning_vi": "lần (mw); thứ tự, kế tiếp (adj)",
-    "distinct_char_count": 1,
-    "meaning_en": "time (occurrence); measure word for times"
+    "distinct_char_count": 1
   },
   "R_0487": {
     "component_id": "R_0487",
@@ -6814,8 +6328,7 @@
     "han_viet": "Thử",
     "pinyin": "cǐ",
     "meaning_vi": "này, đây (pron)",
-    "distinct_char_count": 1,
-    "meaning_en": "this; these"
+    "distinct_char_count": 1
   },
   "R_0488": {
     "component_id": "R_0488",
@@ -6828,8 +6341,7 @@
     "han_viet": "Quán",
     "pinyin": "guàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Quán - guàn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (guàn)"
+    "distinct_char_count": 1
   },
   "R_0489": {
     "component_id": "R_0489",
@@ -6842,8 +6354,7 @@
     "han_viet": "Mỗi",
     "pinyin": "měi",
     "meaning_vi": "mỗi, từng (pron/adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "each; every"
+    "distinct_char_count": 1
   },
   "R_0490": {
     "component_id": "R_0490",
@@ -6856,8 +6367,7 @@
     "han_viet": "Dân",
     "pinyin": "mín",
     "meaning_vi": "nhân dân, người dân (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "people; citizen"
+    "distinct_char_count": 1
   },
   "R_0491": {
     "component_id": "R_0491",
@@ -6870,8 +6380,7 @@
     "han_viet": "Phiếm",
     "pinyin": "fàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Phiếm - fàn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (fàn)"
+    "distinct_char_count": 1
   },
   "R_0492": {
     "component_id": "R_0492",
@@ -6884,8 +6393,7 @@
     "han_viet": "Lạc",
     "pinyin": "luò",
     "meaning_vi": "bộ phận cấu tạo chữ (Lạc - luò)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (luò)"
+    "distinct_char_count": 1
   },
   "R_0493": {
     "component_id": "R_0493",
@@ -6898,8 +6406,7 @@
     "han_viet": "Viêm",
     "pinyin": "yán",
     "meaning_vi": "bộ phận cấu tạo chữ (Viêm - yán)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yán)"
+    "distinct_char_count": 1
   },
   "R_0494": {
     "component_id": "R_0494",
@@ -6912,8 +6419,7 @@
     "han_viet": "Vô",
     "pinyin": "wú",
     "meaning_vi": "bộ phận cấu tạo chữ (Vô - wú)",
-    "distinct_char_count": 0,
-    "meaning_en": "character component (wú)"
+    "distinct_char_count": 0
   },
   "R_0495": {
     "component_id": "R_0495",
@@ -6926,8 +6432,7 @@
     "han_viet": "Tiêu",
     "pinyin": "jiāo",
     "meaning_vi": "bộ phận cấu tạo chữ (Tiêu - jiāo)",
-    "distinct_char_count": 1,
-    "meaning_en": "burnt; scorched; charred"
+    "distinct_char_count": 1
   },
   "R_0496": {
     "component_id": "R_0496",
@@ -6940,8 +6445,7 @@
     "han_viet": "Viên",
     "pinyin": "yuán",
     "meaning_vi": "bộ phận cấu tạo chữ (Viên - yuán)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yuán)"
+    "distinct_char_count": 1
   },
   "R_0497": {
     "component_id": "R_0497",
@@ -6954,8 +6458,7 @@
     "han_viet": "Giáp",
     "pinyin": "jiǎ",
     "meaning_vi": "bộ phận cấu tạo chữ (Giáp - jiǎ)",
-    "distinct_char_count": 1,
-    "meaning_en": "first (in order); the first party (in a contract); shell; armor"
+    "distinct_char_count": 1
   },
   "R_0498": {
     "component_id": "R_0498",
@@ -6968,8 +6471,7 @@
     "han_viet": "Thân",
     "pinyin": "shēn",
     "meaning_vi": "bộ phận cấu tạo chữ (Thân - shēn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (shēn)"
+    "distinct_char_count": 1
   },
   "R_0499": {
     "component_id": "R_0499",
@@ -6982,8 +6484,7 @@
     "han_viet": "Điện",
     "pinyin": "diàn",
     "meaning_vi": "điện, tia chớp (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "electricity"
+    "distinct_char_count": 1
   },
   "R_0500": {
     "component_id": "R_0500",
@@ -6996,8 +6497,7 @@
     "han_viet": "Úy",
     "pinyin": "wèi",
     "meaning_vi": "bộ phận cấu tạo chữ (Úy - wèi)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (wèi)"
+    "distinct_char_count": 1
   },
   "R_0501": {
     "component_id": "R_0501",
@@ -7010,8 +6510,7 @@
     "han_viet": "Phiên",
     "pinyin": "fān",
     "meaning_vi": "bộ phận cấu tạo chữ (Phiên - fān)",
-    "distinct_char_count": 1,
-    "meaning_en": "measure word for actions that take effort; time; turn"
+    "distinct_char_count": 1
   },
   "R_0502": {
     "component_id": "R_0502",
@@ -7024,8 +6523,7 @@
     "han_viet": "Hầu",
     "pinyin": "hóu",
     "meaning_vi": "bộ phận cấu tạo chữ (Hầu - hóu)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (hóu)"
+    "distinct_char_count": 1
   },
   "R_0503": {
     "component_id": "R_0503",
@@ -7038,8 +6536,7 @@
     "han_viet": "Phiếu",
     "pinyin": "piào",
     "meaning_vi": "vé, phiếu (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "ticket"
+    "distinct_char_count": 1
   },
   "R_0504": {
     "component_id": "R_0504",
@@ -7052,8 +6549,7 @@
     "han_viet": "Tế",
     "pinyin": "jì",
     "meaning_vi": "bộ phận cấu tạo chữ (Tế - jì)",
-    "distinct_char_count": 1,
-    "meaning_en": "to offer a sacrifice to (gods or ancestors); to wield (sth magic)"
+    "distinct_char_count": 1
   },
   "R_0505": {
     "component_id": "R_0505",
@@ -7066,8 +6562,7 @@
     "han_viet": "Vũ",
     "pinyin": "yǔ",
     "meaning_vi": "bộ phận cấu tạo chữ (Vũ - yǔ)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (yǔ)"
+    "distinct_char_count": 1
   },
   "R_0506": {
     "component_id": "R_0506",
@@ -7080,8 +6575,7 @@
     "han_viet": "Cánh",
     "pinyin": "jìng",
     "meaning_vi": "bộ phận cấu tạo chữ (Cánh - jìng)",
-    "distinct_char_count": 1,
-    "meaning_en": "unexpectedly; actually; indeed"
+    "distinct_char_count": 1
   },
   "R_0507": {
     "component_id": "R_0507",
@@ -7094,8 +6588,7 @@
     "han_viet": "Ước",
     "pinyin": "yuē",
     "meaning_vi": "hẹn, ước lượng, tiết kiệm (v, adv)",
-    "distinct_char_count": 1,
-    "meaning_en": "to make an appointment; to invite; to economize"
+    "distinct_char_count": 1
   },
   "R_0508": {
     "component_id": "R_0508",
@@ -7108,8 +6601,7 @@
     "han_viet": "Thâm",
     "pinyin": "shēn",
     "meaning_vi": "bộ phận cấu tạo chữ (Thâm - shēn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (shēn)"
+    "distinct_char_count": 1
   },
   "R_0509": {
     "component_id": "R_0509",
@@ -7122,8 +6614,7 @@
     "han_viet": "Tiếu",
     "pinyin": "xiào",
     "meaning_vi": "bộ phận cấu tạo chữ (Tiếu - xiào)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (xiào)"
+    "distinct_char_count": 1
   },
   "R_0510": {
     "component_id": "R_0510",
@@ -7136,8 +6627,7 @@
     "han_viet": "Nhiên",
     "pinyin": "rán",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhiên - rán)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (rán)"
+    "distinct_char_count": 1
   },
   "R_0511": {
     "component_id": "R_0511",
@@ -7150,8 +6640,7 @@
     "han_viet": "Hồ",
     "pinyin": "hú",
     "meaning_vi": "bộ phận cấu tạo chữ (Hồ - hú)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (hú)"
+    "distinct_char_count": 1
   },
   "R_0512": {
     "component_id": "R_0512",
@@ -7164,8 +6653,7 @@
     "han_viet": "Xá",
     "pinyin": "shě",
     "meaning_vi": "bộ phận cấu tạo chữ (Xá - shě)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (shě)"
+    "distinct_char_count": 1
   },
   "R_0513": {
     "component_id": "R_0513",
@@ -7178,8 +6666,7 @@
     "han_viet": "Ban / Bàn",
     "pinyin": "bān",
     "meaning_vi": "loại, kiểu, như (n)",
-    "distinct_char_count": 1,
-    "meaning_en": "sort; kind; like"
+    "distinct_char_count": 1
   },
   "R_0514": {
     "component_id": "R_0514",
@@ -7192,8 +6679,7 @@
     "han_viet": "Miêu",
     "pinyin": "miáo",
     "meaning_vi": "bộ phận cấu tạo chữ (Miêu - miáo)",
-    "distinct_char_count": 1,
-    "meaning_en": "young plant; seedling; descendant"
+    "distinct_char_count": 1
   },
   "R_0515": {
     "component_id": "R_0515",
@@ -7206,8 +6692,7 @@
     "han_viet": "Cẩu",
     "pinyin": "gǒu",
     "meaning_vi": "bộ phận cấu tạo chữ (Cẩu - gǒu)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (gǒu)"
+    "distinct_char_count": 1
   },
   "R_0516": {
     "component_id": "R_0516",
@@ -7220,8 +6705,7 @@
     "han_viet": "Đổng",
     "pinyin": "dǒng",
     "meaning_vi": "bộ phận cấu tạo chữ (Đổng - dǒng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (dǒng)"
+    "distinct_char_count": 1
   },
   "R_0517": {
     "component_id": "R_0517",
@@ -7234,8 +6718,7 @@
     "han_viet": "Tuy",
     "pinyin": "suī",
     "meaning_vi": "tuy, mặc dù (conj)",
-    "distinct_char_count": 1,
-    "meaning_en": "although; even though"
+    "distinct_char_count": 1
   },
   "R_0518": {
     "component_id": "R_0518",
@@ -7248,8 +6731,7 @@
     "han_viet": "Chủy",
     "pinyin": "zī",
     "meaning_vi": "bộ phận cấu tạo chữ (Chủy - zī)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (zī)"
+    "distinct_char_count": 1
   },
   "R_0519": {
     "component_id": "R_0519",
@@ -7262,8 +6744,7 @@
     "han_viet": "Trách",
     "pinyin": "zé",
     "meaning_vi": "trách nhiệm, khiển trách, đòi hỏi (n, v)",
-    "distinct_char_count": 1,
-    "meaning_en": "responsibility; to blame"
+    "distinct_char_count": 1
   },
   "R_0520": {
     "component_id": "R_0520",
@@ -7276,8 +6757,7 @@
     "han_viet": "Quán",
     "pinyin": "guàn",
     "meaning_vi": "bộ phận cấu tạo chữ (Quán - guàn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (guàn)"
+    "distinct_char_count": 1
   },
   "R_0521": {
     "component_id": "R_0521",
@@ -7290,8 +6770,7 @@
     "han_viet": "Thoái",
     "pinyin": "tuì",
     "meaning_vi": "lùi lại, rút lui, trả lại (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "to retreat; to withdraw; to reject"
+    "distinct_char_count": 1
   },
   "R_0522": {
     "component_id": "R_0522",
@@ -7304,8 +6783,7 @@
     "han_viet": "Na",
     "pinyin": "nà",
     "meaning_vi": "kia, đó, ấy (pron)",
-    "distinct_char_count": 1,
-    "meaning_en": "that; those"
+    "distinct_char_count": 1
   },
   "R_0523": {
     "component_id": "R_0523",
@@ -7318,8 +6796,7 @@
     "han_viet": "Bang",
     "pinyin": "bāng",
     "meaning_vi": "bộ phận cấu tạo chữ (Bang - bāng)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (bāng)"
+    "distinct_char_count": 1
   },
   "R_0524": {
     "component_id": "R_0524",
@@ -7332,8 +6809,7 @@
     "han_viet": "Trọng / Trùng",
     "pinyin": "zhòng / chóng",
     "meaning_vi": "nặng, quan trọng (adj); lặp lại (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "again; once more"
+    "distinct_char_count": 1
   },
   "R_0525": {
     "component_id": "R_0525",
@@ -7346,8 +6822,7 @@
     "han_viet": "Gian / Gián",
     "pinyin": "jiān / jiàn",
     "meaning_vi": "ở giữa, khoảng trống, căn phòng (n); xen kẽ (v)",
-    "distinct_char_count": 1,
-    "meaning_en": "measure word for rooms"
+    "distinct_char_count": 1
   },
   "R_0526": {
     "component_id": "R_0526",
@@ -7360,8 +6835,7 @@
     "han_viet": "A",
     "pinyin": "ā",
     "meaning_vi": "bộ phận cấu tạo chữ (A - ā)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (ā)"
+    "distinct_char_count": 1
   },
   "R_0527": {
     "component_id": "R_0527",
@@ -7374,8 +6848,7 @@
     "han_viet": "Củ",
     "pinyin": "jǔ",
     "meaning_vi": "bộ phận cấu tạo chữ (Củ - jǔ)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (jǔ)"
+    "distinct_char_count": 1
   },
   "R_0528": {
     "component_id": "R_0528",
@@ -7388,8 +6861,7 @@
     "han_viet": "Học Đầu",
     "pinyin": "xué",
     "meaning_vi": "bộ phận cấu tạo chữ (Học Đầu - xué)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (xué)"
+    "distinct_char_count": 1
   },
   "R_0529": {
     "component_id": "R_0529",
@@ -7402,8 +6874,7 @@
     "han_viet": "Hán",
     "pinyin": "hǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Hán - hǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (hǎn)"
+    "distinct_char_count": 1
   },
   "R_0530": {
     "component_id": "R_0530",
@@ -7416,8 +6887,7 @@
     "han_viet": "Phái",
     "pinyin": "pài",
     "meaning_vi": "bộ phận cấu tạo chữ (Phái - pài)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (pài)"
+    "distinct_char_count": 1
   },
   "R_0531": {
     "component_id": "R_0531",
@@ -7430,8 +6900,7 @@
     "han_viet": "Đồi",
     "pinyin": "duī",
     "meaning_vi": "bộ phận cấu tạo chữ (Đồi - duī)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (duī)"
+    "distinct_char_count": 1
   },
   "R_0532": {
     "component_id": "R_0532",
@@ -7444,8 +6913,7 @@
     "han_viet": "Nhiễm",
     "pinyin": "rǎn",
     "meaning_vi": "bộ phận cấu tạo chữ (Nhiễm - rǎn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (rǎn)"
+    "distinct_char_count": 1
   },
   "R_0533": {
     "component_id": "R_0533",
@@ -7458,8 +6926,7 @@
     "han_viet": "Thảo-truân (biến Thể)",
     "pinyin": "chūn",
     "meaning_vi": "bộ phận cấu tạo chữ (Thảo-truân (biến Thể) - chūn)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (chūn)"
+    "distinct_char_count": 1
   },
   "R_0534": {
     "component_id": "R_0534",
@@ -7472,8 +6939,7 @@
     "han_viet": "Tái (tỉnh Lược)",
     "pinyin": "sài",
     "meaning_vi": "bộ phận cấu tạo chữ (Tái (tỉnh Lược) - sài)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (sài)"
+    "distinct_char_count": 1
   },
   "R_0535": {
     "component_id": "R_0535",
@@ -7486,8 +6952,7 @@
     "han_viet": "Tàn",
     "pinyin": "cán",
     "meaning_vi": "bộ phận cấu tạo chữ (Tàn - cán)",
-    "distinct_char_count": 1,
-    "meaning_en": "character component (cán)"
+    "distinct_char_count": 1
   },
   "R_0536": {
     "component_id": "R_0536",
@@ -7500,8 +6965,7 @@
     "han_viet": "Dĩ",
     "pinyin": "yǐ",
     "meaning_vi": "đã, ngừng lại (tách riêng khỏi 己 - Kỷ)",
-    "distinct_char_count": 1,
-    "meaning_en": "already"
+    "distinct_char_count": 1
   },
   "R_0537": {
     "component_id": "R_0537",
@@ -7514,8 +6978,7 @@
     "han_viet": "Tỵ",
     "pinyin": "sì",
     "meaning_vi": "chi Tỵ, đóng kín (tách riêng khỏi 己 - Kỷ)",
-    "distinct_char_count": 2,
-    "meaning_en": "closed snake branch (distinct from 己)"
+    "distinct_char_count": 2
   },
   "R_0538": {
     "component_id": "R_0538",
@@ -7528,8 +6991,7 @@
     "han_viet": "Hương",
     "pinyin": "xiāng",
     "meaning_vi": "quê hương, làng quê (tách riêng khỏi 幺 - Yêu)",
-    "distinct_char_count": 1,
-    "meaning_en": "country or countryside; native place; home village or town"
+    "distinct_char_count": 1
   },
   "R_0539": {
     "component_id": "R_0539",
@@ -7542,8 +7004,7 @@
     "han_viet": "Mẫu",
     "pinyin": "mǔ",
     "meaning_vi": "mẹ (tách riêng khỏi 毋 - Vô)",
-    "distinct_char_count": 2,
-    "meaning_en": "mother; elderly female relative; origin"
+    "distinct_char_count": 2
   },
   "R_0540": {
     "component_id": "R_0540",
@@ -7556,8 +7017,7 @@
     "han_viet": "Tả thủ",
     "pinyin": "zuǒ",
     "meaning_vi": "biến thể nét tay trái (trong 友, 右, 左, 布, 有, 在)",
-    "distinct_char_count": 6,
-    "meaning_en": "left-hand stroke component (in 友, 右, 左, 有, 在)"
+    "distinct_char_count": 6
   },
   "R_0541": {
     "component_id": "R_0541",
@@ -7570,8 +7030,7 @@
     "han_viet": "Tập",
     "pinyin": "xì",
     "meaning_vi": "bốn mươi, bốn nét sổ đan ngang (trong 舞)",
-    "distinct_char_count": 0,
-    "meaning_en": "forty; four vertical strokes (in 舞)"
+    "distinct_char_count": 0
   },
   "R_0542": {
     "component_id": "R_0542",
@@ -7584,8 +7043,7 @@
     "han_viet": "Phất",
     "pinyin": "fú",
     "meaning_vi": "nét mác (trong 夜)",
-    "distinct_char_count": 0,
-    "meaning_en": "right-falling stroke (in 夜)"
+    "distinct_char_count": 0
   },
   "R_0543": {
     "component_id": "R_0543",
@@ -7598,7 +7056,216 @@
     "han_viet": "Hưng",
     "pinyin": "xīng",
     "meaning_vi": "hưng thịnh, phần bên trong chữ 应",
-    "distinct_char_count": 1,
-    "meaning_en": "to prosper; excited; interest"
+    "distinct_char_count": 1
+  },
+  "NC_0011": {
+    "component_id": "NC_0011",
+    "item_type": "component",
+    "glyph": "付",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 5,
+    "han_viet": "Phó",
+    "pinyin": "fù",
+    "meaning_vi": "giao phó, trả tiền (động từ)",
+    "meaning_en": "pay, hand over (v)",
+    "distinct_char_count": 1
+  },
+  "NC_0029": {
+    "component_id": "NC_0029",
+    "item_type": "component",
+    "glyph": "禺",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 9,
+    "han_viet": "Ngu",
+    "pinyin": "yú",
+    "meaning_vi": "khu vực, loài vượn cổ (thành phần ghi âm)",
+    "meaning_en": "region, archaic ape (phonetic)",
+    "distinct_char_count": 1
+  },
+  "NC_0043": {
+    "component_id": "NC_0043",
+    "item_type": "component",
+    "glyph": "卯",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 5,
+    "han_viet": "Mão",
+    "pinyin": "mǎo",
+    "meaning_vi": "địa chi thứ tư, giờ Mão (5h-7h sáng)",
+    "meaning_en": "4th Earthly Branch, 5-7 AM",
+    "distinct_char_count": 1
+  },
+  "NC_0046": {
+    "component_id": "NC_0046",
+    "item_type": "component",
+    "glyph": "能",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 10,
+    "han_viet": "Năng",
+    "pinyin": "néng",
+    "meaning_vi": "có thể, năng lực (vốn tượng hình con gấu)",
+    "meaning_en": "can, ability (originally bear)",
+    "distinct_char_count": 1
+  },
+  "NC_0059": {
+    "component_id": "NC_0059",
+    "item_type": "component",
+    "glyph": "兵",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 7,
+    "han_viet": "Binh",
+    "pinyin": "bīng",
+    "meaning_vi": "binh lính, vũ khí (danh từ)",
+    "meaning_en": "soldier, weapon (n)",
+    "distinct_char_count": 1
+  },
+  "NC_0066": {
+    "component_id": "NC_0066",
+    "item_type": "component",
+    "glyph": "总",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 9,
+    "han_viet": "Tổng",
+    "pinyin": "zǒng",
+    "meaning_vi": "tổng hợp, luôn luôn (phó từ)",
+    "meaning_en": "total, always (adv)",
+    "distinct_char_count": 1
+  },
+  "NC_0069": {
+    "component_id": "NC_0069",
+    "item_type": "component",
+    "glyph": "羔",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 10,
+    "han_viet": "Cao",
+    "pinyin": "gāo",
+    "meaning_vi": "cừu non, dê con (danh từ)",
+    "meaning_en": "lamb, young sheep (n)",
+    "distinct_char_count": 1
+  },
+  "NC_0094": {
+    "component_id": "NC_0094",
+    "item_type": "component",
+    "glyph": "尧",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 6,
+    "han_viet": "Nghiêu",
+    "pinyin": "yáo",
+    "meaning_vi": "cao vút, vua Nghiêu (thành phần ghi âm)",
+    "meaning_en": "lofty, Emperor Yao (phonetic)",
+    "distinct_char_count": 1
+  },
+  "NC_0100": {
+    "component_id": "NC_0100",
+    "item_type": "component",
+    "glyph": "叟",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 9,
+    "han_viet": "Tẩu",
+    "pinyin": "sǒu",
+    "meaning_vi": "ông lão, cụ già (danh từ)",
+    "meaning_en": "old man, elder (n)",
+    "distinct_char_count": 1
+  },
+  "NC_0170": {
+    "component_id": "NC_0170",
+    "item_type": "component",
+    "glyph": "夌",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 8,
+    "han_viet": "Lăng",
+    "pinyin": "líng",
+    "meaning_vi": "vượt lên, đi lên (thành phần ghi âm)",
+    "meaning_en": "ascend, surpass (phonetic)",
+    "distinct_char_count": 1
+  },
+  "NC_0206": {
+    "component_id": "NC_0206",
+    "item_type": "component",
+    "glyph": "夷",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 6,
+    "han_viet": "Di",
+    "pinyin": "yí",
+    "meaning_vi": "bằng phẳng, yên bình (thành phần ghi âm)",
+    "meaning_en": "level, peaceful (phonetic)",
+    "distinct_char_count": 1
+  },
+  "NC_0299": {
+    "component_id": "NC_0299",
+    "item_type": "component",
+    "glyph": "步",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 7,
+    "han_viet": "Bộ",
+    "pinyin": "bù",
+    "meaning_vi": "bước chân, bước đi (danh từ / động từ)",
+    "meaning_en": "step, pace (n/v)",
+    "distinct_char_count": 1
+  },
+  "NC_0301": {
+    "component_id": "NC_0301",
+    "item_type": "component",
+    "glyph": "易",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 8,
+    "han_viet": "Dịch",
+    "pinyin": "yì",
+    "meaning_vi": "dễ dàng, thay đổi (tính từ / động từ)",
+    "meaning_en": "easy, change (adj/v)",
+    "distinct_char_count": 1
+  },
+  "NC_0302": {
+    "component_id": "NC_0302",
+    "item_type": "component",
+    "glyph": "段",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 9,
+    "han_viet": "Đoạn",
+    "pinyin": "duàn",
+    "meaning_vi": "đoạn, khúc (danh từ / lượng từ)",
+    "meaning_en": "section, segment (n/m)",
+    "distinct_char_count": 1
+  },
+  "NC_0303": {
+    "component_id": "NC_0303",
+    "item_type": "component",
+    "glyph": "委",
+    "variants": null,
+    "is_kangxi_radical": false,
+    "kangxi_no": null,
+    "stroke_count": 8,
+    "han_viet": "Ủy",
+    "pinyin": "wěi",
+    "meaning_vi": "cúi xuống, ủy thác (động từ)",
+    "meaning_en": "bend, entrust (v)",
+    "distinct_char_count": 1
   }
 }

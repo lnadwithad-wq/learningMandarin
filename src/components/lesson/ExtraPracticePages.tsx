@@ -122,9 +122,10 @@ export function SoundsWarmupSection({
                             const ok = tl.num === it.tone;
                             if (ok) playCorrect();
                             else playWrong();
+                            const nextTones = { ...tones, [it.no]: tl.num };
                             setExerciseState(storageKey, {
                               ...persisted,
-                              tones: { ...tones, [it.no]: tl.num },
+                              tones: nextTones,
                             });
                             logAttempt({
                               skill: 'listening',
@@ -133,7 +134,17 @@ export function SoundsWarmupSection({
                               itemId: `tone_${it.no}`,
                               correct: ok,
                             });
-                            onDone?.();
+                            const totalWarmup =
+                              (warmup.tone_marks?.length ?? 0) +
+                              (warmup.similar_syllables?.length ?? 0) +
+                              (warmup.tone_sandhi?.length ?? 0);
+                            const answeredWarmup =
+                              Object.keys(nextTones).length +
+                              Object.keys(sim).length +
+                              Object.keys(sandhi).length;
+                            if (totalWarmup > 0 && answeredWarmup >= totalWarmup) {
+                              onDone?.();
+                            }
                           }}
                         >
                           {tl.mark}
@@ -213,9 +224,10 @@ export function SoundsWarmupSection({
                             const ok = opt.key === it.answer.toLowerCase();
                             if (ok) playCorrect();
                             else playWrong();
+                            const nextSim = { ...sim, [it.no]: opt.key };
                             setExerciseState(storageKey, {
                               ...persisted,
-                              sim: { ...sim, [it.no]: opt.key },
+                              sim: nextSim,
                             });
                             logAttempt({
                               skill: 'listening',
@@ -224,7 +236,17 @@ export function SoundsWarmupSection({
                               itemId: `sim_${it.no}`,
                               correct: ok,
                             });
-                            onDone?.();
+                            const totalWarmup =
+                              (warmup.tone_marks?.length ?? 0) +
+                              (warmup.similar_syllables?.length ?? 0) +
+                              (warmup.tone_sandhi?.length ?? 0);
+                            const answeredWarmup =
+                              Object.keys(tones).length +
+                              Object.keys(nextSim).length +
+                              Object.keys(sandhi).length;
+                            if (totalWarmup > 0 && answeredWarmup >= totalWarmup) {
+                              onDone?.();
+                            }
                           }}
                         >
                           {opt.text}
@@ -299,9 +321,10 @@ export function SoundsWarmupSection({
                             const ok = opt.key === it.answer.toLowerCase();
                             if (ok) playCorrect();
                             else playWrong();
+                            const nextSandhi = { ...sandhi, [it.no]: opt.key };
                             setExerciseState(storageKey, {
                               ...persisted,
-                              sandhi: { ...sandhi, [it.no]: opt.key },
+                              sandhi: nextSandhi,
                             });
                             logAttempt({
                               skill: 'listening',
@@ -310,7 +333,17 @@ export function SoundsWarmupSection({
                               itemId: `sandhi_${it.no}`,
                               correct: ok,
                             });
-                            onDone?.();
+                            const totalWarmup =
+                              (warmup.tone_marks?.length ?? 0) +
+                              (warmup.similar_syllables?.length ?? 0) +
+                              (warmup.tone_sandhi?.length ?? 0);
+                            const answeredWarmup =
+                              Object.keys(tones).length +
+                              Object.keys(sim).length +
+                              Object.keys(nextSandhi).length;
+                            if (totalWarmup > 0 && answeredWarmup >= totalWarmup) {
+                              onDone?.();
+                            }
                           }}
                         >
                           {opt.text}
@@ -406,7 +439,8 @@ export function ExtraWordsExBSection({
                                 const ok = word === it.answer;
                                 if (ok) playCorrect();
                                 else playWrong();
-                                setExerciseState(oddKey, { ...pickedMap, [it.no]: word });
+                                const nextPicked = { ...pickedMap, [it.no]: word };
+                                setExerciseState(oddKey, nextPicked);
                                 logAttempt({
                                   skill: 'reading',
                                   exType: 'odd_one_out',
@@ -414,7 +448,9 @@ export function ExtraWordsExBSection({
                                   itemId: `${oddKey}_${it.no}`,
                                   correct: ok,
                                 });
-                                onDone();
+                                if (Object.keys(nextPicked).length >= block.items.length) {
+                                  onDone();
+                                }
                               }}
                             >
                               {word}
@@ -524,12 +560,25 @@ export function ErrorCorrectionView({
 
   const checkItem = (
     idx: number,
-    item: { no: number; wrong: string; wrong_vi?: string; en?: string; vi?: string; answer: string }
+    item: {
+      no: number;
+      wrong: string;
+      wrong_vi?: string;
+      en?: string;
+      vi?: string;
+      answer: string;
+      accepted_answers?: string[];
+    }
   ) => {
     const id = String(idx);
     const attempt = normalizeZh(drafts[id] || '');
-    const target = normalizeZh(item.answer);
-    const ok = Boolean(attempt) && attempt === target;
+    const acceptedList = [
+      item.answer,
+      ...(Array.isArray(item.accepted_answers) ? item.accepted_answers : []),
+    ]
+      .map((a) => normalizeZh(a))
+      .filter(Boolean);
+    const ok = Boolean(attempt) && acceptedList.includes(attempt);
     if (ok) {
       playCorrect();
       speakChinese(item.answer);
@@ -1050,9 +1099,10 @@ export function ListeningReadingStoryView({
                                 const ok = val === q.answer;
                                 if (ok) playCorrect();
                                 else playWrong();
+                                const nextTf = { ...tfAns, [qKey]: val };
                                 setExerciseState(stateKey, {
                                   ...persisted,
-                                  tf: { ...tfAns, [qKey]: val },
+                                  tf: nextTf,
                                 });
                                 logAttempt({
                                   skill: 'listening',
@@ -1061,7 +1111,19 @@ export function ListeningReadingStoryView({
                                   itemId: qKey,
                                   correct: ok,
                                 });
-                                onSignal('lr_done');
+                                const totalLrQs = page.stories.reduce(
+                                  (sum, st) =>
+                                    sum +
+                                    (st.questions_tf?.length ?? 0) +
+                                    (st.questions_mcq?.length ?? 0),
+                                  0
+                                );
+                                if (
+                                  totalLrQs > 0 &&
+                                  Object.keys(nextTf).length + Object.keys(mcqAns).length >= totalLrQs
+                                ) {
+                                  onSignal('lr_done');
+                                }
                               }}
                             >
                               {val ? tr(uiLang, 'Đúng', 'True') : tr(uiLang, 'Sai', 'False')}
@@ -1102,9 +1164,10 @@ export function ListeningReadingStoryView({
                               onClick={() => {
                                 if (isRight) playCorrect();
                                 else playWrong();
+                                const nextMcq = { ...mcqAns, [qKey]: opt.key };
                                 setExerciseState(stateKey, {
                                   ...persisted,
-                                  mcq: { ...mcqAns, [qKey]: opt.key },
+                                  mcq: nextMcq,
                                 });
                                 logAttempt({
                                   skill: 'listening',
@@ -1113,7 +1176,19 @@ export function ListeningReadingStoryView({
                                   itemId: qKey,
                                   correct: isRight,
                                 });
-                                onSignal('lr_done');
+                                const totalLrQs = page.stories.reduce(
+                                  (sum, st) =>
+                                    sum +
+                                    (st.questions_tf?.length ?? 0) +
+                                    (st.questions_mcq?.length ?? 0),
+                                  0
+                                );
+                                if (
+                                  totalLrQs > 0 &&
+                                  Object.keys(tfAns).length + Object.keys(nextMcq).length >= totalLrQs
+                                ) {
+                                  onSignal('lr_done');
+                                }
                               }}
                             >
                               <strong>{opt.key.toUpperCase()}.</strong>{' '}
@@ -1207,9 +1282,10 @@ export function CheckpointReviewView({
                           onClick={() => {
                             if (isRight) playCorrect();
                             else playWrong();
+                            const nextReply = { ...replyAns, [q.no]: opt.key };
                             setExerciseState(stateKey, {
                               ...persisted,
-                              reply: { ...replyAns, [q.no]: opt.key },
+                              reply: nextReply,
                             });
                             logAttempt({
                               skill: 'reading',
@@ -1218,7 +1294,14 @@ export function CheckpointReviewView({
                               itemId: `${page.review_id}_reply_${q.no}`,
                               correct: isRight,
                             });
-                            onSignal('chk_done');
+                            const totalReply = page.best_reply?.length ?? 0;
+                            const totalRead = page.reading_mcq?.length ?? 0;
+                            if (
+                              Object.keys(nextReply).length >= totalReply &&
+                              Object.keys(readAns).length >= totalRead
+                            ) {
+                              onSignal('chk_done');
+                            }
                           }}
                         >
                           <strong>{opt.key.toUpperCase()}.</strong>{' '}
@@ -1307,9 +1390,10 @@ export function CheckpointReviewView({
                           onClick={() => {
                             if (isRight) playCorrect();
                             else playWrong();
+                            const nextRead = { ...readAns, [q.no]: opt.key };
                             setExerciseState(stateKey, {
                               ...persisted,
-                              read: { ...readAns, [q.no]: opt.key },
+                              read: nextRead,
                             });
                             logAttempt({
                               skill: 'reading',
@@ -1318,7 +1402,14 @@ export function CheckpointReviewView({
                               itemId: `${page.review_id}_read_${q.no}`,
                               correct: isRight,
                             });
-                            onSignal('chk_done');
+                            const totalReply = page.best_reply?.length ?? 0;
+                            const totalRead = page.reading_mcq?.length ?? 0;
+                            if (
+                              Object.keys(replyAns).length >= totalReply &&
+                              Object.keys(nextRead).length >= totalRead
+                            ) {
+                              onSignal('chk_done');
+                            }
                           }}
                         >
                           <strong>{opt.key.toUpperCase()}.</strong>{' '}

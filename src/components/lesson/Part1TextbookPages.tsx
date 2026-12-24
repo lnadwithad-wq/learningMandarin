@@ -255,6 +255,10 @@ export function DialogueLessonView({
                                 itemId: q.id,
                                 correct: isRight,
                               });
+                              const answeredAfter = Object.keys({ ...preAnswers, [q.id]: opt.key }).length;
+                              if (answeredAfter >= (page.pre_listening?.length ?? 0)) {
+                                onSignal('pre_listening');
+                              }
                             }}
                           >
                             <strong>{opt.key}.</strong>
@@ -650,17 +654,37 @@ export function DialogueLessonView({
                             const checkOne = () => {
                               const cleanDraft = normalizeZh(draft);
                               const cleanSample = normalizeZh(pr.sample || '');
+                              const draftHanzi = [...cleanDraft].filter((c) => /[\u4e00-\u9fff]/.test(c));
+                              const sampleHanzi = [...cleanSample].filter((c) => /[\u4e00-\u9fff]/.test(c));
+                              const patternHanzi = [...normalizeZh(gp.title_zh || '')].filter((c) =>
+                                /[\u4e00-\u9fff]/.test(c)
+                              );
+                              const hasEnoughHanzi =
+                                draftHanzi.length >= 1 &&
+                                draftHanzi.length / Math.max(1, [...cleanDraft].length) >= 0.5;
+                              const sharedWithSample = sampleHanzi.filter((c) =>
+                                draftHanzi.includes(c)
+                              ).length;
+                              const matchesPattern =
+                                patternHanzi.length > 0 &&
+                                patternHanzi.some((c) => draftHanzi.includes(c));
                               const ok =
-                                Boolean(cleanDraft) &&
+                                hasEnoughHanzi &&
                                 (!cleanSample ||
                                   cleanDraft.includes(cleanSample) ||
                                   cleanSample.includes(cleanDraft) ||
-                                  cleanDraft.length >= Math.max(2, cleanSample.length - 1));
+                                  (sampleHanzi.length > 0 &&
+                                    sharedWithSample / sampleHanzi.length >= 0.4) ||
+                                  (matchesPattern && draftHanzi.length >= Math.max(2, sampleHanzi.length - 1)));
                               if (ok) playCorrect();
                               else playWrong();
+                              const nextChecked: Record<string, 'ok' | 'err'> = {
+                                ...gpState.checked,
+                                [pk]: ok ? 'ok' : 'err',
+                              };
                               updateGpState({
                                 drafts: gpState.drafts,
-                                checked: { ...gpState.checked, [pk]: ok ? 'ok' : 'err' },
+                                checked: nextChecked,
                               });
                               logAttempt({
                                 skill: 'grammar',
@@ -669,7 +693,17 @@ export function DialogueLessonView({
                                 itemId: pk,
                                 correct: ok,
                               });
-                              onSignal('grammar_practice');
+                              const allPracticeKeys = page.grammar_points.flatMap((g, gi) => {
+                                const k = g.grammar_id || `${page.page_id}_gp_${gi}`;
+                                const list = Array.isArray((g as any).practice) ? (g as any).practice : [];
+                                return list.map((_: unknown, idx: number) => `${k}_pr_${idx}`);
+                              });
+                              if (
+                                allPracticeKeys.length > 0 &&
+                                allPracticeKeys.every((k) => nextChecked[k] === 'ok')
+                              ) {
+                                onSignal('grammar_practice');
+                              }
                             };
 
                             return (

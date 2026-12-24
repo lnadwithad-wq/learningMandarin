@@ -55,6 +55,7 @@ export interface CharacterEntry {
   mnemonic_vi?: string;
   mnemonic_en?: string;
   examples?: string[];
+  examples_en?: string[];
 }
 
 export interface VocabSense {
@@ -272,7 +273,15 @@ export interface ExtraUnscrambleItem {
 
 export interface ExtraErrorCorrectionPage extends LessonPageBase {
   type: 'extra_error_correction';
-  items: Array<{ no: number; wrong: string; wrong_vi?: string; en?: string; vi?: string; answer: string }>;
+  items: Array<{
+    no: number;
+    wrong: string;
+    wrong_vi?: string;
+    en?: string;
+    vi?: string;
+    answer: string;
+    accepted_answers?: string[];
+  }>;
 }
 
 export interface ExtraListeningStory {
@@ -345,6 +354,7 @@ export interface GuideBonusPage extends LessonPageBase {
   learning_summary?: {
     range?: string;
     checklist_vi: string[];
+    checklist_en?: string[];
   } | null;
 }
 

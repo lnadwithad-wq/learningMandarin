@@ -186,6 +186,7 @@ function getRequiredSignals(page: LessonPage): number {
     let n = 0;
     if (page.audio_dialogue) n++;
     if (page.audio_vocab) n++;
+    if (page.pre_listening?.length) n++;
     if (page.sentence_match?.pairs?.length) n++;
     if (
       page.grammar_points?.some(
@@ -208,6 +209,15 @@ function getRequiredSignals(page: LessonPage): number {
     ) {
       n++;
     }
+    return Math.max(1, n);
+  }
+  if (page.type === 'comprehensive_exercises') {
+    let n = 0;
+    const hasCloze =
+      (page.cloze_banks && page.cloze_banks.length > 0) || Boolean(page.cloze_bank?.items?.length);
+    if (hasCloze) n++;
+    if (page.extra_words_ex_b && page.extra_words_ex_b.length > 0) n++;
+    if (page.describe_pictures && page.describe_pictures.length > 0) n++;
     return Math.max(1, n);
   }
   if (page.type === 'objectives_warmup') {

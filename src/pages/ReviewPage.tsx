@@ -153,8 +153,9 @@ export function ReviewPage() {
         if (r) return getComponentMeaning(r, uiLang);
       }
     }
-    if (!card.meaning) return '';
-    return uiLang === 'en' ? formatPosEn(card.meaning) : formatPosVi(card.meaning);
+    const localized = uiLang === 'en' ? card.meaningEn || card.meaning : card.meaningVi || card.meaning;
+    if (!localized) return '';
+    return uiLang === 'en' ? formatPosEn(localized) : formatPosVi(localized);
   };
 
   return (

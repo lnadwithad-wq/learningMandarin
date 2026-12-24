@@ -91,10 +91,11 @@ export async function loadManifest(): Promise<CourseManifest> {
 
 export async function loadMasterData(): Promise<MasterData> {
   if (cachedMaster) return cachedMaster;
-  const [components, characters, vocab, supplementalVocab, confusables, cast, hsk2Raw, hsk3Raw] =
+  const [components, charactersVi, charactersEn, vocab, supplementalVocab, confusables, cast, hsk2Raw, hsk3Raw] =
     await Promise.all([
       fetchJson<MasterData['components']>('data/master/components.json'),
       fetchJson<MasterData['characters']>('data/master/characters.json'),
+      fetchJson<Record<string, Partial<CharacterEntry>>>('data/master/characters_en.json').catch(() => null),
       fetchJson<MasterData['vocab']>('data/master/vocab.json'),
       fetchJson<MasterData['supplementalVocab']>('data/master/supplemental_vocab.json'),
       fetchJson<MasterData['confusables']>('data/master/confusables.json'),
@@ -102,6 +103,18 @@ export async function loadMasterData(): Promise<MasterData> {
       fetchJson<any>('data/master/hsk2_vocab_master.json').catch(() => null),
       fetchJson<any>('data/master/hsk3_vocab_master.json').catch(() => null),
     ]);
+
+  const characters: MasterData['characters'] = {};
+  for (const [id, viEntry] of Object.entries(charactersVi)) {
+    const enEntry = charactersEn?.[id];
+    characters[id] = {
+      ...viEntry,
+      meaning_en: enEntry?.meaning_en || viEntry.meaning_en,
+      breakdown_en: enEntry?.breakdown_en || viEntry.breakdown_en,
+      mnemonic_en: enEntry?.mnemonic_en || viEntry.mnemonic_en,
+      examples_en: enEntry?.examples || viEntry.examples_en,
+    };
+  }
 
   const mergedVocab: MasterData['vocab'] = { ...vocab };
 
@@ -557,8 +570,27 @@ function normalizeLessonData(raw: any, master: MasterData | null, extraPack?: an
         return { ...pg, parts: simParts };
       }
 
+      if (pg.type === 'simulated_practice_listening') {
+        const filteredParts = (pg.parts || [])
+          .map((pt: any) => ({
+            ...pt,
+            questions: (pt.questions || []).filter(
+              (q: any) =>
+                Boolean(String(q.answer ?? '').trim()) &&
+                Boolean(String(q.transcript ?? '').trim())
+            ),
+          }))
+          .filter((pt: any) => pt.questions.length > 0);
+        if (filteredParts.length === 0) return null;
+        return { ...pg, parts: filteredParts };
+      }
+
+      if (pg.type === 'pronunciation_rules') {
+        return null;
+      }
+
       return pg;
-    }),
+    }).filter(Boolean),
   }));
 
   // Cohesive HSK 2 & 3 enrichment: ensure every HSK 2 & 3 lesson gets the same
@@ -621,22 +653,10 @@ function normalizeLessonData(raw: any, master: MasterData | null, extraPack?: an
 
     const charIdList: string[] = [];
     for (const g of prioritizedGlyphs) {
-      let existing = lookupCharByGlyph(master, g);
+      const existing = lookupCharByGlyph(master, g);
       if (!existing) {
-        const synId = `SYN_${g}`;
-        const info = charMeta.get(g);
-        const synth: CharacterEntry = {
-          char_id: synId,
-          item_type: 'character',
-          char: g,
-          pinyin: info?.pinyin || '',
-          han_viet: '',
-          meaning_vi: info?.meaningVi || g,
-          meaning_en: info?.meaningEn || g,
-          components: [],
-        };
-        master.characters[synId] = synth;
-        existing = synth;
+        console.warn(`[hskLoader] Unlisted character skipped in ${raw.lesson_id}: ${g}`);
+        continue;
       }
       charIdList.push(existing.char_id);
     }
@@ -727,9 +747,9 @@ function normalizeLessonData(raw: any, master: MasterData | null, extraPack?: an
         }
       }
 
-      // Character Writing (Duolingo Intro -> C06 -> Trace -> Blind)
+      // Character Writing (Duolingo Intro -> C06 -> Trace -> Blind, chunked in micro-sets of 5 in UI)
       if (!part4.pages.some((pg: any) => pg.type === 'character_writing') && resolvedCharIds.length > 0) {
-        const targetChars = resolvedCharIds.slice(0, 10);
+        const targetChars = [...resolvedCharIds];
         part4.pages.push({
           page_id: `${raw.lesson_id}_p4_chars_auto`,
           type: 'character_writing',
@@ -955,11 +975,28 @@ function normalizeLessonData(raw: any, master: MasterData | null, extraPack?: an
     }
   }
 
+  // Remove any bare pronunciation_drills pages that have neither interactive exercises nor sounds_warmup,
+  // and drop any parts that ended up empty after filtering dead/unanswerable pages.
+  const cleanedParts = parts
+    .map((pt: any) => ({
+      ...pt,
+      pages: (pt.pages || []).filter((pg: any) => {
+        if (pg.type === 'pronunciation_drills') {
+          const hasInteractive =
+            Boolean(pg.sounds_warmup) ||
+            (Array.isArray(pg.exercises) && pg.exercises.length > 0);
+          return hasInteractive;
+        }
+        return true;
+      }),
+    }))
+    .filter((pt: any) => pt.pages.length > 0);
+
   return {
     ...raw,
     vocab_ids: vocabIds,
     char_ids: resolvedCharIds,
-    parts,
+    parts: cleanedParts,
   };
 }
 

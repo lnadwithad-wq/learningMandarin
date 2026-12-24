@@ -21,10 +21,8 @@
       "meaning_vi": "Xin chào",
       "example_zh": "王老师，你好！",
       "example_pinyin": "Wáng lǎoshī, nǐ hǎo!",
-      "example_vi": "Chào cô Vương!",
-      "meaning_en": "hello"
-    },
-    "combined_meaning_en": "(intj.) hello"
+      "example_vi": "Chào cô Vương!"
+    }
   },
   "SUP_0002": {
     "word_group_id": "SUP_0002",
@@ -47,10 +45,11 @@
       "meaning_vi": "Cô Vương / Thầy Vương",
       "example_zh": "王老师，你好！",
       "example_pinyin": "Wáng lǎoshī, nǐ hǎo!",
-      "example_vi": "Chào cô Vương!",
-      "meaning_en": "Teacher Wang"
+      "example_vi": "Chào cô Vương!"
     },
-    "combined_meaning_en": "(prop. n.) Teacher Wang"
+    "unlisted_chars": [
+      "王"
+    ]
   },
   "SUP_0003": {
     "word_group_id": "SUP_0003",
@@ -59,8 +58,8 @@
     "word": "小语",
     "char_count": 2,
     "char_ids": [
-      "C_0319",
-      "C_0780"
+      "C_0312",
+      "C_0769"
     ],
     "han_viet": "Tiểu Ngữ",
     "pinyin": "Xiǎoyǔ",
@@ -74,10 +73,8 @@
       "meaning_vi": "Tiểu Ngữ (trợ giảng AI)",
       "example_zh": "你好，小语！",
       "example_pinyin": "Nǐ hǎo, Xiǎoyǔ!",
-      "example_vi": "Chào Tiểu Ngữ!",
-      "meaning_en": "Xiaoyu (AI learning assistant)"
-    },
-    "combined_meaning_en": "(prop. n.) Xiaoyu (AI learning assistant)"
+      "example_vi": "Chào Tiểu Ngữ!"
+    }
   },
   "SUP_0004": {
     "word_group_id": "SUP_0004",
@@ -86,8 +83,8 @@
     "word": "AI小语",
     "char_count": 4,
     "char_ids": [
-      "C_0319",
-      "C_0780"
+      "C_0312",
+      "C_0769"
     ],
     "han_viet": "AI Tiểu Ngữ",
     "pinyin": "AI Xiǎoyǔ",
@@ -100,10 +97,8 @@
       "meaning_vi": "Trợ giảng AI Tiểu Ngữ",
       "example_zh": "AI小语，你好！",
       "example_pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
-      "example_vi": "Chào AI Tiểu Ngữ!",
-      "meaning_en": "AI Assistant Xiaoyu"
-    },
-    "combined_meaning_en": "(prop. n.) AI Assistant Xiaoyu"
+      "example_vi": "Chào AI Tiểu Ngữ!"
+    }
   },
   "SUP_0005": {
     "word_group_id": "SUP_0005",
@@ -127,10 +122,8 @@
       "meaning_vi": "Các bạn học sinh / các em",
       "example_zh": "同学们，再见！",
       "example_pinyin": "Tóngxuémen, zàijiàn!",
-      "example_vi": "Tạm biệt các em!",
-      "meaning_en": "classmates; students"
-    },
-    "combined_meaning_en": "(n.) classmates; students"
+      "example_vi": "Tạm biệt các em!"
+    }
   },
   "SUP_0006": {
     "word_group_id": "SUP_0006",
@@ -153,10 +146,8 @@
       "meaning_vi": "Không sao, không có gì",
       "example_zh": "没事，没事。",
       "example_pinyin": "Méishì, méishì.",
-      "example_vi": "Không sao đâu.",
-      "meaning_en": "it's nothing; it doesn't matter; to be all right"
-    },
-    "combined_meaning_en": "(v.) it's nothing; it doesn't matter; to be all right"
+      "example_vi": "Không sao đâu."
+    }
   },
   "SUP_0007": {
     "word_group_id": "SUP_0007",
@@ -179,10 +170,11 @@
       "meaning_vi": "Trần Thiên Trung",
       "example_zh": "我叫陈天中。",
       "example_pinyin": "Wǒ jiào Chén Tiānzhōng.",
-      "example_vi": "Tôi tên là Trần Thiên Trung.",
-      "meaning_en": "Chen Tianzhong (Thai student)"
+      "example_vi": "Tôi tên là Trần Thiên Trung."
     },
-    "combined_meaning_en": "(prop. n.) Chen Tianzhong (Thai student)"
+    "unlisted_chars": [
+      "陈"
+    ]
   },
   "SUP_0008": {
     "word_group_id": "SUP_0008",
@@ -204,10 +196,11 @@
       "meaning_vi": "An Ni (Annie)",
       "example_zh": "我不是安妮。",
       "example_pinyin": "Wǒ bú shì Ānnī.",
-      "example_vi": "Tôi không phải Annie.",
-      "meaning_en": "Annie (Canadian student)"
+      "example_vi": "Tôi không phải Annie."
     },
-    "combined_meaning_en": "(prop. n.) Annie (Canadian student)"
+    "unlisted_chars": [
+      "妮"
+    ]
   },
   "SUP_0009": {
     "word_group_id": "SUP_0009",
@@ -231,10 +224,8 @@
       "meaning_vi": "Bạch Gia Nguyệt",
       "example_zh": "我叫白家月。",
       "example_pinyin": "Wǒ jiào Bái Jiāyuè.",
-      "example_vi": "Tôi tên là Bạch Gia Nguyệt.",
-      "meaning_en": "Bai Jiayue (French student)"
-    },
-    "combined_meaning_en": "(prop. n.) Bai Jiayue (French student)"
+      "example_vi": "Tôi tên là Bạch Gia Nguyệt."
+    }
   },
   "SUP_0010": {
     "word_group_id": "SUP_0010",
@@ -257,10 +248,8 @@
       "meaning_vi": "Lý Văn",
       "example_zh": "你好！我叫李文。",
       "example_pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén.",
-      "example_vi": "Chào bạn! Tôi tên là Lý Văn.",
-      "meaning_en": "Li Wen (Chinese student)"
-    },
-    "combined_meaning_en": "(prop. n.) Li Wen (Chinese student)"
+      "example_vi": "Chào bạn! Tôi tên là Lý Văn."
+    }
   },
   "SUP_0011": {
     "word_group_id": "SUP_0011",
@@ -283,10 +272,8 @@
       "meaning_vi": "Nước Pháp",
       "example_zh": "我是法国人。",
       "example_pinyin": "Wǒ shì Fǎguó rén.",
-      "example_vi": "Tôi là người Pháp.",
-      "meaning_en": "France"
-    },
-    "combined_meaning_en": "(prop. n.) France"
+      "example_vi": "Tôi là người Pháp."
+    }
   },
   "SUP_0012": {
     "word_group_id": "SUP_0012",
@@ -308,10 +295,11 @@
       "meaning_vi": "Thái Lan",
       "example_zh": "她也是泰国人。",
       "example_pinyin": "Tā yě shì Tàiguó rén.",
-      "example_vi": "Cô ấy cũng là người Thái Lan.",
-      "meaning_en": "Thailand"
+      "example_vi": "Cô ấy cũng là người Thái Lan."
     },
-    "combined_meaning_en": "(prop. n.) Thailand"
+    "unlisted_chars": [
+      "泰"
+    ]
   },
   "SUP_0013": {
     "word_group_id": "SUP_0013",
@@ -334,10 +322,8 @@
       "meaning_vi": "Nhất Phi",
       "example_zh": "喂，一飞！",
       "example_pinyin": "Wèi, Yīfēi!",
-      "example_vi": "Alo, Nhất Phi à!",
-      "meaning_en": "Yifei (given name of Teacher Wang Yifei)"
-    },
-    "combined_meaning_en": "(prop. n.) Yifei (given name of Teacher Wang Yifei)"
+      "example_vi": "Alo, Nhất Phi à!"
+    }
   },
   "SUP_0014": {
     "word_group_id": "SUP_0014",
@@ -360,10 +346,11 @@
       "meaning_vi": "Vương Nhất Phi",
       "example_zh": "王一飞是中文老师。",
       "example_pinyin": "Wáng Yīfēi shì Zhōngwén lǎoshī.",
-      "example_vi": "Vương Nhất Phi là giáo viên tiếng Trung.",
-      "meaning_en": "Wang Yifei (Chinese teacher)"
+      "example_vi": "Vương Nhất Phi là giáo viên tiếng Trung."
     },
-    "combined_meaning_en": "(prop. n.) Wang Yifei (Chinese teacher)"
+    "unlisted_chars": [
+      "王"
+    ]
   },
   "SUP_0015": {
     "word_group_id": "SUP_0015",
@@ -386,10 +373,8 @@
       "meaning_vi": "Hai mươi (20)",
       "example_zh": "她有二十个学生。",
       "example_pinyin": "Tā yǒu èrshí gè xuéshēng.",
-      "example_vi": "Cô ấy có hai mươi học sinh.",
-      "meaning_en": "twenty (20)"
-    },
-    "combined_meaning_en": "(num.) twenty (20)"
+      "example_vi": "Cô ấy có hai mươi học sinh."
+    }
   },
   "SUP_0016": {
     "word_group_id": "SUP_0016",
@@ -412,10 +397,8 @@
       "meaning_vi": "Mười hai (12)",
       "example_zh": "她今年十二。",
       "example_pinyin": "Tā jīnnián shí'èr.",
-      "example_vi": "Năm nay cháu 12 tuổi.",
-      "meaning_en": "twelve (12)"
-    },
-    "combined_meaning_en": "(num.) twelve (12)"
+      "example_vi": "Năm nay cháu 12 tuổi."
+    }
   },
   "SUP_0017": {
     "word_group_id": "SUP_0017",
@@ -438,10 +421,8 @@
       "meaning_vi": "Vâng, đúng vậy",
       "example_zh": "是的，我有两个孩子。",
       "example_pinyin": "Shì de, wǒ yǒu liǎng gè háizi.",
-      "example_vi": "Đúng vậy, tôi có hai đứa con.",
-      "meaning_en": "yes; that is right"
-    },
-    "combined_meaning_en": "(phr.) yes; that is right"
+      "example_vi": "Đúng vậy, tôi có hai đứa con."
+    }
   },
   "SUP_0018": {
     "word_group_id": "SUP_0018",
@@ -464,10 +445,8 @@
       "meaning_vi": "Đồng Lạc",
       "example_zh": "同乐，下班吗？",
       "example_pinyin": "Tónglè, xiàbān ma?",
-      "example_vi": "Đồng Lạc, tan làm chưa?",
-      "meaning_en": "Tongle (given name of Yang Tongle)"
-    },
-    "combined_meaning_en": "(prop. n.) Tongle (given name of Yang Tongle)"
+      "example_vi": "Đồng Lạc, tan làm chưa?"
+    }
   },
   "SUP_0019": {
     "word_group_id": "SUP_0019",
@@ -489,10 +468,8 @@
       "meaning_vi": "Năm",
       "example_zh": "2025年5月",
       "example_pinyin": "èr líng èr wǔ nián wǔ yuè",
-      "example_vi": "Tháng 5 năm 2025",
-      "meaning_en": "year"
-    },
-    "combined_meaning_en": "(n/m.) year"
+      "example_vi": "Tháng 5 năm 2025"
+    }
   },
   "SUP_0020": {
     "word_group_id": "SUP_0020",
@@ -516,10 +493,8 @@
       "meaning_vi": "Số điện thoại di động",
       "example_zh": "你的手机号是多少？",
       "example_pinyin": "Nǐ de shǒujīhào shì duōshao?",
-      "example_vi": "Số điện thoại của bạn là bao nhiêu?",
-      "meaning_en": "mobile phone number"
-    },
-    "combined_meaning_en": "(n.) mobile phone number"
+      "example_vi": "Số điện thoại của bạn là bao nhiêu?"
+    }
   },
   "SUP_0021": {
     "word_group_id": "SUP_0021",
@@ -542,10 +517,8 @@
       "meaning_vi": "Được rồi, vâng ạ",
       "example_zh": "好的。我们怎么去？",
       "example_pinyin": "Hǎo de. Wǒmen zěnme qù?",
-      "example_vi": "Được rồi. Chúng ta đi bằng gì?",
-      "meaning_en": "okay; sure; alright"
-    },
-    "combined_meaning_en": "(phr.) okay; sure; alright"
+      "example_vi": "Được rồi. Chúng ta đi bằng gì?"
+    }
   },
   "SUP_0022": {
     "word_group_id": "SUP_0022",
@@ -567,10 +540,8 @@
       "meaning_vi": "Một vài, một ít",
       "example_zh": "我想买些牛奶。",
       "example_pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
-      "example_vi": "Tôi muốn mua ít sữa.",
-      "meaning_en": "some; a few; a little (measure word for small amounts)"
-    },
-    "combined_meaning_en": "(mw.) some; a few; a little (measure word for small amounts)"
+      "example_vi": "Tôi muốn mua ít sữa."
+    }
   },
   "SUP_0023": {
     "word_group_id": "SUP_0023",
@@ -595,10 +566,8 @@
       "meaning_vi": "Nhà hàng Tây An",
       "example_zh": "我还想去西安饭店。",
       "example_pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn.",
-      "example_vi": "Anh vẫn muốn đi nhà hàng Tây An.",
-      "meaning_en": "Xi'an Restaurant"
-    },
-    "combined_meaning_en": "(prop. n.) Xi'an Restaurant"
+      "example_vi": "Anh vẫn muốn đi nhà hàng Tây An."
+    }
   },
   "SUP_0024": {
     "word_group_id": "SUP_0024",
@@ -621,10 +590,8 @@
       "meaning_vi": "Gia Nguyệt",
       "example_zh": "家月，明天你去哪儿？",
       "example_pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?",
-      "example_vi": "Gia Nguyệt, ngày mai cậu đi đâu?",
-      "meaning_en": "Jiayue (given name of Bai Jiayue)"
-    },
-    "combined_meaning_en": "(prop. n.) Jiayue (given name of Bai Jiayue)"
+      "example_vi": "Gia Nguyệt, ngày mai cậu đi đâu?"
+    }
   },
   "SUP_0025": {
     "word_group_id": "SUP_0025",
@@ -647,10 +614,8 @@
       "meaning_vi": "Bốn mươi (40)",
       "example_zh": "早上八点四十。",
       "example_pinyin": "Zǎoshang bā diǎn sìshí.",
-      "example_vi": "8 giờ 40 sáng.",
-      "meaning_en": "forty (40)"
-    },
-    "combined_meaning_en": "(num.) forty (40)"
+      "example_vi": "8 giờ 40 sáng."
+    }
   },
   "SUP_0026": {
     "word_group_id": "SUP_0026",
@@ -672,10 +637,8 @@
       "meaning_vi": "Con (động vật)",
       "example_zh": "房间外有一只小猫。",
       "example_pinyin": "Fángjiān wài yǒu yì zhī xiǎo māo.",
-      "example_vi": "Ngoài phòng có một con mèo nhỏ.",
-      "meaning_en": "measure word for animals and one of a pair"
-    },
-    "combined_meaning_en": "(mw.) measure word for animals and one of a pair"
+      "example_vi": "Ngoài phòng có một con mèo nhỏ."
+    }
   },
   "SUP_0027": {
     "word_group_id": "SUP_0027",
@@ -698,10 +661,11 @@
       "meaning_vi": "Bác sĩ Hồ",
       "example_zh": "胡医生家有两个医生。",
       "example_pinyin": "Hú yīshēng jiā yǒu liǎng gè yīshēng.",
-      "example_vi": "Nhà bác sĩ Hồ có hai bác sĩ.",
-      "meaning_en": "Doctor Hu"
+      "example_vi": "Nhà bác sĩ Hồ có hai bác sĩ."
     },
-    "combined_meaning_en": "(prop. n.) Doctor Hu"
+    "unlisted_chars": [
+      "胡"
+    ]
   },
   "SUP_0028": {
     "word_group_id": "SUP_0028",
@@ -723,10 +687,11 @@
       "meaning_vi": "Tiểu Hồ",
       "example_zh": "小胡，还没吃饭呢？",
       "example_pinyin": "Xiǎo Hú, hái méi chī fàn ne?",
-      "example_vi": "Tiểu Hồ, vẫn chưa ăn cơm à?",
-      "meaning_en": "Xiao Hu (affectionate address for someone younger surnamed Hu)"
+      "example_vi": "Tiểu Hồ, vẫn chưa ăn cơm à?"
     },
-    "combined_meaning_en": "(prop. n.) Xiao Hu (affectionate address for someone younger surnamed Hu)"
+    "unlisted_chars": [
+      "胡"
+    ]
   },
   "SUP_0029": {
     "word_group_id": "SUP_0029",
@@ -750,10 +715,8 @@
       "meaning_vi": "Cái kia, cái đó",
       "example_zh": "我们晚上去那个电影院看电影吧。",
       "example_pinyin": "Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
-      "example_vi": "Tối nay chúng mình đi rạp chiếu phim đó xem phim đi.",
-      "meaning_en": "that; that one"
-    },
-    "combined_meaning_en": "(pron.) that; that one"
+      "example_vi": "Tối nay chúng mình đi rạp chiếu phim đó xem phim đi."
+    }
   },
   "SUP_0030": {
     "word_group_id": "SUP_0030",
@@ -776,10 +739,8 @@
       "meaning_vi": "Chơi, vui chơi",
       "example_zh": "和孩子们、小狗玩。",
       "example_pinyin": "Hé háizimen, xiǎo gǒu wán.",
-      "example_vi": "Chơi với các con và cún con.",
-      "meaning_en": "to play; to have fun"
-    },
-    "combined_meaning_en": "(v.) to play; to have fun"
+      "example_vi": "Chơi với các con và cún con."
+    }
   },
   "SUP_0031": {
     "word_group_id": "SUP_0031",
@@ -803,10 +764,8 @@
       "meaning_vi": "Các bạn bè",
       "example_zh": "晚上和朋友们去外边唱歌。",
       "example_pinyin": "Wǎnshang hé péngyoumen qù wàibian chàng gē.",
-      "example_vi": "Buổi tối ra ngoài hát karaoke với bạn bè.",
-      "meaning_en": "friends"
-    },
-    "combined_meaning_en": "(n.) friends"
+      "example_vi": "Buổi tối ra ngoài hát karaoke với bạn bè."
+    }
   },
   "SUP_0032": {
     "word_group_id": "SUP_0032",
@@ -830,10 +789,8 @@
       "meaning_vi": "Các con, bọn trẻ",
       "example_zh": "和孩子们、小狗玩。",
       "example_pinyin": "Hé háizimen, xiǎo gǒu wán.",
-      "example_vi": "Chơi với các con và cún con.",
-      "meaning_en": "children; kids"
-    },
-    "combined_meaning_en": "(n.) children; kids"
+      "example_vi": "Chơi với các con và cún con."
+    }
   },
   "SUP_0033": {
     "word_group_id": "SUP_0033",
@@ -857,10 +814,8 @@
       "meaning_vi": "Thứ Bảy",
       "example_zh": "明天星期六，你做什么？",
       "example_pinyin": "Míngtiān Xīngqīliù, nǐ zuò shénme?",
-      "example_vi": "Ngày mai thứ Bảy, anh làm gì?",
-      "meaning_en": "Saturday"
-    },
-    "combined_meaning_en": "(n.) Saturday"
+      "example_vi": "Ngày mai thứ Bảy, anh làm gì?"
+    }
   },
   "SUP_0034": {
     "word_group_id": "SUP_0034",
@@ -882,10 +837,12 @@
       "meaning_vi": "Nhân viên bán hàng",
       "example_zh": "售货员说苹果三块五一斤。",
       "example_pinyin": "Shòuhuòyuán shuō píngguǒ sān kuài wǔ yì jīn.",
-      "example_vi": "Nhân viên bán hàng nói táo 3 tệ rưỡi một cân.",
-      "meaning_en": "salesperson; shop assistant"
+      "example_vi": "Nhân viên bán hàng nói táo 3 tệ rưỡi một cân."
     },
-    "combined_meaning_en": "(n.) salesperson; shop assistant"
+    "unlisted_chars": [
+      "售",
+      "货"
+    ]
   },
   "SUP_0035": {
     "word_group_id": "SUP_0035",
@@ -909,10 +866,8 @@
       "meaning_vi": "Cái này",
       "example_zh": "我买这个吧。",
       "example_pinyin": "Wǒ mǎi zhège ba.",
-      "example_vi": "Tôi mua cái này nhé.",
-      "meaning_en": "this; this one"
-    },
-    "combined_meaning_en": "(pron.) this; this one"
+      "example_vi": "Tôi mua cái này nhé."
+    }
   },
   "SUP_0036": {
     "word_group_id": "SUP_0036",
@@ -934,10 +889,8 @@
       "meaning_vi": "Chiếc, cái (quần áo, sự việc)",
       "example_zh": "这件一百元，怎么样？",
       "example_pinyin": "Zhè jiàn yìbǎi yuán, zěnmeyàng?",
-      "example_vi": "Chiếc này 100 tệ, thấy thế nào?",
-      "meaning_en": "measure word for items, clothes, matters"
-    },
-    "combined_meaning_en": "(mw.) measure word for items, clothes, matters"
+      "example_vi": "Chiếc này 100 tệ, thấy thế nào?"
+    }
   },
   "SUP_0037": {
     "word_group_id": "SUP_0037",
@@ -960,10 +913,8 @@
       "meaning_vi": "Một trăm (100)",
       "example_zh": "这件一百元。",
       "example_pinyin": "Zhè jiàn yìbǎi yuán.",
-      "example_vi": "Chiếc này 100 tệ.",
-      "meaning_en": "one hundred (100)"
-    },
-    "combined_meaning_en": "(num.) one hundred (100)"
+      "example_vi": "Chiếc này 100 tệ."
+    }
   },
   "SUP_0038": {
     "word_group_id": "SUP_0038",
@@ -986,10 +937,8 @@
       "meaning_vi": "Tiểu Tuyết",
       "example_zh": "小雪能穿，买一件吧。",
       "example_pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
-      "example_vi": "Tiểu Tuyết mặc được đấy, mua một chiếc nhé.",
-      "meaning_en": "Xiaoxue (daughter of Liu Ming & Wang Yixue)"
-    },
-    "combined_meaning_en": "(prop. n.) Xiaoxue (daughter of Liu Ming & Wang Yixue)"
+      "example_vi": "Tiểu Tuyết mặc được đấy, mua một chiếc nhé."
+    }
   },
   "SUP_0039": {
     "word_group_id": "SUP_0039",
@@ -1012,10 +961,8 @@
       "meaning_vi": "Tiểu Minh",
       "example_zh": "小明能穿吗？",
       "example_pinyin": "Xiǎomíng néng chuān ma?",
-      "example_vi": "Tiểu Minh có mặc được không?",
-      "meaning_en": "Xiaoming (son of Liu Ming & Wang Yixue)"
-    },
-    "combined_meaning_en": "(prop. n.) Xiaoming (son of Liu Ming & Wang Yixue)"
+      "example_vi": "Tiểu Minh có mặc được không?"
+    }
   },
   "SUP_0040": {
     "word_group_id": "SUP_0040",
@@ -1037,10 +984,8 @@
       "meaning_vi": "Ngành y, y học",
       "example_zh": "我学医，我们的课很多。",
       "example_pinyin": "Wǒ xué yī, wǒmen de kè hěn duō.",
-      "example_vi": "Em học ngành y, bọn em có rất nhiều tiết học.",
-      "meaning_en": "medicine; medical science"
-    },
-    "combined_meaning_en": "(n.) medicine; medical science"
+      "example_vi": "Em học ngành y, bọn em có rất nhiều tiết học."
+    }
   },
   "SUP_0041": {
     "word_group_id": "SUP_0041",
@@ -1063,10 +1008,8 @@
       "meaning_vi": "Phía sau, đằng sau",
       "example_zh": "它是不是在超市后边？",
       "example_pinyin": "Tā shì bu shì zài chāoshì hòubian?",
-      "example_vi": "Nó có phải ở phía sau siêu thị không?",
-      "meaning_en": "behind; at the back"
-    },
-    "combined_meaning_en": "(n.) behind; at the back"
+      "example_vi": "Nó có phải ở phía sau siêu thị không?"
+    }
   },
   "SUP_0042": {
     "word_group_id": "SUP_0042",
@@ -1090,10 +1033,8 @@
       "meaning_vi": "Hơi, có chút",
       "example_zh": "雨有点儿大。",
       "example_pinyin": "Yǔ yǒudiǎnr dà.",
-      "example_vi": "Mưa hơi to.",
-      "meaning_en": "a little; somewhat (usually negative)"
-    },
-    "combined_meaning_en": "(adv.) a little; somewhat (usually negative)"
+      "example_vi": "Mưa hơi to."
+    }
   },
   "SUP_0043": {
     "word_group_id": "SUP_0043",
@@ -1116,10 +1057,8 @@
       "meaning_vi": "Xem thử, khám thử",
       "example_zh": "我看看。你觉得怎么样？",
       "example_pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?",
-      "example_vi": "Để tôi khám thử xem. Anh thấy thế nào?",
-      "meaning_en": "to take a look; to check"
-    },
-    "combined_meaning_en": "(v.) to take a look; to check"
+      "example_vi": "Để tôi khám thử xem. Anh thấy thế nào?"
+    }
   },
   "SUP_0044": {
     "word_group_id": "SUP_0044",
@@ -1142,10 +1081,8 @@
       "meaning_vi": "Một chút, một lát",
       "example_zh": "你可以打电话问一下。",
       "example_pinyin": "Nǐ kěyǐ dǎ diànhuà wèn yíxià.",
-      "example_vi": "Bạn có thể gọi điện hỏi thử một chút.",
-      "meaning_en": "(after a verb) briefly, a little; in a moment"
-    },
-    "combined_meaning_en": "(num/adv.) (after a verb) briefly, a little; in a moment"
+      "example_vi": "Bạn có thể gọi điện hỏi thử một chút."
+    }
   },
   "SUP_0045": {
     "word_group_id": "SUP_0045",
@@ -1169,10 +1106,8 @@
       "meaning_vi": "Nhân viên phục vụ",
       "example_zh": "服务员，请给我一杯茶。",
       "example_pinyin": "Fúwùyuán, qǐng gěi wǒ yì bēi chá.",
-      "example_vi": "Phục vụ ơi, cho tôi một tách trà.",
-      "meaning_en": "waiter; waitress; attendant"
-    },
-    "combined_meaning_en": "(n.) waiter; waitress; attendant"
+      "example_vi": "Phục vụ ơi, cho tôi một tách trà."
+    }
   },
   "SUP_0046": {
     "word_group_id": "SUP_0046",
@@ -1181,7 +1116,8 @@
     "word": "女士",
     "char_count": 2,
     "char_ids": [
-      "C_0275"
+      "C_0275",
+      "C_0910"
     ],
     "han_viet": "Nữ Sĩ",
     "pinyin": "nǚshì",
@@ -1194,10 +1130,8 @@
       "meaning_vi": "Quý bà, quý cô",
       "example_zh": "女士，请坐！",
       "example_pinyin": "Nǚshì, qǐng zuò!",
-      "example_vi": "Mời quý cô ngồi!",
-      "meaning_en": "lady; Ms.; madam"
-    },
-    "combined_meaning_en": "(n.) lady; Ms.; madam"
+      "example_vi": "Mời quý cô ngồi!"
+    }
   },
   "SUP_0047": {
     "word_group_id": "SUP_0047",
@@ -1220,10 +1154,8 @@
       "meaning_vi": "Một số",
       "example_zh": "有些人在看书。",
       "example_pinyin": "Yǒuxiē rén zài kàn shū.",
-      "example_vi": "Một số người đang đọc sách.",
-      "meaning_en": "some; somewhat"
-    },
-    "combined_meaning_en": "(pron/adv.) some; somewhat"
+      "example_vi": "Một số người đang đọc sách."
+    }
   },
   "SUP_0048": {
     "word_group_id": "SUP_0048",
@@ -1246,10 +1178,8 @@
       "meaning_vi": "Cái nào",
       "example_zh": "你们爱吃哪个菜？",
       "example_pinyin": "Nǐmen ài chī nǎge cài?",
-      "example_vi": "Các bạn thích ăn món nào?",
-      "meaning_en": "which; which one"
-    },
-    "combined_meaning_en": "(pron.) which; which one"
+      "example_vi": "Các bạn thích ăn món nào?"
+    }
   },
   "SUP_0049": {
     "word_group_id": "SUP_0049",
@@ -1272,10 +1202,8 @@
       "meaning_vi": "Tây An",
       "example_zh": "去年我和男朋友去了西安。",
       "example_pinyin": "Qùnián wǒ hé nánpéngyou qùle Xī'ān.",
-      "example_vi": "Năm ngoái tôi và bạn trai đã đi Tây An.",
-      "meaning_en": "Xi'an (city in China)"
-    },
-    "combined_meaning_en": "(prop. n.) Xi'an (city in China)"
+      "example_vi": "Năm ngoái tôi và bạn trai đã đi Tây An."
+    }
   },
   "SUP_0050": {
     "word_group_id": "SUP_0050",
@@ -1300,10 +1228,8 @@
       "meaning_vi": "Sân bay Đại Hưng",
       "example_zh": "大兴机场见！",
       "example_pinyin": "Dàxīng Jīchǎng jiàn!",
-      "example_vi": "Hẹn gặp ở sân bay Đại Hưng!",
-      "meaning_en": "Beijing Daxing International Airport"
-    },
-    "combined_meaning_en": "(prop. n.) Beijing Daxing International Airport"
+      "example_vi": "Hẹn gặp ở sân bay Đại Hưng!"
+    }
   },
   "SUP_0051": {
     "word_group_id": "SUP_0051",
@@ -1326,9 +1252,7 @@
       "meaning_vi": "Một chút",
       "example_zh": "大家多吃点儿。",
       "example_pinyin": "Dàjiā duō chī diǎnr.",
-      "example_vi": "Mọi người ăn nhiều một chút nhé.",
-      "meaning_en": "a little; a bit (short for 一点儿)"
-    },
-    "combined_meaning_en": "(mw.) a little; a bit (short for 一点儿)"
+      "example_vi": "Mọi người ăn nhiều một chút nhé."
+    }
   }
 }
